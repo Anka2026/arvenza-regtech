@@ -193,7 +193,18 @@ export function ContactForm({ namespace = "contact", variant = "default", classN
                   {t("form.interestPlaceholder")}
                 </option>
                 {(
-                  ["cbam", "ppwr", "eudr", "dpp", "supplier", "esg", "waterEfficiency", "general"] as const
+                  [
+                    "cbam",
+                    "cbamAtlas",
+                    "eudr",
+                    "dpp",
+                    "ppwr",
+                    "lumen",
+                    "waterEfficiency",
+                    "supplier",
+                    "esg",
+                    "general",
+                  ] as const
                 ).map((i) => (
                   <option key={i} value={i}>
                     {t(`form.interests.${i}`)}

@@ -22,6 +22,10 @@ const PATHS = [
   "/assets/screenshots/esg-workspace/dashboard.png",
   "/assets/screenshots/esg-workspace/dashboard-en.png",
   "/assets/screenshots/water-efficiency/dashboard.png",
+  ...["en", "tr", "nl"].flatMap((locale) => [
+    `/assets/screenshots/cbam-atlas/dashboard-${locale}.webp`,
+    `/assets/screenshots/lumen/dashboard-${locale}.webp`,
+  ]),
 ];
 
 const missing = [];

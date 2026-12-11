@@ -5,28 +5,34 @@ import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { NavStatusBadge, type NavStatusKey } from "@/components/layout/nav/nav-status-badge";
 import { cn } from "@/lib/utils";
-import { platformModuleHref } from "@/lib/platform-modules";
+import {
+  PLATFORM_FLAGSHIP_MODULES,
+  PLATFORM_READY_MODULE,
+  PLATFORM_SECONDARY_MODULES,
+  PLATFORM_WORKSPACE_MODULES,
+  type PlatformModuleDefinition,
+  type PlatformModuleRoute,
+} from "@/lib/platform-modules";
+import { moduleStatusNavBadge, moduleStatusNavKey } from "@/lib/module-status-display";
 import { industryNavHref, type IndustryNavKey } from "@/lib/industry-sector-anchors";
 import type { Locale } from "@/i18n/routing";
 
 const ARCHITECTURE_LINK_KEYS = ["platformArchitecture", "evidenceModel", "calculationWorkflow"] as const;
 
-const EARLY_ACCESS_NAV_KEYS = ["cbamComplianceConsole", "ppwr", "agriClimate"] as const;
-
-const ROADMAP_NAV_KEYS = ["eudr", "dpp", "supplierEvidence", "esgReporting"] as const;
-
-const ON_REQUEST_NAV_KEYS = ["waterEfficiency"] as const;
-
-const SOLUTION_KEYS = [
-  { key: "cbam", status: "ready" as const, href: "/platform/cbam" as const },
-  { key: "cbamComplianceConsole", status: "pilot" as const, href: "/platform/cbam-console" as const },
-  { key: "ppwr", status: "pilot" as const, href: "/platform/ppwr" as const },
-  { key: "agriClimate", status: "pilot" as const, href: "/platform/agri-climate" as const },
-  { key: "eudr", status: "comingSoon" as const, href: "/platform/eudr" as const },
-  { key: "dpp", status: "comingSoon" as const, href: "/platform/digital-product-passport" as const },
-  { key: "supplierEvidence", status: "comingSoon" as const, href: "/platform/supplier-evidence" as const },
-  { key: "esgReporting", status: "comingSoon" as const, href: "/platform/esg-workspace" as const },
-] as const;
+const SOLUTION_KEYS: {
+  key: string;
+  status: NavStatusKey;
+  labelKey: string;
+  href: PlatformModuleRoute;
+}[] = [
+  { key: "cbam", status: "ready", labelKey: "ready", href: PLATFORM_READY_MODULE.route },
+  ...PLATFORM_SECONDARY_MODULES.map((m) => ({
+    key: m.key,
+    status: moduleStatusNavBadge(m.status),
+    labelKey: moduleStatusNavKey(m.status),
+    href: m.route,
+  })),
+];
 
 const INDUSTRY_KEYS: IndustryNavKey[] = [
   "steelAluminium",
@@ -51,29 +57,42 @@ const COMPANY_KEYS = [
   { key: "contact", href: "/demo" as const },
 ] as const;
 
-function statusLabel(
-  tNav: ReturnType<typeof useTranslations<"nav">>,
-  status: NavStatusKey
-) {
-  const map: Record<NavStatusKey, string> = {
-    available: tNav("status.available"),
-    pilot: tNav("status.pilot"),
-    comingSoon: tNav("status.comingSoon"),
-    roadmap: tNav("status.roadmap"),
-    ready: tNav("status.ready"),
-    coreProduct: tNav("status.coreProduct"),
-  };
-  return map[status];
-}
-
 interface PanelProps {
   onNavigate?: () => void;
   className?: string;
 }
 
-export function PlatformDropdownPanel({ onNavigate, className }: PanelProps) {
+function ModuleNavList({
+  modules,
+  onNavigate,
+}: {
+  modules: readonly PlatformModuleDefinition[];
+  onNavigate?: () => void;
+}) {
   const t = useTranslations("nav.platformMenu");
   const tNav = useTranslations("nav");
+
+  return (
+    <ul className="mt-2 space-y-1">
+      {modules.map((m) => (
+        <li key={m.key}>
+          <Link href={m.route} onClick={onNavigate} className="nav-dropdown-row group">
+            <span className="min-w-0 flex-1 text-sm font-medium text-[#071225] group-hover:text-[#7c3aed]">
+              {t(`modules.${m.key}.title`)}
+            </span>
+            <NavStatusBadge
+              status={moduleStatusNavBadge(m.status)}
+              label={tNav(`status.${moduleStatusNavKey(m.status)}`)}
+            />
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export function PlatformDropdownPanel({ onNavigate, className }: PanelProps) {
+  const t = useTranslations("nav.platformMenu");
 
   return (
     <div className={cn("nav-dropdown-panel nav-dropdown-panel-wide", className)}>
@@ -116,52 +135,14 @@ export function PlatformDropdownPanel({ onNavigate, className }: PanelProps) {
           </ul>
 
           <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#64748b]">
-            {t("earlyAccessLabel")}
+            {t("platformsLabel")}
           </p>
-          <ul className="mt-2 space-y-1">
-            {EARLY_ACCESS_NAV_KEYS.map((key) => (
-              <li key={key}>
-                <Link href={platformModuleHref(key)} onClick={onNavigate} className="nav-dropdown-row group">
-                  <span className="min-w-0 flex-1 text-sm font-medium text-[#071225] group-hover:text-[#7c3aed]">
-                    {t(`modules.${key}.title`)}
-                  </span>
-                  <NavStatusBadge status="pilot" label={statusLabel(tNav, "pilot")} />
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <ModuleNavList modules={PLATFORM_FLAGSHIP_MODULES} onNavigate={onNavigate} />
 
           <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#64748b]">
-            {t("onRequestModulesLabel")}
+            {t("workspacesLabel")}
           </p>
-          <ul className="mt-2 space-y-1">
-            {ON_REQUEST_NAV_KEYS.map((key) => (
-              <li key={key}>
-                <Link href={platformModuleHref(key)} onClick={onNavigate} className="nav-dropdown-row group">
-                  <span className="min-w-0 flex-1 text-sm font-medium text-[#071225] group-hover:text-[#7c3aed]">
-                    {t(`modules.${key}.title`)}
-                  </span>
-                  <NavStatusBadge status="available" label={tNav("status.availableOnRequest")} />
-                </Link>
-              </li>
-            ))}
-          </ul>
-
-          <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#64748b]">
-            {t("roadmapModulesLabel")}
-          </p>
-          <ul className="mt-2 space-y-1">
-            {ROADMAP_NAV_KEYS.map((key) => (
-              <li key={key}>
-                <Link href={platformModuleHref(key)} onClick={onNavigate} className="nav-dropdown-row group">
-                  <span className="min-w-0 flex-1 text-sm font-medium text-[#071225] group-hover:text-[#7c3aed]">
-                    {t(`modules.${key}.title`)}
-                  </span>
-                  <NavStatusBadge status="comingSoon" label={statusLabel(tNav, "comingSoon")} />
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <ModuleNavList modules={PLATFORM_WORKSPACE_MODULES} onNavigate={onNavigate} />
 
           <Link
             href="/solutions"
@@ -198,13 +179,13 @@ export function SolutionsDropdownPanel({ onNavigate, className }: PanelProps) {
           {t("areasLabel")}
         </p>
         <ul className="mt-2 space-y-1">
-          {SOLUTION_KEYS.map(({ key, status, href }) => (
+          {SOLUTION_KEYS.map(({ key, status, labelKey, href }) => (
             <li key={key}>
               <Link href={href} onClick={onNavigate} className="nav-dropdown-row group">
                 <span className="min-w-0 flex-1 text-sm font-medium text-[#071225] group-hover:text-[#7c3aed]">
                   {t(`areas.${key}`)}
                 </span>
-                <NavStatusBadge status={status} label={statusLabel(tNav, status)} />
+                <NavStatusBadge status={status} label={tNav(`status.${labelKey}`)} />
               </Link>
             </li>
           ))}

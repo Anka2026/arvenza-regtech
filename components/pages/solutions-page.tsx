@@ -9,11 +9,13 @@ import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
 import { SolutionModuleCard } from "@/components/solutions/solution-module-card";
 import { SolutionMaturityRoadmap } from "@/components/solutions/solution-maturity-roadmap";
 import { SolutionsWorkflowDiagram } from "@/components/solutions/solutions-workflow-diagram";
+import { solutionKeysWithStatus } from "@/lib/solution-modules";
 
 const HERO_CHIP_KEYS = ["item1", "item2", "item3"] as const;
-const PILOT_KEYS = ["cbamConsole", "ppwr", "agriClimate"] as const;
-const ON_REQUEST_KEYS = ["waterEfficiency"] as const;
-const ROADMAP_KEYS = ["eudr", "dpp", "supplierEvidence", "esgReporting"] as const;
+const READY_KEYS = solutionKeysWithStatus("ready");
+const PILOT_KEYS = solutionKeysWithStatus("earlyAccess");
+const ON_REQUEST_KEYS = solutionKeysWithStatus("availableOnRequest");
+const ROADMAP_KEYS = solutionKeysWithStatus("roadmap");
 
 export function SolutionsPage() {
   const t = useTranslations("solutionsPage");
@@ -83,6 +85,15 @@ export function SolutionsPage() {
               <SolutionModuleCard solutionKey="cbamWorkflows" status="ready" featured />
             </div>
           </FadeIn>
+          {READY_KEYS.length > 0 && (
+            <div className="solution-pilot-grid mt-6">
+              {READY_KEYS.map((key, i) => (
+                <FadeIn key={key} delay={0.04 + i * 0.03}>
+                  <SolutionModuleCard solutionKey={key} status="ready" />
+                </FadeIn>
+              ))}
+            </div>
+          )}
         </PageContainer>
         <SectionWaveEdge />
       </FullBleedSection>

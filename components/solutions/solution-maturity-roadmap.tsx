@@ -1,29 +1,36 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Check, FlaskConical, Map } from "lucide-react";
+import { Check, FlaskConical, Handshake, Map } from "lucide-react";
+import { solutionKeysWithStatus } from "@/lib/solution-modules";
 import { cn } from "@/lib/utils";
 
 const STAGE_CONFIG = [
   {
     key: "ready" as const,
     icon: Check,
-    solutionKeys: ["cbamWorkflows"] as const,
+    solutionKeys: ["cbamWorkflows" as const, ...solutionKeysWithStatus("ready")],
     className: "solution-maturity-lane-ready",
   },
   {
     key: "pilot" as const,
     icon: FlaskConical,
-    solutionKeys: ["cbamConsole", "ppwr", "agriClimate"] as const,
+    solutionKeys: solutionKeysWithStatus("earlyAccess"),
+    className: "solution-maturity-lane-pilot",
+  },
+  {
+    key: "availableOnRequest" as const,
+    icon: Handshake,
+    solutionKeys: solutionKeysWithStatus("availableOnRequest"),
     className: "solution-maturity-lane-pilot",
   },
   {
     key: "comingSoon" as const,
     icon: Map,
-    solutionKeys: ["eudr", "dpp", "supplierEvidence", "esgReporting"] as const,
+    solutionKeys: solutionKeysWithStatus("roadmap"),
     className: "solution-maturity-lane-roadmap",
   },
-];
+].filter((stage) => stage.solutionKeys.length > 0);
 
 export function SolutionMaturityRoadmap() {
   const t = useTranslations("solutionsPage.maturity");
@@ -48,7 +55,7 @@ export function SolutionMaturityRoadmap() {
               <div className="solution-maturity-lane-icon" aria-hidden="true">
                 <Icon className="h-4 w-4" />
               </div>
-              <span className="solution-maturity-lane-label">{tStatus(key === "comingSoon" ? "comingSoon" : key)}</span>
+              <span className="solution-maturity-lane-label">{tStatus(key)}</span>
             </div>
             <ul className="solution-maturity-lane-list list-none">
               {solutionKeys.map((solutionKey) => (

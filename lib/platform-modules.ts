@@ -13,23 +13,30 @@ export type LegacyComingSoonStatus = "comingSoon";
 
 export type PlatformModuleKey =
   | "cbamCalc"
+  | "cbamAtlas"
   | "cbamComplianceConsole"
   | "ppwr"
   | "agriClimate"
   | "eudr"
   | "dpp"
+  | "lumen"
   | "supplierEvidence"
   | "esgReporting"
   | "waterEfficiency";
 
+/** flagship = dedicated regulation platform; workspace = supporting module on the same data model */
+export type PlatformModuleTier = "flagship" | "workspace";
+
 export type PlatformModuleRoute =
   | "/platform"
   | "/platform/cbam"
+  | "/platform/cbam-atlas"
   | "/platform/cbam-console"
   | "/platform/ppwr"
   | "/platform/agri-climate"
   | "/platform/eudr"
   | "/platform/digital-product-passport"
+  | "/platform/lumen"
   | "/platform/supplier-evidence"
   | "/platform/esg-workspace"
   | "/platform/water-efficiency";
@@ -59,11 +66,13 @@ export const PRODUCT_SCREENSHOT_FOCUS: Record<
 
 export const PLATFORM_MODULE_SCREENSHOTS: Record<PlatformModuleKey, string> = {
   cbamCalc: "/assets/screenshots/cbam/cbam-calculation-engine-main.png",
+  cbamAtlas: "/assets/screenshots/cbam-atlas/dashboard-en.webp",
   cbamComplianceConsole: "/assets/screenshots/cbam-console/dashboard.png",
   ppwr: "/assets/screenshots/ppwr/dashboard.png",
   agriClimate: "/assets/screenshots/agri-climate/dashboard.png",
   eudr: "/assets/screenshots/eudr/dashboard.png",
   dpp: "/assets/screenshots/dpp/dashboard.png",
+  lumen: "/assets/screenshots/lumen/dashboard-en.webp",
   supplierEvidence: "/assets/screenshots/supplier-evidence/dashboard.png",
   esgReporting: "/assets/screenshots/esg-workspace/dashboard.png",
   waterEfficiency: "/assets/screenshots/water-efficiency/dashboard.png",
@@ -94,12 +103,25 @@ export const SUPPLIER_SCREENSHOT_EN = "/assets/screenshots/supplier-evidence/das
 /** ESG Workspace Turkish UI — English mock for EN/NL locales */
 export const ESG_SCREENSHOT_EN = "/assets/screenshots/esg-workspace/dashboard-en.png";
 
+/** Modules with one localized dashboard per locale: dashboard-{en|tr|nl}.webp */
+const LOCALIZED_DASHBOARD_DIRS: Partial<Record<PlatformModuleKey, string>> = {
+  cbamAtlas: "/assets/screenshots/cbam-atlas",
+  lumen: "/assets/screenshots/lumen",
+};
+
+const LOCALIZED_DASHBOARD_LOCALES = new Set(["en", "tr", "nl"]);
+
 export function resolveModuleScreenshotPath(
   moduleKey: PlatformModuleKey,
   locale?: string
 ): string | undefined {
   if (moduleKey === "waterEfficiency") {
     return WATER_EFFICIENCY_SCREENSHOT;
+  }
+  const localizedDir = LOCALIZED_DASHBOARD_DIRS[moduleKey];
+  if (localizedDir) {
+    const dashboardLocale = locale && LOCALIZED_DASHBOARD_LOCALES.has(locale) ? locale : "en";
+    return `${localizedDir}/dashboard-${dashboardLocale}.webp`;
   }
   if (moduleKey === "eudr" && locale && locale !== "tr") {
     return EUDR_SCREENSHOT_EN;
@@ -115,11 +137,13 @@ export function resolveModuleScreenshotPath(
 
 export const PLATFORM_MODULE_SCREENSHOT_FOCUS: Record<PlatformModuleKey, ProductScreenshotFocus> = {
   cbamCalc: "full",
+  cbamAtlas: "full",
   cbamComplianceConsole: "full",
   ppwr: "full",
   agriClimate: "full",
   eudr: "full",
   dpp: "full",
+  lumen: "full",
   supplierEvidence: "full",
   esgReporting: "full",
   waterEfficiency: "full",
@@ -127,11 +151,13 @@ export const PLATFORM_MODULE_SCREENSHOT_FOCUS: Record<PlatformModuleKey, Product
 
 export const PLATFORM_MODULE_THUMBNAIL_FOCUS: Record<PlatformModuleKey, ProductScreenshotFocus> = {
   cbamCalc: "thumbnail",
+  cbamAtlas: "thumbnail",
   cbamComplianceConsole: "thumbnail",
   ppwr: "thumbnail",
   agriClimate: "thumbnail",
   eudr: "thumbnail",
   dpp: "thumbnail",
+  lumen: "thumbnail",
   supplierEvidence: "thumbnail",
   esgReporting: "thumbnail",
   waterEfficiency: "thumbnail",
@@ -162,6 +188,7 @@ export interface PlatformModuleDefinition {
   slug: string;
   route: PlatformModuleRoute;
   status: PlatformModuleStatus;
+  tier: PlatformModuleTier;
   screenshot: string;
   screenshotFocus: ProductScreenshotFocus;
   /** i18n key under platformModules.* */
@@ -171,98 +198,44 @@ export interface PlatformModuleDefinition {
   showArchitectureSection?: boolean;
 }
 
+function defineModule(
+  key: PlatformModuleKey,
+  slug: string,
+  status: PlatformModuleStatus,
+  tier: PlatformModuleTier,
+  extra: Partial<Pick<PlatformModuleDefinition, "hubKey" | "showArchitectureSection">> = {}
+): PlatformModuleDefinition {
+  return {
+    key,
+    slug,
+    route: `/platform/${slug}` as PlatformModuleRoute,
+    status,
+    tier,
+    screenshot: PLATFORM_MODULE_SCREENSHOTS[key],
+    screenshotFocus: "full",
+    i18nKey: key,
+    hubKey: extra.hubKey ?? key,
+    showArchitectureSection: extra.showArchitectureSection,
+  };
+}
+
+/** Display order across nav, hub, solutions and home portfolio */
 const MODULE_DEFINITIONS: PlatformModuleDefinition[] = [
-  {
-    key: "cbamCalc",
-    slug: "cbam",
-    route: "/platform/cbam",
-    status: "ready",
-    screenshot: PLATFORM_MODULE_SCREENSHOTS.cbamCalc,
-    screenshotFocus: "full",
-    i18nKey: "cbamCalc",
-    hubKey: "cbamCalc",
-  },
-  {
-    key: "cbamComplianceConsole",
-    slug: "cbam-console",
-    route: "/platform/cbam-console",
-    status: "availableOnRequest",
-    screenshot: PLATFORM_MODULE_SCREENSHOTS.cbamComplianceConsole,
-    screenshotFocus: "full",
-    i18nKey: "cbamComplianceConsole",
-    hubKey: "cbamConsole",
-  },
-  {
-    key: "ppwr",
-    slug: "ppwr",
-    route: "/platform/ppwr",
-    status: "earlyAccess",
-    screenshot: PLATFORM_MODULE_SCREENSHOTS.ppwr,
-    screenshotFocus: "full",
-    i18nKey: "ppwr",
-    hubKey: "ppwr",
-  },
-  {
-    key: "agriClimate",
-    slug: "agri-climate",
-    route: "/platform/agri-climate",
-    status: "earlyAccess",
-    screenshot: PLATFORM_MODULE_SCREENSHOTS.agriClimate,
-    screenshotFocus: "full",
-    i18nKey: "agriClimate",
-    hubKey: "agriClimate",
-  },
-  {
-    key: "eudr",
-    slug: "eudr",
-    route: "/platform/eudr",
-    status: "roadmap",
-    screenshot: PLATFORM_MODULE_SCREENSHOTS.eudr,
-    screenshotFocus: "full",
-    i18nKey: "eudr",
-    hubKey: "eudr",
-  },
-  {
-    key: "dpp",
-    slug: "digital-product-passport",
-    route: "/platform/digital-product-passport",
-    status: "roadmap",
-    screenshot: PLATFORM_MODULE_SCREENSHOTS.dpp,
-    screenshotFocus: "full",
-    i18nKey: "dpp",
-    hubKey: "dpp",
-  },
-  {
-    key: "supplierEvidence",
-    slug: "supplier-evidence",
-    route: "/platform/supplier-evidence",
-    status: "availableOnRequest",
-    screenshot: PLATFORM_MODULE_SCREENSHOTS.supplierEvidence,
-    screenshotFocus: "full",
-    i18nKey: "supplierEvidence",
-    hubKey: "supplierEvidence",
-  },
-  {
-    key: "esgReporting",
-    slug: "esg-workspace",
-    route: "/platform/esg-workspace",
-    status: "roadmap",
-    screenshot: PLATFORM_MODULE_SCREENSHOTS.esgReporting,
-    screenshotFocus: "full",
-    i18nKey: "esgReporting",
-    hubKey: "esgReporting",
-  },
-  {
-    key: "waterEfficiency",
-    slug: "water-efficiency",
-    route: "/platform/water-efficiency",
-    status: "availableOnRequest",
-    screenshot: PLATFORM_MODULE_SCREENSHOTS.waterEfficiency,
-    screenshotFocus: "full",
-    i18nKey: "waterEfficiency",
-    hubKey: "waterEfficiency",
+  defineModule("cbamCalc", "cbam", "ready", "flagship"),
+  defineModule("cbamAtlas", "cbam-atlas", "availableOnRequest", "flagship"),
+  defineModule("eudr", "eudr", "ready", "flagship"),
+  defineModule("dpp", "digital-product-passport", "ready", "flagship"),
+  defineModule("ppwr", "ppwr", "earlyAccess", "flagship"),
+  defineModule("agriClimate", "agri-climate", "earlyAccess", "flagship"),
+  defineModule("lumen", "lumen", "availableOnRequest", "flagship"),
+  defineModule("waterEfficiency", "water-efficiency", "availableOnRequest", "flagship", {
     showArchitectureSection: false,
-  },
+  }),
+  defineModule("cbamComplianceConsole", "cbam-console", "availableOnRequest", "workspace", {
+    hubKey: "cbamConsole",
+  }),
+  defineModule("supplierEvidence", "supplier-evidence", "availableOnRequest", "workspace"),
+  defineModule("esgReporting", "esg-workspace", "roadmap", "workspace"),
 ];
 
 export const PLATFORM_MODULES = MODULE_DEFINITIONS;
@@ -294,17 +267,37 @@ export const PLATFORM_COMING_SOON_MODULES = PLATFORM_ROADMAP_MODULES;
 export const PLATFORM_AVAILABLE_ON_REQUEST_MODULES = MODULE_DEFINITIONS.filter(
   (m) => m.status === "availableOnRequest"
 );
-export const PLATFORM_READY_MODULE = MODULE_DEFINITIONS.find((m) => m.status === "ready")!;
+/** Core product featured across nav, hub and home — always CBAM Calculation Engine */
+export const PLATFORM_READY_MODULE = MODULE_DEFINITIONS.find((m) => m.key === "cbamCalc")!;
 
-export type PlatformNavModuleKey =
-  | "cbamComplianceConsole"
-  | "ppwr"
-  | "agriClimate"
-  | "eudr"
-  | "dpp"
-  | "supplierEvidence"
-  | "esgReporting"
-  | "waterEfficiency";
+/** All modules except the featured core product, in display order */
+export const PLATFORM_SECONDARY_MODULES = MODULE_DEFINITIONS.filter(
+  (m) => m.key !== PLATFORM_READY_MODULE.key
+);
+
+export const PLATFORM_FLAGSHIP_MODULES = PLATFORM_SECONDARY_MODULES.filter(
+  (m) => m.tier === "flagship"
+);
+
+export const PLATFORM_WORKSPACE_MODULES = PLATFORM_SECONDARY_MODULES.filter(
+  (m) => m.tier === "workspace"
+);
+
+export const PLATFORM_STATUS_ORDER: readonly PlatformModuleStatus[] = [
+  "ready",
+  "earlyAccess",
+  "availableOnRequest",
+  "roadmap",
+];
+
+export function platformModulesWithStatus(
+  status: PlatformModuleStatus,
+  modules: readonly PlatformModuleDefinition[] = PLATFORM_SECONDARY_MODULES
+): PlatformModuleDefinition[] {
+  return modules.filter((m) => m.status === status);
+}
+
+export type PlatformNavModuleKey = Exclude<PlatformModuleKey, "cbamCalc">;
 
 export function platformModuleHref(
   key: PlatformNavModuleKey | PlatformModuleKey
@@ -353,6 +346,8 @@ export function legacyModuleHref(key: keyof typeof LEGACY_MODULE_KEY_ROUTES): Pl
 
 /** Map roadmap section keys to platform routes */
 export const ROADMAP_KEY_ROUTES: Record<string, PlatformModuleRoute> = {
+  cbamAtlas: "/platform/cbam-atlas",
+  lumen: "/platform/lumen",
   cbamComplianceConsole: "/platform/cbam-console",
   ppwr: "/platform/ppwr",
   agriClimate: "/platform/agri-climate",
@@ -369,6 +364,8 @@ export function roadmapModuleHref(key: string): PlatformModuleRoute {
 
 /** @deprecated Use platformModuleHref — kept for migration */
 export const PLATFORM_MODULE_ANCHORS = {
+  cbamAtlas: "cbam-atlas",
+  lumen: "lumen",
   cbamComplianceConsole: "cbam-compliance-console",
   ppwr: "ppwr-packaging-compliance",
   agriClimate: "agri-climate-platform",

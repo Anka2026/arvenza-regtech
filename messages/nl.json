@@ -78,20 +78,20 @@
         "description": "CBAM Compliance Console vroege toegang — operationele monitoring van leveranciersbewijs, calculatie-gereedheid en rapportagecyclus-voortgang."
       },
       "ppwr": {
-        "title": "PPWR / Packaging Compliance | Verpakkingsdata en leveranciersbewijs",
-        "description": "PPWR packaging compliance vroege toegang — gestructureerde packaging BOMs, leveranciersbewijs en packaging data-voorbereiding."
+        "title": "Arvenza PPWR- en Verpakkingscomplianceplatform | PPWR · (EU) 2025/40",
+        "description": "Beheert leveranciersverklaringen, stofbeperkingen, het technisch dossier en de EU-conformiteitsverklaring per verpakkingsconfiguratie in één werkomgeving met revisiebeheer"
       },
       "agriClimate": {
-        "title": "Agri-Climate Platform | Module in vroege toegang",
-        "description": "Agri-Climate Platform vroege toegang — agrarische klimaatdata, farm-level records en evidence-voorbereidingsworkflows."
+        "title": "Arvenza Agri-Climate Platform | Landsector · Agri-klimaat",
+        "description": "Leveranciersdata, traceerbaarheid per perceel en LMU, landsectorinventaris, financieringsgereedheid en toewijzing van credits met controle op dubbeltelling voor agrifoodbedrijven en waardeketens"
       },
       "eudr": {
-        "title": "EUDR Due Diligence | Roadmapmodule",
-        "description": "Geplande EUDR due diligence workflows voor geolocatiebewijs, leveranciersverklaringen en traceerbaarheidsdocumentatie."
+        "title": "Arvenza EUDR-platform voor Zorgvuldigheid en Traceerbaarheid | EUDR · (EU) 2023/1115",
+        "description": "Beheert EUDR-zorgvuldigheid—van geolocatie van productielocaties tot lots en zendingen—met massabalans, screeningsindicatoren en een audittrail met hashketen"
       },
       "dpp": {
-        "title": "Digital Product Passport | Roadmapmodule",
-        "description": "Geplande Digital Product Passport module voor productdatastructuren, leveranciersbewijslagen en documentatietraceerbaarheid."
+        "title": "Arvenza Platform voor Digitale Productpaspoorten | Batterijverordening · ESPR",
+        "description": "Stelt digitale productpaspoorten op voor de Batterijverordening en ESPR met toegangsklassen, vier-ogengoedkeuring en versiemomentopnames, en publiceert ze via QR"
       },
       "supplierEvidence": {
         "title": "Supplier Evidence Workflow | Roadmapmodule",
@@ -102,8 +102,16 @@
         "description": "Geplande ESG-bewijscoordinatie, rapportage-inputs en documentatietraceerbaarheid workspace."
       },
       "waterEfficiency": {
-        "title": "Water-efficiëntiebeheer | Arvenza RegTech",
-        "description": "Structureer waterverbruiksgegevens, waterbalansinvoer, verbeteracties en bewijsdocumentatie voor workflows rond Turkse regelgeving voor water-efficiëntie."
+        "title": "Aquatrack | Waterefficiëntie",
+        "description": "Een compliancecentrum voor waterefficiëntie van industriële vestigingen in Turkije: verplichtingen op NACE-code, meterhiërarchie, het 5-stappensysteem en een gereedheidsscore voor certificering"
+      },
+      "cbamAtlas": {
+        "title": "Arvenza CBAM Atlas | CBAM · Standaardwaarden",
+        "description": "Enkelvoudige en bulkberekening van CBAM-ingebedde emissies voor importeurs met EU-standaardwaarden: 570+ GN-codes, Methode A en B, periodebanden 2026–2030"
+      },
+      "lumen": {
+        "title": "Arvenza Lumen | ISO 14064-1 · ISO 14046 · THE Impact",
+        "description": "Een duurzaamheids- en kwaliteitsplatform voor universiteiten dat koolstof- en watervoetafdruk, SDG-bewijs, opvolging van het strategisch plan en het zelfevaluatierapport samenbrengt"
       }
     }
   },
@@ -159,7 +167,13 @@
           "title": "ESG-bewijs & rapportagewerkruimte"
         },
         "waterEfficiency": {
-          "title": "Water-efficiëntiebeheer"
+          "title": "Aquatrack"
+        },
+        "cbamAtlas": {
+          "title": "CBAM Atlas"
+        },
+        "lumen": {
+          "title": "Lumen"
         }
       },
       "architectureLabel": "Platformarchitectuur",
@@ -171,7 +185,9 @@
       "earlyAccessLabel": "Capabilities in vroege toegang",
       "viewSolutionsCta": "Alle oplossingen bekijken",
       "roadmapModulesLabel": "Roadmapmodules",
-      "onRequestModulesLabel": "Beschikbaar op aanvraag-capabilities"
+      "onRequestModulesLabel": "Beschikbaar op aanvraag-capabilities",
+      "platformsLabel": "Regelgevingsplatforms",
+      "workspacesLabel": "Aanvullende werkruimtes"
     },
     "solutionsMenu": {
       "featuredLabel": "Uitgelicht",
@@ -188,7 +204,9 @@
         "dpp": "Digital Product Passport Platform",
         "supplierEvidence": "Leveranciersdata & Bewijsworkflow",
         "esgReporting": "ESG-bewijs & Rapportagewerkruimte",
-        "waterEfficiency": "Water-efficiëntiebeheer"
+        "waterEfficiency": "Aquatrack",
+        "cbamAtlas": "CBAM Atlas",
+        "lumen": "Lumen"
       }
     },
     "industriesMenu": {
@@ -321,9 +339,9 @@
       "screenshotAlt": "CBAM Calculation Engine dashboard"
     },
     "platformRoadmap": {
-      "eyebrow": "Platform Roadmap",
-      "title": "Van een gereedstaande CBAM-engine naar een bredere complianceroadmap",
-      "description": "Arvenza RegTech begint met CBAM Calculation Engine als productieklaar operationeel product en breidt hetzelfde leveranciersbewijsmodel uit naar modules in vroege toegang en roadmapmodules.",
+      "eyebrow": "Arvenza-software",
+      "title": "Gespecialiseerde platforms, gebouwd voor regelgeving en normen",
+      "description": "Van CBAM-ingebedde emissies tot PPWR-verpakkingscompliance, van EUDR-zorgvuldigheid tot digitale productpaspoorten, van agrarische klimaatprogramma's tot campusduurzaamheid en waterefficiëntie—Arvenza brengt de data, het bewijs en het goedkeuringsspoor die elke verordening en norm vraagt samen in één werkomgeving",
       "maturityLegendAriaLabel": "Productrijpheidlabels",
       "maturityLegend": {
         "ready": "Gereed",
@@ -335,7 +353,7 @@
       "coreProductTitle": "CBAM Calculation Engine",
       "coreProductDescription": "Productieklaar product voor leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en CBAM-bewijsdossiers.",
       "coreProductCta": "Product bekijken",
-      "modulesLabel": "Platformmodules",
+      "modulesLabel": "Arvenza-portfolio",
       "status": {
         "available": "Beschikbaar",
         "pilot": "Vroege Toegang",
@@ -348,30 +366,44 @@
         },
         "ppwr": {
           "title": "PPWR / verpakkingscompliance",
-          "description": "Module in vroege toegang voor verpakking-BOM's, leveranciersbewijs en PPWR-gerichte verpakkingsdata."
+          "description": "Beheert leveranciersverklaringen, stofbeperkingen, het technisch dossier en de EU-conformiteitsverklaring per verpakkingsconfiguratie in één werkomgeving met revisiebeheer"
         },
         "agriClimate": {
           "title": "Agri-Climate Platform",
-          "description": "Product in vroege toegang voor agrarische klimaatdata, bedrijfsniveau-registraties en bewijsvoorbereiding."
+          "description": "Leveranciersdata, traceerbaarheid per perceel en LMU, landsectorinventaris, financieringsgereedheid en toewijzing van credits met controle op dubbeltelling voor agrifoodbedrijven en waardeketens"
         },
         "eudr": {
           "title": "EUDR Due Diligence",
-          "description": "Geplande due-diligence-workflows voor geolocatiebewijs, leveranciersverklaringen en traceerbaarheidsdocumentatie."
+          "description": "Beheert EUDR-zorgvuldigheid—van geolocatie van productielocaties tot lots en zendingen—met massabalans, screeningsindicatoren en een audittrail met hashketen"
         },
         "dpp": {
           "title": "Digital Product Passport",
-          "description": "Geplande productdatastructuren, leveranciersbewijslagen en documentatietraceerbaarheid voor DPP-vereisten."
-        },
-        "supplier": {
-          "title": "Leveranciersbewijsworkflow",
-          "description": "Geplande leverancierscommunicatie, dataverzoeken, bewijsuploads en opvolging gedeeld over modules."
+          "description": "Stelt digitale productpaspoorten op voor de Batterijverordening en ESPR met toegangsklassen, vier-ogengoedkeuring en versiemomentopnames, en publiceert ze via QR"
         },
         "esgReporting": {
           "title": "ESG-bewijs & rapportagewerkruimte",
           "description": "Geplande ESG-bewijscoördinatie, rapportage-inputs en documentatietraceerbaarheid."
+        },
+        "cbamAtlas": {
+          "title": "CBAM Atlas",
+          "description": "Enkelvoudige en bulkberekening van CBAM-ingebedde emissies voor importeurs met EU-standaardwaarden: 570+ GN-codes, Methode A en B, periodebanden 2026–2030"
+        },
+        "lumen": {
+          "title": "Lumen",
+          "description": "Een duurzaamheids- en kwaliteitsplatform voor universiteiten dat koolstof- en watervoetafdruk, SDG-bewijs, opvolging van het strategisch plan en het zelfevaluatierapport samenbrengt"
+        },
+        "waterEfficiency": {
+          "title": "Aquatrack",
+          "description": "Een compliancecentrum voor waterefficiëntie van industriële vestigingen in Turkije: verplichtingen op NACE-code, meterhiërarchie, het 5-stappensysteem en een gereedheidsscore voor certificering"
+        },
+        "supplierEvidence": {
+          "title": "Leveranciersbewijsworkflow",
+          "description": "Geplande leverancierscommunicatie, dataverzoeken, bewijsuploads en opvolging gedeeld over modules."
         }
       },
-      "moduleExploreCta": "Module verkennen"
+      "moduleExploreCta": "Module verkennen",
+      "platformsLabel": "Regelgevingsplatforms",
+      "workspacesLabel": "Aanvullende werkruimtes"
     },
     "journey": {
       "eyebrow": "CBAM-klantreis",
@@ -978,6 +1010,7 @@
     },
     "architecture": {
       "title": "Hoe dit product past binnen de Arvenza-architectuur",
+      "description": "CBAM Calculation Engine beslaat de reken- en methodologielaag en verbindt leveranciersbewijs met documentatie-outputs.",
       "layerKey": "calculationMethodology",
       "dataStructured": "CN-scope, leveranciersinputs, installatierecords en rapportageperiode-context",
       "evidenceManaged": "Leveranciersverklaringen, ondersteunende documenten, methodologienotities en kwaliteitsvlaggen",
@@ -1155,7 +1188,9 @@
         "supplier": "Supplier Evidence",
         "esg": "ESG-rapportage",
         "general": "Algemeen Platform Overzicht",
-        "waterEfficiency": "Water-efficiëntiebeheer"
+        "waterEfficiency": "Aquatrack (water-efficiëntie)",
+        "cbamAtlas": "CBAM Atlas",
+        "lumen": "Lumen"
       }
     },
     "expectations": {
@@ -1281,7 +1316,7 @@
       },
       "digital": {
         "label": "Digital Solution Center",
-        "address": "Üniversite Mah. / Sanayi Sk. No: 35/1\nAvcılar / İstanbul / Türkiye"
+        "address": "Üniversite Mah. / Sarıgül Sk. No: 35/1\nAvcılar / İstanbul / Türkiye"
       }
     },
     "contactNote": "Arvenza-communicatie wordt momenteel beheerd via Anka Sustainability B.V.",
@@ -1312,7 +1347,7 @@
   "platformHub": {
     "eyebrow": "Platform",
     "title": "Een modulaire RegTech-platformarchitectuur voor EU-duurzaamheidscompliance",
-    "description": "Arvenza RegTech verbindt leveranciersbewijs, productdata, berekeningsinput en documentatietraceerbaarheid via een modulaire platformarchitectuur — beginnend met de gereed CBAM Calculation Engine en uitbreidend naar modules in vroege toegang en roadmapmodules.",
+    "description": "Arvenza beheert CBAM-ingebedde emissies, PPWR-verpakkingscompliance, EUDR-zorgvuldigheid, digitale productpaspoorten, agrarische klimaatprogramma's, campusduurzaamheid en waterefficiëntie met regels die herleidbaar zijn tot de wettekst, leveranciersbewijs en een ononderbroken audittrail",
     "architecture": {
       "title": "Eén operationeel model voor meerdere regelgevingsworkflows",
       "body": "Het platform is opgebouwd rond terugkerende regelgevingspatronen: leverancierscommunicatie, dataverzameling, berekeningsinput, kwaliteitscontrole van bewijs, documentatietraceerbaarheid en rapportagevoorbereiding.",
@@ -1345,8 +1380,8 @@
     },
     "sections": {
       "ready": {
-        "title": "Productieklaar product",
-        "description": "CBAM Calculation Engine is het productieklaar operationele product binnen de Arvenza-platformarchitectuur.",
+        "title": "Beschikbare producten",
+        "description": "CBAM Calculation Engine is het kernproduct. Ook de platforms voor EUDR-zorgvuldigheid en het Digitaal Productpaspoort zijn operationeel in gebruik, op hetzelfde fundament van bewijs en audittrail.",
         "label": "Gereed"
       },
       "pilot": {
@@ -1419,23 +1454,25 @@
       }
     },
     "cta": {
-      "title": "Ontdek het gereedstaande CBAM-product en de bredere platformroadmap",
+      "title": "Ontdek CBAM Calculation Engine en het volledige Arvenza-portfolio",
       "primary": "CBAM Calculation Engine bekijken",
       "secondary": "Oplossingen bekijken"
     },
     "heroChipsAriaLabel": "Platformhoogtepunten",
     "heroChips": {
-      "item1": "Gereed CBAM Calculation Engine",
-      "item2": "Gedeeld bewijsarchitectuur",
-      "item3": "Transparante capability-kaart"
+      "item1": "Regels herleidbaar tot wetsartikelen",
+      "item2": "Leveranciersportaal en goedkeuringsflow",
+      "item3": "Versiebeheerde, controleerbare dossiers"
     },
     "expansion": {
-      "title": "Architectuuruitbreiding op hetzelfde bewijsmodel",
-      "description": "Toekomstige capabilities breiden de platformarchitectuur uit via modules in vroege toegang en roadmap — gedetailleerde workflows staan onder Oplossingen.",
+      "title": "Een gespecialiseerd platform voor elke verordening",
+      "description": "Elk Arvenza-product is ontworpen rond de werkelijke workflow van één verordening of norm. Het bepaalt welke data van wie en met welk bewijs wordt verzameld, op welk artikel elke regel rust en wiens goedkeuring een dossier definitief maakt",
       "earlyAccessLabel": "Capabilities in vroege toegang",
       "roadmapLabel": "Roadmap-capabilities",
       "viewSolutionsCta": "Alle oplossingen bekijken",
-      "onRequestLabel": "Beschikbaar op aanvraag"
+      "onRequestLabel": "Beschikbaar op aanvraag",
+      "platformsLabel": "Regelgevingsplatforms",
+      "workspacesLabel": "Aanvullende werkruimtes"
     }
   },
   "solutionsPage": {
@@ -1453,8 +1490,8 @@
     "sections": {
       "ready": {
         "label": "Gereed",
-        "title": "Gereed oplossingsworkflow",
-        "description": "CBAM Compliance Workflows is de gereed operationele use case — aangedreven door CBAM Calculation Engine van leveranciersdata tot declaratieklare bewijslast"
+        "title": "Beschikbare oplossingsworkflows",
+        "description": "CBAM-compliance is de kerntoepassing, naast beschikbare workflows voor EUDR-zorgvuldigheid en het Digitaal Productpaspoort."
       },
       "pilot": {
         "label": "Vroege Toegang",
@@ -1464,12 +1501,12 @@
       "roadmap": {
         "label": "Roadmap",
         "title": "Roadmap oplossingsworkflows",
-        "description": "Geplande use cases die dezelfde leveranciersbewijslagen uitbreiden naar EUDR- en Digital Product Passport-readiness"
+        "description": "Geplande toepassingen die dezelfde logica voor leveranciersbewijs en documentatie uitbreiden naar ESG-rapportagegereedheid."
       },
       "onRequest": {
         "label": "Beschikbaar op aanvraag",
         "title": "Aanvullende capability-workflows",
-        "description": "Uitbreidbare hulpbronnenefficiëntie-workflows beschikbaar op aanvraag — gestructureerde data-invoer en bewijsdocumentatie zonder het kern-CBAM-product te verdringen."
+        "description": "Specialistische platforms en werkruimtes op aanvraag — toegang wordt afgestemd met ons team."
       }
     },
     "solutions": {
@@ -1513,92 +1550,94 @@
         },
         "output": "Operationeel CBAM-gereedheidsoverzicht per rapportagecyclus",
         "targetTeam": "CBAM-programmaleiders en compliance operations die multi-leveranciersvoorbereiding coördineren",
-        "cta": "Vroege toegang aanvragen",
-        "secondaryCta": "Productmodule bekijken"
+        "cta": "Toegang aanvragen",
+        "secondaryCta": "Product bekijken"
       },
       "ppwr": {
-        "title": "PPWR / Packaging Compliance",
-        "problem": "Verpakkingsteams moeten BOM-data op materiaalniveau, leveranciersdocumentatie, gerecycled-contentbewijs en productfamilielogica organiseren vóór PPWR-vereisten operationeel bindend worden",
-        "approach": "PPWR / Packaging Compliance structureert verpakkings-BOM's, leveranciersbewijs en verpakkingsdatavoorbereiding rond een herhaalbare bewijsworkflow",
-        "capability": "PPWR / Packaging Compliance",
+        "title": "Arvenza PPWR- en Verpakkingscomplianceplatform",
+        "problem": "Beheert leveranciersverklaringen, stofbeperkingen, het technisch dossier en de EU-conformiteitsverklaring per verpakkingsconfiguratie in één werkomgeving met revisiebeheer",
+        "approach": "Het compliance-object is de verpakkingsconfiguratie, niet het individuele product: één technisch dossier dekt alle producten met dezelfde verpakking. Gerecycled gehalte, zware metalen, REACH/SVHC- en PFAS-verklaringen worden per component met bewijs verzameld; de documentenset op basis van artikel 5 en bijlage VII, module A, wordt in Word en PDF opgesteld, tweetalig en met revisiebeheer",
+        "capability": "Arvenza PPWR- en Verpakkingscomplianceplatform",
         "workflowSteps": {
-          "step1": "Verpakkingscope in kaart brengen",
-          "step2": "Leveranciers-BOM-data verzamelen",
-          "step3": "Bewijskoppelingen structureren",
-          "step4": "Reviewoutputs voorbereiden"
+          "step1": "Definieer verpakkingssets",
+          "step2": "Verzamel leveranciersverklaringen",
+          "step3": "Pas de regels toe",
+          "step4": "Stel de documentenset op"
         },
         "features": {
-          "item1": "Verpakking-BOM-structuur",
-          "item2": "Gerecycled-contentbewijs",
-          "item3": "Leveranciersdocumentatie"
+          "item1": "Compliancemodel per configuratie",
+          "item2": "Leveranciersverklaringen per component",
+          "item3": "Stofcontroles volgens artikel 5"
         },
-        "output": "Gestructureerd verpakkingscompliance-datapakket per productfamilie",
-        "targetTeam": "Verpakking-, duurzaamheids- en inkoopteams die PPWR-conforme documentatie voorbereiden",
+        "output": "Een actueel technisch dossier per verpakkingsset",
+        "targetTeam": "Producenten en exporteurs die verpakte producten op de EU-markt brengen",
         "cta": "Vroege toegang aanvragen",
-        "secondaryCta": "Productmodule bekijken"
+        "secondaryCta": "Product bekijken"
       },
       "agriClimate": {
-        "title": "Agri-Climate dataworkflows",
-        "problem": "Agrarische en commodity-gebonden supply chains vereisen steeds vaker producentniveau-records, geolocatiebewijs, farm-level data en traceerbaarheidsdocumentatie",
-        "approach": "Agri-Climate Platform is gepositioneerd als productgebied in vroege toegang voor het structureren van agrarische klimaatdata, farm-level records en bewijsvoorbereidingsworkflows",
-        "capability": "Agri-Climate Platform",
+        "title": "Arvenza Agri-Climate Platform",
+        "problem": "Leveranciersdata, traceerbaarheid per perceel en LMU, landsectorinventaris, financieringsgereedheid en toewijzing van credits met controle op dubbeltelling voor agrifoodbedrijven en waardeketens",
+        "approach": "Agri-Climate Platform brengt leveranciersdata, perceelgrenzen en landbeheereenheden (LMU's) van agrifoodbedrijven en waardeketens samen in één dossier. De landsectorinventaris berekent emissies en verwijderingen afzonderlijk, de financieringsgereedheid toont wat een programma nog mist en creditallocatie verloopt met een controle op dubbeltelling",
+        "capability": "Arvenza Agri-Climate Platform",
         "workflowSteps": {
-          "step1": "Producentennetwerk in kaart brengen",
-          "step2": "Data op bedrijfsniveau verzamelen",
-          "step3": "Bewijskwaliteit valideren",
-          "step4": "Klimaatrecords voorbereiden"
+          "step1": "Voeg leveranciers toe",
+          "step2": "Breng percelen in kaart",
+          "step3": "Bereken de inventaris",
+          "step4": "Wijs toe"
         },
         "features": {
-          "item1": "Bedrijfsniveau-records",
-          "item2": "Geolocatiebewijs-voorbereiding",
-          "item3": "Producentdocumentatie"
+          "item1": "Leveranciersdata verzamelen",
+          "item2": "Traceerbaarheid per perceel en LMU",
+          "item3": "Landsectorinventaris"
         },
-        "output": "Gestructureerd agrarisch klimaatbewijs per commodity-scope",
-        "targetTeam": "Agrarische exporteurs, commodityhandelaren en food supply chain compliance-teams",
+        "output": "Traceerbare velddossiers per perceel en LMU",
+        "targetTeam": "Agrifoodbedrijven en duurzaamheidsteams in de keten",
         "cta": "Vroege toegang aanvragen",
-        "secondaryCta": "Productmodule bekijken"
+        "secondaryCta": "Product bekijken"
       },
       "eudr": {
-        "title": "EUDR Due Diligence workflows",
-        "problem": "Commodity-gebonden supply chains moeten zich voorbereiden op geolocatiedata, leveranciersverklaringen, risicoclassificatie en traceerbaarheidsdocumentatie",
-        "approach": "De EUDR Due Diligence-roadmapmodule is gepland op dezelfde leveranciersbewijs- en documentatielogica als het bredere platform",
-        "capability": "EUDR Due Diligence",
+        "title": "Arvenza EUDR-platform voor Zorgvuldigheid en Traceerbaarheid",
+        "poweredBy": "Aangedreven door Arvenza EUDR-platform voor Zorgvuldigheid en Traceerbaarheid",
+        "problem": "Beheert EUDR-zorgvuldigheid—van geolocatie van productielocaties tot lots en zendingen—met massabalans, screeningsindicatoren en een audittrail met hashketen",
+        "approach": "De fabrieksketen, van goederenontvangst en voorraad tot productie, lots en zendingen, wordt met massabalans gevolgd. Productielocaties worden vastgelegd als punten, polygonen of multipolygonen; JRC GFC2020- en Whisp-screeningsindicatoren, landenbenchmarking volgens (EU) 2025/1093 en zes risicocriteria ondersteunen de beslissing van uw beoordelingsteam",
+        "capability": "Arvenza EUDR-platform voor Zorgvuldigheid en Traceerbaarheid",
         "workflowSteps": {
-          "step1": "Commodity-scope bepalen",
-          "step2": "Geolocatiedata verzamelen",
-          "step3": "Verklaringen structureren",
-          "step4": "Diligencedossiers voorbereiden"
+          "step1": "Bepaal scope en leveranciers",
+          "step2": "Verzamel productielocaties",
+          "step3": "Screen en beoordeel",
+          "step4": "Koppel lots, bereid de verklaring voor"
         },
         "features": {
-          "item1": "Geolocatiebewijs",
-          "item2": "Leveranciersverklaringen",
-          "item3": "Traceerbaarheidsdocumentatie"
+          "item1": "Fabrieksketen en massabalans",
+          "item2": "Punten, polygonen en multipolygonen",
+          "item3": "Screeningsindicatoren"
         },
-        "output": "Due diligence-documentatiepakket per commodity-workflow",
-        "targetTeam": "Commodity-importeurs, brand supply chain-teams en compliancefuncties",
-        "cta": "Roadmap volgen",
-        "secondaryCta": "Roadmapmodule bekijken"
+        "output": "Geverifieerde geolocatiedossiers op perceelniveau",
+        "targetTeam": "Bedrijven die cacao, koffie, oliepalm, rubber, soja, hout of rundveeproducten op de EU-markt brengen",
+        "cta": "Bekijk het product",
+        "secondaryCta": "Product bekijken"
       },
       "dpp": {
-        "title": "Digital Product Passport-readiness",
-        "problem": "Fabrikanten hebben product-level datastructuren, bewijslagen, componentdocumentatie en traceerbaarheidslogica nodig vóór DPP-vereisten een praktische datachallenge worden",
-        "approach": "De Digital Product Passport-roadmapmodule is gepland rond productdatastructuren, leveranciersbewijslagen en documentatietraceerbaarheid",
-        "capability": "Digital Product Passport",
+        "title": "Arvenza Platform voor Digitale Productpaspoorten",
+        "poweredBy": "Aangedreven door Arvenza Platform voor Digitale Productpaspoorten",
+        "problem": "Stelt digitale productpaspoorten op voor de Batterijverordening en ESPR met toegangsklassen, vier-ogengoedkeuring en versiemomentopnames, en publiceert ze via QR",
+        "approach": "Het batterijdomein beheert de koolstofvoetafdruk (artikel 7), het gerecycled gehalte (artikel 8), QR-toegang (artikel 13) en de dataset van bijlage XIII; het DPP-domein biedt ESPR-sectortemplates van textiel tot cement. Elk veld krijgt een toegangsklasse, paspoorten worden gepubliceerd na vier-ogengoedkeuring en elke versie wordt als momentopname bewaard",
+        "capability": "Arvenza Platform voor Digitale Productpaspoorten",
         "workflowSteps": {
-          "step1": "Productscope definiëren",
-          "step2": "Componentbewijs verzamelen",
-          "step3": "Paspoortdata structureren",
-          "step4": "Readiness-outputs voorbereiden"
+          "step1": "Bepaal uw productfamilies",
+          "step2": "Verzamel data en bewijs",
+          "step3": "Beheer toegang en goedkeuring",
+          "step4": "Publiceer en houd actueel"
         },
         "features": {
-          "item1": "Productdatastructuren",
-          "item2": "Componentdocumentatie",
-          "item3": "Bewijstraceerbaarheid"
+          "item1": "Batterijdomein",
+          "item2": "ESPR-sectortemplates",
+          "item3": "Toegangsklassen per veld"
         },
-        "output": "Productpaspoort-readiness-datapakket per SKU-familie",
-        "targetTeam": "Fabrikanten, productcompliance-teams en duurzaamheidsdatafuncties",
-        "cta": "Roadmap volgen",
-        "secondaryCta": "Roadmapmodule bekijken"
+        "output": "Publicatieklare digitale productpaspoorten, toegankelijk via QR",
+        "targetTeam": "Producenten en importeurs van EV-, LMT- en industriële batterijen",
+        "cta": "Bekijk het product",
+        "secondaryCta": "Product bekijken"
       },
       "supplierEvidence": {
         "title": "Leveranciersbewijsworkflows",
@@ -1618,8 +1657,8 @@
         },
         "output": "Gestructureerd leveranciersbewijsspoor per productscope",
         "targetTeam": "Compliance-operaties, inkoop en duurzaamheidsteams die leveranciersdata coördineren",
-        "cta": "Roadmap volgen",
-        "secondaryCta": "Roadmapmodule bekijken"
+        "cta": "Toegang aanvragen",
+        "secondaryCta": "Product bekijken"
       },
       "esgReporting": {
         "title": "ESG-bewijs- en rapportagewerkruimte",
@@ -1643,25 +1682,67 @@
         "secondaryCta": "Roadmapmodule bekijken"
       },
       "waterEfficiency": {
-        "title": "Water-efficiëntiebeheer",
-        "problem": "Workflows rond Turkse regelgeving voor water-efficiëntie vereisen gestructureerde waterdata op locatieniveau, bewijsdossiers en opvolging van verbeteracties.",
-        "approach": "Water-efficiëntiebeheer coördineert meterregistraties, waterbalansinvoer en verbeteracties voor workflows rond Turkse regelgeving voor water-efficiëntie — met een Turks productinterface.",
-        "capability": "Water-efficiëntiebeheer",
+        "title": "Aquatrack",
+        "problem": "Een compliancecentrum voor waterefficiëntie van industriële vestigingen in Turkije: verplichtingen op NACE-code, meterhiërarchie, het 5-stappensysteem en een gereedheidsscore voor certificering",
+        "approach": "Aquatrack is het compliancecentrum voor waterefficiëntie van industriële vestigingen in Turkije. Verplichtingen worden op basis van de NACE-code voorvertoond; een hiërarchie van hoofd- en submeters volgt het maandverbruik, het specifieke verbruik (m³/t) en afwijkingen. Het 5-stappensysteem wordt met bewijs gevolgd en per vestiging wordt een gereedheidsscore berekend voor de certificaatniveaus Blauw, Groen en Turkoois. Via een agentschapsportaal zien adviesbureaus hun volledige klantenportefeuille op één scherm",
+        "capability": "Aquatrack",
         "workflowSteps": {
-          "step1": "Locatiescope definiëren",
-          "step2": "Meterdata verzamelen",
-          "step3": "Balansinvoer opbouwen",
-          "step4": "Acties opvolgen"
+          "step1": "Voeg de vestiging toe",
+          "step2": "Koppel de meters",
+          "step3": "Doorloop de stappen",
+          "step4": "Bereid certificering voor"
         },
         "features": {
-          "item1": "Waterdata op locatieniveau",
-          "item2": "Bewijsdocumentatie",
-          "item3": "Actieopvolging"
+          "item1": "Verplichtingen op NACE-code",
+          "item2": "Meterhiërarchie",
+          "item3": "Specifiek verbruik en afwijkingen"
         },
-        "output": "Wateroverzicht per locatie en reviewgereed bewijspakket",
-        "targetTeam": "Duurzaamheids-, locatie- en milieuteams die water-efficiëntiebewijs beheren",
+        "output": "Een voorvertoning van NACE-verplichtingen per vestiging",
+        "targetTeam": "Industriële vestigingen in Turkije met verplichtingen rond waterefficiëntie",
         "cta": "Toegang aanvragen",
-        "secondaryCta": "Module bekijken"
+        "secondaryCta": "Product bekijken"
+      },
+      "cbamAtlas": {
+        "title": "Arvenza CBAM Atlas",
+        "problem": "Enkelvoudige en bulkberekening van CBAM-ingebedde emissies voor importeurs met EU-standaardwaarden: 570+ GN-codes, Methode A en B, periodebanden 2026–2030",
+        "approach": "CBAM Atlas koppelt de zendingsdata van de importeur aan EU-standaardwaarden en benchmarks. Elke waarde wordt opgezocht op land, GN-code, productieroute en jaar; Methode A en Methode B worden afzonderlijk toegepast en de periodebanden 2026–2027 en 2028–2030 worden automatisch gekozen. Enkelvoudige berekeningen leveren direct resultaat, terwijl bulkuploads in CSV eerst worden voorvertoond en gevalideerd voordat ze worden opgeslagen",
+        "capability": "Arvenza CBAM Atlas",
+        "workflowSteps": {
+          "step1": "Voer de data in",
+          "step2": "Bekijk de voorvertoning",
+          "step3": "Bereken",
+          "step4": "Sla op"
+        },
+        "features": {
+          "item1": "Enkelvoudige berekening",
+          "item2": "Bulkberekening via CSV",
+          "item3": "570+ GN-codes"
+        },
+        "output": "Ingebedde emissies per regel, met vastgelegde methode en periode",
+        "targetTeam": "EU-importeurs van CBAM-goederen",
+        "cta": "Toegang aanvragen",
+        "secondaryCta": "Product bekijken"
+      },
+      "lumen": {
+        "title": "Arvenza Lumen",
+        "problem": "Een duurzaamheids- en kwaliteitsplatform voor universiteiten dat koolstof- en watervoetafdruk, SDG-bewijs, opvolging van het strategisch plan en het zelfevaluatierapport samenbrengt",
+        "approach": "Lumen is een duurzaamheids- en kwaliteitsplatform voor universiteiten. De maandelijkse koolstofvoetafdruk van campussen en studentenhuisvesting wordt berekend volgens ISO 14064-1 en de watervoetafdruk volgens ISO 14046; afvalwaterparameters worden getoetst aan wettelijke lozingsgrenzen. Activiteiten worden per SDG en subdoel verzameld als bewijs voor de THE Impact Rankings, indicatoren van het strategisch plan worden gevolgd en het institutionele zelfevaluatierapport (KİDR) wordt opgesteld op basis van bijdragen van eenheden",
+        "capability": "Arvenza Lumen",
+        "workflowSteps": {
+          "step1": "Richt eenheden in",
+          "step2": "Voer de data in",
+          "step3": "Koppel het bewijs",
+          "step4": "Rapporteer"
+        },
+        "features": {
+          "item1": "Koolstofvoetafdruk",
+          "item2": "Watervoetafdruk",
+          "item3": "SDG-bewijspool"
+        },
+        "output": "Maandelijkse dossiers voor ISO 14064-1-koolstof en ISO 14046-watervoetafdruk",
+        "targetTeam": "Duurzaamheidsbureaus en coördinatoren groene campus",
+        "cta": "Toegang aanvragen",
+        "secondaryCta": "Product bekijken"
       }
     },
     "maturity": {
@@ -1670,13 +1751,15 @@
       "items": {
         "cbamWorkflows": "CBAM Compliance Workflows",
         "cbamConsole": "CBAM Compliance Console",
-        "ppwr": "PPWR / Packaging Compliance",
-        "agriClimate": "Agri-Climate Data Workflows",
-        "eudr": "EUDR Due Diligence Workflows",
-        "dpp": "Digital Product Passport Readiness",
+        "ppwr": "PPWR / verpakkingscompliance",
+        "agriClimate": "Agri-Climate Platform",
+        "eudr": "EUDR Due Diligence",
+        "dpp": "Digital Product Passport",
         "supplierEvidence": "Leveranciersbewijsworkflows",
         "esgReporting": "ESG-bewijs- en rapportagewerkruimte",
-        "waterEfficiency": "Water-efficiëntiebeheer"
+        "waterEfficiency": "Aquatrack",
+        "cbamAtlas": "CBAM Atlas",
+        "lumen": "Lumen"
       }
     },
     "cta": {
@@ -1864,7 +1947,7 @@
     "sections": {
       "whatIs": {
         "title": "Wat Arvenza RegTech is",
-        "body": "Arvenza RegTech is een productmerk dat zich richt op het omzetten van EU-duurzaamheidsregelgeving in operationele softwareworkflows. Het platform begint met CBAM Calculation Engine als productieklaar product en breidt uit naar modules in vroege toegang en roadmapmodules voor leveranciersbewijs, PPWR, EUDR en productdata-workflows."
+        "body": "Arvenza RegTech is een productmerk dat zich richt op het omzetten van EU-duurzaamheidsregelgeving in operationele softwareworkflows. CBAM Calculation Engine, EUDR Due Diligence en het Digitaal Productpaspoort zijn vandaag beschikbaar; PPWR en Agri-Climate draaien in vroege toegang, en CBAM Atlas, Lumen en Aquatrack zijn op aanvraag beschikbaar."
       },
       "whyNow": {
         "title": "Waarom nu",
@@ -2482,7 +2565,7 @@
       },
       "previewPlaceholder": {
         "title": "Productvoorbeeld",
-        "description": "Modulescreenshot beschikbaar op aanvraag — voorbeeld toont de huidige capability-scope voor Water-efficiëntiebeheer."
+        "description": "Modulescreenshot beschikbaar op aanvraag — het voorbeeld toont de huidige functionele scope."
       }
     },
     "cbamComplianceConsole": {
@@ -2622,113 +2705,139 @@
       }
     },
     "ppwr": {
-      "eyebrow": "PPWR / Packaging Compliance",
-      "title": "Verpakkingsdata en leveranciersbewijs structureren voor PPWR-gereedheid",
-      "description": "Een verpakkingsdata-voorbereidingslaag voor verpakking-BOM's, gerecycled-contentbewijs, leveranciersdocumentatie en productfamilie-gereedheid.",
-      "chipsAriaLabel": "PPWR-modulehoogtepunten",
-      "chips": {
-        "item1": "Verpakking-BOM-structuur",
-        "item2": "Leveranciersdocumentatie",
-        "item3": "Gerecycled-contentbewijs"
+      "eyebrow": "Arvenza PPWR- en Verpakkingscomplianceplatform",
+      "category": "PPWR · (EU) 2025/40",
+      "title": "Het technisch dossier, de EU-conformiteitsverklaring en de bewijsketen per verpakkingsconfiguratie worden in één omgeving opgesteld",
+      "description": "Beheert leveranciersverklaringen, stofbeperkingen, het technisch dossier en de EU-conformiteitsverklaring per verpakkingsconfiguratie in één werkomgeving met revisiebeheer",
+      "screenshotAlt": "Dashboard van het Arvenza PPWR- en Verpakkingscomplianceplatform met gereedheid van verpakkingssets, de documentenset en EPR-registraties",
+      "stats": {
+        "ariaLabel": "Kerncijfers",
+        "item1": {
+          "value": "17",
+          "label": "Validatieregels"
+        },
+        "item2": {
+          "value": "Word + PDF",
+          "label": "Tweetalige documentenset"
+        },
+        "item3": {
+          "value": "R00 → R01",
+          "label": "Revisiebeheer"
+        }
       },
-      "screenshotAlt": "PPWR verpakkingscompliance dashboard",
-      "positioning": {
-        "title": "Verpakkingscompliance als data- en bewijsprobleem",
-        "description": "PPWR-voorbereiding vereist verpakkingsdata op materiaalniveau, leveranciersbewijs en productfamilietraceerbaarheid — gestructureerd voordat vereisten operationeel bindend worden."
+      "why": {
+        "title": "Wat het oplost",
+        "description": "Arvenza PPWR bouwt het compliancebewijs dat Verordening (EU) 2025/40 vraagt rond de verpakkingsconfiguratie: één technisch dossier dekt alle producten met dezelfde verpakking. Per component worden gerecycled gehalte, zware metalen, REACH/SVHC en PFAS-testresultaten met bewijs bij de leverancier opgevraagd. Het platform classificeert de gereedheid als Gereed, Gedeeltelijk of Hiaat en stelt het technisch dossier, de EU-conformiteitsverklaring, het etiket en de zendingsverklaring op in Word en PDF, tweetalig en met revisienummer"
+      },
+      "solves": {
+        "items": {
+          "item1": "Als verpakkingscompliance per SKU wordt gevolgd, wordt voor dezelfde verpakking telkens opnieuw hetzelfde bewijs verzameld",
+          "item2": "Als verklaringen over zware metalen, PFAS en SVHC van componentleveranciers verspreid blijven, is naleving van artikel 5 niet aan te tonen",
+          "item3": "Als het technisch dossier en de EU-conformiteitsverklaring handmatig worden opgesteld, gaat de samenhang tussen revisies en klantverzoeken verloren"
+        }
       },
       "capabilities": {
-        "title": "Kernmogelijkheden",
-        "description": "Gericht op structurering van verpakkingsdata en bewijsvoorbereiding — geen volledige regelgevingscertificering.",
+        "title": "Kernfunctionaliteiten",
+        "description": "Het compliance-object is de verpakkingsconfiguratie, niet het individuele product: één technisch dossier dekt alle producten met dezelfde verpakking. Gerecycled gehalte, zware metalen, REACH/SVHC- en PFAS-verklaringen worden per component met bewijs verzameld; de documentenset op basis van artikel 5 en bijlage VII, module A, wordt in Word en PDF opgesteld, tweetalig en met revisiebeheer",
         "items": {
           "item1": {
-            "title": "Organisatie verpakking-BOM",
-            "description": "Structureer materiaalsamenstellingen, componentreferenties en productfamilie-verpakkingslogica."
+            "title": "Compliancemodel per configuratie",
+            "description": "De verpakkingsset (BOM) is het compliance-object; één technisch dossier dekt alle producten die die set gebruiken"
           },
           "item2": {
-            "title": "Intake leveranciersbewijs",
-            "description": "Verzamel verpakkingsgerelateerde leveranciersverklaringen en ondersteunende documentatie."
+            "title": "Leveranciersverklaringen per component",
+            "description": "Percentage gerecycled gehalte, zware metalen, REACH/SVHC en PFAS-testresultaten worden met bewijsbestanden verzameld"
           },
           "item3": {
-            "title": "Tracking gerecycled content",
-            "description": "Organiseer gerecycled-contentbewijs en leveranciersattesten per materiaal en SKU."
+            "title": "Stofcontroles volgens artikel 5",
+            "description": "Grenswaarden voor zware metalen, PFAS en zorgwekkende stoffen worden op componentniveau gevolgd"
           },
           "item4": {
-            "title": "Documentatietraceerbaarheid",
-            "description": "Koppel verpakkingsdatarecords aan bewijsbestanden en reviewstatus."
+            "title": "Documenten volgens Bijlage VII Module A",
+            "description": "Technisch dossier, EU-conformiteitsverklaring, etiket en zendingsverklaring worden in Word en PDF opgesteld, in twee talen"
           },
           "item5": {
-            "title": "Materiaaldata-gereedheid",
-            "description": "Volg volledigheid van materiaalattributen voor verpakkingscompliance-review."
+            "title": "Revisiebeheer",
+            "description": "R00, R01 en latere revisies worden bewaard met de reden van wijziging; eerdere versies blijven altijd beschikbaar"
           },
           "item6": {
-            "title": "Documentatie-traceerbaarheid",
-            "description": "Koppel verpakkingsrecords aan leveranciersbewijsbestanden en reviewstatus."
+            "title": "Classificatie van gereedheid",
+            "description": "17 validatieregels classificeren elke set als Gereed, Gedeeltelijk of Hiaat en tonen precies welk bewijs ontbreekt"
+          },
+          "item7": {
+            "title": "EPR-registraties per land",
+            "description": "Registraties voor uitgebreide producentenverantwoordelijkheid worden per land gevolgd met de status Concept, Ingediend, Aanvaard of Hiaat"
+          },
+          "item8": {
+            "title": "Excel-import en flexibele installatie",
+            "description": "Bestaande verpakkingslijsten komen binnen via Excel; het platform draait via web, desktop of Docker, on-premise of in de cloud"
           }
         }
       },
       "workflow": {
-        "title": "PPWR-voorbereidingsworkflow",
-        "description": "Herhaalbare structurering van verpakkingsdata en bewijs, afgestemd op het platformoperatiemodel.",
+        "title": "Zo werkt het",
+        "description": "Van de eerste data-invoer tot een herleidbaar, reviewklaar resultaat.",
         "steps": {
           "step1": {
-            "title": "Verpakkingsscope in kaart brengen",
-            "description": "Identificeer SKU's, verpakkingscomponenten en leveranciersbronnen die documentatie vereisen."
+            "title": "Definieer verpakkingssets",
+            "description": "Importeer componenten, materialen en de producten per set uit Excel, of maak ze direct aan"
           },
           "step2": {
-            "title": "Leveranciersverpakkingsdata verzamelen",
-            "description": "Vraag materiaalsamenstellingen, gerecycled-contentclaims en ondersteunend bewijs op."
+            "title": "Verzamel leveranciersverklaringen",
+            "description": "Vraag per component gehalte- en stofverklaringen met bewijs op en koppel ze"
           },
           "step3": {
-            "title": "BOM- en bewijskoppelingen structureren",
-            "description": "Organiseer verpakking-BOM-records gekoppeld aan leveranciersdocumentatie."
+            "title": "Pas de regels toe",
+            "description": "Classificeer elke set met 17 validatieregels en wijs open hiaten toe aan de eigenaar"
           },
           "step4": {
-            "title": "Reviewklare outputs voorbereiden",
-            "description": "Bundel gestructureerde verpakkingsdata voor interne review en regelgevingsgereedheidsplanning."
+            "title": "Stel de documentenset op",
+            "description": "Stel het technisch dossier, de EU-conformiteitsverklaring, het etiket en de zendingsverklaring op met revisienummer"
           }
         }
       },
-      "useCases": {
+      "audience": {
         "title": "Voor wie",
         "items": {
           "item1": {
-            "title": "FMCG- en verpakkingsteams",
-            "description": "Organisaties die verpakkingsdata voorbereiden over grote productportfolio's."
+            "title": "Producenten en exporteurs die verpakte producten op de EU-markt brengen"
           },
           "item2": {
-            "title": "Merkeigenaren met leveranciersnetwerken",
-            "description": "Teams die verpakkingsbewijs coördineren van meerdere materiaalleveranciers."
+            "title": "Producenten van verpakkingen en verpakkingscomponenten"
           },
           "item3": {
-            "title": "Duurzaamheids- en compliancefuncties",
-            "description": "Groepen die PPWR-gereedheid opbouwen vóór operationele rapportagecycli."
+            "title": "Teams voor kwaliteit, productcompliance en regulatory affairs"
+          },
+          "item4": {
+            "title": "Inkoopteams die verpakkingsleveranciers aansturen"
+          },
+          "item5": {
+            "title": "Teams die EPR-verplichtingen per land opvolgen"
+          }
+        }
+      },
+      "outputs": {
+        "title": "Wat uw team krijgt",
+        "items": {
+          "item1": {
+            "title": "Een actueel technisch dossier per verpakkingsset"
+          },
+          "item2": {
+            "title": "Een tweetalige EU-conformiteitsverklaring in Word en PDF"
+          },
+          "item3": {
+            "title": "Componentverklaringen gekoppeld aan bewijs"
+          },
+          "item4": {
+            "title": "Klantspecifieke documentarchieven (ZIP)"
+          },
+          "item5": {
+            "title": "EPR-status per land in één oogopslag"
           }
         }
       },
       "cta": {
-        "title": "Toegang aanvragen tot PPWR-verpakkingscompliance"
-      },
-      "category": "Verpakkingsdatalaag",
-      "why": {
-        "title": "Verpakkingsdata omzetten in bewijs- en rapportagegereedheid",
-        "description": "PPWR-voorbereiding vereist verpakkingsdata op materiaalniveau, leveranciersbewijs en productfamilie-traceerbaarheid — gestructureerd voordat vereisten operationeel bindend worden."
-      },
-      "outputs": {
-        "title": "Wat teams ontvangen",
-        "items": {
-          "item1": {
-            "title": "Verpakking-BOM-register",
-            "description": "Georganiseerde materiaalsamenstellingen per SKU en productfamilie."
-          },
-          "item2": {
-            "title": "Gerecycled-contentbewijspakket",
-            "description": "Leveranciersattesten gekoppeld aan verpakkingscomponenten."
-          },
-          "item3": {
-            "title": "Gereedheidsreviewbestand",
-            "description": "Documentatiebundel voor interne goedkeuring vóór operationele cycli."
-          }
-        }
+        "title": "Bekijk Arvenza PPWR- en Verpakkingscomplianceplatform in een demo"
       },
       "architecture": {
         "title": "Hoe dit product past binnen de Arvenza-architectuur",
@@ -2736,347 +2845,412 @@
         "dataStructured": "Verpakking-BOM's, productfamilie-mapping en materiaalsamenstellingrecords",
         "evidenceManaged": "Gerecycled-contentattesten, leveranciersverklaringen en ondersteunende documenten",
         "outputSupported": "Reviewklare verpakkingsdatabundels en documentatie-traceerbaarheid"
-      },
-      "audience": {
-        "title": "Voor wie",
-        "items": {
-          "item1": {
-            "title": "FMCG- en verpakkingsteams",
-            "description": "Organisaties die verpakkingsdata voorbereiden over grote productportfolio's."
-          },
-          "item2": {
-            "title": "Merkeigenaren met leveranciersnetwerken",
-            "description": "Teams die verpakkingsbewijs coördineren van meerdere materiaalleveranciers."
-          },
-          "item3": {
-            "title": "Duurzaamheids- en compliancefuncties",
-            "description": "Groepen die PPWR-gereedheid opbouwen vóór operationele rapportagecycli."
-          }
-        }
       }
     },
     "agriClimate": {
-      "eyebrow": "Agri-Climate Platform",
-      "title": "Agrarische klimaatdata en bewijs op bedrijfsniveau structureren",
-      "description": "Een boerderijniveau-bewijs- en klimaatdataworkflow voor producentenrecords, landbouwactiviteitsdata, locatiebewijs en supplychain-gereedheid.",
-      "chipsAriaLabel": "Agri-Climate-hoogtepunten",
-      "chips": {
-        "item1": "Registraties op bedrijfsniveau",
-        "item2": "Producentdocumentatie",
-        "item3": "Structurering klimaatdata"
+      "eyebrow": "Arvenza Agri-Climate Platform",
+      "category": "Landsector · Agri-klimaat",
+      "title": "Een traceerbare landsectorinventaris en financieringsgereedheid worden in één dossier beheerd, van veld tot portefeuille",
+      "description": "Leveranciersdata, traceerbaarheid per perceel en LMU, landsectorinventaris, financieringsgereedheid en toewijzing van credits met controle op dubbeltelling voor agrifoodbedrijven en waardeketens",
+      "screenshotAlt": "Arvenza Agri-Climate Platform-dashboard met emissies en verwijderingen, perceelverificatie en criteria voor financieringsgereedheid",
+      "stats": {
+        "ariaLabel": "Kerncijfers",
+        "item1": {
+          "value": "LMU",
+          "label": "Per landbeheereenheid"
+        },
+        "item2": {
+          "value": "tCO₂e",
+          "label": "Emissies en verwijderingen apart"
+        },
+        "item3": {
+          "value": "0",
+          "label": "Dubbel getelde credits"
+        }
       },
-      "screenshotAlt": "Agri-Climate Platform dashboard",
-      "positioning": {
-        "title": "Agrarische supply chains hebben gestructureerd klimaatbewijs nodig",
-        "description": "Grondstofgebonden supply chains vereisen steeds vaker registraties op producentniveau, geolocatiereferenties en data op bedrijfsniveau — georganiseerd voordat regelgevings- en afnemersverwachtingen toenemen."
+      "why": {
+        "title": "Wat het oplost",
+        "description": "Arvenza Agri-Climate Platform beheert de klimaatprogramma's van agrifoodbedrijven en waardeketens in één dossier, van veld tot portefeuille. Data van boeren en leveranciers wordt verzameld en traceerbaarheid wordt opgebouwd via perceelgrenzen en landbeheereenheden (LMU's). De landsectorinventaris berekent emissies en verwijderingen apart; de financieringsgereedheid laat zien wat een programma nog mist, en credits worden toegewezen met een controle op dubbeltelling"
+      },
+      "solves": {
+        "items": {
+          "item1": "Velddata komt van duizenden boeren in verschillende vormen binnen, en het wordt onduidelijk welke waarde bij welk perceel en seizoen hoort",
+          "item2": "Zonder vastgelegde perceelgrenzen en landbeheereenheden zijn berekeningen van emissies en verwijderingen niet te verdedigen",
+          "item3": "Wanneer dezelfde verwijdering aan meer dan één programma of afnemer wordt toegewezen, ontstaat een reëel risico op dubbeltelling"
+        }
       },
       "capabilities": {
-        "title": "Kernmogelijkheden",
-        "description": "Gericht op structurering van agrarische data en bewijsvoorbereidingsworkflows.",
+        "title": "Kernfunctionaliteiten",
+        "description": "Agri-Climate Platform brengt leveranciersdata, perceelgrenzen en landbeheereenheden (LMU's) van agrifoodbedrijven en waardeketens samen in één dossier. De landsectorinventaris berekent emissies en verwijderingen afzonderlijk, de financieringsgereedheid toont wat een programma nog mist en creditallocatie verloopt met een controle op dubbeltelling",
         "items": {
           "item1": {
-            "title": "Bedrijfs- en producentregistraties",
-            "description": "Organiseer producentreferenties, data op bedrijfsniveau en leveranciersdocumentatie."
+            "title": "Leveranciersdata verzamelen",
+            "description": "Gestructureerde data wordt samen met bewijs verzameld bij boeren en leveranciers"
           },
           "item2": {
-            "title": "Intake klimaatdata",
-            "description": "Structureer agrarische klimaatinvoer en ondersteunend bewijs van veld tot supply chain."
+            "title": "Traceerbaarheid per perceel en LMU",
+            "description": "Perceelgrenzen, geografie en landbeheereenheden worden in één dossier gekoppeld"
           },
           "item3": {
-            "title": "Voorbereiding geolocatiebewijs",
-            "description": "Bereid locatiegebonden documentatie voor, afgestemd op traceerbaarheidsvereisten."
+            "title": "Landsectorinventaris",
+            "description": "Emissies en verwijderingen worden apart berekend en per seizoen en perceel gevolgd"
           },
           "item4": {
-            "title": "Kwaliteitsmarkering bewijs",
-            "description": "Markeer datacompleetheid en opvolgbehoeften in producentnetwerken."
+            "title": "Financieringsgereedheid",
+            "description": "Ontbrekende data en bewijs worden zichtbaar tegen de programmacriteria, en er wordt een gereedheidsscore berekend"
+          },
+          "item5": {
+            "title": "Toewijzing van credits",
+            "description": "Verwijderingen worden traceerbaar toegewezen aan programma's en afnemers"
+          },
+          "item6": {
+            "title": "Controle op dubbeltelling",
+            "description": "Het systeem blokkeert elke poging om dezelfde verwijdering twee keer toe te wijzen"
           }
         }
       },
       "workflow": {
-        "title": "Agri-climate bewijsworkflow",
-        "description": "Gedisciplineerde datastructurering voor compliancevoorbereiding in agrarische supply chains.",
+        "title": "Zo werkt het",
+        "description": "Van de eerste data-invoer tot een herleidbaar, reviewklaar resultaat.",
         "steps": {
           "step1": {
-            "title": "Supply chain-scope definiëren",
-            "description": "Breng grondstoffen, producenten en datavereisten in het netwerk in kaart."
+            "title": "Voeg leveranciers toe",
+            "description": "Maak dossiers voor boeren en leveranciers aan en verstuur dataverzoeken"
           },
           "step2": {
-            "title": "Data op bedrijfsniveau verzamelen",
-            "description": "Neem producentregistraties, klimaatinvoer en ondersteunende documentatie op."
+            "title": "Breng percelen in kaart",
+            "description": "Leg perceelgrenzen en landbeheereenheden vast"
           },
           "step3": {
-            "title": "Bewijs structureren en valideren",
-            "description": "Organiseer registraties met kwaliteitsmarkering en gapanalyse."
+            "title": "Bereken de inventaris",
+            "description": "Bereken emissies en verwijderingen per seizoen en perceel"
           },
           "step4": {
-            "title": "Rapportageklare outputs voorbereiden",
-            "description": "Bundel gestructureerd agrarisch klimaatbewijs voor review en downstream gebruik."
+            "title": "Wijs toe",
+            "description": "Beoordeel de financieringsgereedheid en wijs credits toe met de controle op dubbeltelling"
           }
         }
-      },
-      "useCases": {
-        "title": "Voor wie",
-        "items": {
-          "item1": {
-            "title": "Agrarische exporteurs",
-            "description": "Organisaties die documentatie op bedrijfsniveau voorbereiden voor EU-gebonden supply chains."
-          },
-          "item2": {
-            "title": "Grondstofhandelaren",
-            "description": "Teams die producentbewijs coördineren over gedistribueerde leveranciersnetwerken."
-          },
-          "item3": {
-            "title": "Food- en agricomplianceteams",
-            "description": "Functies die gestructureerde klimaatdataworkflows opbouwen vóór regelgevingsuitbreiding."
-          }
-        }
-      },
-      "cta": {
-        "title": "Toegang aanvragen tot Agri-Climate Platform"
-      },
-      "category": "Boerderijniveau-bewijsworkflow",
-      "why": {
-        "title": "Van farm-level data naar verifieerbaar klimatebewijs"
-      },
-      "outputs": {
-        "title": "Wat teams ontvangen"
-      },
-      "architecture": {
-        "title": "Hoe dit product past binnen de Arvenza-architectuur",
-        "layerKey": "supplierEvidence"
       },
       "audience": {
         "title": "Voor wie",
         "items": {
           "item1": {
-            "title": "Agrarische exporteurs",
-            "description": "Organisaties die documentatie op bedrijfsniveau voorbereiden voor EU-gebonden supply chains."
+            "title": "Agrifoodbedrijven en duurzaamheidsteams in de keten"
           },
           "item2": {
-            "title": "Grondstofhandelaren",
-            "description": "Teams die producentbewijs coördineren over gedistribueerde leveranciersnetwerken."
+            "title": "Coöperaties en opkopers die met boerennetwerken werken"
           },
           "item3": {
-            "title": "Food- en agricomplianceteams",
-            "description": "Functies die gestructureerde klimaatdataworkflows opbouwen vóór regelgevingsuitbreiding."
+            "title": "Projectontwikkelaars van agrarische klimaatprogramma's"
+          },
+          "item4": {
+            "title": "Financierings- en investeringsteams die programma's beoordelen"
           }
         }
+      },
+      "outputs": {
+        "title": "Wat uw team krijgt",
+        "items": {
+          "item1": {
+            "title": "Traceerbare velddossiers per perceel en LMU"
+          },
+          "item2": {
+            "title": "Een landsectorinventaris die emissies en verwijderingen gescheiden houdt"
+          },
+          "item3": {
+            "title": "Een score voor financieringsgereedheid tegen de programmacriteria"
+          },
+          "item4": {
+            "title": "Toewijzingen van credits die de controle op dubbeltelling hebben doorstaan"
+          }
+        }
+      },
+      "cta": {
+        "title": "Bekijk Arvenza Agri-Climate Platform in een demo"
+      },
+      "architecture": {
+        "title": "Hoe dit product past binnen de Arvenza-architectuur",
+        "layerKey": "supplierEvidence"
       }
     },
     "eudr": {
-      "eyebrow": "EUDR Due Diligence",
-      "title": "Geplande EUDR-workflows voor risico en traceerbaarheid",
-      "description": "Een roadmapmodule voor geolocatiebewijs, leveranciersverklaringen, risicoclassificatie en traceerbaarheidsdocumentatie in grondstofgebonden supply chains.",
-      "chipsAriaLabel": "EUDR-roadmaphoogtepunten",
-      "chips": {
-        "item1": "Geolocatiebewijs",
-        "item2": "Due-diligence-documentatie",
-        "item3": "Leveranciersverklaringen"
+      "eyebrow": "Arvenza EUDR-platform voor Zorgvuldigheid en Traceerbaarheid",
+      "category": "EUDR · (EU) 2023/1115",
+      "title": "Herleidbare en controleklare zorgvuldigheid wordt beheerd, van perceel tot zending",
+      "description": "Beheert EUDR-zorgvuldigheid—van geolocatie van productielocaties tot lots en zendingen—met massabalans, screeningsindicatoren en een audittrail met hashketen",
+      "screenshotAlt": "Arvenza EUDR-dashboard met een kaart van productielocaties, risicocriteria en massabalans",
+      "stats": {
+        "ariaLabel": "Kerncijfers",
+        "item1": {
+          "value": "7",
+          "label": "Grondstoffen met GN 2026-codes"
+        },
+        "item2": {
+          "value": "6",
+          "label": "Risicocriteria"
+        },
+        "item3": {
+          "value": "10",
+          "label": "Gedefinieerde rollen"
+        }
       },
-      "screenshotAlt": "EUDR due diligence dashboard preview",
-      "positioning": {
-        "title": "EUDR vereist gestructureerd due-diligencebewijs",
-        "description": "Grondstofgebonden supply chains hebben herhaalbare workflows nodig voor geolocatiedata, leveranciersverklaringen en traceerbaarheidsdocumentatie — gebouwd op hetzelfde leveranciersbewijsmodel als CBAM."
+      "why": {
+        "title": "Wat het oplost",
+        "description": "Arvenza EUDR bouwt de traceerbaarheid die Verordening (EU) 2023/1115 vraagt op de werkelijke stroom in de fabriek: goederenontvangst, voorraad, productie, lot en zending zijn via massabalans verbonden. Productielocaties worden vastgelegd als punten, polygonen of multipolygonen; JRC GFC2020- en Whisp-screeningsindicatoren, landenbenchmarking volgens (EU) 2025/1093 en zes risicocriteria bieden uw beoordelingsteam beslissingsondersteuning. Het eindoordeel blijft altijd bij uw team; DDS-concepten volgens Bijlage II/III, GeoJSON en het bewijsarchief worden voorbereid voor overdracht naar TRACES"
+      },
+      "solves": {
+        "items": {
+          "item1": "Geolocatiedata komt van leveranciers in verschillende formaten binnen; ontbrekende of ongeldige polygonen vallen pas op bij de aangifte",
+          "item2": "Als lots niet met massabalans worden gevolgd van ontvangst tot zending, is niet aan te tonen welke zending op welk perceel rust",
+          "item3": "Als risicobeoordelingen en bewijsbestanden verspreid blijven, kunnen verzoeken van bevoegde autoriteiten niet snel en consistent worden beantwoord"
+        }
       },
       "capabilities": {
-        "title": "Kernmogelijkheden",
-        "description": "Roadmapmodule — previews weerspiegelen geplande productrichting.",
+        "title": "Kernfunctionaliteiten",
+        "description": "De fabrieksketen, van goederenontvangst en voorraad tot productie, lots en zendingen, wordt met massabalans gevolgd. Productielocaties worden vastgelegd als punten, polygonen of multipolygonen; JRC GFC2020- en Whisp-screeningsindicatoren, landenbenchmarking volgens (EU) 2025/1093 en zes risicocriteria ondersteunen de beslissing van uw beoordelingsteam",
         "items": {
           "item1": {
-            "title": "Beheer geolocatiebewijs",
-            "description": "Organiseer locatiedata op perceelniveau en ondersteunende documentatie van leveranciers."
+            "title": "Fabrieksketen en massabalans",
+            "description": "Goederenontvangst, voorraad, productie, lot en zending zijn via massabalans verbonden; elke zending is herleidbaar tot de bron"
           },
           "item2": {
-            "title": "Intake leveranciersverklaringen",
-            "description": "Gestructureerde verzameling van leveranciersattesten en due-diligenceverklaringen."
+            "title": "Punten, polygonen en multipolygonen",
+            "description": "Productielocaties worden volgens de 4-hectareregel als punt of polygoon vastgelegd en geometriefouten worden gemarkeerd"
           },
           "item3": {
-            "title": "Ondersteuning risicoclassificatie",
-            "description": "Bereid documentatielagen voor risicobeoordeling en reviewworkflows."
+            "title": "Screeningsindicatoren",
+            "description": "JRC GFC2020 v4- en Whisp-indicatoren tegen de peildatum 31 december 2020 geven signalen voor review—nooit een automatisch oordeel"
           },
           "item4": {
-            "title": "Traceerbaarheidsdocumentatie",
-            "description": "Koppel grondstofstromen aan bewijsbestanden in de supply chain."
+            "title": "Landenbenchmarking en risicocriteria",
+            "description": "Landenclassificatie volgens (EU) 2025/1093 en zes risicocriteria worden bij elke beoordeling met onderbouwing vastgelegd"
+          },
+          "item5": {
+            "title": "Leveranciersportaal",
+            "description": "Leveranciers tekenen hun productielocaties op de kaart en uploaden verklaringen en documenten direct"
+          },
+          "item6": {
+            "title": "Geversioneerde, gescande documenten",
+            "description": "Elk document krijgt een versie en wordt op virussen gescand; geldigheidsdata worden gevolgd"
+          },
+          "item7": {
+            "title": "DDS-concepten en bewijsarchief",
+            "description": "DDS-concepten volgens Bijlage II/III, een verklaringspakket, GeoJSON en een bewijsarchief worden voorbereid"
+          },
+          "item8": {
+            "title": "Audittrail met hashketen",
+            "description": "Elke handeling wordt in een manipulatiebestendige keten bewaard; tien gedefinieerde rollen houden bevoegdheden gescheiden"
           }
         }
       },
       "workflow": {
-        "title": "Geplande due-diligence-workflow",
-        "description": "Gestructureerde bewijsvoorbereiding van leveranciersintake tot documentatiereview.",
+        "title": "Zo werkt het",
+        "description": "Van de eerste data-invoer tot een herleidbaar, reviewklaar resultaat.",
         "steps": {
           "step1": {
-            "title": "Grondstoffen en leveranciers afbakenen",
-            "description": "Definieer EUDR-relevante producten en leveranciersnetwerken die documentatie vereisen."
+            "title": "Bepaal scope en leveranciers",
+            "description": "Bepaal de scope op basis van de zeven grondstoffen en hun GN 2026-codes en nodig leveranciers uit"
           },
           "step2": {
-            "title": "Geolocatie en verklaringen verzamelen",
-            "description": "Neem locatiebewijs en due-diligenceverklaringen van leveranciers op."
+            "title": "Verzamel productielocaties",
+            "description": "Ontvang punten en polygonen van leveranciers, samen met bewijs van legaliteit en herkomst"
           },
           "step3": {
-            "title": "Risico- en traceerbaarheidsrecords structureren",
-            "description": "Organiseer bewijs met kwaliteitsmarkering en gaptracking."
+            "title": "Screen en beoordeel",
+            "description": "Beoordeel screeningsindicatoren, landenbenchmarking en de zes risicocriteria en leg uw onderbouwing vast"
           },
           "step4": {
-            "title": "Reviewklare documentatie voorbereiden",
-            "description": "Bundel due-diligencebewijs voor interne review en regelgevingsvoorbereiding."
+            "title": "Koppel lots, bereid de verklaring voor",
+            "description": "Koppel lots via massabalans aan zendingen en bereid het DDS-concept en het bewijsarchief voor"
           }
         }
-      },
-      "useCases": {
-        "title": "Voor wie",
-        "items": {
-          "item1": {
-            "title": "Grondstofimporteurs",
-            "description": "Organisaties die EUDR due diligence voorbereiden voor hout, cacao, koffie en andere grondstoffen."
-          },
-          "item2": {
-            "title": "Supply chainteams van merken",
-            "description": "Teams die geolocatiebewijs coördineren uit multi-tier leveranciersnetwerken."
-          },
-          "item3": {
-            "title": "Compliance- en juridische functies",
-            "description": "Groepen die due-diligence-documentatieworkflows voor ontbossing opbouwen."
-          }
-        }
-      },
-      "cta": {
-        "title": "EUDR due diligence-roadmap volgen"
-      },
-      "category": "Due diligence-workflow",
-      "why": {
-        "title": "Supplychain-traceerbaarheid koppelen aan risicogebaseerd bewijs"
-      },
-      "outputs": {
-        "title": "Geplande outputs"
-      },
-      "architecture": {
-        "title": "Hoe dit product past binnen de Arvenza-architectuur",
-        "layerKey": "supplierEvidence"
       },
       "audience": {
         "title": "Voor wie",
         "items": {
           "item1": {
-            "title": "Grondstofimporteurs",
-            "description": "Organisaties die EUDR due diligence voorbereiden voor hout, cacao, koffie en andere grondstoffen."
+            "title": "Bedrijven die cacao, koffie, oliepalm, rubber, soja, hout of rundveeproducten op de EU-markt brengen"
           },
           "item2": {
-            "title": "Supply chainteams van merken",
-            "description": "Teams die geolocatiebewijs coördineren uit multi-tier leveranciersnetwerken."
+            "title": "Producenten en fabrieken die deze grondstoffen verwerken"
           },
           "item3": {
-            "title": "Compliance- en juridische functies",
-            "description": "Groepen die due-diligence-documentatieworkflows voor ontbossing opbouwen."
-          }
-        }
-      }
-    },
-    "dpp": {
-      "eyebrow": "Digital Product Passport",
-      "title": "Geplande productdatastructuren voor Digital Product Passport-gereedheid",
-      "description": "Een roadmapmodule voor productdatastructuren op productniveau, leveranciersbewijslagen, componentdocumentatie en traceerbaarheidslogica vóór DPP-vereisten.",
-      "chipsAriaLabel": "DPP-roadmaphoogtepunten",
-      "chips": {
-        "item1": "Productdatastructuren",
-        "item2": "Componentdocumentatie",
-        "item3": "Bewijstraceerbaarheid"
-      },
-      "screenshotAlt": "Digital Product Passport dashboard preview",
-      "positioning": {
-        "title": "DPP begint met gestructureerde product- en leveranciersdata",
-        "description": "Fabrikanten hebben productdatamodellen op productniveau, componentreferenties en leveranciersbewijslagen nodig — georganiseerd voordat Digital Product Passport-vereisten een praktische operationele uitdaging worden."
-      },
-      "capabilities": {
-        "title": "Kernmogelijkheden",
-        "description": "Roadmapmodule — previews weerspiegelen geplande productrichting.",
-        "items": {
-          "item1": {
-            "title": "Productdatamodellering",
-            "description": "Structureer productreferenties, componenthiërarchieën en materiaalattributen."
-          },
-          "item2": {
-            "title": "Leveranciersbewijslagen",
-            "description": "Koppel leveranciersdocumentatie op componentniveau aan productrecords."
-          },
-          "item3": {
-            "title": "Documentatietraceerbaarheid",
-            "description": "Koppel bewijsbestanden aan product- en componentreferenties met reviewstatus."
+            "title": "Importeurs, exporteurs en handelaren"
           },
           "item4": {
-            "title": "Voorbereiding passportgereedheid",
-            "description": "Organiseer dataoutputs afgestemd op opkomende DPP-datastructuurverwachtingen."
+            "title": "Inkoop- en supply-chainteams die leveranciersbewijs beheren"
+          },
+          "item5": {
+            "title": "Complianceteams die het zorgvuldigheidssysteem aansturen"
           }
         }
       },
-      "workflow": {
-        "title": "Geplande DPP-voorbereidingsworkflow",
-        "description": "Van productscopedefinitie tot bewijsgebonden documentatie.",
-        "steps": {
-          "step1": {
-            "title": "Productscope definiëren",
-            "description": "Identificeer producten, componenten en leveranciersbronnen die documentatie vereisen."
-          },
-          "step2": {
-            "title": "Componentbewijs verzamelen",
-            "description": "Neem leveranciersdocumentatie en materiaaldata op voor productstructuren."
-          },
-          "step3": {
-            "title": "Passportdatalagen structureren",
-            "description": "Organiseer productrecords gekoppeld aan bewijs en reviewstatus."
-          },
-          "step4": {
-            "title": "Gereedheidsoutputs voorbereiden",
-            "description": "Bundel gestructureerde productdata voor interne review en DPP-planning."
-          }
-        }
-      },
-      "useCases": {
-        "title": "Voor wie",
+      "outputs": {
+        "title": "Wat uw team krijgt",
         "items": {
           "item1": {
-            "title": "Fabrikanten",
-            "description": "Productteams die documentatie op componentniveau voorbereiden voor passportgereedheid."
+            "title": "Geverifieerde geolocatiedossiers op perceelniveau"
           },
           "item2": {
-            "title": "Elektronica- en automotiveleveranciers",
-            "description": "Organisaties die complexe BOM's en multi-tier leveranciersbewijs beheren."
+            "title": "Traceerbaarheid van lots en zendingen met sluitende massabalans"
           },
           "item3": {
-            "title": "Duurzaamheidsdatateams",
-            "description": "Functies die productdatastructuren voor duurzaamheid coördineren."
+            "title": "Risicobeoordelingen met vastgelegde onderbouwing"
+          },
+          "item4": {
+            "title": "DDS-concepten volgens Bijlage II/III en GeoJSON"
+          },
+          "item5": {
+            "title": "Een bewijsarchief klaar voor verzoeken van bevoegde autoriteiten"
           }
         }
       },
       "cta": {
-        "title": "Digital Product Passport-roadmap volgen"
+        "title": "Bekijk Arvenza EUDR-platform voor Zorgvuldigheid en Traceerbaarheid in een demo"
       },
-      "category": "Productdatalaag",
+      "architecture": {
+        "title": "Hoe dit product past binnen de Arvenza-architectuur",
+        "layerKey": "supplierEvidence"
+      }
+    },
+    "dpp": {
+      "eyebrow": "Arvenza Platform voor Digitale Productpaspoorten",
+      "category": "Batterijverordening · ESPR",
+      "title": "Productpaspoorten met toegangsbeheer worden gepubliceerd die voldoen aan de Batterijverordening en ESPR",
+      "description": "Stelt digitale productpaspoorten op voor de Batterijverordening en ESPR met toegangsklassen, vier-ogengoedkeuring en versiemomentopnames, en publiceert ze via QR",
+      "screenshotAlt": "Arvenza-dashboard voor digitale productpaspoorten met een batterijpaspoort met QR-code, de levenscyclus en sectortemplates",
+      "stats": {
+        "ariaLabel": "Kerncijfers",
+        "item1": {
+          "value": "9",
+          "label": "ESPR-sectortemplates"
+        },
+        "item2": {
+          "value": "4",
+          "label": "Toegangsklassen"
+        },
+        "item3": {
+          "value": "2FA",
+          "label": "Multi-tenant isolatie"
+        }
+      },
       "why": {
-        "title": "Productdata structureren voor paspoortgereedheid"
+        "title": "Wat het oplost",
+        "description": "Arvenza DPP werkt in twee domeinen. Het batterijdomein beheert koolstofvoetafdruk (artikel 7), gerecycled gehalte (artikel 8), QR-toegang (artikel 13) en de dataset van Bijlage XIII onder Verordening (EU) 2023/1542, en onderscheidt via scopecontroles EV- en LMT-batterijen en industriële batterijen boven 2 kWh. Het DPP-domein biedt ESPR-templates (EU) 2024/1781 voor textiel, metalen, elektronica, bouw, cement, meubels, banden, verf en verpakkingen. Elk veld krijgt een toegangsklasse; paspoorten worden gepubliceerd na vier-ogengoedkeuring en elke versie wordt als momentopname bewaard"
+      },
+      "solves": {
+        "items": {
+          "item1": "Paspoortdata is verspreid over PLM, ERP, leveranciersbestanden en spreadsheets; wie welk veld mag zien, blijft ongedefinieerd",
+          "item2": "Als velden zoals koolstofvoetafdruk en gerecycled gehalte niet aan leveranciersbewijs zijn gekoppeld, is gepubliceerde informatie niet te verdedigen",
+          "item3": "Als een product verandert, weet niemand welk paspoort moet worden bijgewerkt; gepubliceerde versies en interne dossiers lopen uiteen"
+        }
+      },
+      "capabilities": {
+        "title": "Kernfunctionaliteiten",
+        "description": "Het batterijdomein beheert de koolstofvoetafdruk (artikel 7), het gerecycled gehalte (artikel 8), QR-toegang (artikel 13) en de dataset van bijlage XIII; het DPP-domein biedt ESPR-sectortemplates van textiel tot cement. Elk veld krijgt een toegangsklasse, paspoorten worden gepubliceerd na vier-ogengoedkeuring en elke versie wordt als momentopname bewaard",
+        "items": {
+          "item1": {
+            "title": "Batterijdomein",
+            "description": "Koolstofvoetafdruk (artikel 7), gerecycled gehalte (artikel 8), QR (artikel 13) en velden uit Bijlage XIII in één datamodel"
+          },
+          "item2": {
+            "title": "ESPR-sectortemplates",
+            "description": "Kant-en-klare veldsets voor textiel, metalen, elektronica, bouw, cement, meubels, banden, verf en verpakkingen"
+          },
+          "item3": {
+            "title": "Toegangsklassen per veld",
+            "description": "Elk veld wordt geclassificeerd als Openbaar, Rechtmatig belang, Autoriteit of Intern"
+          },
+          "item4": {
+            "title": "Vier-ogengoedkeuring en levenscyclus",
+            "description": "De statussen Concept, In review, Goedgekeurd, Gepubliceerd, Vervangen en Ingetrokken volgen goedkeuringsregels"
+          },
+          "item5": {
+            "title": "Momentopnames en wijzigingsimpact",
+            "description": "Elke publicatie wordt als momentopname bewaard; wanneer brondata verandert, worden geraakte paspoorten gemarkeerd"
+          },
+          "item6": {
+            "title": "Openbare pagina met QR",
+            "description": "Een gepubliceerd paspoort opent via QR op een openbare pagina, gefilterd op toegangsklasse"
+          },
+          "item7": {
+            "title": "Leveranciersportaal en bulkimport",
+            "description": "Leveranciers uploaden data en bewijs; CSV- en Excel-bestanden worden met veldmapping in bulk geïmporteerd"
+          },
+          "item8": {
+            "title": "Publieke API en beveiliging",
+            "description": "Integratie via API-sleutels, een auditlog, tweestapsverificatie en multi-tenant isolatie"
+          }
+        }
+      },
+      "workflow": {
+        "title": "Zo werkt het",
+        "description": "Van de eerste data-invoer tot een herleidbaar, reviewklaar resultaat.",
+        "steps": {
+          "step1": {
+            "title": "Bepaal uw productfamilies",
+            "description": "Kies de batterijscope en ESPR-templates en definieer uw productfamilies en modellen"
+          },
+          "step2": {
+            "title": "Verzamel data en bewijs",
+            "description": "Importeer velden via CSV of Excel en vraag ontbrekende gegevens op via het leveranciersportaal"
+          },
+          "step3": {
+            "title": "Beheer toegang en goedkeuring",
+            "description": "Stel per veld de toegangsklasse in en leid paspoorten door de vier-ogengoedkeuring"
+          },
+          "step4": {
+            "title": "Publiceer en houd actueel",
+            "description": "Publiceer het paspoort via QR en houd versies actueel met signalen voor wijzigingsimpact"
+          }
+        }
+      },
+      "audience": {
+        "title": "Voor wie",
+        "items": {
+          "item1": {
+            "title": "Producenten en importeurs van EV-, LMT- en industriële batterijen"
+          },
+          "item2": {
+            "title": "Producenten van textiel, metalen, elektronica en bouwproducten binnen ESPR"
+          },
+          "item3": {
+            "title": "Teams voor productcompliance en regulatory affairs"
+          },
+          "item4": {
+            "title": "Supply-chainteams die productdata van leveranciers beheren"
+          },
+          "item5": {
+            "title": "IT-teams die paspoortdata aan hun eigen systemen koppelen"
+          }
+        }
       },
       "outputs": {
-        "title": "Geplande outputs"
+        "title": "Wat uw team krijgt",
+        "items": {
+          "item1": {
+            "title": "Publicatieklare digitale productpaspoorten, toegankelijk via QR"
+          },
+          "item2": {
+            "title": "Een dataset met toegangsbeheer per veld"
+          },
+          "item3": {
+            "title": "Een volledige audittrail met goedkeurings- en versiegeschiedenis"
+          },
+          "item4": {
+            "title": "Een actuele paspoortportefeuille met signalen voor wijzigingsimpact"
+          },
+          "item5": {
+            "title": "Paspoortdata via API gekoppeld aan uw eigen systemen"
+          }
+        }
+      },
+      "cta": {
+        "title": "Bekijk Arvenza Platform voor Digitale Productpaspoorten in een demo"
       },
       "architecture": {
         "title": "Hoe dit product past binnen de Arvenza-architectuur",
         "layerKey": "productData"
-      },
-      "audience": {
-        "title": "Voor wie",
-        "items": {
-          "item1": {
-            "title": "Fabrikanten",
-            "description": "Productteams die documentatie op componentniveau voorbereiden voor passportgereedheid."
-          },
-          "item2": {
-            "title": "Elektronica- en automotiveleveranciers",
-            "description": "Organisaties die complexe BOM's en multi-tier leveranciersbewijs beheren."
-          },
-          "item3": {
-            "title": "Duurzaamheidsdatateams",
-            "description": "Functies die productdatastructuren voor duurzaamheid coördineren."
-          }
-        }
       }
     },
     "supplierEvidence": {
@@ -3296,78 +3470,86 @@
       }
     },
     "waterEfficiency": {
-      "eyebrow": "Water-efficiëntiebeheer",
-      "title": "Water-efficiëntieworkflows voor Turkse regelgeving en bewijs op locatieniveau",
-      "description": "Structureer waterverbruiksgegevens, meterregistraties, waterbalansinvoer, verbeteracties en ondersteunend bewijs voor workflows rond Turkse regelgeving voor water-efficiëntie.",
-      "category": "Hulpbronnenefficiëntie",
-      "chipsAriaLabel": "Water-efficiëntie highlights",
-      "chips": {
-        "item1": "Waterdata op locatieniveau",
-        "item2": "Bewijsdocumentatie",
-        "item3": "Actieopvolging"
+      "eyebrow": "Aquatrack",
+      "category": "Waterefficiëntie · Alleen voor Turkije",
+      "title": "Waterefficiëntiecompliance voor uw vestigingen wordt van meter tot certificaat in één centrum beheerd",
+      "description": "Een compliancecentrum voor waterefficiëntie van industriële vestigingen in Turkije: verplichtingen op NACE-code, meterhiërarchie, het 5-stappensysteem en een gereedheidsscore voor certificering",
+      "screenshotAlt": "Aquatrack-dashboard met maandelijks waterverbruik, certificaatstatus per vestiging en voortgang in het 5-stappensysteem",
+      "stats": {
+        "ariaLabel": "Kerncijfers",
+        "item1": {
+          "value": "5",
+          "label": "Stappen in het compliancesysteem"
+        },
+        "item2": {
+          "value": "3",
+          "label": "Certificaatniveaus"
+        },
+        "item3": {
+          "value": "m³/t",
+          "label": "Indicator specifiek verbruik"
+        }
       },
-      "screenshotAlt": "Water-efficiëntiebeheer dashboardvoorbeeld",
       "why": {
-        "title": "Van waterverbruiksregistraties naar traceerbare verbeteracties",
-        "description": "Water-efficiëntiewerk steunt vaak op verspreide meterstanden, locatieregistraties, procesniveau-aannames en actieplannen. Arvenza structureert deze input in een herhaalbare workflow zodat teams watergebruik, bewijsdocumentatie en verbeteracties op één plek kunnen volgen."
+        "title": "Wat het oplost",
+        "description": "Aquatrack beheert de waterefficiëntiecompliance van industriële vestigingen in Turkije vanuit één centrum. Bij het toevoegen van een vestiging worden de verplichtingen op basis van de NACE-code voorvertoond; een hiërarchie van hoofd- en submeters volgt het maandverbruik, het specifieke verbruik (m³/t), de bronverdeling en afwijkingen. Het 5-stappensysteem wordt met bewijs gevolgd, en per vestiging wordt een gereedheidsscore berekend voor de certificaatniveaus Blauw, Groen en Turkoois. Via het agentschapsportaal zien adviesbureaus hun volledige klantenportefeuille en komende deadlines op één scherm"
+      },
+      "solves": {
+        "items": {
+          "item1": "Verplichtingen rond waterefficiëntie verschillen per sector, waardoor onduidelijk is welke vestiging waartoe verplicht is",
+          "item2": "Als meterdata over spreadsheets verspreid is, worden specifiek verbruik en afwijkingen niet op tijd gezien",
+          "item3": "Als het bewijs dat voor certificering nodig is niet wordt gevolgd, worden deadlines gemist"
+        }
       },
       "capabilities": {
-        "title": "Kernmogelijkheden",
-        "description": "Gestructureerde waterdata, bewijs- en actieworkflows op locatieniveau — beschikbaar op aanvraag.",
+        "title": "Kernfunctionaliteiten",
+        "description": "Aquatrack is het compliancecentrum voor waterefficiëntie van industriële vestigingen in Turkije. Verplichtingen worden op basis van de NACE-code voorvertoond; een hiërarchie van hoofd- en submeters volgt het maandverbruik, het specifieke verbruik (m³/t) en afwijkingen. Het 5-stappensysteem wordt met bewijs gevolgd en per vestiging wordt een gereedheidsscore berekend voor de certificaatniveaus Blauw, Groen en Turkoois. Via een agentschapsportaal zien adviesbureaus hun volledige klantenportefeuille op één scherm",
         "items": {
           "item1": {
-            "title": "Structuur voor waterverbruiksdata",
-            "description": "Organiseer verbruiksregistraties per locatie, bron en rapportageperiode."
+            "title": "Verplichtingen op NACE-code",
+            "description": "Bij het toevoegen van een vestiging worden wateraudit, efficiëntieplan en rapportagefrequentie voorvertoond"
           },
           "item2": {
-            "title": "Meter- en bronregistraties",
-            "description": "Beheer meterstanden en waterbron-documentatie in één archief."
+            "title": "Meterhiërarchie",
+            "description": "Hoofd- en submeters worden vastgelegd en het verbruik wordt per bron gevolgd: leidingwater, grondwater, teruggewonnen water en regenwater"
           },
           "item3": {
-            "title": "Voorbereiding van waterbalans",
-            "description": "Bereid balansinvoer voor op basis van intake-, gebruiks- en lozingsregistraties."
+            "title": "Specifiek verbruik en afwijkingen",
+            "description": "De indicator m³/t wordt vergeleken met het doel en afwijkingen in het verbruik verschijnen als melding"
           },
           "item4": {
-            "title": "Procesniveau-toerekeningsinput",
-            "description": "Leg procesniveau-toerekeningsaannames vast met traceerbare referenties."
+            "title": "5-stappensysteem",
+            "description": "Elke stap, van teamtoewijzing tot training en materiaal, wordt met bewijs gevolgd"
           },
           "item5": {
-            "title": "Opvolging van verbeteracties",
-            "description": "Volg geplande en voltooide water-efficiëntieacties met eigenaarschap."
+            "title": "Gereedheidsscore voor certificering",
+            "description": "Ontbrekende onderdelen en gereedheid voor Blauw, Groen en Turkoois worden per vestiging berekend"
           },
           "item6": {
-            "title": "Documentatie van bewijsdossiers",
-            "description": "Koppel ondersteunende bestanden aan meterregistraties, acties en balansinvoer."
-          },
-          "item7": {
-            "title": "Review- en rapportagegereedheid",
-            "description": "Bereid reviewgereed output voor interne goedkeuring en rapportagecycli."
+            "title": "Agentschapsportaal",
+            "description": "Adviesbureaus volgen de vestigingen, scores en deadlines van al hun klanten op één scherm"
           }
         }
       },
       "workflow": {
-        "title": "Water-efficiëntiebeheer-workflow",
-        "description": "Van locatiedefinitie tot bewijsvoorbereiding en reviewgereed output.",
+        "title": "Zo werkt het",
+        "description": "Van de eerste data-invoer tot een herleidbaar, reviewklaar resultaat.",
         "steps": {
           "step1": {
-            "title": "Definieer locatie en waterbronnen",
-            "description": "Stel locatiescope, waterbronnen en workflow-eigenaarschap vast."
+            "title": "Voeg de vestiging toe",
+            "description": "Voer de gegevens en NACE-code van de vestiging in en bekijk de voorvertoning van verplichtingen"
           },
           "step2": {
-            "title": "Verzamel meter- en activiteitsdata",
-            "description": "Verzamel meterstanden en activiteitsdata voor balansvoorbereiding."
+            "title": "Koppel de meters",
+            "description": "Leg de structuur van hoofd- en submeters vast en voer het maandverbruik in"
           },
           "step3": {
-            "title": "Bouw waterbalansinvoer op",
-            "description": "Structureer intake-, gebruiks- en lozingsinput voor balansreview."
+            "title": "Doorloop de stappen",
+            "description": "Werk het 5-stappensysteem af door bewijs te uploaden"
           },
           "step4": {
-            "title": "Volg verbeteracties op",
-            "description": "Monitor geplande acties, statusupdates en ondersteunend bewijs."
-          },
-          "step5": {
-            "title": "Bereid bewijs en review-output voor",
-            "description": "Stel documentatie en reviewgereed rapportagepakketten samen."
+            "title": "Bereid certificering voor",
+            "description": "Volg de gereedheidsscore, sluit de hiaten en werk toe naar het beoogde certificaatniveau"
           }
         }
       },
@@ -3375,55 +3557,38 @@
         "title": "Voor wie",
         "items": {
           "item1": {
-            "title": "Duurzaamheidsteams",
-            "description": "Teams die waterdata en bewijs over locaties coördineren."
+            "title": "Industriële vestigingen in Turkije met verplichtingen rond waterefficiëntie"
           },
           "item2": {
-            "title": "Locatiemanagers",
-            "description": "Teams verantwoordelijk voor meterregistraties en watergebruik ter plaatse."
+            "title": "Productiegroepen met meerdere locaties en energie- en milieumanagers"
           },
           "item3": {
-            "title": "Milieumanagers",
-            "description": "Functies die milieuprestaties en verbeterprogramma's beheren."
+            "title": "Bureaus die advies geven over waterefficiëntie"
           },
           "item4": {
-            "title": "Projectteams voor water-efficiëntie",
-            "description": "Projectgroepen die gerichte waterreductie-initiatieven uitvoeren."
-          },
-          "item5": {
-            "title": "Adviseurs die bewijsdossiers beheren",
-            "description": "Adviseurs die gestructureerde bewijsdossiers voor klantreviews voorbereiden."
+            "title": "Duurzaamheidsteams die waterverbruik tegen doelen willen sturen"
           }
         }
       },
       "outputs": {
-        "title": "Workflow-output",
+        "title": "Wat uw team krijgt",
         "items": {
           "item1": {
-            "title": "Overzicht van waterdata per locatie",
-            "description": "Gestructureerd overzicht van verbruiks- en bronregistraties per locatie."
+            "title": "Een voorvertoning van NACE-verplichtingen per vestiging"
           },
           "item2": {
-            "title": "Archief van meter- en bronregistraties",
-            "description": "Doorzoekbaar archief van meterstanden en brondocumentatie."
+            "title": "Maandelijkse dossiers van waterverbruik per meter en bron"
           },
           "item3": {
-            "title": "Voorbereidingsbestand voor waterbalans",
-            "description": "Voorbereide balansinvoer klaar voor review en validatie."
+            "title": "Een 5-stappensysteem afgerond met bewijs"
           },
           "item4": {
-            "title": "Tracker voor verbeteracties",
-            "description": "Statusoverzicht van geplande en voltooide efficiëntieacties."
-          },
-          "item5": {
-            "title": "Bewijsdocumentatiedossier",
-            "description": "Gekoppelde bewijsbestanden ter ondersteuning van balans- en actieregistraties."
-          },
-          "item6": {
-            "title": "Reviewgereed rapportagepakket",
-            "description": "Verpakte output voorbereid voor interne review en rapportagecycli."
+            "title": "Een gereedheidsscore en lijst met hiaten per certificaatniveau"
           }
         }
+      },
+      "cta": {
+        "title": "Bekijk Aquatrack in een demo"
       },
       "architecture": {
         "title": "Hoe deze module past binnen de Arvenza-architectuur",
@@ -3433,10 +3598,366 @@
         "evidenceManaged": "Waterbalansinvoer, verbeteracties en ondersteunende documentatie",
         "outputSupported": "Reviewgereed rapportagepakket en overzichtsbestanden per locatie"
       },
-      "cta": {
-        "title": "Toegang aanvragen voor Water-efficiëntiebeheer"
-      },
       "interfaceLanguageNote": "De interface is momenteel beschikbaar in het Turks voor workflows rond Turkse regelgeving voor water-efficiëntie."
+    },
+    "cbamCalc": {
+      "regulation": "CBAM · (EU) 2023/956",
+      "stats": {
+        "ariaLabel": "Kerncijfers",
+        "item1": {
+          "value": "570+",
+          "label": "GN-codes gedekt"
+        },
+        "item2": {
+          "value": "A–I",
+          "label": "Secties jaarlijkse aangifte"
+        },
+        "item3": {
+          "value": "TR / EN",
+          "label": "Interfacetalen"
+        }
+      },
+      "highlights": {
+        "item1": "Leveranciersverklaringen in de flow Concept → Review → Goedgekeurd → Definitief",
+        "item2": "Directe, indirecte en totale SEE per installatie en proces",
+        "item3": "Werkelijke data, alleen elektriciteit en Bijlage IV voor precursoren",
+        "item4": "Engines voor gratis toewijzing, koolstofprijsaftrek en certificaten",
+        "item5": "Voorbereiding van de jaarlijkse aangifte in secties A–I",
+        "item6": "Momentopname en hash van referentiedata bij elk resultaat"
+      }
+    },
+    "cbamAtlas": {
+      "eyebrow": "Arvenza CBAM Atlas",
+      "category": "CBAM · Standaardwaarden",
+      "title": "De ingebedde emissies van uw hele importportefeuille worden binnen enkele seconden berekend, van één zending tot duizenden regels",
+      "description": "Enkelvoudige en bulkberekening van CBAM-ingebedde emissies voor importeurs met EU-standaardwaarden: 570+ GN-codes, Methode A en B, periodebanden 2026–2030",
+      "screenshotAlt": "Arvenza CBAM Atlas-dashboard met bulktaken, ingebedde emissies per sector en de opzoeksleutel",
+      "stats": {
+        "ariaLabel": "Kerncijfers",
+        "item1": {
+          "value": "570+",
+          "label": "GN-codes gedekt"
+        },
+        "item2": {
+          "value": "A / B",
+          "label": "Berekeningsmethoden"
+        },
+        "item3": {
+          "value": "2026–2030",
+          "label": "Periodebanden"
+        }
+      },
+      "why": {
+        "title": "Wat het oplost",
+        "description": "Arvenza CBAM Atlas berekent ingebedde emissies uit de zendingsdata van een importeur met EU-standaardwaarden en benchmarks. Elke waarde wordt opgezocht op land, GN-code, productieroute en jaar; de periodeband wordt automatisch gekozen en Methode A en Methode B worden apart toegepast. Eén zending wordt direct berekend; een CSV-bestand met duizenden regels wordt voorvertoond, gevalideerd en opgeslagen in de berekeningshistorie van uw organisatie. Zodra werkelijke leveranciersdata binnenkomt, gaat dezelfde portefeuille door naar Arvenza CBAM Calculation Engine voor een gedetailleerde berekening"
+      },
+      "solves": {
+        "items": {
+          "item1": "Importeurs willen de CBAM-kosten van hun portefeuille zien voordat werkelijke leveranciersdata binnenkomt, maar tabellen met standaardwaarden zijn versnipperd en verschillen per periode",
+          "item2": "Land, GN-code en route handmatig koppelen over honderden zendingsregels leidt onvermijdelijk tot fouten en inconsistenties",
+          "item3": "Als niet wordt vastgelegd met welke waardetabel, methode en periode is gerekend, zijn de resultaten later niet te verdedigen"
+        }
+      },
+      "capabilities": {
+        "title": "Kernfunctionaliteiten",
+        "description": "CBAM Atlas koppelt de zendingsdata van de importeur aan EU-standaardwaarden en benchmarks. Elke waarde wordt opgezocht op land, GN-code, productieroute en jaar; Methode A en Methode B worden afzonderlijk toegepast en de periodebanden 2026–2027 en 2028–2030 worden automatisch gekozen. Enkelvoudige berekeningen leveren direct resultaat, terwijl bulkuploads in CSV eerst worden voorvertoond en gevalideerd voordat ze worden opgeslagen",
+        "items": {
+          "item1": {
+            "title": "Enkelvoudige berekening",
+            "description": "Voer land, GN-code, route en hoeveelheid in; de ingebedde emissies en de gebruikte standaardwaarde verschijnen direct"
+          },
+          "item2": {
+            "title": "Bulkberekening via CSV",
+            "description": "Upload een zendingslijst; regels worden voorvertoond en gevalideerd, en foutloze regels worden in één taak opgeslagen"
+          },
+          "item3": {
+            "title": "570+ GN-codes",
+            "description": "Tabellen met standaardwaarden voor ijzer en staal, aluminium, cement, kunstmest, waterstof en elektriciteit op één plek"
+          },
+          "item4": {
+            "title": "Opzoeking met sleutel",
+            "description": "Elke waarde wordt gevonden op land · GN-code · route · jaar; regels zonder match worden duidelijk gemarkeerd"
+          },
+          "item5": {
+            "title": "Methode A en Methode B",
+            "description": "Beide berekeningsmethoden worden apart toegepast en elk resultaat legt vast welke methode is gebruikt"
+          },
+          "item6": {
+            "title": "Periodebanden",
+            "description": "Waarden voor de perioden 2026–2027 en 2028–2030 worden automatisch gekozen op basis van het berekeningsjaar"
+          },
+          "item7": {
+            "title": "Berekeningshistorie",
+            "description": "Elke berekening wordt voor uw organisatie bewaard, zodat traceerbaar blijft wie wat wanneer en met welke data berekende"
+          },
+          "item8": {
+            "title": "Beheer van referentiedata",
+            "description": "Tabellen met standaardwaarden en benchmarks worden controleerbaar geïmporteerd uit het bronwerkboek"
+          }
+        }
+      },
+      "workflow": {
+        "title": "Zo werkt het",
+        "description": "Van de eerste data-invoer tot een herleidbaar, reviewklaar resultaat.",
+        "steps": {
+          "step1": {
+            "title": "Voer de data in",
+            "description": "Voer één zending in via het formulier of upload de hele lijst als CSV"
+          },
+          "step2": {
+            "title": "Bekijk de voorvertoning",
+            "description": "Regels worden gekoppeld aan de waardetabel; een ontbrekende GN-code of route is direct zichtbaar"
+          },
+          "step3": {
+            "title": "Bereken",
+            "description": "Ingebedde emissies worden per regel berekend met de juiste periodeband en methode"
+          },
+          "step4": {
+            "title": "Sla op",
+            "description": "Resultaten gaan naar de berekeningshistorie en portefeuilletotalen verschijnen op het dashboard"
+          }
+        }
+      },
+      "audience": {
+        "title": "Voor wie",
+        "items": {
+          "item1": {
+            "title": "EU-importeurs van CBAM-goederen"
+          },
+          "item2": {
+            "title": "Inkoop- en financeteams die snel inzicht in portefeuillekosten nodig hebben"
+          },
+          "item3": {
+            "title": "Indirecte douanevertegenwoordigers die veel zendingen voor hun klanten beoordelen"
+          },
+          "item4": {
+            "title": "Complianceteams die een eerste beoordeling maken voordat leveranciersdata binnenkomt"
+          }
+        }
+      },
+      "outputs": {
+        "title": "Wat uw team krijgt",
+        "items": {
+          "item1": {
+            "title": "Ingebedde emissies per regel, met vastgelegde methode en periode"
+          },
+          "item2": {
+            "title": "Portefeuilletotalen per sector en GN-code"
+          },
+          "item3": {
+            "title": "Bulktaken bewaard met hun validatieresultaten"
+          },
+          "item4": {
+            "title": "Een traceerbare berekeningshistorie per organisatie"
+          }
+        }
+      },
+      "cta": {
+        "title": "Bekijk CBAM Atlas in een demo"
+      }
+    },
+    "lumen": {
+      "eyebrow": "Arvenza Lumen",
+      "category": "ISO 14064-1 · ISO 14046 · THE Impact",
+      "title": "De koolstof-, water-, SDG-bewijs- en kwaliteitsrapportage van een universiteit worden op één platform beheerd",
+      "description": "Een duurzaamheids- en kwaliteitsplatform voor universiteiten dat koolstof- en watervoetafdruk, SDG-bewijs, opvolging van het strategisch plan en het zelfevaluatierapport samenbrengt",
+      "screenshotAlt": "Arvenza Lumen-campusdashboard met emissies per categorie, SDG-bewijs en voortgang van de zelfevaluatie",
+      "stats": {
+        "ariaLabel": "Kerncijfers",
+        "item1": {
+          "value": "17",
+          "label": "SDG-bewijsgebieden"
+        },
+        "item2": {
+          "value": "Maandelijks",
+          "label": "Koolstof- en waterberekening"
+        },
+        "item3": {
+          "value": "Excel + PDF",
+          "label": "Periodieke rapporten"
+        }
+      },
+      "why": {
+        "title": "Wat het oplost",
+        "description": "Arvenza Lumen brengt het duurzaamheids- en kwaliteitswerk van een universiteit samen op één platform. De maandelijkse koolstofvoetafdruk van campussen en studentenhuisvesting volgt ISO 14064-1 en de watervoetafdruk ISO 14046; afvalwatermetingen worden getoetst aan wettelijke lozingsgrenzen. Activiteiten worden per SDG en subdoel verzameld als bewijs voor de THE Impact Rankings, indicatoren van het strategisch plan worden per periode gevolgd en het institutionele zelfevaluatierapport (KİDR) wordt opgesteld uit de bijdragen van eenheden, die vertrouwelijk blijven"
+      },
+      "solves": {
+        "items": {
+          "item1": "Koolstof, water, SDG-activiteiten en het kwaliteitsrapport zitten bij verschillende eenheden en in verschillende spreadsheets; ze aan het eind van de periode samenbrengen kost weken",
+          "item2": "Als het bewijs voor de THE Impact Rankings en het zelfevaluatierapport versnipperd is, blijven inzendingen onvolledig en inconsistent",
+          "item3": "Wanneer bijdragen van eenheden institutionele tekst worden, is niet meer te volgen wie wat schreef of welk bewijs bij welke indicator hoort"
+        }
+      },
+      "capabilities": {
+        "title": "Kernfunctionaliteiten",
+        "description": "Lumen is een duurzaamheids- en kwaliteitsplatform voor universiteiten. De maandelijkse koolstofvoetafdruk van campussen en studentenhuisvesting wordt berekend volgens ISO 14064-1 en de watervoetafdruk volgens ISO 14046; afvalwaterparameters worden getoetst aan wettelijke lozingsgrenzen. Activiteiten worden per SDG en subdoel verzameld als bewijs voor de THE Impact Rankings, indicatoren van het strategisch plan worden gevolgd en het institutionele zelfevaluatierapport (KİDR) wordt opgesteld op basis van bijdragen van eenheden",
+        "items": {
+          "item1": {
+            "title": "Koolstofvoetafdruk",
+            "description": "Maandelijkse ISO 14064-1-berekening voor campussen en huisvesting, met elektriciteit, brandstof, koudemiddelen en vervoer"
+          },
+          "item2": {
+            "title": "Watervoetafdruk",
+            "description": "Watervoetafdruk volgens ISO 14046; CZV, BZV en zwevende stof in afvalwater worden vergeleken met wettelijke lozingsgrenzen"
+          },
+          "item3": {
+            "title": "SDG-bewijspool",
+            "description": "Institutionele activiteiten worden per SDG en subdoel vastgelegd en voorbereid als bewijs voor de THE Impact Rankings"
+          },
+          "item4": {
+            "title": "Opvolging strategisch plan",
+            "description": "Planindicatoren worden per periode ingevoerd, met bewijs bewaard en gevolgd op realisatie"
+          },
+          "item5": {
+            "title": "Zelfevaluatierapport",
+            "description": "Eenheden dienen hun bijdragen in en de kwaliteitscommissie schrijft de institutionele tekst; bijdragen van eenheden blijven vertrouwelijk"
+          },
+          "item6": {
+            "title": "Rolgebaseerde toegang",
+            "description": "Elke gebruiker ziet en bewerkt alleen de data binnen de eigen eenheid en rechten"
+          },
+          "item7": {
+            "title": "Periodieke rapporten",
+            "description": "Rapporten over koolstof, water en indicatoren worden opgesteld in Excel en PDF"
+          }
+        }
+      },
+      "workflow": {
+        "title": "Zo werkt het",
+        "description": "Van de eerste data-invoer tot een herleidbaar, reviewklaar resultaat.",
+        "steps": {
+          "step1": {
+            "title": "Richt eenheden in",
+            "description": "Maak campussen, huisvesting, eenheden en gebruikersrechten aan"
+          },
+          "step2": {
+            "title": "Voer de data in",
+            "description": "Leg maandelijkse energie-, water- en brandstofdata, activiteiten en indicatorwaarden vast"
+          },
+          "step3": {
+            "title": "Koppel het bewijs",
+            "description": "Koppel elke activiteit aan een SDG-subdoel en elke indicator aan het bewijsbestand"
+          },
+          "step4": {
+            "title": "Rapporteer",
+            "description": "Stel periodieke rapporten, THE Impact-bewijs en het concept van de zelfevaluatie op"
+          }
+        }
+      },
+      "audience": {
+        "title": "Voor wie",
+        "items": {
+          "item1": {
+            "title": "Duurzaamheidsbureaus en coördinatoren groene campus"
+          },
+          "item2": {
+            "title": "Kwaliteitscommissies en afdelingen strategieontwikkeling"
+          },
+          "item3": {
+            "title": "Teams die de inzending voor de THE Impact Rankings voorbereiden"
+          },
+          "item4": {
+            "title": "Afdelingen energie, water en facilitair beheer"
+          }
+        }
+      },
+      "outputs": {
+        "title": "Wat uw team krijgt",
+        "items": {
+          "item1": {
+            "title": "Maandelijkse dossiers voor ISO 14064-1-koolstof en ISO 14046-watervoetafdruk"
+          },
+          "item2": {
+            "title": "Een THE Impact-bewijspool geordend per SDG en subdoel"
+          },
+          "item3": {
+            "title": "Indicatoren van het strategisch plan, gevolgd met hun bewijs"
+          },
+          "item4": {
+            "title": "Een concept-zelfevaluatie opgebouwd uit bijdragen van eenheden"
+          },
+          "item5": {
+            "title": "Periodieke rapporten in Excel en PDF"
+          }
+        }
+      },
+      "cta": {
+        "title": "Bekijk Lumen in een demo"
+      }
+    }
+  },
+  "softwareShared": {
+    "regulations": {
+      "label": "Gedekte regelgeving",
+      "items": {
+        "item1": {
+          "code": "CBAM",
+          "name": "(EU) 2023/956"
+        },
+        "item2": {
+          "code": "PPWR",
+          "name": "(EU) 2025/40"
+        },
+        "item3": {
+          "code": "EUDR",
+          "name": "(EU) 2023/1115"
+        },
+        "item4": {
+          "code": "Batterijen",
+          "name": "(EU) 2023/1542"
+        },
+        "item5": {
+          "code": "ESPR",
+          "name": "(EU) 2024/1781"
+        },
+        "item6": {
+          "code": "CSRD / ESRS",
+          "name": "(EU) 2022/2464"
+        }
+      }
+    },
+    "foundations": {
+      "eyebrow": "Gedeelde basis",
+      "title": "Auditbestendige architectuur in elk product",
+      "description": "Alle Arvenza-producten rusten op dezelfde technische principes: data wordt nooit stilzwijgend gecorrigeerd, elke beslissing wordt gevolgd, elk document wordt met zijn versie bewaard",
+      "items": {
+        "item1": {
+          "title": "Fail-closed validatie",
+          "description": "Ontbrekende of tegenstrijdige data wordt nooit stilzwijgend vervangen door een standaardwaarde; het proces stopt met een gecodeerde melding en gaat naar de eigenaar"
+        },
+        "item2": {
+          "title": "Volledige audittrail",
+          "description": "Elke wijziging wordt vastgelegd met wie, wanneer en waarom; kritieke dossiers worden beschermd met hashketens en momentopnames"
+        },
+        "item3": {
+          "title": "Rolgebaseerde toegang en isolatie",
+          "description": "Koper-, leveranciers-, reviewer- en beheerdersrollen zijn gescheiden; de data van elke organisatie is geïsoleerd in een multi-tenant architectuur"
+        },
+        "item4": {
+          "title": "Excel- en CSV-import",
+          "description": "Uw bestaande spreadsheets komen binnen via mapping- en validatiestappen—geen data opnieuw invoeren"
+        },
+        "item5": {
+          "title": "Word- en PDF-documenten",
+          "description": "Technische dossiers, verklaringen en samenvattingen worden opgesteld als bewerkbare Word en PDF, elk met revisienummer"
+        },
+        "item6": {
+          "title": "Meertalige interface",
+          "description": "Interface en documenten werken in het Engels en Turks, zodat uw teams en leveranciers in hun eigen taal werken"
+        }
+      }
+    },
+    "platforms": {
+      "eyebrow": "Software",
+      "title": "Een gespecialiseerd platform voor elke verordening",
+      "description": "Elk Arvenza-product is ontworpen rond de werkelijke workflow van één verordening of norm. Het bepaalt welke data van wie en met welk bewijs wordt verzameld, op welk artikel elke regel rust en wiens goedkeuring een dossier definitief maakt",
+      "label": "Regelgevingsplatforms"
+    },
+    "workspaces": {
+      "eyebrow": "Aanvullende modules",
+      "title": "Werkomgevingen die uw programma compleet maken",
+      "description": "Modules met dezelfde datadiscipline als de kernplatforms: voor inzicht in importportefeuilles, leveranciersdata en ESG-bewijs",
+      "label": "Aanvullende werkruimtes"
     }
   }
 }

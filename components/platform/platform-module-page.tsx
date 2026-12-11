@@ -2,10 +2,13 @@
 
 import { useTranslations } from "next-intl";
 import {
+  AlertCircle,
   ArrowLeft,
   BarChart3,
   Check,
   Fingerprint,
+  Globe2,
+  GraduationCap,
   Layers,
   LayoutDashboard,
   Package,
@@ -34,17 +37,21 @@ import {
 import { cn } from "@/lib/utils";
 
 const MODULE_ICONS = {
+  cbamAtlas: Globe2,
   cbamComplianceConsole: LayoutDashboard,
   ppwr: Package,
   agriClimate: Sprout,
   eudr: TreePine,
   dpp: Fingerprint,
+  lumen: GraduationCap,
   supplierEvidence: Users,
   esgReporting: BarChart3,
   waterEfficiency: Droplets,
 } as const;
 
-const CAPABILITY_KEYS = ["item1", "item2", "item3", "item4", "item5", "item6", "item7"] as const;
+const CAPABILITY_KEYS = ["item1", "item2", "item3", "item4", "item5", "item6", "item7", "item8"] as const;
+const STAT_KEYS = ["item1", "item2", "item3"] as const;
+const SOLVES_KEYS = ["item1", "item2", "item3"] as const;
 const WORKFLOW_KEYS = ["step1", "step2", "step3", "step4", "step5"] as const;
 const AUDIENCE_KEYS = ["item1", "item2", "item3", "item4", "item5"] as const;
 const OUTPUT_KEYS = ["item1", "item2", "item3", "item4", "item5", "item6"] as const;
@@ -105,6 +112,8 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
     ? (t("architecture.layerKey") as keyof typeof layerKeys)
     : "documentationReporting";
   const showArchitectureSection = module.showArchitectureSection !== false;
+  const statKeys = STAT_KEYS.filter((key) => t.has(`stats.${key}.value`) && t.has(`stats.${key}.label`));
+  const solvesKeys = SOLVES_KEYS.filter((key) => t.has(`solves.items.${key}`));
 
   return (
     <div className="platform-module-page">
@@ -182,16 +191,33 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
               </FadeIn>
 
               <FadeIn immediate>
-                <ul className="mt-5 flex flex-wrap gap-1.5" aria-label={t("chipsAriaLabel")}>
-                  {CHIP_KEYS.map((key) => (
-                    <li key={key}>
-                      <span className="chip-dark">
-                        <span className="chip-dot" aria-hidden="true" />
-                        {t(`chips.${key}`)}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
+                {statKeys.length > 0 ? (
+                  <dl
+                    className="platform-module-stats mt-5 grid grid-cols-3 gap-2"
+                    aria-label={t.has("stats.ariaLabel") ? t("stats.ariaLabel") : undefined}
+                  >
+                    {statKeys.map((key) => (
+                      <div key={key} className="platform-module-stat">
+                        <dd className="platform-module-stat-value">{t(`stats.${key}.value`)}</dd>
+                        <dt className="platform-module-stat-label">{t(`stats.${key}.label`)}</dt>
+                      </div>
+                    ))}
+                  </dl>
+                ) : (
+                  <ul
+                    className="mt-5 flex flex-wrap gap-1.5"
+                    aria-label={t.has("chipsAriaLabel") ? t("chipsAriaLabel") : undefined}
+                  >
+                    {CHIP_KEYS.filter((key) => t.has(`chips.${key}`)).map((key) => (
+                      <li key={key}>
+                        <span className="chip-dark">
+                          <span className="chip-dot" aria-hidden="true" />
+                          {t(`chips.${key}`)}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </FadeIn>
             </div>
 
@@ -231,6 +257,20 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
               className="mb-0"
             />
           </FadeIn>
+          {solvesKeys.length > 0 && (
+            <ul className="mt-6 grid list-none gap-3 lg:grid-cols-3">
+              {solvesKeys.map((key, i) => (
+                <li key={key}>
+                  <FadeIn delay={i * 0.04}>
+                    <div className="platform-module-solves-card card-glass flex h-full gap-3 p-4 lg:p-5">
+                      <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#7c3aed]" aria-hidden="true" />
+                      <p className="text-sm leading-relaxed text-[#475569]">{t(`solves.items.${key}`)}</p>
+                    </div>
+                  </FadeIn>
+                </li>
+              ))}
+            </ul>
+          )}
         </PageContainer>
         <SectionWaveEdge />
       </FullBleedSection>
@@ -389,9 +429,11 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
                       <h3 className="text-sm font-semibold leading-snug text-[#071225] lg:text-[15px]">
                         {t(`outputs.items.${key}.title`)}
                       </h3>
-                      <p className="mt-2 text-xs leading-relaxed text-[#64748b] lg:text-sm">
-                        {t(`outputs.items.${key}.description`)}
-                      </p>
+                      {t.has(`outputs.items.${key}.description`) && (
+                        <p className="mt-2 text-xs leading-relaxed text-[#64748b] lg:text-sm">
+                          {t(`outputs.items.${key}.description`)}
+                        </p>
+                      )}
                     </article>
                   </FadeIn>
                 );

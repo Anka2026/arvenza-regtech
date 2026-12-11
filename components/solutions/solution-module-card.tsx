@@ -12,49 +12,44 @@ import {
   Users,
   BarChart3,
   Droplets,
+  Globe2,
+  GraduationCap,
 } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { StatusPill } from "@/components/pages/shared/status-pill";
 import { SolutionWorkflowRail, type SolutionWorkflowKey } from "@/components/solutions/solution-workflow-rail";
 import { buttonVariants } from "@/components/ui/button";
+import type { SolutionCardStatus } from "@/lib/module-status-display";
+import type { PlatformModuleRoute } from "@/lib/platform-modules";
 import { cn } from "@/lib/utils";
 
-type SolutionStatus = "ready" | "pilot" | "comingSoon" | "availableOnRequest";
+type SolutionStatus = SolutionCardStatus;
 
 const FEATURE_KEYS = ["item1", "item2", "item3"] as const;
 
 const SOLUTION_ICONS: Record<SolutionWorkflowKey, typeof Calculator> = {
   cbamWorkflows: Calculator,
+  cbamAtlas: Globe2,
   cbamConsole: LayoutDashboard,
   ppwr: Package,
   agriClimate: Sprout,
   eudr: TreePine,
   dpp: Fingerprint,
+  lumen: GraduationCap,
   supplierEvidence: Users,
   esgReporting: BarChart3,
   waterEfficiency: Droplets,
 };
 
-const SOLUTION_HREF: Record<
-  SolutionWorkflowKey,
-  | "/platform/cbam"
-  | "/platform/cbam-console"
-  | "/platform/ppwr"
-  | "/platform/agri-climate"
-  | "/platform/eudr"
-  | "/platform/digital-product-passport"
-  | "/platform/supplier-evidence"
-  | "/platform/esg-workspace"
-  | "/platform/water-efficiency"
-  | "/demo"
-  | "/resources"
-> = {
+const SOLUTION_HREF: Record<SolutionWorkflowKey, PlatformModuleRoute> = {
   cbamWorkflows: "/platform/cbam",
+  cbamAtlas: "/platform/cbam-atlas",
   cbamConsole: "/platform/cbam-console",
   ppwr: "/platform/ppwr",
   agriClimate: "/platform/agri-climate",
   eudr: "/platform/eudr",
   dpp: "/platform/digital-product-passport",
+  lumen: "/platform/lumen",
   supplierEvidence: "/platform/supplier-evidence",
   esgReporting: "/platform/esg-workspace",
   waterEfficiency: "/platform/water-efficiency",

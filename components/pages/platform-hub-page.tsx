@@ -11,17 +11,12 @@ import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
 import { StatusPill } from "@/components/pages/shared/status-pill";
 import { PlatformArchitectureDiagram } from "@/components/platform/platform-architecture-diagram";
 import { PlatformExpansionStrip } from "@/components/platform/platform-expansion-strip";
+import { RegulationStrip } from "@/components/platform/regulation-strip";
+import { SoftwareFoundations } from "@/components/platform/software-foundations";
 import { CbamProductScreenshot } from "@/components/ui/cbam-product-screenshot";
 import { buttonVariants } from "@/components/ui/button";
 import { PLATFORM_READY_MODULE } from "@/lib/platform-modules";
 import { cn } from "@/lib/utils";
-
-const ARCHITECTURE_LAYER_KEYS = [
-  "supplierEvidence",
-  "productData",
-  "calculationMethodology",
-  "documentationReporting",
-] as const;
 
 const HERO_CHIP_KEYS = ["item1", "item2", "item3"] as const;
 
@@ -74,19 +69,7 @@ export function PlatformHubPage() {
             id="platform-architecture"
             className="platform-architecture-support scroll-mt-28 rounded-[1.25rem] border border-[#7c3aed]/14 bg-gradient-to-br from-[#7c3aed]/[0.04] via-white to-[#2563eb]/[0.03] p-5 sm:rounded-[1.5rem] sm:p-6"
           >
-            <h2 className="text-[clamp(1.125rem,1.5vw+0.5rem,1.375rem)] font-bold tracking-[-0.02em] text-[#071225]">
-              {t("architecture.title")}
-            </h2>
-            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#64748b] lg:text-[15px]">
-              {t("architecture.supportingBody")}
-            </p>
-            <ul className="mt-4 flex flex-wrap gap-2" aria-label={t("architecture.flowAriaLabel")}>
-              {ARCHITECTURE_LAYER_KEYS.map((key) => (
-                <li key={key}>
-                  <span className="platform-flow-chip">{t(`architecture.layers.${key}.title`)}</span>
-                </li>
-              ))}
-            </ul>
+            <RegulationStrip />
           </div>
 
           <div className="platform-segment-header mt-8 lg:mt-10">
@@ -148,6 +131,8 @@ export function PlatformHubPage() {
           </div>
 
           <PlatformExpansionStrip />
+
+          <SoftwareFoundations className="mt-12 lg:mt-14" />
 
           <div className="mt-12 lg:mt-14">
             <PageCtaBand

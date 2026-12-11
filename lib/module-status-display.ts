@@ -1,6 +1,7 @@
 import type { PlatformModuleStatus } from "@/lib/platform-modules";
 import type { ComponentProps } from "react";
 import type { StatusPill } from "@/components/pages/shared/status-pill";
+import type { NavStatusKey } from "@/components/layout/nav/nav-status-badge";
 
 type StatusPillVariant = ComponentProps<typeof StatusPill>["variant"];
 
@@ -29,6 +30,35 @@ export function moduleStatusPillVariant(status: ModuleDisplayStatus): StatusPill
       return "pilot";
     case "roadmap":
       return "roadmap";
+  }
+}
+
+export function moduleStatusNavBadge(status: ModuleDisplayStatus): NavStatusKey {
+  switch (normalizeModuleStatus(status)) {
+    case "ready":
+      return "ready";
+    case "availableOnRequest":
+      return "available";
+    case "earlyAccess":
+      return "pilot";
+    case "roadmap":
+      return "comingSoon";
+  }
+}
+
+/** Legacy solution-card status names used by solutions styling */
+export type SolutionCardStatus = "ready" | "pilot" | "comingSoon" | "availableOnRequest";
+
+export function moduleStatusSolutionCard(status: ModuleDisplayStatus): SolutionCardStatus {
+  switch (normalizeModuleStatus(status)) {
+    case "ready":
+      return "ready";
+    case "availableOnRequest":
+      return "availableOnRequest";
+    case "earlyAccess":
+      return "pilot";
+    case "roadmap":
+      return "comingSoon";
   }
 }
 

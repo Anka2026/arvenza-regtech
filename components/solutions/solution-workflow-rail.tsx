@@ -7,11 +7,13 @@ const STEP_KEYS = ["step1", "step2", "step3", "step4"] as const;
 
 export type SolutionWorkflowKey =
   | "cbamWorkflows"
+  | "cbamAtlas"
   | "cbamConsole"
   | "ppwr"
   | "agriClimate"
   | "eudr"
   | "dpp"
+  | "lumen"
   | "supplierEvidence"
   | "esgReporting"
   | "waterEfficiency";
@@ -47,7 +49,7 @@ export function SolutionWorkflowRail({
       aria-label={t("workflowRailAriaLabel")}
     >
       <ol className="solution-workflow-rail-list list-none">
-        {STEP_KEYS.map((key, index) => (
+        {STEP_KEYS.filter((key) => t.has(`solutions.${solutionKey}.workflowSteps.${key}`)).map((key, index, steps) => (
           <li key={key} className="solution-workflow-rail-item">
             <span className="solution-workflow-rail-dot" aria-hidden="true">
               {String(index + 1).padStart(2, "0")}
@@ -55,7 +57,7 @@ export function SolutionWorkflowRail({
             <span className="solution-workflow-rail-label">
               {t(`solutions.${solutionKey}.workflowSteps.${key}`)}
             </span>
-            {index < STEP_KEYS.length - 1 && (
+            {index < steps.length - 1 && (
               <span className="solution-workflow-rail-connector" aria-hidden="true" />
             )}
           </li>

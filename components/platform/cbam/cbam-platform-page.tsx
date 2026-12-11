@@ -6,6 +6,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-motif";
 import { FadeIn } from "@/components/ui/fade-in";
 import { CbamProductShowcase } from "@/components/platform/cbam/cbam-product-showcase";
+import { CbamKeyFacts } from "@/components/platform/cbam/cbam-key-facts";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
 import { SectionHeading } from "@/components/home/section-heading";
 import { ProductFeatureSection } from "@/components/platform/cbam/product-feature-section";
@@ -116,6 +117,8 @@ export function CbamPlatformPage() {
         </PageContainer>
         <SectionWaveEdge className="opacity-40" />
       </section>
+
+      <CbamKeyFacts />
 
       <FullBleedSection id="challenge" ariaLabelledby="cbam-challenge-heading" className="section-light cbam-section">
         <OrbitWaveMotif variant="section" orbitAlign="left" />
