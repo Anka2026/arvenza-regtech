@@ -7,7 +7,6 @@ import { FullBleedSection, PageContainer } from "@/components/layout/page-contai
 import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-motif";
 import { FadeIn } from "@/components/ui/fade-in";
 import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
-import { StatusPill } from "@/components/pages/shared/status-pill";
 import { CompanyProductContext } from "@/components/company/company-product-context";
 import { CompanyLeadershipSection } from "@/components/company/company-leadership-section";
 import { buttonVariants } from "@/components/ui/button";
@@ -21,8 +20,6 @@ const WHY_NOW_STRIP_KEYS = ["item1", "item2", "item3"] as const;
 
 export function CompanyPage() {
   const t = useTranslations("companyPage");
-  const tStatus = useTranslations("nav.status");
-
   return (
     <div className="corporate-page">
       <FullBleedSection ariaLabelledby="company-heading" className="section-company-hero page-hero-top">
@@ -63,9 +60,7 @@ export function CompanyPage() {
                   </div>
                   <div className="company-fact-item company-fact-item-featured">
                     <p className="corporate-info-label">{t("cards.readyProduct.label")}</p>
-                    <p className="company-fact-value">{t("cards.readyProduct.title")}</p>
-                    <StatusPill variant="ready" label={tStatus("ready")} className="mt-2" />
-                  </div>
+                    <p className="company-fact-value">{t("cards.readyProduct.title")}</p>                  </div>
                   <div className="company-fact-item">
                     <p className="corporate-info-label">{t("cards.legalOperator.label")}</p>
                     <p className="company-fact-value text-sm leading-snug">{t("cards.legalOperator.title")}</p>

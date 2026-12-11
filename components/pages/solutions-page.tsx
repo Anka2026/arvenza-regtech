@@ -7,18 +7,17 @@ import { SectionHeading } from "@/components/home/section-heading";
 import { FadeIn } from "@/components/ui/fade-in";
 import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
 import { SolutionModuleCard } from "@/components/solutions/solution-module-card";
-import { SolutionMaturityRoadmap } from "@/components/solutions/solution-maturity-roadmap";
 import { SolutionsWorkflowDiagram } from "@/components/solutions/solutions-workflow-diagram";
-import { solutionKeysWithStatus } from "@/lib/solution-modules";
+import { PLATFORM_FLAGSHIP_MODULES, PLATFORM_WORKSPACE_MODULES } from "@/lib/platform-modules";
+import { solutionKeysForModules } from "@/lib/solution-modules";
 
 const HERO_CHIP_KEYS = ["item1", "item2", "item3"] as const;
-const READY_KEYS = solutionKeysWithStatus("ready");
-const PILOT_KEYS = solutionKeysWithStatus("earlyAccess");
-const ON_REQUEST_KEYS = solutionKeysWithStatus("availableOnRequest");
-const ROADMAP_KEYS = solutionKeysWithStatus("roadmap");
+const PLATFORM_KEYS = solutionKeysForModules(PLATFORM_FLAGSHIP_MODULES);
+const WORKSPACE_KEYS = solutionKeysForModules(PLATFORM_WORKSPACE_MODULES);
 
 export function SolutionsPage() {
   const t = useTranslations("solutionsPage");
+  const tShared = useTranslations("softwareShared");
 
   return (
     <>
@@ -71,111 +70,52 @@ export function SolutionsPage() {
         <PageContainer className="section-content min-w-0 page-section-y">
           <FadeIn>
             <div className="solution-segment-head">
-              <span className="solution-segment-badge solution-segment-badge-ready">{t("sections.ready.label")}</span>
+              <span className="solution-segment-badge solution-segment-badge-ready">{tShared("platforms.eyebrow")}</span>
               <h2 className="mt-3 text-[clamp(1.25rem,1.75vw+0.5rem,1.75rem)] font-bold tracking-[-0.02em] text-[#071225]">
-                {t("sections.ready.title")}
+                {tShared("platforms.title")}
               </h2>
               <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#64748b] lg:text-[15px]">
-                {t("sections.ready.description")}
+                {tShared("platforms.description")}
               </p>
             </div>
           </FadeIn>
           <FadeIn delay={0.04}>
             <div className="solution-featured-wrap mt-6">
-              <SolutionModuleCard solutionKey="cbamWorkflows" status="ready" featured />
+              <SolutionModuleCard solutionKey="cbamWorkflows" featured />
             </div>
           </FadeIn>
-          {READY_KEYS.length > 0 && (
-            <div className="solution-pilot-grid mt-6">
-              {READY_KEYS.map((key, i) => (
-                <FadeIn key={key} delay={0.04 + i * 0.03}>
-                  <SolutionModuleCard solutionKey={key} status="ready" />
-                </FadeIn>
-              ))}
-            </div>
-          )}
+          <div className="solution-pilot-grid mt-6">
+            {PLATFORM_KEYS.map((key, i) => (
+              <FadeIn key={key} delay={0.04 + i * 0.03}>
+                <SolutionModuleCard solutionKey={key} />
+              </FadeIn>
+            ))}
+          </div>
         </PageContainer>
         <SectionWaveEdge />
       </FullBleedSection>
 
-      <FullBleedSection className="section-muted solutions-section-pilot">
+      <FullBleedSection className="section-muted solutions-section-pilot page-end-cap">
         <OrbitWaveMotif variant="muted" orbitAlign="left" />
         <PageContainer className="section-content min-w-0 page-section-y">
           <FadeIn>
             <div className="solution-segment-head">
-              <span className="solution-segment-badge solution-segment-badge-pilot">{t("sections.pilot.label")}</span>
+              <span className="solution-segment-badge solution-segment-badge-ready">{tShared("workspaces.eyebrow")}</span>
               <h2 className="mt-3 text-[clamp(1.125rem,1.5vw+0.5rem,1.375rem)] font-bold tracking-[-0.02em] text-[#071225]">
-                {t("sections.pilot.title")}
+                {tShared("workspaces.title")}
               </h2>
               <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#64748b] lg:text-[15px]">
-                {t("sections.pilot.description")}
+                {tShared("workspaces.description")}
               </p>
             </div>
           </FadeIn>
           <div className="solution-pilot-grid mt-6">
-            {PILOT_KEYS.map((key, i) => (
+            {WORKSPACE_KEYS.map((key, i) => (
               <FadeIn key={key} delay={0.04 + i * 0.03}>
-                <SolutionModuleCard solutionKey={key} status="pilot" />
+                <SolutionModuleCard solutionKey={key} />
               </FadeIn>
             ))}
           </div>
-        </PageContainer>
-        <SectionWaveEdge />
-      </FullBleedSection>
-
-      <FullBleedSection className="section-light solutions-section-on-request">
-        <PageContainer className="section-content min-w-0 page-section-y">
-          <FadeIn>
-            <div className="solution-segment-head">
-              <span className="solution-segment-badge solution-segment-badge-pilot">
-                {t("sections.onRequest.label")}
-              </span>
-              <h2 className="mt-3 text-[clamp(1.125rem,1.5vw+0.5rem,1.375rem)] font-bold tracking-[-0.02em] text-[#071225]">
-                {t("sections.onRequest.title")}
-              </h2>
-              <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#64748b] lg:text-[15px]">
-                {t("sections.onRequest.description")}
-              </p>
-            </div>
-          </FadeIn>
-          <div className="solution-pilot-grid mt-6">
-            {ON_REQUEST_KEYS.map((key, i) => (
-              <FadeIn key={key} delay={0.04 + i * 0.03}>
-                <SolutionModuleCard solutionKey={key} status="availableOnRequest" />
-              </FadeIn>
-            ))}
-          </div>
-        </PageContainer>
-        <SectionWaveEdge />
-      </FullBleedSection>
-
-      <FullBleedSection id="roadmap" className="section-light solutions-section-roadmap scroll-mt-28 page-end-cap">
-        <OrbitWaveMotif variant="section" orbitAlign="right" />
-        <PageContainer className="section-content min-w-0 page-section-y">
-          <FadeIn>
-            <div className="solution-segment-head">
-              <span className="solution-segment-badge solution-segment-badge-roadmap">{t("sections.roadmap.label")}</span>
-              <h2 className="mt-3 text-[clamp(1.125rem,1.5vw+0.5rem,1.375rem)] font-bold tracking-[-0.02em] text-[#071225]">
-                {t("sections.roadmap.title")}
-              </h2>
-              <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#64748b] lg:text-[15px]">
-                {t("sections.roadmap.description")}
-              </p>
-            </div>
-          </FadeIn>
-          <div className="solution-roadmap-grid mt-6">
-            {ROADMAP_KEYS.map((key, i) => (
-              <FadeIn key={key} delay={0.04 + i * 0.03}>
-                <SolutionModuleCard solutionKey={key} status="comingSoon" />
-              </FadeIn>
-            ))}
-          </div>
-
-          <FadeIn delay={0.08}>
-            <div className="mt-10 lg:mt-12">
-              <SolutionMaturityRoadmap />
-            </div>
-          </FadeIn>
 
           <div className="mt-12 lg:mt-14">
             <PageCtaBand

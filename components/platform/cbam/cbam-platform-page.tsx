@@ -13,7 +13,6 @@ import { ProductFeatureSection } from "@/components/platform/cbam/product-featur
 import { ComplianceControlPanel } from "@/components/platform/cbam/product-ui-compositions";
 import { CBAM_JOURNEY_STEP_KEYS } from "@/lib/assets";
 import { cn } from "@/lib/utils";
-import { StatusPill } from "@/components/pages/shared/status-pill";
 import { Mail, Calculator, FileCheck, Factory, Users, Building2, Truck, ShieldCheck, Check, Layers } from "lucide-react";
 
 const chipKeys = ["item1", "item2", "item3", "item4"] as const;
@@ -29,8 +28,6 @@ const outputKeys = ["item1", "item2", "item3"] as const;
 export function CbamPlatformPage() {
   const t = useTranslations("cbamPlatform");
   const tShared = useTranslations("platformModules.shared");
-  const tStatus = useTranslations("nav.status");
-
   return (
     <div className="cbam-platform-page">
       <section aria-labelledby="cbam-hero-heading" className="section-hero-light">
@@ -43,10 +40,7 @@ export function CbamPlatformPage() {
           <div className="grid w-full min-w-0 grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-10">
             <div className="min-w-0 max-w-[540px]">
               <FadeIn immediate>
-                <div className="flex flex-wrap items-center gap-2">
-                  <StatusPill variant="ready" label={tStatus("ready")} />
-                </div>
-                <p className="eyebrow-pill mt-4">{t("hero.eyebrow")}</p>
+                <p className="eyebrow-pill">{t("hero.eyebrow")}</p>
               </FadeIn>
               <FadeIn immediate>
                 <h1 id="cbam-hero-heading" className="heading-hero-gradient mt-4 text-balance lg:mt-5">

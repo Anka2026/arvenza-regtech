@@ -24,25 +24,6 @@ const PRODUCT_MAP = {
   aquatrack: "waterEfficiency",
 };
 
-/** Must mirror MODULE_DEFINITIONS statuses in lib/platform-modules.ts */
-const MODULE_STATUS = {
-  cbamCalc: "ready",
-  cbamAtlas: "availableOnRequest",
-  eudr: "ready",
-  dpp: "ready",
-  ppwr: "earlyAccess",
-  agriClimate: "earlyAccess",
-  lumen: "availableOnRequest",
-  waterEfficiency: "availableOnRequest",
-};
-
-/** Workspaces keep their Arvenza copy; only CTA wording follows the registry status */
-const WORKSPACE_SOLUTION_STATUS = {
-  cbamConsole: "availableOnRequest",
-  supplierEvidence: "availableOnRequest",
-  esgReporting: "roadmap",
-};
-
 const SHORT_NAMES = {
   cbamAtlas: { en: "CBAM Atlas", tr: "CBAM Atlas", nl: "CBAM Atlas" },
   lumen: { en: "Lumen", tr: "Lumen", nl: "Lumen" },
@@ -67,24 +48,13 @@ const COPY = {
     workflowDescription: "From first data entry to a traceable, review-ready result.",
     audienceTitle: "Who it is for",
     ctaTitle: (name) => `See ${name} in a demo`,
-    poweredBy: (name) => `Powered by ${name}`,
-    exploreCta: "Explore product",
-    requestAccessCta: "Request access",
-    requestEarlyAccessCta: "Request early access",
-    viewProductCta: "View product",
-    previewPlaceholder: "Module screenshot available on request — the preview shows the current capability scope.",
+    previewPlaceholder: "Product preview — shows the current capability scope.",
     platformsLabel: "Regulation platforms",
     workspacesLabel: "Supporting workspaces",
-    readySectionTitle: "Ready products",
-    readySectionDescription:
-      "CBAM Calculation Engine is the core product. EUDR due diligence and Digital Product Passport platforms are also in operational use on the same evidence and audit-trail foundation.",
-    solutionsReadyTitle: "Ready solution workflows",
-    solutionsReadyDescription:
-      "CBAM compliance is the core use case, alongside ready EUDR due diligence and Digital Product Passport workflows.",
-    solutionsRoadmapDescription:
-      "Planned use cases that extend the same supplier evidence and documentation logic into ESG reporting readiness.",
-    solutionsOnRequestDescription:
-      "Specialist platforms and workspaces available on request — access is coordinated with our team.",
+    featuredSectionLabel: "Featured",
+    featuredSectionTitle: "Featured platforms",
+    featuredSectionDescription:
+      "CBAM Calculation Engine is the core product. The EUDR due diligence and Digital Product Passport platforms run on the same evidence and audit-trail foundation.",
     hubCtaTitle: "Explore CBAM Calculation Engine and the full Arvenza portfolio",
     homeModulesLabel: "Arvenza portfolio",
     homeEyebrow: "Arvenza software",
@@ -97,24 +67,13 @@ const COPY = {
     workflowDescription: "İlk veri girişinden izlenebilir, incelemeye hazır sonuca kadar.",
     audienceTitle: "Kimler için",
     ctaTitle: (name) => `${name} için demo talep edin`,
-    poweredBy: (name) => `${name} ile çalışır`,
-    exploreCta: "Ürünü inceleyin",
-    requestAccessCta: "Erişim talep edin",
-    requestEarlyAccessCta: "Erken erişim talep edin",
-    viewProductCta: "Ürünü görüntüleyin",
-    previewPlaceholder: "Modül ekran görüntüsü talep üzerine paylaşılır — önizleme mevcut yetenek kapsamını gösterir.",
+    previewPlaceholder: "Ürün önizlemesi — mevcut yetenek kapsamını gösterir.",
     platformsLabel: "Mevzuat platformları",
     workspacesLabel: "Tamamlayıcı çalışma alanları",
-    readySectionTitle: "Hazır ürünler",
-    readySectionDescription:
-      "CBAM Calculation Engine çekirdek üründür. EUDR özen yükümlülüğü ve Dijital Ürün Pasaportu platformları da aynı kanıt ve denetim izi altyapısı üzerinde operasyonel olarak kullanılmaktadır.",
-    solutionsReadyTitle: "Hazır çözüm akışları",
-    solutionsReadyDescription:
-      "CBAM uyumu çekirdek kullanım senaryosudur; hazır EUDR özen yükümlülüğü ve Dijital Ürün Pasaportu akışlarıyla birlikte sunulur.",
-    solutionsRoadmapDescription:
-      "Aynı tedarikçi kanıtı ve dokümantasyon mantığını ESG raporlama hazırlığına taşıyan planlı kullanım senaryoları.",
-    solutionsOnRequestDescription:
-      "Talep üzerine sunulan uzman platformlar ve çalışma alanları — erişim ekibimizle birlikte planlanır.",
+    featuredSectionLabel: "Öne çıkan",
+    featuredSectionTitle: "Öne çıkan platformlar",
+    featuredSectionDescription:
+      "CBAM Calculation Engine merkez üründür. EUDR özen yükümlülüğü ve Dijital Ürün Pasaportu platformları aynı kanıt ve denetim izi altyapısı üzerinde çalışır.",
     hubCtaTitle: "CBAM Calculation Engine'i ve tüm Arvenza portföyünü keşfedin",
     homeModulesLabel: "Arvenza portföyü",
     homeEyebrow: "Arvenza yazılımları",
@@ -127,24 +86,13 @@ const COPY = {
     workflowDescription: "Van de eerste data-invoer tot een herleidbaar, reviewklaar resultaat.",
     audienceTitle: "Voor wie",
     ctaTitle: (name) => `Bekijk ${name} in een demo`,
-    poweredBy: (name) => `Aangedreven door ${name}`,
-    exploreCta: "Bekijk het product",
-    requestAccessCta: "Toegang aanvragen",
-    requestEarlyAccessCta: "Vroege toegang aanvragen",
-    viewProductCta: "Product bekijken",
-    previewPlaceholder: "Modulescreenshot beschikbaar op aanvraag — het voorbeeld toont de huidige functionele scope.",
+    previewPlaceholder: "Productvoorbeeld — toont de huidige functionele scope.",
     platformsLabel: "Regelgevingsplatforms",
     workspacesLabel: "Aanvullende werkruimtes",
-    readySectionTitle: "Beschikbare producten",
-    readySectionDescription:
-      "CBAM Calculation Engine is het kernproduct. Ook de platforms voor EUDR-zorgvuldigheid en het Digitaal Productpaspoort zijn operationeel in gebruik, op hetzelfde fundament van bewijs en audittrail.",
-    solutionsReadyTitle: "Beschikbare oplossingsworkflows",
-    solutionsReadyDescription:
-      "CBAM-compliance is de kerntoepassing, naast beschikbare workflows voor EUDR-zorgvuldigheid en het Digitaal Productpaspoort.",
-    solutionsRoadmapDescription:
-      "Geplande toepassingen die dezelfde logica voor leveranciersbewijs en documentatie uitbreiden naar ESG-rapportagegereedheid.",
-    solutionsOnRequestDescription:
-      "Specialistische platforms en werkruimtes op aanvraag — toegang wordt afgestemd met ons team.",
+    featuredSectionLabel: "Uitgelicht",
+    featuredSectionTitle: "Uitgelichte platforms",
+    featuredSectionDescription:
+      "CBAM Calculation Engine is het kernproduct. De platforms voor EUDR-zorgvuldigheid en het Digitaal Productpaspoort draaien op hetzelfde fundament van bewijs en audittrail.",
     hubCtaTitle: "Ontdek CBAM Calculation Engine en het volledige Arvenza-portfolio",
     homeModulesLabel: "Arvenza-portfolio",
     homeEyebrow: "Arvenza-software",
@@ -203,7 +151,6 @@ function syncLocale(locale, messages, anka) {
   const metaModules = ensure(messages, "metadata", "platformModules");
   const roadmapItems = ensure(messages, "home", "platformRoadmap", "items");
   const solutions = ensure(messages, "solutionsPage", "solutions");
-  const maturityItems = ensure(messages, "solutionsPage", "maturity", "items");
 
   for (const [slug, key] of Object.entries(PRODUCT_MAP)) {
     const flag = anka.flagship[slug];
@@ -267,17 +214,8 @@ function syncLocale(locale, messages, anka) {
       description: port.summary,
     };
 
-    const status = MODULE_STATUS[key];
-    const solutionKey = SOLUTION_KEY[key];
-    const cta =
-      status === "ready"
-        ? c.exploreCta
-        : status === "earlyAccess"
-          ? c.requestEarlyAccessCta
-          : c.requestAccessCta;
-    solutions[solutionKey] = {
+    solutions[SOLUTION_KEY[key]] = {
       title: port.title,
-      ...(status === "ready" ? { poweredBy: c.poweredBy(port.title) } : {}),
       problem: port.summary,
       approach: flag.description,
       capability: port.title,
@@ -287,19 +225,7 @@ function syncLocale(locale, messages, anka) {
       features: toItems(port.capabilities.slice(0, 3).map((v) => v.title)),
       output: port.outputs[0],
       targetTeam: port.whoItsFor[0],
-      cta,
-      secondaryCta: c.viewProductCta,
     };
-    maturityItems[solutionKey] = shortName ?? navModules[key]?.title ?? port.title;
-  }
-
-  for (const [solutionKey, status] of Object.entries(WORKSPACE_SOLUTION_STATUS)) {
-    const solution = solutions[solutionKey];
-    if (!solution) continue;
-    if (status === "availableOnRequest") {
-      solution.cta = c.requestAccessCta;
-      solution.secondaryCta = c.viewProductCta;
-    }
   }
 
   if (roadmapItems.supplier && !roadmapItems.supplierEvidence) {
@@ -349,9 +275,13 @@ function syncLocale(locale, messages, anka) {
   const hub = ensure(messages, "platformHub");
   hub.description = anka.expansion.hero?.description ?? anka.showcase.hero.description;
   hub.heroChips = toItems(anka.showcase.hero.trust);
-  ensure(hub, "sections", "ready");
-  hub.sections.ready.title = c.readySectionTitle;
-  hub.sections.ready.description = c.readySectionDescription;
+  hub.sections = {
+    ready: {
+      label: c.featuredSectionLabel,
+      title: c.featuredSectionTitle,
+      description: c.featuredSectionDescription,
+    },
+  };
   hub.expansion = {
     ...(hub.expansion ?? {}),
     title: anka.showcase.flagship.title,
@@ -361,15 +291,6 @@ function syncLocale(locale, messages, anka) {
   };
   ensure(hub, "cta");
   hub.cta.title = c.hubCtaTitle;
-
-  const sections = ensure(messages, "solutionsPage", "sections");
-  ensure(sections, "ready");
-  sections.ready.title = c.solutionsReadyTitle;
-  sections.ready.description = c.solutionsReadyDescription;
-  ensure(sections, "roadmap");
-  sections.roadmap.description = c.solutionsRoadmapDescription;
-  ensure(sections, "onRequest");
-  sections.onRequest.description = c.solutionsOnRequestDescription;
 
   const shared = ensure(pm, "shared");
   ensure(shared, "previewPlaceholder");

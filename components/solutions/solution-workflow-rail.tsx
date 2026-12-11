@@ -18,31 +18,19 @@ export type SolutionWorkflowKey =
   | "esgReporting"
   | "waterEfficiency";
 
-type SolutionStatus = "ready" | "pilot" | "comingSoon" | "availableOnRequest";
-
 interface SolutionWorkflowRailProps {
   solutionKey: SolutionWorkflowKey;
-  status: SolutionStatus;
   compact?: boolean;
   className?: string;
 }
 
-export function SolutionWorkflowRail({
-  solutionKey,
-  status,
-  compact = false,
-  className,
-}: SolutionWorkflowRailProps) {
+export function SolutionWorkflowRail({ solutionKey, compact = false, className }: SolutionWorkflowRailProps) {
   const t = useTranslations("solutionsPage");
 
   return (
     <div
       className={cn(
-        "solution-workflow-rail",
-        status === "ready" && "solution-workflow-rail-ready",
-        status === "pilot" && "solution-workflow-rail-pilot",
-        status === "comingSoon" && "solution-workflow-rail-roadmap",
-        status === "availableOnRequest" && "solution-workflow-rail-on-request",
+        "solution-workflow-rail solution-workflow-rail-ready",
         compact && "solution-workflow-rail-compact",
         className
       )}

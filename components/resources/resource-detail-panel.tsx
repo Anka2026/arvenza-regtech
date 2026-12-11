@@ -34,7 +34,7 @@ export function ResourceDetailPanel({
 
   const secondaryHref =
     status === "roadmap"
-      ? "/solutions#roadmap"
+      ? "/solutions"
       : status === "available" || status === "availableOnRequest"
         ? "/demo"
         : "/resources#subscribe";

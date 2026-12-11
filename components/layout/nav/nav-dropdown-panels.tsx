@@ -3,7 +3,7 @@
 import { ArrowRight } from "lucide-react";
 import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/routing";
-import { NavStatusBadge, type NavStatusKey } from "@/components/layout/nav/nav-status-badge";
+import { NavStatusBadge } from "@/components/layout/nav/nav-status-badge";
 import { cn } from "@/lib/utils";
 import {
   PLATFORM_FLAGSHIP_MODULES,
@@ -13,25 +13,14 @@ import {
   type PlatformModuleDefinition,
   type PlatformModuleRoute,
 } from "@/lib/platform-modules";
-import { moduleStatusNavBadge, moduleStatusNavKey } from "@/lib/module-status-display";
 import { industryNavHref, type IndustryNavKey } from "@/lib/industry-sector-anchors";
 import type { Locale } from "@/i18n/routing";
 
 const ARCHITECTURE_LINK_KEYS = ["platformArchitecture", "evidenceModel", "calculationWorkflow"] as const;
 
-const SOLUTION_KEYS: {
-  key: string;
-  status: NavStatusKey;
-  labelKey: string;
-  href: PlatformModuleRoute;
-}[] = [
-  { key: "cbam", status: "ready", labelKey: "ready", href: PLATFORM_READY_MODULE.route },
-  ...PLATFORM_SECONDARY_MODULES.map((m) => ({
-    key: m.key,
-    status: moduleStatusNavBadge(m.status),
-    labelKey: moduleStatusNavKey(m.status),
-    href: m.route,
-  })),
+const SOLUTION_KEYS: { key: string; href: PlatformModuleRoute }[] = [
+  { key: "cbam", href: PLATFORM_READY_MODULE.route },
+  ...PLATFORM_SECONDARY_MODULES.map((m) => ({ key: m.key, href: m.route })),
 ];
 
 const INDUSTRY_KEYS: IndustryNavKey[] = [
@@ -70,7 +59,6 @@ function ModuleNavList({
   onNavigate?: () => void;
 }) {
   const t = useTranslations("nav.platformMenu");
-  const tNav = useTranslations("nav");
 
   return (
     <ul className="mt-2 space-y-1">
@@ -80,10 +68,6 @@ function ModuleNavList({
             <span className="min-w-0 flex-1 text-sm font-medium text-[#071225] group-hover:text-[#7c3aed]">
               {t(`modules.${m.key}.title`)}
             </span>
-            <NavStatusBadge
-              status={moduleStatusNavBadge(m.status)}
-              label={tNav(`status.${moduleStatusNavKey(m.status)}`)}
-            />
           </Link>
         </li>
       ))}
@@ -104,7 +88,6 @@ export function PlatformDropdownPanel({ onNavigate, className }: PanelProps) {
           <div className="nav-featured-card mt-3">
             <div className="mb-2 flex flex-wrap items-center gap-2">
               <NavStatusBadge status="coreProduct" label={t("featuredBadge")} />
-              <NavStatusBadge status="ready" label={t("featuredStatus")} />
             </div>
             <h3 className="text-base font-semibold leading-snug text-[#071225] lg:text-[17px]">
               {t("featuredTitle")}
@@ -160,7 +143,6 @@ export function PlatformDropdownPanel({ onNavigate, className }: PanelProps) {
 
 export function SolutionsDropdownPanel({ onNavigate, className }: PanelProps) {
   const t = useTranslations("nav.solutionsMenu");
-  const tNav = useTranslations("nav");
 
   return (
     <div className={cn("nav-dropdown-panel w-[min(100vw-2rem,360px)]", className)}>
@@ -172,20 +154,18 @@ export function SolutionsDropdownPanel({ onNavigate, className }: PanelProps) {
           <div className="flex flex-wrap items-center gap-2">
             <span className="text-sm font-semibold text-[#071225]">{t("featuredTitle")}</span>
             <NavStatusBadge status="coreProduct" label={t("featuredBadge")} />
-            <NavStatusBadge status="ready" label={t("featuredStatus")} />
           </div>
         </Link>
         <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#64748b]">
           {t("areasLabel")}
         </p>
         <ul className="mt-2 space-y-1">
-          {SOLUTION_KEYS.map(({ key, status, labelKey, href }) => (
+          {SOLUTION_KEYS.map(({ key, href }) => (
             <li key={key}>
               <Link href={href} onClick={onNavigate} className="nav-dropdown-row group">
                 <span className="min-w-0 flex-1 text-sm font-medium text-[#071225] group-hover:text-[#7c3aed]">
                   {t(`areas.${key}`)}
                 </span>
-                <NavStatusBadge status={status} label={tNav(`status.${labelKey}`)} />
               </Link>
             </li>
           ))}

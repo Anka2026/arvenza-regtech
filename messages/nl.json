@@ -26,11 +26,11 @@
     },
     "contact": {
       "title": "Demo aanvragen | Arvenza RegTech",
-      "description": "Vraag een walkthrough van Arvenza RegTech aan om CBAM Calculation Engine, leveranciersbewijsworkflows en roadmapmodules voor EU-duurzaamheidscompliance te verkennen."
+      "description": "Vraag een rondleiding door Arvenza RegTech aan en ontdek CBAM Calculation Engine, EUDR, het Digitaal Productpaspoort, PPWR en het bredere Arvenza-softwareportfolio."
     },
     "demo": {
       "title": "Demo aanvragen | Arvenza RegTech",
-      "description": "Vraag een walkthrough van Arvenza RegTech aan om CBAM Calculation Engine, leveranciersbewijsworkflows en roadmapmodules voor EU-duurzaamheidscompliance te verkennen."
+      "description": "Vraag een rondleiding door Arvenza RegTech aan en ontdek CBAM Calculation Engine, EUDR, het Digitaal Productpaspoort, PPWR en het bredere Arvenza-softwareportfolio."
     },
     "cbamPlatform": {
       "title": "CBAM Calculation Engine | Van Leveranciersdata tot Aangifteklare Bewijslast",
@@ -75,7 +75,7 @@
     "platformModules": {
       "cbamComplianceConsole": {
         "title": "CBAM Compliance Console | Bewijs- en rapportagegereedheid",
-        "description": "CBAM Compliance Console vroege toegang — operationele monitoring van leveranciersbewijs, calculatie-gereedheid en rapportagecyclus-voortgang."
+        "description": "CBAM Compliance Console — operationele monitoring van leveranciersbewijs, calculatiegereedheid en voortgang van de rapportagecyclus."
       },
       "ppwr": {
         "title": "Arvenza PPWR- en Verpakkingscomplianceplatform | PPWR · (EU) 2025/40",
@@ -94,12 +94,12 @@
         "description": "Stelt digitale productpaspoorten op voor de Batterijverordening en ESPR met toegangsklassen, vier-ogengoedkeuring en versiemomentopnames, en publiceert ze via QR"
       },
       "supplierEvidence": {
-        "title": "Supplier Evidence Workflow | Roadmapmodule",
-        "description": "Geplande leverancierscommunicatie, dataverzoeken, bewijsupload en follow-up workflows."
+        "title": "Leveranciersbewijsworkflow | Arvenza",
+        "description": "Leverancierscommunicatie, dataverzoeken, bewijsupload en opvolgworkflows gedeeld over platformmodules."
       },
       "esgReporting": {
-        "title": "ESG Evidence & Reporting Workspace | Roadmapmodule",
-        "description": "Geplande ESG-bewijscoordinatie, rapportage-inputs en documentatietraceerbaarheid workspace."
+        "title": "ESG-bewijs- en rapportagewerkruimte | Arvenza",
+        "description": "Werkruimte voor ESG-bewijscoördinatie, rapportage-inputs en documentatietraceerbaarheid."
       },
       "waterEfficiency": {
         "title": "Aquatrack | Waterefficiëntie",
@@ -140,8 +140,7 @@
       "featuredLabel": "Uitgelicht product",
       "featuredTitle": "CBAM Calculation Engine",
       "featuredBadge": "Kernproduct",
-      "featuredStatus": "Gereed",
-      "featuredDescription": "Productieklaar product voor leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en CBAM-bewijsdossiers.",
+      "featuredDescription": "Leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en aangifteklare CBAM-bewijsdossiers in één gecontroleerde workflow.",
       "featuredCta": "Product bekijken",
       "modulesLabel": "Platformmodules",
       "modules": {
@@ -182,10 +181,7 @@
         "evidenceModel": "Bewijsmodel",
         "calculationWorkflow": "Berekeningsworkflow"
       },
-      "earlyAccessLabel": "Capabilities in vroege toegang",
       "viewSolutionsCta": "Alle oplossingen bekijken",
-      "roadmapModulesLabel": "Roadmapmodules",
-      "onRequestModulesLabel": "Beschikbaar op aanvraag-capabilities",
       "platformsLabel": "Regelgevingsplatforms",
       "workspacesLabel": "Aanvullende werkruimtes"
     },
@@ -193,7 +189,6 @@
       "featuredLabel": "Uitgelicht",
       "featuredTitle": "CBAM Calculation Engine",
       "featuredBadge": "Kernproduct",
-      "featuredStatus": "Gereed",
       "areasLabel": "Oplossingsgebieden",
       "areas": {
         "cbam": "CBAM Calculation Engine",
@@ -269,7 +264,6 @@
       "ctaSecondary": "CBAM Calculation Engine bekijken",
       "platformVision": "Arvenza RegTech is gebouwd op de EU-platform voor duurzaamheidscompliance-visie — met CBAM, PPWR, EUDR, Digital Product Passport en supplier evidence workflows.",
       "productBadge": "Kernproduct",
-      "productStatus": "Gereed",
       "signalsAriaLabel": "Kernworkflowsignalen",
       "signals": {
         "regulatory": {
@@ -334,7 +328,7 @@
     "platformOverview": {
       "eyebrow": "Kernproduct",
       "title": "CBAM Calculation Engine",
-      "description": "Productieklaar product voor leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en CBAM-bewijsdossiers — in één gecontroleerde workflow.",
+      "description": "Leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en aangifteklare CBAM-bewijsdossiers in één gecontroleerde workflow.",
       "cta": "Product bekijken",
       "screenshotAlt": "CBAM Calculation Engine dashboard"
     },
@@ -343,22 +337,11 @@
       "title": "Gespecialiseerde platforms, gebouwd voor regelgeving en normen",
       "description": "Van CBAM-ingebedde emissies tot PPWR-verpakkingscompliance, van EUDR-zorgvuldigheid tot digitale productpaspoorten, van agrarische klimaatprogramma's tot campusduurzaamheid en waterefficiëntie—Arvenza brengt de data, het bewijs en het goedkeuringsspoor die elke verordening en norm vraagt samen in één werkomgeving",
       "maturityLegendAriaLabel": "Productrijpheidlabels",
-      "maturityLegend": {
-        "ready": "Gereed",
-        "pilot": "Vroege Toegang",
-        "comingSoon": "Roadmap"
-      },
       "coreProductLabel": "Kernproduct",
-      "coreProductStatus": "Gereed",
       "coreProductTitle": "CBAM Calculation Engine",
-      "coreProductDescription": "Productieklaar product voor leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en CBAM-bewijsdossiers.",
+      "coreProductDescription": "Leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en aangifteklare CBAM-bewijsdossiers in één gecontroleerde workflow.",
       "coreProductCta": "Product bekijken",
       "modulesLabel": "Arvenza-portfolio",
-      "status": {
-        "available": "Beschikbaar",
-        "pilot": "Vroege Toegang",
-        "comingSoon": "Roadmap"
-      },
       "items": {
         "cbamComplianceConsole": {
           "title": "CBAM Compliance Console",
@@ -382,7 +365,7 @@
         },
         "esgReporting": {
           "title": "ESG-bewijs & rapportagewerkruimte",
-          "description": "Geplande ESG-bewijscoördinatie, rapportage-inputs en documentatietraceerbaarheid."
+          "description": "Werkruimte voor ESG-bewijscoördinatie, rapportage-inputs en documentatietraceerbaarheid."
         },
         "cbamAtlas": {
           "title": "CBAM Atlas",
@@ -398,7 +381,7 @@
         },
         "supplierEvidence": {
           "title": "Leveranciersbewijsworkflow",
-          "description": "Geplande leverancierscommunicatie, dataverzoeken, bewijsuploads en opvolging gedeeld over modules."
+          "description": "Leverancierscommunicatie, dataverzoeken, bewijsupload en opvolgworkflows gedeeld over platformmodules."
         }
       },
       "moduleExploreCta": "Module verkennen",
@@ -632,7 +615,7 @@
     },
     "regulatoryCoverage": {
       "eyebrow": "Regelgevingsdekking",
-      "title": "CBAM-Eerst, EU Duurzaamheidsroadmap",
+      "title": "CBAM-Eerst, Over de EU-Duurzaamheidsregelgeving",
       "description": "Arvenza RegTech start met CBAM-compliance en breidt uit naar bredere EU-duurzaamheidsregelgeving.",
       "statusAvailable": "Beschikbaar",
       "statusComingSoon": "Roadmap",
@@ -1351,7 +1334,7 @@
     "architecture": {
       "title": "Eén operationeel model voor meerdere regelgevingsworkflows",
       "body": "Het platform is opgebouwd rond terugkerende regelgevingspatronen: leverancierscommunicatie, dataverzameling, berekeningsinput, kwaliteitscontrole van bewijs, documentatietraceerbaarheid en rapportagevoorbereiding.",
-      "supportingBody": "Dezelfde lagenlogica geldt voor CBAM, modules in vroege toegang en roadmapmodules — leveranciersintake, productreferenties, berekeningsinput en rapportagedocumentatie in één traceerbaar operationeel model.",
+      "supportingBody": "Dezelfde lagenlogica geldt voor elk Arvenza-platform — leveranciersintake, productreferenties, berekeningsinput en rapportagedocumentatie in één traceerbaar operationeel model.",
       "diagramKicker": "Platformarchitectuur",
       "diagramAriaLabel": "Platformarchitectuur met lagen",
       "flowAriaLabel": "Architectuurlagenstroom",
@@ -1380,78 +1363,18 @@
     },
     "sections": {
       "ready": {
-        "title": "Beschikbare producten",
-        "description": "CBAM Calculation Engine is het kernproduct. Ook de platforms voor EUDR-zorgvuldigheid en het Digitaal Productpaspoort zijn operationeel in gebruik, op hetzelfde fundament van bewijs en audittrail.",
-        "label": "Gereed"
-      },
-      "pilot": {
-        "title": "Modules in vroege toegang",
-        "description": "Modules in gestructureerde vroege toegang — operationele monitoring en uitgebreide compliance-workflows zonder volledige productbeschikbaarheid te impliceren.",
-        "label": "Vroege Toegang"
-      },
-      "comingSoon": {
-        "title": "Roadmapmodules",
-        "description": "Roadmapmodules gepland op hetzelfde leveranciersbewijs-, productdata- en documentatietraceerbaarheidsmodel.",
-        "label": "Roadmap"
+        "label": "Uitgelicht",
+        "title": "Uitgelichte platforms",
+        "description": "CBAM Calculation Engine is het kernproduct. De platforms voor EUDR-zorgvuldigheid en het Digitaal Productpaspoort draaien op hetzelfde fundament van bewijs en audittrail."
       }
     },
     "readyModule": {
       "badge": "Kernproduct",
       "title": "CBAM Calculation Engine",
-      "description": "Productieklaar product voor leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en CBAM-bewijsdossiers.",
+      "description": "Leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en aangifteklare CBAM-bewijsdossiers in één gecontroleerde workflow.",
       "exploreCta": "CBAM Calculation Engine bekijken",
       "demoCta": "Demo aanvragen",
       "screenshotAlt": "CBAM Calculation Engine dashboard"
-    },
-    "modules": {
-      "cbamConsole": {
-        "title": "CBAM Compliance Console",
-        "description": "Bewijs- en rapportagecoördinatielaag voor CBAM-bewijsstatus, leveranciersopvolging, berekeningsgereedheid en voortgang per rapportagecyclus.",
-        "exploreCta": "CBAM Compliance Console bekijken",
-        "screenshotAlt": "CBAM Compliance Console dashboardvoorbeeld"
-      },
-      "ppwr": {
-        "title": "PPWR / verpakkingscompliance",
-        "description": "Module in vroege toegang voor verpakking-BOM's, leveranciersbewijs en PPWR-gerichte verpakkingsdata.",
-        "exploreCta": "PPWR / Packaging Compliance bekijken",
-        "screenshotAlt": "PPWR verpakkingscompliance dashboardvoorbeeld"
-      },
-      "agriClimate": {
-        "title": "Agri-Climate Platform",
-        "description": "Product in vroege toegang voor agrarische klimaatdata, bedrijfsniveau-registraties en bewijsvoorbereidingsworkflows.",
-        "exploreCta": "Agri-Climate Platform bekijken",
-        "screenshotAlt": "Agri-Climate Platform dashboardvoorbeeld"
-      },
-      "eudr": {
-        "title": "EUDR Due Diligence",
-        "description": "Geplande due-diligence-workflows voor geolocatiebewijs, leveranciersverklaringen en traceerbaarheidsdocumentatie.",
-        "exploreCta": "EUDR-roadmap volgen",
-        "screenshotAlt": "EUDR due diligence dashboardvoorbeeld"
-      },
-      "dpp": {
-        "title": "Digital Product Passport",
-        "description": "Geplande productdatastructuren, leveranciersbewijslagen en documentatietraceerbaarheid voor Digital Product Passport-vereisten.",
-        "exploreCta": "Digital Product Passport-roadmap volgen",
-        "screenshotAlt": "Digital Product Passport dashboardvoorbeeld"
-      },
-      "supplierEvidence": {
-        "title": "Leveranciersbewijsworkflow",
-        "description": "Geplande leverancierscommunicatie, dataverzoeken, bewijsuploads en opvolging gedeeld over modules.",
-        "exploreCta": "Supplier Evidence Workflow-roadmap volgen",
-        "screenshotAlt": "Supplier evidence workflow dashboardvoorbeeld"
-      },
-      "esgReporting": {
-        "title": "ESG-bewijs & rapportagewerkruimte",
-        "description": "Geplande ESG-bewijscoördinatie, rapportage-inputs en documentatietraceerbaarheid.",
-        "exploreCta": "ESG Evidence & Reporting Workspace-roadmap volgen",
-        "screenshotAlt": "ESG evidence and reporting workspace dashboardvoorbeeld"
-      },
-      "waterEfficiency": {
-        "title": "Water-efficiëntiebeheer",
-        "description": "Structureer waterdata op locatieniveau, meterregistraties en verbeteracties voor workflows rond Turkse regelgeving voor water-efficiëntie — Turks productinterface.",
-        "exploreCta": "Water-efficiëntiemodule bekijken",
-        "screenshotAlt": "Water-efficiëntiebeheer dashboardvoorbeeld"
-      }
     },
     "cta": {
       "title": "Ontdek CBAM Calculation Engine en het volledige Arvenza-portfolio",
@@ -1467,10 +1390,7 @@
     "expansion": {
       "title": "Een gespecialiseerd platform voor elke verordening",
       "description": "Elk Arvenza-product is ontworpen rond de werkelijke workflow van één verordening of norm. Het bepaalt welke data van wie en met welk bewijs wordt verzameld, op welk artikel elke regel rust en wiens goedkeuring een dossier definitief maakt",
-      "earlyAccessLabel": "Capabilities in vroege toegang",
-      "roadmapLabel": "Roadmap-capabilities",
       "viewSolutionsCta": "Alle oplossingen bekijken",
-      "onRequestLabel": "Beschikbaar op aanvraag",
       "platformsLabel": "Regelgevingsplatforms",
       "workspacesLabel": "Aanvullende werkruimtes"
     }
@@ -1486,28 +1406,6 @@
       "features": "Workflowfocus",
       "output": "Workflowoutput",
       "targetTeam": "Doelteam"
-    },
-    "sections": {
-      "ready": {
-        "label": "Gereed",
-        "title": "Beschikbare oplossingsworkflows",
-        "description": "CBAM-compliance is de kerntoepassing, naast beschikbare workflows voor EUDR-zorgvuldigheid en het Digitaal Productpaspoort."
-      },
-      "pilot": {
-        "label": "Vroege Toegang",
-        "title": "Oplossingsworkflows in vroege toegang",
-        "description": "Uitgebreide use cases in gestructureerde vroege toegang — operationele monitoring, verpakkingscompliance en agrarische klimaatdata zonder volledige productbeschikbaarheid te impliceren"
-      },
-      "roadmap": {
-        "label": "Roadmap",
-        "title": "Roadmap oplossingsworkflows",
-        "description": "Geplande toepassingen die dezelfde logica voor leveranciersbewijs en documentatie uitbreiden naar ESG-rapportagegereedheid."
-      },
-      "onRequest": {
-        "label": "Beschikbaar op aanvraag",
-        "title": "Aanvullende capability-workflows",
-        "description": "Specialistische platforms en werkruimtes op aanvraag — toegang wordt afgestemd met ons team."
-      }
     },
     "solutions": {
       "cbamWorkflows": {
@@ -1528,9 +1426,7 @@
           "item3": "Declaratie-klaar output"
         },
         "output": "Auditklare CBAM-bewijspakket per rapportagecyclus",
-        "targetTeam": "Exportcompliance-, duurzaamheids- en inkoopteams die kwartaal-CBAM-aangiften voorbereiden",
-        "cta": "CBAM Calculation Engine bekijken",
-        "secondaryCta": "Demo aanvragen"
+        "targetTeam": "Exportcompliance-, duurzaamheids- en inkoopteams die kwartaal-CBAM-aangiften voorbereiden"
       },
       "cbamConsole": {
         "title": "CBAM Compliance Console",
@@ -1549,9 +1445,7 @@
           "item3": "Voortgang per cyclus"
         },
         "output": "Operationeel CBAM-gereedheidsoverzicht per rapportagecyclus",
-        "targetTeam": "CBAM-programmaleiders en compliance operations die multi-leveranciersvoorbereiding coördineren",
-        "cta": "Toegang aanvragen",
-        "secondaryCta": "Product bekijken"
+        "targetTeam": "CBAM-programmaleiders en compliance operations die multi-leveranciersvoorbereiding coördineren"
       },
       "ppwr": {
         "title": "Arvenza PPWR- en Verpakkingscomplianceplatform",
@@ -1570,9 +1464,7 @@
           "item3": "Stofcontroles volgens artikel 5"
         },
         "output": "Een actueel technisch dossier per verpakkingsset",
-        "targetTeam": "Producenten en exporteurs die verpakte producten op de EU-markt brengen",
-        "cta": "Vroege toegang aanvragen",
-        "secondaryCta": "Product bekijken"
+        "targetTeam": "Producenten en exporteurs die verpakte producten op de EU-markt brengen"
       },
       "agriClimate": {
         "title": "Arvenza Agri-Climate Platform",
@@ -1591,13 +1483,10 @@
           "item3": "Landsectorinventaris"
         },
         "output": "Traceerbare velddossiers per perceel en LMU",
-        "targetTeam": "Agrifoodbedrijven en duurzaamheidsteams in de keten",
-        "cta": "Vroege toegang aanvragen",
-        "secondaryCta": "Product bekijken"
+        "targetTeam": "Agrifoodbedrijven en duurzaamheidsteams in de keten"
       },
       "eudr": {
         "title": "Arvenza EUDR-platform voor Zorgvuldigheid en Traceerbaarheid",
-        "poweredBy": "Aangedreven door Arvenza EUDR-platform voor Zorgvuldigheid en Traceerbaarheid",
         "problem": "Beheert EUDR-zorgvuldigheid—van geolocatie van productielocaties tot lots en zendingen—met massabalans, screeningsindicatoren en een audittrail met hashketen",
         "approach": "De fabrieksketen, van goederenontvangst en voorraad tot productie, lots en zendingen, wordt met massabalans gevolgd. Productielocaties worden vastgelegd als punten, polygonen of multipolygonen; JRC GFC2020- en Whisp-screeningsindicatoren, landenbenchmarking volgens (EU) 2025/1093 en zes risicocriteria ondersteunen de beslissing van uw beoordelingsteam",
         "capability": "Arvenza EUDR-platform voor Zorgvuldigheid en Traceerbaarheid",
@@ -1613,13 +1502,10 @@
           "item3": "Screeningsindicatoren"
         },
         "output": "Geverifieerde geolocatiedossiers op perceelniveau",
-        "targetTeam": "Bedrijven die cacao, koffie, oliepalm, rubber, soja, hout of rundveeproducten op de EU-markt brengen",
-        "cta": "Bekijk het product",
-        "secondaryCta": "Product bekijken"
+        "targetTeam": "Bedrijven die cacao, koffie, oliepalm, rubber, soja, hout of rundveeproducten op de EU-markt brengen"
       },
       "dpp": {
         "title": "Arvenza Platform voor Digitale Productpaspoorten",
-        "poweredBy": "Aangedreven door Arvenza Platform voor Digitale Productpaspoorten",
         "problem": "Stelt digitale productpaspoorten op voor de Batterijverordening en ESPR met toegangsklassen, vier-ogengoedkeuring en versiemomentopnames, en publiceert ze via QR",
         "approach": "Het batterijdomein beheert de koolstofvoetafdruk (artikel 7), het gerecycled gehalte (artikel 8), QR-toegang (artikel 13) en de dataset van bijlage XIII; het DPP-domein biedt ESPR-sectortemplates van textiel tot cement. Elk veld krijgt een toegangsklasse, paspoorten worden gepubliceerd na vier-ogengoedkeuring en elke versie wordt als momentopname bewaard",
         "capability": "Arvenza Platform voor Digitale Productpaspoorten",
@@ -1635,14 +1521,12 @@
           "item3": "Toegangsklassen per veld"
         },
         "output": "Publicatieklare digitale productpaspoorten, toegankelijk via QR",
-        "targetTeam": "Producenten en importeurs van EV-, LMT- en industriële batterijen",
-        "cta": "Bekijk het product",
-        "secondaryCta": "Product bekijken"
+        "targetTeam": "Producenten en importeurs van EV-, LMT- en industriële batterijen"
       },
       "supplierEvidence": {
         "title": "Leveranciersbewijsworkflows",
         "problem": "Compliance-teams hebben herhaalbare leverancierscommunicatie, dataverzoeken, bewijsupload en opvolgworkflows nodig in CBAM-, verpakking- en productdataprogramma's",
-        "approach": "De roadmapmodule Leveranciersbewijsworkflow is gepland om leverancierscommunicatie, bewijskwaliteitsmarkering en opvolglogica te verenigen in Arvenza-use cases",
+        "approach": "De Leveranciersbewijsworkflow verenigt leverancierscommunicatie, bewijskwaliteitsmarkering en opvolglogica in Arvenza-use cases",
         "capability": "Leveranciersbewijsworkflow",
         "workflowSteps": {
           "step1": "Leveranciersscope definiëren",
@@ -1656,14 +1540,12 @@
           "item3": "Opvolgqueue"
         },
         "output": "Gestructureerd leveranciersbewijsspoor per productscope",
-        "targetTeam": "Compliance-operaties, inkoop en duurzaamheidsteams die leveranciersdata coördineren",
-        "cta": "Toegang aanvragen",
-        "secondaryCta": "Product bekijken"
+        "targetTeam": "Compliance-operaties, inkoop en duurzaamheidsteams die leveranciersdata coördineren"
       },
       "esgReporting": {
         "title": "ESG-bewijs- en rapportagewerkruimte",
         "problem": "ESG- en rapportageteams moeten bewijsinputs, documentatie per rapportagecyclus en traceerbaarheid over meerdere duurzaamheidsworkflows coördineren",
-        "approach": "De roadmapmodule ESG-bewijs- en rapportagewerkruimte is gepland voor bewiscoördinatie, rapportage-inputs en documentatie-traceerbaarheid",
+        "approach": "De ESG-bewijs- en rapportagewerkruimte brengt bewijscoördinatie, rapportage-inputs en documentatietraceerbaarheid samen",
         "capability": "ESG-bewijs- en rapportagewerkruimte",
         "workflowSteps": {
           "step1": "Rapportagescope definiëren",
@@ -1677,9 +1559,7 @@
           "item3": "Documentatie-traceerbaarheid"
         },
         "output": "Gestructureerde ESG-bewijswerkruimte per rapportagecyclus",
-        "targetTeam": "ESG-, duurzaamheidsrapportage- en compliance-teams die op bewijs gebaseerde disclosures voorbereiden",
-        "cta": "Roadmap volgen",
-        "secondaryCta": "Roadmapmodule bekijken"
+        "targetTeam": "ESG-, duurzaamheidsrapportage- en compliance-teams die op bewijs gebaseerde disclosures voorbereiden"
       },
       "waterEfficiency": {
         "title": "Aquatrack",
@@ -1698,9 +1578,7 @@
           "item3": "Specifiek verbruik en afwijkingen"
         },
         "output": "Een voorvertoning van NACE-verplichtingen per vestiging",
-        "targetTeam": "Industriële vestigingen in Turkije met verplichtingen rond waterefficiëntie",
-        "cta": "Toegang aanvragen",
-        "secondaryCta": "Product bekijken"
+        "targetTeam": "Industriële vestigingen in Turkije met verplichtingen rond waterefficiëntie"
       },
       "cbamAtlas": {
         "title": "Arvenza CBAM Atlas",
@@ -1719,9 +1597,7 @@
           "item3": "570+ GN-codes"
         },
         "output": "Ingebedde emissies per regel, met vastgelegde methode en periode",
-        "targetTeam": "EU-importeurs van CBAM-goederen",
-        "cta": "Toegang aanvragen",
-        "secondaryCta": "Product bekijken"
+        "targetTeam": "EU-importeurs van CBAM-goederen"
       },
       "lumen": {
         "title": "Arvenza Lumen",
@@ -1740,26 +1616,7 @@
           "item3": "SDG-bewijspool"
         },
         "output": "Maandelijkse dossiers voor ISO 14064-1-koolstof en ISO 14046-watervoetafdruk",
-        "targetTeam": "Duurzaamheidsbureaus en coördinatoren groene campus",
-        "cta": "Toegang aanvragen",
-        "secondaryCta": "Product bekijken"
-      }
-    },
-    "maturity": {
-      "title": "Oplossingsmaturity-roadmap",
-      "description": "Arvenza start met een gereed CBAM-compliance-workflow en breidt dezelfde bewijsdiscipline uit naar vroege toegang- en roadmap-use cases",
-      "items": {
-        "cbamWorkflows": "CBAM Compliance Workflows",
-        "cbamConsole": "CBAM Compliance Console",
-        "ppwr": "PPWR / verpakkingscompliance",
-        "agriClimate": "Agri-Climate Platform",
-        "eudr": "EUDR Due Diligence",
-        "dpp": "Digital Product Passport",
-        "supplierEvidence": "Leveranciersbewijsworkflows",
-        "esgReporting": "ESG-bewijs- en rapportagewerkruimte",
-        "waterEfficiency": "Aquatrack",
-        "cbamAtlas": "CBAM Atlas",
-        "lumen": "Lumen"
+        "targetTeam": "Duurzaamheidsbureaus en coördinatoren groene campus"
       }
     },
     "cta": {
@@ -1837,7 +1694,7 @@
           "step2": "Leveranciersverpakkingsbewijs verzamelen",
           "step3": "PPWR-conforme documentatie voorbereiden"
         },
-        "cta": "Vroege toegang aanvragen",
+        "cta": "Demo aanvragen",
         "secondaryCta": "PPWR-module bekijken",
         "title": "Verpakkingen en FMCG",
         "regulatoryPressure": "PPWR-verpakkingsdata en leveranciersbewijsvoorbereiding",
@@ -1850,7 +1707,7 @@
           "step2": "Leveranciersdocumentatie organiseren",
           "step3": "Paspoort-readiness-data voorbereiden"
         },
-        "cta": "Roadmap volgen",
+        "cta": "Demo aanvragen",
         "secondaryCta": "DPP-module bekijken",
         "title": "Elektronica en batterijen",
         "regulatoryPressure": "Digital Product Passport- en componenttraceerbaarheidsvoorbereiding",
@@ -1863,7 +1720,7 @@
           "step2": "Bewijs op bedrijfsniveau verzamelen",
           "step3": "Diligencedocumentatie voorbereiden"
         },
-        "cta": "Vroege toegang aanvragen",
+        "cta": "Demo aanvragen",
         "secondaryCta": "Agri-Climate-module bekijken",
         "title": "Landbouw en voeding",
         "regulatoryPressure": "EUDR- en agrarisch klimaatbewijsverwachtingen",
@@ -1916,14 +1773,14 @@
     "sectors": {
       "label": "Doelsectoren",
       "title": "Zes sectoren, één bewijsoperatiemodel",
-      "description": "Gestructureerde regelgevingsworkflows voor verschillende sectoren met dezelfde bewijslogica — Gereed, Vroege Toegang of Roadmap"
+      "description": "Gestructureerde regelgevingsworkflows voor verschillende sectoren met dezelfde bewijslogica"
     },
     "viewSectorWorkflow": "Sectorworkflow bekijken"
   },
   "companyPage": {
     "eyebrow": "Bedrijf",
     "title": "Een RegTech-productmerk voor EU-duurzaamheid",
-    "description": "Arvenza RegTech wordt beheerd door Anka Sustainability B.V., Nederland, en is ontworpen om leveranciersbewijs, productdata en regelgevingsgerichte berekeningsvereisten om te zetten in gestructureerde digitale workflows. Het product begint met CBAM Calculation Engine en breidt uit via duidelijk gelabelde modules in vroege toegang en roadmapmodules rond hetzelfde bewijsmodel.",
+    "description": "Arvenza RegTech wordt beheerd door Anka Sustainability B.V., Nederland, en is ontworpen om leveranciersbewijs, productdata en regelgevingsgerichte berekeningsvereisten om te zetten in gestructureerde digitale workflows. Het portfolio is verankerd in CBAM Calculation Engine en omvat EUDR, het Digitaal Productpaspoort, PPWR en specialistische platforms op hetzelfde bewijsmodel.",
     "cards": {
       "productBrand": {
         "label": "Productmerk",
@@ -1935,19 +1792,18 @@
         "kvk": "KvK: 99787784"
       },
       "readyProduct": {
-        "label": "Gereed product",
-        "title": "CBAM Calculation Engine",
-        "status": "Gereed"
+        "label": "Kernproduct",
+        "title": "CBAM Calculation Engine"
       },
       "roadmapLogic": {
-        "label": "Roadmaplogica",
-        "title": "Modules in vroege toegang en roadmapmodules bouwen voort op hetzelfde leveranciersbewijsmodel"
+        "label": "Portfoliologica",
+        "title": "Elk platform bouwt voort op hetzelfde leveranciersbewijsmodel"
       }
     },
     "sections": {
       "whatIs": {
         "title": "Wat Arvenza RegTech is",
-        "body": "Arvenza RegTech is een productmerk dat zich richt op het omzetten van EU-duurzaamheidsregelgeving in operationele softwareworkflows. CBAM Calculation Engine, EUDR Due Diligence en het Digitaal Productpaspoort zijn vandaag beschikbaar; PPWR en Agri-Climate draaien in vroege toegang, en CBAM Atlas, Lumen en Aquatrack zijn op aanvraag beschikbaar."
+        "body": "Arvenza RegTech is een productmerk dat zich richt op het omzetten van EU-duurzaamheidsregelgeving in operationele softwareworkflows. Het portfolio omvat CBAM Calculation Engine, CBAM Atlas, EUDR Due Diligence, het Digitaal Productpaspoort, PPWR, Agri-Climate, Lumen en Aquatrack."
       },
       "whyNow": {
         "title": "Waarom nu",
@@ -1955,11 +1811,11 @@
       },
       "whyCbamFirst": {
         "title": "Waarom CBAM Calculation Engine eerst kwam",
-        "body": "CBAM creëert een directe behoefte aan leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en aangifteklare bewijsdossiers. Daarom begint Arvenza met CBAM Calculation Engine als productieklaar operationeel product voordat dezelfde bewijs- en datainfrastructuur wordt uitgebreid naar modules in vroege toegang en roadmapmodules."
+        "body": "CBAM creëert een directe behoefte aan leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en aangifteklare bewijsdossiers. Daarom staat CBAM Calculation Engine centraal in Arvenza, en drijft dezelfde bewijs- en datainfrastructuur elk ander platform in het portfolio aan."
       },
       "roadmapLogic": {
-        "title": "Een roadmap vanuit hetzelfde operationele model",
-        "body": "De roadmap bestaat niet uit losse, niet-verbonden modules. CBAM, PPWR, EUDR, Digital Product Passport en ESG-bewijsworkflows steunen allemaal op gestructureerde leverancierscommunicatie, productdata, bewijskwaliteit en documentatietraceerbaarheid. Arvenza's roadmap bouwt voort op dit gedeelde operationele model."
+        "title": "Een portfolio op één operationeel model",
+        "body": "Arvenza bestaat niet uit losse modules. CBAM-, EUDR-, PPWR-, Digitaal Productpaspoort- en ESG-bewijsworkflows steunen allemaal op gestructureerde leverancierscommunicatie, productdata, bewijskwaliteit en documentatietraceerbaarheid. Elk Arvenza-platform is gebouwd op dit gedeelde operationele model."
       },
       "operatedBy": {
         "title": "Beheerd door Anka Sustainability B.V.",
@@ -1996,12 +1852,12 @@
       "item1": "In Nederland geregistreerde exploitant",
       "item2": "KvK: 99787784",
       "item3": "Gereed CBAM Calculation Engine",
-      "item4": "Modules in vroege toegang en roadmapmodules duidelijk gelabeld",
+      "item4": "Regelgevingsreferenties in elk platform",
       "item5": "Gebouwd vanuit regelgevingsimplementatiepraktijk",
       "title": "Geloofwaardigheidssignalen"
     },
     "cta": {
-      "title": "Bekijk het gereedstaande CBAM-product en de bredere roadmap",
+      "title": "Bekijk CBAM Calculation Engine en het volledige Arvenza-portfolio",
       "body": "Bekijk CBAM Calculation Engine of vraag een walkthrough aan om te bespreken hoe Arvenza leveranciersbewijs en regelgevingsworkflows rond de behoeften van uw organisatie kan structureren.",
       "primary": "CBAM Calculation Engine bekijken",
       "secondary": "Demo aanvragen"
@@ -2013,14 +1869,14 @@
       "strip": {
         "item1": "Gebouwd vanuit regelgevingsimplementatiepraktijk",
         "item2": "Leveranciersbewijs als gedeeld operationeel model",
-        "item3": "Gereed CBAM-product, bredere roadmap"
+        "item3": "CBAM als kern, een volledig regelgevingsportfolio"
       }
     },
     "heroChipsAriaLabel": "Bedrijfshoogtepunten",
     "heroChips": {
       "item1": "Productmerk",
-      "item2": "Gereed CBAM-engine",
-      "item3": "Gereed CBAM-product, bredere roadmap"
+      "item2": "CBAM Calculation Engine",
+      "item3": "Nederlandse operator"
     },
     "factPanel": {
       "kicker": "In het kort",
@@ -2035,12 +1891,12 @@
           "value": "Leveranciersbewijs en documentatietraceerbaarheid"
         },
         "readyProduct": {
-          "label": "Gereed product",
+          "label": "Kernproduct",
           "value": "CBAM Calculation Engine"
         },
         "roadmap": {
-          "label": "Roadmap",
-          "value": "Modules in vroege toegang en roadmap op gedeelde bewijslagen"
+          "label": "Platformportfolio",
+          "value": "EUDR, DPP, PPWR en specialistische platforms op gedeelde bewijslogica"
         }
       },
       "operatorNote": "Arvenza RegTech is een productmerk beheerd door Anka Sustainability B.V. — geen aparte rechtspersoon"
@@ -2537,21 +2393,13 @@
       "workflowEyebrow": "Productworkflow",
       "useCasesEyebrow": "Toepassingsgebieden",
       "backToPlatform": "Terug naar Platform",
-      "pilotNotice": "Deze module is in gestructureerde vroege toegang — previews weerspiegelen productrichting, geen volledige beschikbaarheid",
-      "comingSoonNotice": "Deze module staat op de productroadmap — previews weerspiegelen geplande capability-richting, geen live productbeschikbaarheid",
-      "discussPilot": "Vroege toegang aanvragen",
-      "followRoadmap": "Roadmap volgen",
       "requestDemo": "Demo aanvragen",
       "explorePlatform": "Platform verkennen",
       "whyEyebrow": "Waarom deze module ertoe doet",
       "audienceEyebrow": "Voor wie",
       "outputsEyebrow": "Outputs",
       "architectureEyebrow": "Platformarchitectuur",
-      "earlyAccessNotice": "Deze module is in gestructureerde vroege toegang — previews weerspiegelen productrichting, geen volledige beschikbaarheid",
-      "availableOnRequestNotice": "Deze module is beschikbaar op aanvraag — previews tonen de huidige capability-scope; toegang wordt met ons team gecoördineerd",
-      "roadmapNotice": "Deze module staat op de productroadmap — previews weerspiegelen geplande capability-richting, geen live beschikbaarheid",
       "exploreProduct": "Product bekijken",
-      "requestAccess": "Toegang aanvragen",
       "viewWorkflow": "Workflow bekijken",
       "architectureLayerLabel": "Architectuurlaag",
       "architectureDataLabel": "Gestructureerde data",
@@ -2565,7 +2413,7 @@
       },
       "previewPlaceholder": {
         "title": "Productvoorbeeld",
-        "description": "Modulescreenshot beschikbaar op aanvraag — het voorbeeld toont de huidige functionele scope."
+        "description": "Productvoorbeeld — toont de huidige functionele scope."
       }
     },
     "cbamComplianceConsole": {
@@ -2585,7 +2433,7 @@
       },
       "capabilities": {
         "title": "Kernmogelijkheden",
-        "description": "Operationele zichtbaarheid in CBAM-voorbereiding — complementair aan de gereed Calculation Engine.",
+        "description": "Operationele zichtbaarheid in de CBAM-voorbereiding — als aanvulling op CBAM Calculation Engine.",
         "items": {
           "item1": {
             "title": "Overzicht bewijsstatus",
@@ -3255,8 +3103,8 @@
     },
     "supplierEvidence": {
       "eyebrow": "Supplier Evidence Workflow",
-      "title": "Geplande gedeelde leverancierscommunicatie en bewijsintake",
-      "description": "Een roadmapmodule voor leverancierscommunicatie, gestructureerde dataverzoeken, bewijsupload, kwaliteitsmarkering en opvolgworkflows gedeeld over platformmodules.",
+      "title": "Gedeelde leverancierscommunicatie en bewijsintake",
+      "description": "Een operationeel model voor leveranciersbewijs: dataverzoeken, documentverzameling, kwaliteitscontroles op bewijs en opvolging.",
       "chipsAriaLabel": "Leveranciersworkflow-hoogtepunten",
       "chips": {
         "item1": "Gestructureerde dataverzoeken",
@@ -3270,7 +3118,7 @@
       },
       "capabilities": {
         "title": "Kernmogelijkheden",
-        "description": "Roadmapmodule — previews weerspiegelen geplande productrichting.",
+        "description": "Eén leveranciersbewijslaag, gedeeld door elk Arvenza-platform.",
         "items": {
           "item1": {
             "title": "Leverancierscommunicatiesjablonen",
@@ -3291,7 +3139,7 @@
         }
       },
       "workflow": {
-        "title": "Geplande leveranciersbewijsworkflow",
+        "title": "Leveranciersbewijsworkflow",
         "description": "Herhaalbare leveranciersintake van communicatie tot bewijsvalidatie.",
         "steps": {
           "step1": {
@@ -3317,7 +3165,7 @@
         "items": {
           "item1": {
             "title": "Multi-regelgeving exporteurs",
-            "description": "Teams die leveranciersdata één keer verzamelen en bewijs hergebruiken over CBAM- en roadmapmodules."
+            "description": "Teams die leveranciersdata één keer verzamelen en bewijs hergebruiken over CBAM en andere Arvenza-platforms."
           },
           "item2": {
             "title": "Inkoop en leverancierskwaliteit",
@@ -3348,7 +3196,7 @@
         "items": {
           "item1": {
             "title": "Multi-regelgeving exporteurs",
-            "description": "Teams die leveranciersdata één keer verzamelen en bewijs hergebruiken over CBAM- en roadmapmodules."
+            "description": "Teams die leveranciersdata één keer verzamelen en bewijs hergebruiken over CBAM en andere Arvenza-platforms."
           },
           "item2": {
             "title": "Inkoop en leverancierskwaliteit",
@@ -3363,8 +3211,8 @@
     },
     "esgReporting": {
       "eyebrow": "ESG Evidence & Reporting Workspace",
-      "title": "Geplande ESG-bewijscoördinatie en rapportagevoorbereiding",
-      "description": "Een roadmapmodule voor ESG-bewijscoördinatie, rapportage-inputs, documentatietraceerbaarheid en reviewklare workspace-outputs.",
+      "title": "ESG-bewijscoördinatie en rapportagevoorbereiding",
+      "description": "Een rapportagewerkruimte voor ESG-bewijs, brondocumentatie, voorbereiding van disclosures en interne reviewgereedheid.",
       "chipsAriaLabel": "ESG-workspace-hoogtepunten",
       "chips": {
         "item1": "Bewijscoördinatie",
@@ -3378,7 +3226,7 @@
       },
       "capabilities": {
         "title": "Kernmogelijkheden",
-        "description": "Roadmapmodule — previews weerspiegelen geplande productrichting.",
+        "description": "ESG-bewijs, rapportage-inputs en documentatietraceerbaarheid in één werkruimte.",
         "items": {
           "item1": {
             "title": "Bewijscoördinatie",
@@ -3399,7 +3247,7 @@
         }
       },
       "workflow": {
-        "title": "Geplande ESG-rapportageworkflow",
+        "title": "ESG-rapportageworkflow",
         "description": "Van bewijsverzameling tot voorbereiding van rapportage-inputs.",
         "steps": {
           "step1": {
@@ -3438,14 +3286,14 @@
         }
       },
       "cta": {
-        "title": "ESG Evidence & Reporting Workspace-roadmap volgen"
+        "title": "Bekijk de ESG-bewijs- en rapportagewerkruimte in een demo"
       },
       "category": "Rapportageworkspace",
       "why": {
         "title": "ESG-documentatie omzetten in rapportageklare bewijsbestanden"
       },
       "outputs": {
-        "title": "Geplande outputs"
+        "title": "Outputs"
       },
       "architecture": {
         "title": "Hoe dit product past binnen de Arvenza-architectuur",

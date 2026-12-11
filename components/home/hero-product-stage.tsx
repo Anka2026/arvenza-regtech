@@ -21,9 +21,7 @@ export function HeroProductStage({ className }: HeroProductStageProps) {
       />
       <div className="hero-product-frame-wrap relative">
         <div className="hero-product-badge-row">
-          <span className="badge-core-product">{t("productBadge")}</span>
-          <span className="badge-ready">{t("productStatus")}</span>
-        </div>
+          <span className="badge-core-product">{t("productBadge")}</span>        </div>
         <CbamProductScreenshot
           focus="full"
           alt={t("screenshotAlt")}

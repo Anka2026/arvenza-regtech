@@ -31,7 +31,6 @@ const READY_MODULES = platformModulesWithStatus("ready", PLATFORM_FLAGSHIP_MODUL
 
 export function PlatformHubPage() {
   const t = useTranslations("platformHub");
-  const tStatus = useTranslations("nav.status");
   const tModules = useTranslations("platformModules");
   const tItems = useTranslations("home.platformRoadmap.items");
 
@@ -98,7 +97,6 @@ export function PlatformHubPage() {
               <div className="min-w-0">
                 <div className="flex flex-wrap items-start gap-2.5">
                   <StatusPill variant="coreProduct" label={t("readyModule.badge")} />
-                  <StatusPill variant="ready" label={tStatus("ready")} />
                 </div>
                 <h3 className="mt-5 text-[clamp(1.375rem,2vw+0.5rem,2rem)] font-bold tracking-[-0.03em] text-[#071225]">
                   {t("readyModule.title")}
@@ -157,8 +155,7 @@ export function PlatformHubPage() {
                     />
                   </div>
                   <div className="flex flex-1 flex-col p-5 sm:p-6">
-                    <StatusPill variant="ready" label={tStatus("ready")} />
-                    <h3 className="mt-4 text-lg font-bold tracking-[-0.02em] text-[#071225] lg:text-xl">
+                    <h3 className="text-lg font-bold tracking-[-0.02em] text-[#071225] lg:text-xl">
                       {tItems(`${module.key}.title`)}
                     </h3>
                     <p className="mt-2 flex-1 text-sm leading-relaxed text-[#64748b] lg:text-[15px]">

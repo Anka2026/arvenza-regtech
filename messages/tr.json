@@ -26,11 +26,11 @@
     },
     "contact": {
       "title": "Demo Talep Et | Arvenza RegTech",
-      "description": "CBAM Calculation Engine, tedarikçi kanıtı iş akışları ve AB sürdürülebilirlik uyum yol haritası modüllerini incelemek için Arvenza RegTech demo görüşmesi talep edin."
+      "description": "CBAM Calculation Engine, EUDR, Dijital Ürün Pasaportu, PPWR ve Arvenza yazılım portföyünü incelemek için Arvenza RegTech demo görüşmesi talep edin."
     },
     "demo": {
       "title": "Demo Talep Et | Arvenza RegTech",
-      "description": "CBAM Calculation Engine, tedarikçi kanıtı iş akışları ve AB sürdürülebilirlik uyum yol haritası modüllerini incelemek için Arvenza RegTech demo görüşmesi talep edin."
+      "description": "CBAM Calculation Engine, EUDR, Dijital Ürün Pasaportu, PPWR ve Arvenza yazılım portföyünü incelemek için Arvenza RegTech demo görüşmesi talep edin."
     },
     "cbamPlatform": {
       "title": "CBAM Calculation Engine | Tedarikçi Verisinden Beyana Hazır Kanıt Dosyasına",
@@ -75,7 +75,7 @@
     "platformModules": {
       "cbamComplianceConsole": {
         "title": "CBAM Compliance Console | Kanıt ve Raporlama Hazırlığı",
-        "description": "CBAM Uyum Konsolu erken erişim modülü — tedarikçi kanıt durumu, hesaplama hazırlığı ve raporlama döngüsü ilerlemesi için operasyonel izleme."
+        "description": "CBAM Uyum Konsolu — tedarikçi kanıt durumu, hesaplama hazırlığı ve raporlama döngüsü ilerlemesi için operasyonel izleme."
       },
       "ppwr": {
         "title": "Arvenza PPWR Ve Ambalaj Uyum Platformu | PPWR · (AB) 2025/40",
@@ -94,12 +94,12 @@
         "description": "Batarya Tüzüğü ve ESPR için dijital ürün pasaportlarını erişim sınıfları, dört göz onayı ve sürüm anlık görüntüleriyle hazırlar ve QR ile yayımlar"
       },
       "supplierEvidence": {
-        "title": "Tedarikçi Kanıt İş Akışı | Yol Haritası Modülü",
-        "description": "Planlanan tedarikçi iletişimi, veri talepleri, kanıt yükleme ve takip iş akışları."
+        "title": "Tedarikçi Kanıt İş Akışı | Arvenza",
+        "description": "Platform modülleri genelinde paylaşılan tedarikçi iletişimi, veri talepleri, kanıt yükleme ve takip iş akışları."
       },
       "esgReporting": {
-        "title": "ESG Kanıt ve Raporlama Çalışma Alanı | Yol Haritası Modülü",
-        "description": "Planlanan ESG kanıt koordinasyonu, raporlama girdileri ve dokümantasyon izlenebilirliği çalışma alanı."
+        "title": "ESG Kanıt ve Raporlama Çalışma Alanı | Arvenza",
+        "description": "ESG kanıt koordinasyonu, raporlama girdileri ve dokümantasyon izlenebilirliği çalışma alanı."
       },
       "waterEfficiency": {
         "title": "Aquatrack | Su Verimliliği",
@@ -116,7 +116,7 @@
     },
     "modules": {
       "dpp": {
-        "description": "Planlanan Dijital Ürün Pasaportu modülü — ürün veri yapıları, tedarikçi kanıt katmanları ve dokümantasyon izlenebilirliği."
+        "description": "Dijital Ürün Pasaportu — ürün veri yapıları, tedarikçi kanıt katmanları ve dokümantasyon izlenebilirliği."
       }
     }
   },
@@ -145,8 +145,7 @@
       "featuredLabel": "Öne çıkan ürün",
       "featuredTitle": "CBAM Calculation Engine",
       "featuredBadge": "Merkez Ürün",
-      "featuredStatus": "Kullanıma hazır",
-      "featuredDescription": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır SKDM kanıt dosyası için hazır ürün yeteneği.",
+      "featuredDescription": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt dosyası tek kontrollü iş akışında.",
       "featuredCta": "Ürünü İncele",
       "modulesLabel": "Platform Modülleri",
       "modules": {
@@ -187,10 +186,7 @@
         "evidenceModel": "Kanıt modeli",
         "calculationWorkflow": "Hesaplama iş akışı"
       },
-      "earlyAccessLabel": "Erken erişim yetenekleri",
       "viewSolutionsCta": "Tüm çözümleri inceleyin",
-      "roadmapModulesLabel": "Yol haritası modülleri",
-      "onRequestModulesLabel": "Talep üzerine erişilebilir yetenekler",
       "platformsLabel": "Mevzuat platformları",
       "workspacesLabel": "Tamamlayıcı çalışma alanları"
     },
@@ -198,7 +194,6 @@
       "featuredLabel": "Öne Çıkan",
       "featuredTitle": "CBAM Calculation Engine",
       "featuredBadge": "Merkez Ürün",
-      "featuredStatus": "Kullanıma hazır",
       "areasLabel": "Çözüm alanları",
       "areas": {
         "cbam": "CBAM Calculation Engine",
@@ -274,7 +269,6 @@
       "ctaSecondary": "CBAM Calculation Engine'i Keşfet",
       "platformVision": "Arvenza RegTech; CBAM, PPWR, EUDR, Digital Product Passport ve tedarikçi kanıt iş akışlarını kapsayan AB Sürdürülebilirlik Uyum Platformu vizyonu üzerine inşa edilmiştir.",
       "productBadge": "Çekirdek Ürün",
-      "productStatus": "Hazır",
       "signalsAriaLabel": "Temel iş akışı sinyalleri",
       "signals": {
         "regulatory": {
@@ -339,7 +333,7 @@
     "platformOverview": {
       "eyebrow": "Merkez Ürün",
       "title": "CBAM Calculation Engine",
-      "description": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır SKDM kanıt dosyası için hazır ürün yeteneği — kontrollü bir dijital iş akışında.",
+      "description": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt dosyası tek kontrollü iş akışında.",
       "cta": "Ürünü İncele",
       "screenshotAlt": "CBAM Calculation Engine panosu"
     },
@@ -348,22 +342,11 @@
       "title": "Mevzuat Ve Standartlar İçin Tasarlanmış Uzman Platformlar",
       "description": "CBAM gömülü emisyonlarından PPWR ambalaj uyumuna, EUDR özen yükümlülüğünden dijital ürün pasaportuna, tarımsal iklim programlarından kampüs sürdürülebilirliğine ve su verimliliğine—Arvenza, her mevzuatın ve standardın talep ettiği veriyi, kanıtı ve onay izini tek bir çalışma alanında toplar",
       "maturityLegendAriaLabel": "Ürün olgunluk etiketleri",
-      "maturityLegend": {
-        "ready": "Kullanıma hazır",
-        "pilot": "Erken Erişim",
-        "comingSoon": "Yol Haritası"
-      },
       "coreProductLabel": "Merkez Ürün",
-      "coreProductStatus": "Hazır",
       "coreProductTitle": "CBAM Calculation Engine",
-      "coreProductDescription": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır SKDM kanıt dosyası için hazır ürün yeteneği.",
+      "coreProductDescription": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt dosyası tek kontrollü iş akışında.",
       "coreProductCta": "Ürünü İncele",
       "modulesLabel": "Arvenza portföyü",
-      "status": {
-        "available": "Mevcut",
-        "pilot": "Erken Erişim",
-        "comingSoon": "Yol Haritası"
-      },
       "items": {
         "cbamComplianceConsole": {
           "title": "CBAM Compliance Console",
@@ -387,7 +370,7 @@
         },
         "esgReporting": {
           "title": "ESG Kanıt & Raporlama Çalışma Alanı",
-          "description": "Planlanan ESG kanıt koordinasyonu, raporlama girdileri ve dokümantasyon izlenebilirliği çalışma alanı."
+          "description": "ESG kanıt koordinasyonu, raporlama girdileri ve dokümantasyon izlenebilirliği çalışma alanı."
         },
         "cbamAtlas": {
           "title": "CBAM Atlas",
@@ -403,7 +386,7 @@
         },
         "supplierEvidence": {
           "title": "Tedarikçi Kanıt İş Akışı",
-          "description": "Modüller genelinde paylaşılan planlanan tedarikçi iletişimi, veri talepleri, kanıt yükleme ve takip iş akışları."
+          "description": "Platform modülleri genelinde paylaşılan tedarikçi iletişimi, veri talepleri, kanıt yükleme ve takip iş akışları."
         }
       },
       "moduleExploreCta": "Modülü inceleyin",
@@ -637,7 +620,7 @@
     },
     "regulatoryCoverage": {
       "eyebrow": "Düzenleyici Kapsam",
-      "title": "SKDM Öncelikli, AB Sürdürülebilirlik Yol Haritası",
+      "title": "SKDM Öncelikli, AB Sürdürülebilirlik Mevzuatı Genelinde",
       "description": "Arvenza RegTech SKDM uyumu ile başlar ve daha geniş AB sürdürülebilirlik düzenlemesi kapsamına genişler.",
       "statusAvailable": "Kullanılabilir",
       "statusComingSoon": "Yol Haritası",
@@ -1352,7 +1335,7 @@
     "architecture": {
       "title": "Tüm regülasyon iş akışları için ortak platform mimarisi",
       "body": "Platform; tedarikçi iletişimi, veri toplama, hesaplama girdileri, kanıt kalite kontrolleri, dokümantasyon izlenebilirliği ve raporlama hazırlığı gibi tekrarlayan regülasyon iş akışı kalıpları etrafında yapılandırılır.",
-      "supportingBody": "Aynı katman mantığı CBAM, erken erişim ve yol haritası modülleri genelinde geçerlidir — tedarikçi alımı, ürün referansları, hesaplama girdileri ve raporlama dokümantasyonunu izlenebilir bir operasyon modelinde birleştirir.",
+      "supportingBody": "Aynı katman mantığı tüm Arvenza platformlarında geçerlidir — tedarikçi alımı, ürün referansları, hesaplama girdileri ve raporlama dokümantasyonunu izlenebilir bir operasyon modelinde birleştirir.",
       "diagramKicker": "Platform mimarisi",
       "diagramAriaLabel": "Platform mimarisi katman diyagramı",
       "flowAriaLabel": "Mimari katman akışı",
@@ -1381,78 +1364,18 @@
     },
     "sections": {
       "ready": {
-        "title": "Hazır ürünler",
-        "description": "CBAM Calculation Engine çekirdek üründür. EUDR özen yükümlülüğü ve Dijital Ürün Pasaportu platformları da aynı kanıt ve denetim izi altyapısı üzerinde operasyonel olarak kullanılmaktadır.",
-        "label": "Kullanıma hazır"
-      },
-      "pilot": {
-        "title": "Erken Erişim Modülleri",
-        "description": "Yapılandırılmış erişimle sunulan erken erişim modülleri — operasyonel izleme ve genişletilmiş uyum iş akışları; tam ürün kullanılabilirliği ima edilmez.",
-        "label": "Erken Erişim"
-      },
-      "comingSoon": {
-        "title": "Yol haritası modülleri",
-        "description": "Aynı tedarikçi kanıtı, ürün verisi ve dokümantasyon izlenebilirliği modeli üzerine planlanan yol haritası modülleri.",
-        "label": "Yol Haritası"
+        "label": "Öne çıkan",
+        "title": "Öne çıkan platformlar",
+        "description": "CBAM Calculation Engine merkez üründür. EUDR özen yükümlülüğü ve Dijital Ürün Pasaportu platformları aynı kanıt ve denetim izi altyapısı üzerinde çalışır."
       }
     },
     "readyModule": {
       "badge": "Merkez Ürün",
       "title": "CBAM Calculation Engine",
-      "description": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt dosyası için hazır ürün yeteneği.",
+      "description": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt dosyası tek kontrollü iş akışında.",
       "exploreCta": "CBAM Calculation Engine'i İncele",
       "demoCta": "Demo Talep Et",
       "screenshotAlt": "CBAM Calculation Engine panosu"
-    },
-    "modules": {
-      "cbamConsole": {
-        "title": "CBAM Compliance Console",
-        "description": "CBAM kanıt durumu, tedarikçi takibi, hesaplama hazırlığı ve raporlama dönemi ilerleyişi için kanıt ve raporlama hazırlık katmanı.",
-        "exploreCta": "CBAM Compliance Console'u İncele",
-        "screenshotAlt": "CBAM Compliance Console pano önizlemesi"
-      },
-      "ppwr": {
-        "title": "PPWR / Ambalaj Uyumu",
-        "description": "Ambalaj ürün ağaçları, tedarikçi kanıtı ve PPWR odaklı ambalaj veri hazırlığı için erken erişim modülü.",
-        "exploreCta": "PPWR Ambalaj Uyumunu İnceleyin",
-        "screenshotAlt": "PPWR ambalaj uyumu pano önizlemesi"
-      },
-      "agriClimate": {
-        "title": "Agri-Climate Platform",
-        "description": "Tarımsal iklim verisi, çiftlik düzeyi kayıtlar ve kanıt hazırlığı iş akışları için erken erişim ürün alanı.",
-        "exploreCta": "Agri-Climate Platform'u İncele",
-        "screenshotAlt": "Agri-Climate Platform pano önizlemesi"
-      },
-      "eudr": {
-        "title": "EUDR Due Diligence",
-        "description": "Coğrafi konum kanıtı, tedarikçi beyanları ve izlenebilirlik dokümantasyonu için planlanan özen yükümlülüğü iş akışları.",
-        "exploreCta": "EUDR yol haritasını takip edin",
-        "screenshotAlt": "EUDR özen yükümlülüğü pano önizlemesi"
-      },
-      "dpp": {
-        "title": "Digital Product Passport",
-        "description": "Digital Product Passport gereklilikleri için planlanan ürün veri yapıları, tedarikçi kanıt katmanları ve dokümantasyon izlenebilirliği.",
-        "exploreCta": "Digital Product Passport yol haritasını takip edin",
-        "screenshotAlt": "Digital Product Passport pano önizlemesi"
-      },
-      "supplierEvidence": {
-        "title": "Tedarikçi Kanıt İş Akışı",
-        "description": "Modüller genelinde paylaşılan planlanan tedarikçi iletişimi, veri talepleri, kanıt yükleme ve takip iş akışları.",
-        "exploreCta": "Tedarikçi Kanıt İş Akışı yol haritasını inceleyin",
-        "screenshotAlt": "Tedarikçi kanıt iş akışı pano önizlemesi"
-      },
-      "esgReporting": {
-        "title": "ESG Kanıt & Raporlama Çalışma Alanı",
-        "description": "Planlanan ESG kanıt koordinasyonu, raporlama girdileri ve dokümantasyon izlenebilirliği çalışma alanı.",
-        "exploreCta": "ESG Kanıt ve Raporlama Çalışma Alanı yol haritasını inceleyin",
-        "screenshotAlt": "ESG kanıt ve raporlama çalışma alanı pano önizlemesi"
-      },
-      "waterEfficiency": {
-        "title": "Su Verimliliği Yönetimi",
-        "description": "Tesis düzeyinde su verisini, sayaç kayıtlarını ve iyileştirme aksiyonlarını Türkiye su verimliliği mevzuatı iş akışları için yapılandırın — Türkçe ürün arayüzü.",
-        "exploreCta": "Su verimliliği modülünü inceleyin",
-        "screenshotAlt": "Su Verimliliği Yönetimi pano önizlemesi"
-      }
     },
     "cta": {
       "title": "CBAM Calculation Engine'i ve tüm Arvenza portföyünü keşfedin",
@@ -1468,10 +1391,7 @@
     "expansion": {
       "title": "Her Düzenleme İçin Uzman Bir Platform",
       "description": "Her Arvenza ürünü, bir düzenlemenin ya da standardın gerçek iş akışına göre tasarlandı. Hangi verinin kimden ve hangi kanıtla alınacağı, hangi kuralın hangi maddeye dayandığı ve hangi kaydın kimin onayıyla kesinleşeceği her üründe açıkça tanımlanır",
-      "earlyAccessLabel": "Erken erişim yetenekleri",
-      "roadmapLabel": "Yol haritası yetenekleri",
       "viewSolutionsCta": "Tüm çözümleri inceleyin",
-      "onRequestLabel": "Talep üzerine erişilebilir",
       "platformsLabel": "Mevzuat platformları",
       "workspacesLabel": "Tamamlayıcı çalışma alanları"
     }
@@ -1487,28 +1407,6 @@
       "features": "İş akışı odağı",
       "output": "İş akışı çıktısı",
       "targetTeam": "Hedef ekip"
-    },
-    "sections": {
-      "ready": {
-        "label": "Kullanıma hazır",
-        "title": "Hazır çözüm akışları",
-        "description": "CBAM uyumu çekirdek kullanım senaryosudur; hazır EUDR özen yükümlülüğü ve Dijital Ürün Pasaportu akışlarıyla birlikte sunulur."
-      },
-      "pilot": {
-        "label": "Erken Erişim",
-        "title": "Erken erişim çözüm iş akışları",
-        "description": "Yapılandırılmış erken erişimle sunulan genişletilmiş kullanım senaryoları — tam ürün kullanılabilirliği ima edilmez"
-      },
-      "roadmap": {
-        "label": "Yol Haritası",
-        "title": "Yol haritası çözüm iş akışları",
-        "description": "Aynı tedarikçi kanıtı ve dokümantasyon mantığını ESG raporlama hazırlığına taşıyan planlı kullanım senaryoları."
-      },
-      "onRequest": {
-        "label": "Talep üzerine erişilebilir",
-        "title": "Ek yetenek iş akışları",
-        "description": "Talep üzerine sunulan uzman platformlar ve çalışma alanları — erişim ekibimizle birlikte planlanır."
-      }
     },
     "solutions": {
       "cbamWorkflows": {
@@ -1529,9 +1427,7 @@
           "item3": "Beyana hazır çıktılar"
         },
         "output": "Raporlama dönemi başına denetime hazır CBAM kanıt dosyası",
-        "targetTeam": "Çeyreklik CBAM beyanları hazırlayan ihracat uyumu, sürdürülebilirlik ve tedarik ekipleri",
-        "cta": "CBAM Calculation Engine'i İnceleyin",
-        "secondaryCta": "Demo Talep Et"
+        "targetTeam": "Çeyreklik CBAM beyanları hazırlayan ihracat uyumu, sürdürülebilirlik ve tedarik ekipleri"
       },
       "cbamConsole": {
         "title": "CBAM Compliance Console",
@@ -1550,9 +1446,7 @@
           "item3": "Döngü ilerleme takibi"
         },
         "output": "Raporlama dönemi başına operasyonel CBAM hazırlık panosu",
-        "targetTeam": "Çok tedarikçili hazırlığı koordine eden CBAM program liderleri ve uyum operasyon ekipleri",
-        "cta": "Erişim talep edin",
-        "secondaryCta": "Ürünü görüntüleyin"
+        "targetTeam": "Çok tedarikçili hazırlığı koordine eden CBAM program liderleri ve uyum operasyon ekipleri"
       },
       "ppwr": {
         "title": "Arvenza PPWR Ve Ambalaj Uyum Platformu",
@@ -1571,9 +1465,7 @@
           "item3": "Madde 5 Madde Kontrolleri"
         },
         "output": "Ambalaj seti bazında güncel Teknik Dosya",
-        "targetTeam": "AB pazarına ambalajlı ürün sunan üreticiler ve ihracatçılar",
-        "cta": "Erken erişim talep edin",
-        "secondaryCta": "Ürünü görüntüleyin"
+        "targetTeam": "AB pazarına ambalajlı ürün sunan üreticiler ve ihracatçılar"
       },
       "agriClimate": {
         "title": "Arvenza Agri-Climate Platform",
@@ -1592,13 +1484,10 @@
           "item3": "Arazi Sektörü Envanteri"
         },
         "output": "Parsel ve LMU bazında izlenebilir saha kayıtları",
-        "targetTeam": "Tarım-gıda şirketleri ve tedarik zinciri sürdürülebilirlik ekipleri",
-        "cta": "Erken erişim talep edin",
-        "secondaryCta": "Ürünü görüntüleyin"
+        "targetTeam": "Tarım-gıda şirketleri ve tedarik zinciri sürdürülebilirlik ekipleri"
       },
       "eudr": {
         "title": "Arvenza EUDR Özen Yükümlülüğü Ve İzlenebilirlik Platformu",
-        "poweredBy": "Arvenza EUDR Özen Yükümlülüğü Ve İzlenebilirlik Platformu ile çalışır",
         "problem": "Üretim yeri geolokasyonundan lot ve sevkiyata kadar EUDR özen yükümlülüğünü kütle dengesi, tarama göstergeleri ve hash zincirli denetim iziyle yönetir",
         "approach": "Mal kabulünden stoka, üretimden lot ve sevkiyata kadar fabrika zinciri kütle dengesiyle izlenir. Üretim yerleri nokta, poligon veya çoklu poligon olarak kaydedilir; JRC GFC2020 ve Whisp tarama göstergeleri ile (AB) 2025/1093 ülke kıyaslaması, altı risk kriteri üzerinden ekibinizin değerlendirmesini destekler",
         "capability": "Arvenza EUDR Özen Yükümlülüğü Ve İzlenebilirlik Platformu",
@@ -1614,13 +1503,10 @@
           "item3": "Tarama Göstergeleri"
         },
         "output": "Parsel düzeyinde doğrulanmış geolokasyon kayıtları",
-        "targetTeam": "Kakao, kahve, palm yağı, kauçuk, soya, ahşap veya sığır ürünlerini AB pazarına sunan şirketler",
-        "cta": "Ürünü inceleyin",
-        "secondaryCta": "Ürünü görüntüleyin"
+        "targetTeam": "Kakao, kahve, palm yağı, kauçuk, soya, ahşap veya sığır ürünlerini AB pazarına sunan şirketler"
       },
       "dpp": {
         "title": "Arvenza Dijital Ürün Pasaportu Platformu",
-        "poweredBy": "Arvenza Dijital Ürün Pasaportu Platformu ile çalışır",
         "problem": "Batarya Tüzüğü ve ESPR için dijital ürün pasaportlarını erişim sınıfları, dört göz onayı ve sürüm anlık görüntüleriyle hazırlar ve QR ile yayımlar",
         "approach": "Batarya alanında karbon ayak izi (Madde 7), geri dönüştürülmüş içerik (Madde 8), QR erişimi (Madde 13) ve Ek XIII veri seti; DPP alanında ise tekstilden çimentoya kadar ESPR sektör şablonları yönetilir. Her alan bir erişim sınıfına atanır, pasaportlar dört göz onayıyla yayımlanır ve her sürüm anlık görüntüyle saklanır",
         "capability": "Arvenza Dijital Ürün Pasaportu Platformu",
@@ -1636,14 +1522,12 @@
           "item3": "Alan Bazında Erişim Sınıfları"
         },
         "output": "QR ile erişilen, yayına hazır dijital ürün pasaportları",
-        "targetTeam": "EV, LMT ve endüstriyel batarya üreticileri ve ithalatçıları",
-        "cta": "Ürünü inceleyin",
-        "secondaryCta": "Ürünü görüntüleyin"
+        "targetTeam": "EV, LMT ve endüstriyel batarya üreticileri ve ithalatçıları"
       },
       "supplierEvidence": {
         "title": "Tedarikçi Kanıt İş Akışları",
         "problem": "Uyum ekipleri CBAM, ambalaj ve ürün verisi programları genelinde tekrarlanabilir tedarikçi iletişimi, veri talebi, kanıt yükleme ve takip iş akışlarına ihtiyaç duyar",
-        "approach": "Tedarikçi Kanıt İş Akışı yol haritası modülü; tedarikçi iletişimi, kanıt kalite işaretleme ve takip mantığını Arvenza kullanım senaryolarında birleştirmeyi planlar",
+        "approach": "Tedarikçi Kanıt İş Akışı; tedarikçi iletişimi, kanıt kalite işaretleme ve takip mantığını Arvenza kullanım senaryolarında birleştirir",
         "capability": "Tedarikçi Kanıt İş Akışı",
         "workflowSteps": {
           "step1": "Tedarikçi kapsamını tanımlayın",
@@ -1657,14 +1541,12 @@
           "item3": "Takip kuyruğu"
         },
         "output": "Ürün kapsamı başına yapılandırılmış tedarikçi kanıt izi",
-        "targetTeam": "Tedarikçi verisini koordine eden uyum operasyonları, tedarik ve sürdürülebilirlik ekipleri",
-        "cta": "Erişim talep edin",
-        "secondaryCta": "Ürünü görüntüleyin"
+        "targetTeam": "Tedarikçi verisini koordine eden uyum operasyonları, tedarik ve sürdürülebilirlik ekipleri"
       },
       "esgReporting": {
         "title": "ESG Kanıt ve Raporlama Çalışma Alanı",
         "problem": "ESG ve raporlama ekipleri; kanıt girdilerini, raporlama döngüsü dokümantasyonunu ve birden fazla sürdürülebilirlik iş akışında izlenebilirliği koordine etmek zorundadır",
-        "approach": "ESG Kanıt ve Raporlama Çalışma Alanı yol haritası modülü; kanıt koordinasyonu, raporlama girdileri ve dokümantasyon izlenebilirliği için planlanmaktadır",
+        "approach": "ESG Kanıt ve Raporlama Çalışma Alanı; kanıt koordinasyonu, raporlama girdileri ve dokümantasyon izlenebilirliğini bir araya getirir",
         "capability": "ESG Kanıt ve Raporlama Çalışma Alanı",
         "workflowSteps": {
           "step1": "Raporlama kapsamını tanımlayın",
@@ -1678,9 +1560,7 @@
           "item3": "Dokümantasyon izlenebilirliği"
         },
         "output": "Raporlama döngüsü başına yapılandırılmış ESG kanıt çalışma alanı",
-        "targetTeam": "Kanıta dayalı açıklamalar hazırlayan ESG, sürdürülebilirlik raporlama ve uyum ekipleri",
-        "cta": "Yol Haritasını Takip Edin",
-        "secondaryCta": "Yol haritası modülünü inceleyin"
+        "targetTeam": "Kanıta dayalı açıklamalar hazırlayan ESG, sürdürülebilirlik raporlama ve uyum ekipleri"
       },
       "waterEfficiency": {
         "title": "Aquatrack",
@@ -1699,9 +1579,7 @@
           "item3": "Spesifik Tüketim Ve Anomaliler"
         },
         "output": "Tesis bazında NACE yükümlülük önizlemesi",
-        "targetTeam": "Türkiye'de su verimliliği yükümlülüğü bulunan sanayi tesisleri",
-        "cta": "Erişim talep edin",
-        "secondaryCta": "Ürünü görüntüleyin"
+        "targetTeam": "Türkiye'de su verimliliği yükümlülüğü bulunan sanayi tesisleri"
       },
       "cbamAtlas": {
         "title": "Arvenza CBAM Atlas",
@@ -1720,9 +1598,7 @@
           "item3": "570+ CN Kodu Kapsamı"
         },
         "output": "Satır bazında, yöntemi ve dönemi kayıtlı gömülü emisyon sonuçları",
-        "targetTeam": "CBAM kapsamındaki malları ithal eden AB ithalatçıları",
-        "cta": "Erişim talep edin",
-        "secondaryCta": "Ürünü görüntüleyin"
+        "targetTeam": "CBAM kapsamındaki malları ithal eden AB ithalatçıları"
       },
       "lumen": {
         "title": "Arvenza Lumen",
@@ -1741,26 +1617,7 @@
           "item3": "SDG Kanıt Havuzu"
         },
         "output": "Aylık ISO 14064-1 karbon ve ISO 14046 su ayak izi kayıtları",
-        "targetTeam": "Sürdürülebilirlik ofisleri ve yeşil kampüs koordinatörlükleri",
-        "cta": "Erişim talep edin",
-        "secondaryCta": "Ürünü görüntüleyin"
-      }
-    },
-    "maturity": {
-      "title": "Çözüm olgunluk yol haritası",
-      "description": "Arvenza hazır CBAM uyum iş akışıyla başlar; aynı kanıt disiplinini erken erişim ve yol haritası kullanım senaryolarına genişletir",
-      "items": {
-        "cbamWorkflows": "CBAM Compliance Workflows",
-        "cbamConsole": "CBAM Compliance Console",
-        "ppwr": "PPWR / Ambalaj Uyumu",
-        "agriClimate": "Agri-Climate Platform",
-        "eudr": "EUDR Due Diligence",
-        "dpp": "Digital Product Passport",
-        "supplierEvidence": "Tedarikçi Kanıt İş Akışları",
-        "esgReporting": "ESG Kanıt ve Raporlama Çalışma Alanı",
-        "waterEfficiency": "Aquatrack",
-        "cbamAtlas": "CBAM Atlas",
-        "lumen": "Lumen"
+        "targetTeam": "Sürdürülebilirlik ofisleri ve yeşil kampüs koordinatörlükleri"
       }
     },
     "cta": {
@@ -1838,7 +1695,7 @@
           "step2": "Tedarikçi ambalaj kanıtı topla",
           "step3": "PPWR uyumlu dokümantasyon hazırla"
         },
-        "cta": "Erken Erişim Talep Edin",
+        "cta": "Demo Talep Et",
         "secondaryCta": "PPWR modülünü inceleyin",
         "title": "Ambalaj ve FMCG",
         "regulatoryPressure": "PPWR ambalaj verisi ve tedarikçi kanıtı hazırlığı",
@@ -1851,7 +1708,7 @@
           "step2": "Tedarikçi dokümantasyonunu organize et",
           "step3": "Pasaport hazırlık verisini oluştur"
         },
-        "cta": "Yol Haritasını Takip Et",
+        "cta": "Demo Talep Et",
         "secondaryCta": "DPP modülünü inceleyin",
         "title": "Elektronik ve Bataryalar",
         "regulatoryPressure": "Digital Product Passport ve bileşen izlenebilirliği hazırlığı",
@@ -1864,7 +1721,7 @@
           "step2": "Çiftlik düzeyi kanıt topla",
           "step3": "Due diligence dokümantasyonu hazırla"
         },
-        "cta": "Erken Erişim Talep Edin",
+        "cta": "Demo Talep Et",
         "secondaryCta": "Agri-Climate modülünü inceleyin",
         "title": "Tarım ve Gıda",
         "regulatoryPressure": "EUDR ve tarımsal iklim kanıt beklentileri",
@@ -1917,14 +1774,14 @@
     "sectors": {
       "label": "Hedef sektörler",
       "title": "Sektöre özgü uyum iş akışları",
-      "description": "Farklı sektörler için aynı kanıt mantığıyla yapılandırılmış regülasyon iş akışları — Kullanıma hazır, Erken Erişim veya Yol Haritası"
+      "description": "Farklı sektörler için aynı kanıt mantığıyla yapılandırılmış regülasyon iş akışları"
     },
     "viewSectorWorkflow": "Sektör iş akışını inceleyin"
   },
   "companyPage": {
     "eyebrow": "Kurumsal",
     "title": "AB sürdürülebilirlik uyum iş akışları için geliştirilen RegTech ürün markası",
-    "description": "Arvenza RegTech, Hollanda merkezli Anka Sustainability B.V. tarafından işletilir ve tedarikçi kanıtı, ürün verisi ve regülasyon hesaplama gerekliliklerini yapılandırılmış dijital iş akışlarına dönüştürmek için geliştirilmiştir. Ürün, CBAM Calculation Engine ile başlar ve aynı kanıt modeli üzerine kurulu, açıkça etiketlenmiş erken erişim ve yol haritası modüllerine genişler.",
+    "description": "Arvenza RegTech, Hollanda merkezli Anka Sustainability B.V. tarafından işletilir ve tedarikçi kanıtı, ürün verisi ve regülasyon hesaplama gerekliliklerini yapılandırılmış dijital iş akışlarına dönüştürmek için geliştirilmiştir. Portföyün merkezinde CBAM Calculation Engine yer alır; EUDR, Dijital Ürün Pasaportu, PPWR ve uzman platformlar aynı kanıt modeli üzerine kuruludur.",
     "cards": {
       "productBrand": {
         "label": "Ürün markası",
@@ -1936,19 +1793,18 @@
         "kvk": "KvK: 99787784"
       },
       "readyProduct": {
-        "label": "Hazır ürün",
-        "title": "CBAM Calculation Engine",
-        "status": "Kullanıma hazır"
+        "label": "Merkez ürün",
+        "title": "CBAM Calculation Engine"
       },
       "roadmapLogic": {
-        "label": "Yol haritası mantığı",
-        "title": "Erken erişim ve yol haritası modülleri aynı tedarikçi kanıt modelinden genişler"
+        "label": "Portföy mantığı",
+        "title": "Her platform aynı tedarikçi kanıt modeli üzerine kuruludur"
       }
     },
     "sections": {
       "whatIs": {
         "title": "Arvenza RegTech nedir",
-        "body": "Arvenza RegTech, AB sürdürülebilirlik regülasyonlarının gerektirdiği veri, kanıt ve hesaplama süreçlerini operasyonel yazılım iş akışlarına dönüştürmeye odaklanan bir ürün markasıdır. CBAM Calculation Engine, EUDR Due Diligence ve Dijital Ürün Pasaportu bugün kullanıma hazırdır; PPWR ve Agri-Climate erken erişimde, CBAM Atlas, Lumen ve Aquatrack ise talep üzerine sunulmaktadır."
+        "body": "Arvenza RegTech, AB sürdürülebilirlik regülasyonlarının gerektirdiği veri, kanıt ve hesaplama süreçlerini operasyonel yazılım iş akışlarına dönüştürmeye odaklanan bir ürün markasıdır. Portföy; CBAM Calculation Engine, CBAM Atlas, EUDR Due Diligence, Dijital Ürün Pasaportu, PPWR, Agri-Climate, Lumen ve Aquatrack'i kapsar."
       },
       "whyNow": {
         "title": "Neden şimdi",
@@ -1956,11 +1812,11 @@
       },
       "whyCbamFirst": {
         "title": "Neden önce CBAM Calculation Engine",
-        "body": "CBAM; tedarikçi düzeyi veri, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır kanıt dosyası için acil bir ihtiyaç oluşturur. Bu nedenle Arvenza, aynı kanıt ve veri altyapısını erken erişim ve yol haritası modüllerine genişletmeden önce hazır operasyonel ürün olarak CBAM Calculation Engine ile başlar."
+        "body": "CBAM; tedarikçi düzeyi veri, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır kanıt dosyası için acil bir ihtiyaç oluşturur. Bu nedenle CBAM Calculation Engine Arvenza'nın merkezinde yer alır; aynı kanıt ve veri altyapısı portföydeki diğer tüm platformlara güç verir."
       },
       "roadmapLogic": {
-        "title": "Aynı operasyon modelinden genişleyen yol haritası",
-        "body": "Yol haritası birbirinden kopuk modüllerden oluşmaz. CBAM, PPWR, EUDR, Digital Product Passport ve ESG kanıt iş akışları; yapılandırılmış tedarikçi iletişimi, ürün verisi, kanıt kalitesi ve dokümantasyon izlenebilirliğine dayanır. Arvenza'nın yol haritası bu ortak operasyon modelinden genişler."
+        "title": "Tek bir operasyon modeli üzerine kurulu portföy",
+        "body": "Arvenza birbirinden kopuk modüllerden oluşmaz. CBAM, EUDR, PPWR, Dijital Ürün Pasaportu ve ESG kanıt iş akışları; yapılandırılmış tedarikçi iletişimi, ürün verisi, kanıt kalitesi ve dokümantasyon izlenebilirliğine dayanır. Her Arvenza platformu bu ortak operasyon modeli üzerine kuruludur."
       },
       "operatedBy": {
         "title": "Anka Sustainability B.V. tarafından işletilir",
@@ -1997,12 +1853,12 @@
       "item1": "Hollanda kayıtlı işletici",
       "item2": "KvK: 99787784",
       "item3": "Hazır CBAM Calculation Engine",
-      "item4": "Erken Erişim Modülleri açıkça etiketlenir",
+      "item4": "Her platformda madde referansları",
       "item5": "Regülasyon uygulama pratiğinden geliştirildi",
       "title": "Güvenilirlik sinyalleri"
     },
     "cta": {
-      "title": "Hazır CBAM ürününü ve genişleyen yol haritasını görün",
+      "title": "CBAM Calculation Engine'i ve tüm Arvenza portföyünü görün",
       "body": "CBAM Calculation Engine'i inceleyin veya Arvenza'nın tedarikçi kanıtı ve regülasyon iş akışlarını kurumunuzun ihtiyaçlarına göre nasıl yapılandırabileceğini görüşmek için demo talep edin.",
       "primary": "CBAM Calculation Engine'i İncele",
       "secondary": "Demo Talep Et"
@@ -2014,13 +1870,13 @@
       "strip": {
         "item1": "Regülasyon uygulama pratiğinden geliştirildi",
         "item2": "Ortak operasyon modeli olarak tedarikçi kanıtı",
-        "item3": "Hazır CBAM ürünü, genişleyen yol haritası"
+        "item3": "Merkezde CBAM, eksiksiz mevzuat portföyü"
       }
     },
     "heroChipsAriaLabel": "Şirket öne çıkanları",
     "heroChips": {
       "item1": "Ürün markası",
-      "item2": "Kullanıma hazır CBAM Calculation Engine",
+      "item2": "CBAM Calculation Engine",
       "item3": "Hollanda merkezli işletici"
     },
     "factPanel": {
@@ -2036,12 +1892,12 @@
           "value": "Tedarikçi kanıtı ve dokümantasyon izlenebilirliği"
         },
         "readyProduct": {
-          "label": "Hazır ürün",
+          "label": "Merkez ürün",
           "value": "CBAM Calculation Engine"
         },
         "roadmap": {
-          "label": "Yol Haritası",
-          "value": "Ortak kanıt mantığı üzerinde erken erişim ve yol haritası modülleri"
+          "label": "Platform portföyü",
+          "value": "Ortak kanıt mantığı üzerinde EUDR, DPP, PPWR ve uzman platformlar"
         }
       },
       "operatorNote": "Arvenza RegTech, Anka Sustainability B.V. tarafından işletilen bir ürün markasıdır — ayrı bir tüzel kişilik değildir"
@@ -2538,21 +2394,13 @@
       "workflowEyebrow": "Ürün iş akışı",
       "useCasesEyebrow": "Kullanım alanları",
       "backToPlatform": "Platforma Dön",
-      "pilotNotice": "Bu modül yapılandırılmış erken erişim kapsamındadır — önizlemeler genel kullanıma açık ürün durumunu değil, ürün yönünü yansıtır",
-      "comingSoonNotice": "Bu modül ürün yol haritasındadır — önizlemeler canlı ürün kullanılabilirliğini değil, planlanan yetenek yönünü yansıtır",
-      "discussPilot": "Erken Erişim Talep Edin",
-      "followRoadmap": "Yol haritasını takip edin",
       "requestDemo": "Demo planlayın",
       "explorePlatform": "Platformu Keşfet",
       "whyEyebrow": "Bu modül neden gerekli",
       "audienceEyebrow": "Kimler için",
       "outputsEyebrow": "Çıktılar",
       "architectureEyebrow": "Platform mimarisi",
-      "earlyAccessNotice": "Bu modül yapılandırılmış erken erişim kapsamındadır — önizlemeler genel kullanıma açık ürün durumunu değil, ürün yönünü yansıtır",
-      "availableOnRequestNotice": "Bu modüle talep üzerine erişilebilir — önizlemeler mevcut yetenek kapsamını gösterir; erişim ekibimizle koordine edilir",
-      "roadmapNotice": "Bu modül ürün yol haritasındadır — önizlemeler planlanan yetenek yönünü yansıtır, canlı ürün kullanılabilirliğini göstermez",
       "exploreProduct": "Ürünü inceleyin",
-      "requestAccess": "Erişim talep edin",
       "viewWorkflow": "İş akışını inceleyin",
       "architectureLayerLabel": "Mimari katman",
       "architectureDataLabel": "Yapılandırılan veri",
@@ -2566,7 +2414,7 @@
       },
       "previewPlaceholder": {
         "title": "Ürün önizlemesi",
-        "description": "Modül ekran görüntüsü talep üzerine paylaşılır — önizleme mevcut yetenek kapsamını gösterir."
+        "description": "Ürün önizlemesi — mevcut yetenek kapsamını gösterir."
       }
     },
     "cbamComplianceConsole": {
@@ -2586,7 +2434,7 @@
       },
       "capabilities": {
         "title": "Temel yetenekler",
-        "description": "CBAM hazırlığı genelinde operasyonel görünürlük — kullanıma hazır Calculation Engine'i tamamlar.",
+        "description": "CBAM hazırlığı genelinde operasyonel görünürlük — CBAM Calculation Engine'i tamamlar.",
         "items": {
           "item1": {
             "title": "Tedarikçi takibi",
@@ -3266,7 +3114,7 @@
     },
     "supplierEvidence": {
       "eyebrow": "Tedarikçi Kanıt İş Akışı",
-      "title": "Planlanan paylaşımlı tedarikçi iletişimi ve kanıt alımı",
+      "title": "Paylaşımlı tedarikçi iletişimi ve kanıt alımı",
       "description": "Veri talepleri, doküman toplama, kanıt kalitesi kontrolleri ve tedarikçi takibi için tedarikçi kanıtı operasyon modeli.",
       "chipsAriaLabel": "Tedarikçi iş akışı öne çıkanları",
       "chips": {
@@ -3281,7 +3129,7 @@
       },
       "capabilities": {
         "title": "Temel yetenekler",
-        "description": "Yol haritası modülü — önizlemeler planlanan ürün yönünü yansıtır.",
+        "description": "Tüm Arvenza platformlarının paylaştığı tek tedarikçi kanıt katmanı.",
         "items": {
           "item1": {
             "title": "Tedarikçi veri talep akışları",
@@ -3310,7 +3158,7 @@
         }
       },
       "workflow": {
-        "title": "Planlanan tedarikçi kanıt iş akışı",
+        "title": "Tedarikçi kanıt iş akışı",
         "description": "İletişimden kanıt doğrulamaya tekrarlanabilir tedarikçi alımı.",
         "steps": {
           "step1": {
@@ -3336,7 +3184,7 @@
         "items": {
           "item1": {
             "title": "Çoklu düzenleme ihracatçıları",
-            "description": "Tedarikçi verisini bir kez toplayıp CBAM ve yol haritası modülleri genelinde kanıtı yeniden kullanan ekipler."
+            "description": "Tedarikçi verisini bir kez toplayıp CBAM ve diğer Arvenza platformları genelinde kanıtı yeniden kullanan ekipler."
           },
           "item2": {
             "title": "Satın alma ve tedarikçi kalitesi",
@@ -3385,7 +3233,7 @@
         "items": {
           "item1": {
             "title": "Çoklu düzenleme ihracatçıları",
-            "description": "Tedarikçi verisini bir kez toplayıp CBAM ve yol haritası modülleri genelinde kanıtı yeniden kullanan ekipler."
+            "description": "Tedarikçi verisini bir kez toplayıp CBAM ve diğer Arvenza platformları genelinde kanıtı yeniden kullanan ekipler."
           },
           "item2": {
             "title": "Satın alma ve tedarikçi kalitesi",
@@ -3400,7 +3248,7 @@
     },
     "esgReporting": {
       "eyebrow": "ESG Kanıt ve Raporlama Çalışma Alanı",
-      "title": "Planlanan ESG kanıt koordinasyonu ve raporlama hazırlığı",
+      "title": "ESG kanıt koordinasyonu ve raporlama hazırlığı",
       "description": "ESG kanıtları, kaynak dokümantasyonu, beyan hazırlığı ve iç gözden geçirme hazırlığı için raporlama çalışma alanı.",
       "chipsAriaLabel": "ESG çalışma alanı öne çıkanları",
       "chips": {
@@ -3415,7 +3263,7 @@
       },
       "capabilities": {
         "title": "Temel yetenekler",
-        "description": "Yol haritası modülü — önizlemeler planlanan ürün yönünü yansıtır.",
+        "description": "ESG kanıtı, raporlama girdileri ve dokümantasyon izlenebilirliği tek çalışma alanında.",
         "items": {
           "item1": {
             "title": "ESG kanıt kütüphanesi",
@@ -3444,7 +3292,7 @@
         }
       },
       "workflow": {
-        "title": "Planlanan ESG raporlama iş akışı",
+        "title": "ESG raporlama iş akışı",
         "description": "Kanıt toplamadan raporlama girdisi hazırlığına.",
         "steps": {
           "step1": {
@@ -3483,7 +3331,7 @@
         }
       },
       "cta": {
-        "title": "ESG Kanıt ve Raporlama Çalışma Alanı yol haritasını takip edin"
+        "title": "ESG Kanıt ve Raporlama Çalışma Alanı için demo talep edin"
       },
       "category": "Raporlama çalışma alanı",
       "why": {
@@ -3491,7 +3339,7 @@
         "description": "ESG beyan döngüleri; yapılandırılmış kanıt kütüphaneleri, kaynak dokümantasyonu ve iç inceleme iş akışları gerektirir — rastgele klasör yönetimi yerine."
       },
       "outputs": {
-        "title": "Planlanan çıktılar",
+        "title": "Çıktılar",
         "items": {
           "item1": {
             "title": "Beyan kanıt paketi",

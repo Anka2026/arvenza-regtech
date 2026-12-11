@@ -16,14 +16,10 @@ import {
   GraduationCap,
 } from "lucide-react";
 import { Link } from "@/i18n/routing";
-import { StatusPill } from "@/components/pages/shared/status-pill";
 import { SolutionWorkflowRail, type SolutionWorkflowKey } from "@/components/solutions/solution-workflow-rail";
 import { buttonVariants } from "@/components/ui/button";
-import type { SolutionCardStatus } from "@/lib/module-status-display";
 import type { PlatformModuleRoute } from "@/lib/platform-modules";
 import { cn } from "@/lib/utils";
-
-type SolutionStatus = SolutionCardStatus;
 
 const FEATURE_KEYS = ["item1", "item2", "item3"] as const;
 
@@ -55,49 +51,22 @@ const SOLUTION_HREF: Record<SolutionWorkflowKey, PlatformModuleRoute> = {
   waterEfficiency: "/platform/water-efficiency",
 };
 
-const STATUS_VARIANT: Record<SolutionStatus, "ready" | "pilot" | "comingSoon" | "available"> = {
-  ready: "ready",
-  pilot: "pilot",
-  comingSoon: "comingSoon",
-  availableOnRequest: "available",
-};
-
-const STATUS_LABEL_KEY: Record<SolutionStatus, "ready" | "pilot" | "comingSoon" | "availableOnRequest"> = {
-  ready: "ready",
-  pilot: "pilot",
-  comingSoon: "comingSoon",
-  availableOnRequest: "availableOnRequest",
-};
-
 export interface SolutionModuleCardProps {
   solutionKey: SolutionWorkflowKey;
-  status: SolutionStatus;
   featured?: boolean;
 }
 
-export function SolutionModuleCard({ solutionKey, status, featured = false }: SolutionModuleCardProps) {
+export function SolutionModuleCard({ solutionKey, featured = false }: SolutionModuleCardProps) {
   const t = useTranslations("solutionsPage");
-  const tStatus = useTranslations("nav.status");
+  const tShared = useTranslations("platformModules.shared");
   const Icon = SOLUTION_ICONS[solutionKey];
   const href = SOLUTION_HREF[solutionKey];
-  const productHref = href;
-
-  const primaryHref =
-    status === "comingSoon"
-      ? "/resources"
-      : status === "pilot" || status === "availableOnRequest"
-        ? "/demo"
-        : href;
-  const secondaryHref = status === "ready" ? "/demo" : productHref;
+  const hasPoweredBy = t.has(`solutions.${solutionKey}.poweredBy`);
 
   return (
     <article
       className={cn(
-        "solution-module-card card-premium flex h-full min-w-0 flex-col",
-        status === "ready" && "solution-module-card-ready",
-        status === "pilot" && "solution-module-card-pilot",
-        status === "comingSoon" && "solution-module-card-roadmap",
-        status === "availableOnRequest" && "solution-module-card-on-request",
+        "solution-module-card solution-module-card-ready card-premium flex h-full min-w-0 flex-col",
         featured && "solution-module-card-featured"
       )}
     >
@@ -105,8 +74,7 @@ export function SolutionModuleCard({ solutionKey, status, featured = false }: So
         <div className="flex items-start gap-3">
           <div
             className={cn(
-              "solution-module-icon-wrap",
-              status === "ready" && "solution-module-icon-wrap-ready",
+              "solution-module-icon-wrap solution-module-icon-wrap-ready",
               featured && "solution-module-icon-wrap-lg"
             )}
             aria-hidden="true"
@@ -114,18 +82,14 @@ export function SolutionModuleCard({ solutionKey, status, featured = false }: So
             <Icon className={cn(featured ? "h-5 w-5" : "h-[18px] w-[18px]")} />
           </div>
           <div className="min-w-0 flex-1">
-            <div className="flex flex-wrap items-center gap-2">
-              <StatusPill
-                variant={STATUS_VARIANT[status]}
-                label={tStatus(STATUS_LABEL_KEY[status])}
-              />
-              {status === "ready" && (
+            {hasPoweredBy && (
+              <div className="mb-2.5 flex flex-wrap items-center gap-2">
                 <span className="solution-powered-chip">{t(`solutions.${solutionKey}.poweredBy`)}</span>
-              )}
-            </div>
+              </div>
+            )}
             <h3
               className={cn(
-                "mt-2.5 font-bold leading-snug tracking-[-0.02em] text-[#071225]",
+                "font-bold leading-snug tracking-[-0.02em] text-[#071225]",
                 featured ? "text-[clamp(1.25rem,2vw+0.35rem,1.625rem)]" : "text-base lg:text-[17px]"
               )}
             >
@@ -135,7 +99,7 @@ export function SolutionModuleCard({ solutionKey, status, featured = false }: So
         </div>
       </div>
 
-      <SolutionWorkflowRail solutionKey={solutionKey} status={status} compact={!featured} />
+      <SolutionWorkflowRail solutionKey={solutionKey} compact={!featured} />
 
       <div className="solution-module-card-body flex flex-1 flex-col">
         <p className="text-sm leading-relaxed text-[#64748b]">{t(`solutions.${solutionKey}.problem`)}</p>
@@ -170,37 +134,24 @@ export function SolutionModuleCard({ solutionKey, status, featured = false }: So
 
       <div className="solution-module-card-cta mt-5 flex flex-col gap-2 sm:flex-row sm:flex-wrap">
         <Link
-          href={primaryHref}
+          href={href}
           className={cn(
             buttonVariants({ variant: "default", size: featured ? "lg" : "sm" }),
             "w-full justify-center sm:w-auto"
           )}
         >
-          {t(`solutions.${solutionKey}.cta`)}
+          {tShared("exploreProduct")}
           <ArrowRight className="ml-1.5 h-3.5 w-3.5" aria-hidden="true" />
         </Link>
-        {status !== "ready" && (
-          <Link
-            href={secondaryHref}
-            className={cn(
-              buttonVariants({ variant: "accent-outline", size: featured ? "default" : "sm" }),
-              "w-full justify-center sm:w-auto"
-            )}
-          >
-            {t(`solutions.${solutionKey}.secondaryCta`)}
-          </Link>
-        )}
-        {status === "ready" && (
-          <Link
-            href={secondaryHref}
-            className={cn(
-              buttonVariants({ variant: "accent-outline", size: "lg" }),
-              "w-full justify-center sm:w-auto"
-            )}
-          >
-            {t("solutions.cbamWorkflows.secondaryCta")}
-          </Link>
-        )}
+        <Link
+          href="/demo"
+          className={cn(
+            buttonVariants({ variant: "accent-outline", size: featured ? "lg" : "sm" }),
+            "w-full justify-center sm:w-auto"
+          )}
+        >
+          {tShared("requestDemo")}
+        </Link>
       </div>
     </article>
   );

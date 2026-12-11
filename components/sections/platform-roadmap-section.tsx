@@ -14,9 +14,7 @@ import {
   PLATFORM_WORKSPACE_MODULES,
   type PlatformModuleDefinition,
   type PlatformModuleKey,
-  type PlatformModuleStatus,
 } from "@/lib/platform-modules";
-import { moduleStatusNavKey, normalizeModuleStatus } from "@/lib/module-status-display";
 import {
   Package,
   TreePine,
@@ -31,7 +29,6 @@ import {
   Globe2,
   GraduationCap,
 } from "lucide-react";
-import { cn } from "@/lib/utils";
 
 const MODULE_ICONS: Record<PlatformModuleKey, typeof TreePine> = {
   cbamCalc: Calculator,
@@ -47,36 +44,21 @@ const MODULE_ICONS: Record<PlatformModuleKey, typeof TreePine> = {
   waterEfficiency: Droplets,
 };
 
-const STATUS_BADGE_CLASS: Record<PlatformModuleStatus, string> = {
-  ready: "badge-ready",
-  earlyAccess: "badge-pilot",
-  availableOnRequest: "badge-pilot",
-  roadmap: "badge-coming-soon",
-};
-
 function PortfolioGrid({ modules }: { modules: readonly PlatformModuleDefinition[] }) {
   const t = useTranslations("home.platformRoadmap");
-  const tStatus = useTranslations("nav.status");
 
   return (
     <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
       {modules.map((m) => {
         const Icon = MODULE_ICONS[m.key];
-        const status = normalizeModuleStatus(m.status);
         return (
           <FadeIn key={m.key} staticReveal>
             <Link href={m.route} className="group block h-full">
-              <article
-                className={cn(
-                  "card-dark h-full opacity-95 transition-colors hover:border-[#7C3AED]/45",
-                  status === "roadmap" && "opacity-80"
-                )}
-              >
+              <article className="card-dark h-full opacity-95 transition-colors hover:border-[#7C3AED]/45">
                 <div className="mb-2 flex items-start justify-between gap-2">
                   <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#7C3AED]/12 ring-1 ring-[#7C3AED]/20">
                     <Icon className="h-[18px] w-[18px] text-[#A78BFA]" aria-hidden="true" />
                   </div>
-                  <span className={STATUS_BADGE_CLASS[status]}>{tStatus(moduleStatusNavKey(status))}</span>
                 </div>
                 <h3 className="text-[15px] font-semibold leading-snug text-[#F8FAFC] group-hover:text-white">
                   {t(`items.${m.key}.title`)}
@@ -127,7 +109,6 @@ export function PlatformRoadmapSection() {
                 <Calculator className="h-[18px] w-[18px] text-[#A78BFA]" aria-hidden="true" />
               </div>
               <span className="badge-core-product">{t("coreProductLabel")}</span>
-              <span className="badge-ready">{t("coreProductStatus")}</span>
             </div>
             <h3 className="text-lg font-semibold text-[#F8FAFC] lg:text-xl">{t("coreProductTitle")}</h3>
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#94A3B8] lg:text-[15px]">

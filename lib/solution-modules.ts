@@ -1,9 +1,5 @@
 import type { SolutionWorkflowKey } from "@/components/solutions/solution-workflow-rail";
-import {
-  platformModulesWithStatus,
-  type PlatformModuleKey,
-  type PlatformModuleStatus,
-} from "@/lib/platform-modules";
+import type { PlatformModuleDefinition, PlatformModuleKey } from "@/lib/platform-modules";
 
 /** Platform registry key → solutionsPage.solutions.* key */
 export const PLATFORM_TO_SOLUTION_KEY: Record<Exclude<PlatformModuleKey, "cbamCalc">, SolutionWorkflowKey> = {
@@ -19,8 +15,8 @@ export const PLATFORM_TO_SOLUTION_KEY: Record<Exclude<PlatformModuleKey, "cbamCa
   waterEfficiency: "waterEfficiency",
 };
 
-export function solutionKeysWithStatus(status: PlatformModuleStatus): SolutionWorkflowKey[] {
-  return platformModulesWithStatus(status).map(
-    (m) => PLATFORM_TO_SOLUTION_KEY[m.key as Exclude<PlatformModuleKey, "cbamCalc">]
-  );
+export function solutionKeysForModules(modules: readonly PlatformModuleDefinition[]): SolutionWorkflowKey[] {
+  return modules
+    .filter((m) => m.key !== "cbamCalc")
+    .map((m) => PLATFORM_TO_SOLUTION_KEY[m.key as Exclude<PlatformModuleKey, "cbamCalc">]);
 }

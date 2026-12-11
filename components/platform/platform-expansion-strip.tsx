@@ -3,13 +3,11 @@
 import { ArrowRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
-import { NavStatusBadge } from "@/components/layout/nav/nav-status-badge";
 import {
   PLATFORM_FLAGSHIP_MODULES,
   PLATFORM_WORKSPACE_MODULES,
   type PlatformModuleDefinition,
 } from "@/lib/platform-modules";
-import { moduleStatusNavBadge, moduleStatusNavKey } from "@/lib/module-status-display";
 
 function ModuleColumn({
   label,
@@ -19,7 +17,6 @@ function ModuleColumn({
   modules: readonly PlatformModuleDefinition[];
 }) {
   const tNav = useTranslations("nav.platformMenu.modules");
-  const tStatus = useTranslations("nav.status");
 
   return (
     <div>
@@ -34,9 +31,9 @@ function ModuleColumn({
               <span className="min-w-0 text-sm font-medium text-[#071225] group-hover:text-[#7c3aed]">
                 {tNav(`${m.key}.title`)}
               </span>
-              <NavStatusBadge
-                status={moduleStatusNavBadge(m.status)}
-                label={tStatus(moduleStatusNavKey(m.status))}
+              <ArrowRight
+                className="h-3.5 w-3.5 shrink-0 text-[#94a3b8] transition-colors group-hover:text-[#7c3aed]"
+                aria-hidden="true"
               />
             </Link>
           </li>

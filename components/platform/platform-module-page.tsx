@@ -23,17 +23,9 @@ import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-mo
 import { SectionHeading } from "@/components/home/section-heading";
 import { FadeIn } from "@/components/ui/fade-in";
 import { ProductScreenshot } from "@/components/ui/product-screenshot";
-import { StatusPill } from "@/components/pages/shared/status-pill";
 import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
 import { buttonVariants } from "@/components/ui/button";
 import type { PlatformModuleDefinition } from "@/lib/platform-modules";
-import {
-  isAvailableOnRequestModule,
-  isEarlyAccessModule,
-  isRoadmapModule,
-  moduleStatusNavKey,
-  moduleStatusPillVariant,
-} from "@/lib/module-status-display";
 import { cn } from "@/lib/utils";
 
 const MODULE_ICONS = {
@@ -64,28 +56,7 @@ interface PlatformModulePageProps {
 export function PlatformModulePage({ module }: PlatformModulePageProps) {
   const t = useTranslations(`platformModules.${module.i18nKey}`);
   const tShared = useTranslations("platformModules.shared");
-  const tStatus = useTranslations("nav.status");
   const Icon = MODULE_ICONS[module.i18nKey as keyof typeof MODULE_ICONS] ?? LayoutDashboard;
-
-  const statusKey = moduleStatusNavKey(module.status);
-  const roadmap = isRoadmapModule(module.status);
-  const earlyAccess = isEarlyAccessModule(module.status);
-  const onRequest = isAvailableOnRequestModule(module.status);
-
-  const primaryCtaLabel = roadmap
-    ? tShared("followRoadmap")
-    : earlyAccess || onRequest
-      ? tShared("requestAccess")
-      : tShared("requestDemo");
-
-  const secondaryCtaLabel = roadmap ? tShared("requestDemo") : tShared("viewWorkflow");
-  const secondaryHref = roadmap ? "/resources" : "#module-workflow-heading";
-
-  const maturityNotice = roadmap
-    ? tShared("roadmapNotice")
-    : onRequest
-      ? tShared("availableOnRequestNotice")
-      : tShared("earlyAccessNotice");
 
   const whyTitle = t.has("why.title")
     ? t("why.title")
@@ -143,10 +114,6 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
                   <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#7c3aed]/10 ring-1 ring-[#7c3aed]/18">
                     <Icon className="h-5 w-5 text-[#7c3aed]" aria-hidden="true" />
                   </div>
-                  <StatusPill
-                    variant={moduleStatusPillVariant(module.status)}
-                    label={tStatus(statusKey)}
-                  />
                 </div>
                 <p className="eyebrow-pill mt-4">{t("eyebrow")}</p>
                 {t.has("category") && (
@@ -160,14 +127,6 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
                 <p className="body-lead-hero mt-4 lg:mt-5">{t("description")}</p>
               </FadeIn>
 
-              {(roadmap || earlyAccess || onRequest) && (
-                <FadeIn immediate>
-                  <p className="mt-4 rounded-xl border border-[#7c3aed]/14 bg-[#7c3aed]/[0.04] px-4 py-3 text-sm leading-relaxed text-[#475569]">
-                    {maturityNotice}
-                  </p>
-                </FadeIn>
-              )}
-
               <FadeIn immediate>
                 <div className="hero-cta-panel mt-6">
                   <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
@@ -175,16 +134,16 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
                       href="/demo"
                       className={cn(buttonVariants({ variant: "default", size: "lg" }), "w-full sm:w-auto")}
                     >
-                      {primaryCtaLabel}
+                      {tShared("requestDemo")}
                     </Link>
                     <Link
-                      href={secondaryHref}
+                      href="#module-workflow-heading"
                       className={cn(
                         buttonVariants({ variant: "accent-outline", size: "lg" }),
                         "w-full sm:w-auto"
                       )}
                     >
-                      {secondaryCtaLabel}
+                      {tShared("viewWorkflow")}
                     </Link>
                   </div>
                 </div>
@@ -522,7 +481,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
           <div className="mt-2">
             <PageCtaBand
               title={t("cta.title")}
-              primaryLabel={primaryCtaLabel}
+              primaryLabel={tShared("requestDemo")}
               primaryHref="/demo"
               secondaryLabel={tShared("exploreProduct")}
               secondaryHref="/platform"

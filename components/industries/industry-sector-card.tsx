@@ -3,7 +3,6 @@
 import { useTranslations, useLocale } from "next-intl";
 import { ArrowRight, LucideIcon } from "lucide-react";
 import { Link } from "@/i18n/routing";
-import { StatusPill } from "@/components/pages/shared/status-pill";
 import { buttonVariants } from "@/components/ui/button";
 import {
   industrySectorAnchor,
@@ -53,7 +52,6 @@ export interface IndustrySectorCardProps {
 
 export function IndustrySectorCard({ industryKey, icon: Icon, capabilities }: IndustrySectorCardProps) {
   const t = useTranslations("industriesPage");
-  const tStatus = useTranslations("nav.status");
   const locale = useLocale() as Locale;
 
   const primaryCapability = capabilities[0];
@@ -136,14 +134,13 @@ export function IndustrySectorCard({ industryKey, icon: Icon, capabilities }: In
         <div className="mt-4">
           <p className="industry-field-label">{t("fields.relevantCapability")}</p>
           <ul className="mt-2 flex flex-wrap gap-1.5">
-            {capabilities.map(({ productKey, status }) => (
+            {capabilities.map(({ productKey }) => (
               <li key={productKey}>
                 <Link
                   href={PRODUCT_HREF[productKey]}
                   className="industry-capability-chip group inline-flex items-center gap-1.5"
                 >
                   <span>{t(`products.${productKey}`)}</span>
-                  <StatusPill variant={status} label={tStatus(status)} />
                 </Link>
               </li>
             ))}

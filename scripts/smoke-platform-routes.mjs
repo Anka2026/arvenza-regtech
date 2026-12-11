@@ -4,7 +4,7 @@ import puppeteer from "puppeteer";
 
 const BASE = process.env.SMOKE_BASE_URL ?? "http://localhost:3028";
 const LOCALES = ["en", "tr", "nl"];
-const EXTRA_PATHS = ["", "/platform", "/solutions", "/demo"];
+const EXTRA_PATHS = ["", "/platform", "/solutions", "/demo", "/company", "/industries"];
 const MODULE_SLUGS = [
   "cbam",
   "cbam-atlas",

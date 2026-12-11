@@ -26,11 +26,11 @@
     },
     "contact": {
       "title": "Request a Demo | Arvenza RegTech",
-      "description": "Request a walkthrough of Arvenza RegTech to explore CBAM Calculation Engine, supplier evidence workflows and EU sustainability compliance roadmap modules."
+      "description": "Request a walkthrough of Arvenza RegTech to explore CBAM Calculation Engine, EUDR, Digital Product Passport, PPWR and the wider Arvenza software portfolio."
     },
     "demo": {
       "title": "Request a Demo | Arvenza RegTech",
-      "description": "Request a walkthrough of Arvenza RegTech to explore CBAM Calculation Engine, supplier evidence workflows and EU sustainability compliance roadmap modules."
+      "description": "Request a walkthrough of Arvenza RegTech to explore CBAM Calculation Engine, EUDR, Digital Product Passport, PPWR and the wider Arvenza software portfolio."
     },
     "cbamPlatform": {
       "title": "CBAM Calculation Engine | Supplier Data to Declaration-Ready Evidence",
@@ -39,7 +39,7 @@
     "platformModules": {
       "cbamComplianceConsole": {
         "title": "CBAM Compliance Console | Evidence and Reporting Readiness",
-        "description": "CBAM Compliance Console early access — operational monitoring for supplier evidence status, calculation readiness and reporting-cycle progress."
+        "description": "CBAM Compliance Console — operational monitoring for supplier evidence status, calculation readiness and reporting-cycle progress."
       },
       "ppwr": {
         "title": "Arvenza PPWR and Packaging Compliance Platform | PPWR · (EU) 2025/40",
@@ -58,12 +58,12 @@
         "description": "Prepares digital product passports for the Battery Regulation and ESPR with access classes, four-eyes approval and version snapshots, and publishes them via QR"
       },
       "supplierEvidence": {
-        "title": "Supplier Evidence Workflow | Roadmap Module",
-        "description": "Planned supplier communication, data requests, evidence upload and follow-up workflows shared across platform modules."
+        "title": "Supplier Evidence Workflow | Arvenza",
+        "description": "Supplier communication, data requests, evidence upload and follow-up workflows shared across platform modules."
       },
       "esgReporting": {
-        "title": "ESG Evidence & Reporting Workspace | Roadmap Module",
-        "description": "Planned ESG evidence coordination, reporting inputs and documentation traceability workspace."
+        "title": "ESG Evidence & Reporting Workspace | Arvenza",
+        "description": "ESG evidence coordination, reporting inputs and documentation traceability workspace."
       },
       "waterEfficiency": {
         "title": "Aquatrack | Water Efficiency",
@@ -140,8 +140,7 @@
       "featuredLabel": "Featured product",
       "featuredTitle": "CBAM Calculation Engine",
       "featuredBadge": "Core Product",
-      "featuredStatus": "Ready",
-      "featuredDescription": "Ready product capability for supplier data collection, embedded emissions calculation, methodology traceability and declaration-ready CBAM evidence.",
+      "featuredDescription": "Supplier data collection, embedded emissions calculation, methodology traceability and declaration-ready CBAM evidence in one controlled workflow.",
       "featuredCta": "Explore Product",
       "modulesLabel": "Platform Modules",
       "modules": {
@@ -182,10 +181,7 @@
         "evidenceModel": "Evidence model",
         "calculationWorkflow": "Calculation workflow"
       },
-      "earlyAccessLabel": "Early access capabilities",
       "viewSolutionsCta": "View all solutions",
-      "roadmapModulesLabel": "Roadmap modules",
-      "onRequestModulesLabel": "Available on request capabilities",
       "platformsLabel": "Regulation platforms",
       "workspacesLabel": "Supporting workspaces"
     },
@@ -193,7 +189,6 @@
       "featuredLabel": "Featured",
       "featuredTitle": "CBAM Calculation Engine",
       "featuredBadge": "Core Product",
-      "featuredStatus": "Ready",
       "areasLabel": "Solution areas",
       "areas": {
         "cbam": "CBAM Calculation Engine",
@@ -269,7 +264,6 @@
       "ctaSecondary": "Explore CBAM Calculation Engine",
       "platformVision": "Arvenza RegTech is built on the EU Sustainability Compliance Platform vision — covering CBAM, PPWR, EUDR, Digital Product Passport and supplier evidence workflows.",
       "productBadge": "Core Product",
-      "productStatus": "Ready",
       "signalsAriaLabel": "Core workflow signals",
       "signals": {
         "regulatory": {
@@ -334,7 +328,7 @@
     "platformOverview": {
       "eyebrow": "Core Product",
       "title": "CBAM Calculation Engine",
-      "description": "Ready product capability for supplier data collection, embedded emissions calculation, methodology traceability and declaration-ready CBAM evidence — in one controlled workflow.",
+      "description": "Supplier data collection, embedded emissions calculation, methodology traceability and declaration-ready CBAM evidence in one controlled workflow.",
       "cta": "Explore Product",
       "screenshotAlt": "CBAM Calculation Engine dashboard"
     },
@@ -343,22 +337,11 @@
       "title": "Specialist platforms built for regulations and standards",
       "description": "From CBAM embedded emissions to PPWR packaging compliance, from EUDR due diligence to digital product passports, from agricultural climate programmes to campus sustainability and water efficiency—Arvenza brings the data, evidence and approval trail each regulation and standard demands into one workspace",
       "maturityLegendAriaLabel": "Product maturity labels",
-      "maturityLegend": {
-        "ready": "Ready",
-        "pilot": "Early Access",
-        "comingSoon": "Roadmap"
-      },
       "coreProductLabel": "Core Product",
-      "coreProductStatus": "Ready",
       "coreProductTitle": "CBAM Calculation Engine",
-      "coreProductDescription": "Ready product capability for supplier data collection, embedded emissions calculation, methodology traceability and declaration-ready CBAM evidence.",
+      "coreProductDescription": "Supplier data collection, embedded emissions calculation, methodology traceability and declaration-ready CBAM evidence in one controlled workflow.",
       "coreProductCta": "Explore Product",
       "modulesLabel": "Arvenza portfolio",
-      "status": {
-        "available": "Available",
-        "pilot": "Early Access",
-        "comingSoon": "Roadmap"
-      },
       "items": {
         "cbamComplianceConsole": {
           "title": "CBAM Compliance Console",
@@ -382,7 +365,7 @@
         },
         "esgReporting": {
           "title": "ESG Evidence & Reporting Workspace",
-          "description": "Planned ESG evidence coordination, reporting inputs and documentation traceability workspace."
+          "description": "ESG evidence coordination, reporting inputs and documentation traceability workspace."
         },
         "cbamAtlas": {
           "title": "CBAM Atlas",
@@ -398,7 +381,7 @@
         },
         "supplierEvidence": {
           "title": "Supplier Evidence Workflow",
-          "description": "Planned supplier communication, data requests, evidence upload and follow-up workflows shared across modules."
+          "description": "Supplier communication, data requests, evidence upload and follow-up workflows shared across platform modules."
         }
       },
       "moduleExploreCta": "Explore module",
@@ -632,7 +615,7 @@
     },
     "regulatoryCoverage": {
       "eyebrow": "Regulatory Scope",
-      "title": "CBAM-First, EU Sustainability Roadmap",
+      "title": "CBAM-First, Across EU Sustainability Regulation",
       "description": "Arvenza RegTech starts with CBAM compliance and expands toward broader EU sustainability regulation coverage.",
       "statusAvailable": "Available",
       "statusComingSoon": "Roadmap",
@@ -1353,7 +1336,7 @@
     "architecture": {
       "title": "One operating model across multiple regulatory workflows",
       "body": "The platform is structured around recurring regulatory workflow patterns: supplier outreach, data collection, calculation inputs, evidence quality checks, documentation traceability and reporting preparation.",
-      "supportingBody": "The same layer logic applies across CBAM, early-access and roadmap modules — connecting supplier intake, product references, calculation inputs and reporting documentation in one traceable operating model.",
+      "supportingBody": "The same layer logic applies across every Arvenza platform — connecting supplier intake, product references, calculation inputs and reporting documentation in one traceable operating model.",
       "diagramKicker": "Platform architecture",
       "diagramAriaLabel": "Platform architecture layers diagram",
       "flowAriaLabel": "Architecture layer flow",
@@ -1382,78 +1365,18 @@
     },
     "sections": {
       "ready": {
-        "label": "Ready",
-        "title": "Ready products",
-        "description": "CBAM Calculation Engine is the core product. EUDR due diligence and Digital Product Passport platforms are also in operational use on the same evidence and audit-trail foundation."
-      },
-      "pilot": {
-        "label": "Early Access",
-        "title": "Early Access modules",
-        "description": "Early Access modules in structured access — operational monitoring and extended compliance workflows without implying full product availability."
-      },
-      "comingSoon": {
-        "label": "Roadmap",
-        "title": "Roadmap modules",
-        "description": "Roadmap modules planned on the same supplier evidence, product data and documentation traceability model."
+        "label": "Featured",
+        "title": "Featured platforms",
+        "description": "CBAM Calculation Engine is the core product. The EUDR due diligence and Digital Product Passport platforms run on the same evidence and audit-trail foundation."
       }
     },
     "readyModule": {
       "badge": "Core Product",
       "title": "CBAM Calculation Engine",
-      "description": "Ready product capability for supplier data collection, embedded emissions calculation, methodology traceability and declaration-ready CBAM evidence.",
+      "description": "Supplier data collection, embedded emissions calculation, methodology traceability and declaration-ready CBAM evidence in one controlled workflow.",
       "exploreCta": "Explore CBAM Calculation Engine",
       "demoCta": "Request a Demo",
       "screenshotAlt": "CBAM Calculation Engine dashboard"
-    },
-    "modules": {
-      "cbamConsole": {
-        "title": "CBAM Compliance Console",
-        "description": "Evidence and reporting readiness layer for CBAM evidence status, supplier follow-up, calculation readiness and reporting-cycle progress.",
-        "exploreCta": "Explore console",
-        "screenshotAlt": "CBAM Compliance Console dashboard preview"
-      },
-      "ppwr": {
-        "title": "PPWR / Packaging Compliance",
-        "description": "Early access module for packaging BOMs, supplier evidence and PPWR-focused packaging data preparation.",
-        "exploreCta": "Explore PPWR module",
-        "screenshotAlt": "PPWR packaging compliance dashboard preview"
-      },
-      "agriClimate": {
-        "title": "Agri-Climate Platform",
-        "description": "Early access product area for agricultural climate data, farm-level records and evidence preparation workflows.",
-        "exploreCta": "Explore Agri-Climate",
-        "screenshotAlt": "Agri-Climate Platform dashboard preview"
-      },
-      "eudr": {
-        "title": "EUDR Due Diligence",
-        "description": "Planned due diligence workflows for geolocation evidence, supplier declarations and traceability documentation.",
-        "exploreCta": "View EUDR roadmap",
-        "screenshotAlt": "EUDR due diligence dashboard preview"
-      },
-      "dpp": {
-        "title": "Digital Product Passport",
-        "description": "Planned product data structures, supplier evidence layers and documentation traceability for Digital Product Passport requirements.",
-        "exploreCta": "View DPP roadmap",
-        "screenshotAlt": "Digital Product Passport dashboard preview"
-      },
-      "supplierEvidence": {
-        "title": "Supplier Evidence Workflow",
-        "description": "Planned supplier communication, data requests, evidence upload and follow-up workflows shared across modules.",
-        "exploreCta": "View supplier workflow",
-        "screenshotAlt": "Supplier evidence workflow dashboard preview"
-      },
-      "esgReporting": {
-        "title": "ESG Evidence & Reporting Workspace",
-        "description": "Planned ESG evidence coordination, reporting inputs and documentation traceability workspace.",
-        "exploreCta": "View ESG workspace",
-        "screenshotAlt": "ESG evidence and reporting workspace preview"
-      },
-      "waterEfficiency": {
-        "title": "Water Efficiency Management",
-        "description": "Structure facility-level water data, meter records and improvement actions for Türkiye water efficiency regulation workflows — Turkish product interface.",
-        "exploreCta": "Explore water efficiency module",
-        "screenshotAlt": "Water Efficiency Management dashboard preview"
-      }
     },
     "cta": {
       "title": "Explore CBAM Calculation Engine and the full Arvenza portfolio",
@@ -1463,10 +1386,7 @@
     "expansion": {
       "title": "A specialist platform for every regulation",
       "description": "Every Arvenza product is designed around the actual workflow of a single regulation or standard. It defines which data is collected from whom and with what evidence, which rule rests on which article, and whose approval finalises each record",
-      "earlyAccessLabel": "Early access capabilities",
-      "roadmapLabel": "Roadmap capabilities",
       "viewSolutionsCta": "View all solutions",
-      "onRequestLabel": "Available on request",
       "platformsLabel": "Regulation platforms",
       "workspacesLabel": "Supporting workspaces"
     }
@@ -1482,28 +1402,6 @@
       "features": "Workflow focus",
       "output": "Workflow output",
       "targetTeam": "Target team"
-    },
-    "sections": {
-      "ready": {
-        "label": "Ready",
-        "title": "Ready solution workflows",
-        "description": "CBAM compliance is the core use case, alongside ready EUDR due diligence and Digital Product Passport workflows."
-      },
-      "pilot": {
-        "label": "Early Access",
-        "title": "Early access solution workflows",
-        "description": "Extended use cases in structured early access — operational monitoring, packaging compliance and agricultural climate data workflows without implying full product availability"
-      },
-      "roadmap": {
-        "label": "Roadmap",
-        "title": "Roadmap solution workflows",
-        "description": "Planned use cases that extend the same supplier evidence and documentation logic into ESG reporting readiness."
-      },
-      "onRequest": {
-        "label": "Available on request",
-        "title": "Additional capability workflows",
-        "description": "Specialist platforms and workspaces available on request — access is coordinated with our team."
-      }
     },
     "solutions": {
       "cbamWorkflows": {
@@ -1524,9 +1422,7 @@
           "item3": "Declaration-ready outputs"
         },
         "output": "Audit-ready CBAM evidence pack per reporting cycle",
-        "targetTeam": "Export compliance, sustainability and procurement teams preparing quarterly CBAM declarations",
-        "cta": "Explore CBAM Calculation Engine",
-        "secondaryCta": "Book a Demo"
+        "targetTeam": "Export compliance, sustainability and procurement teams preparing quarterly CBAM declarations"
       },
       "cbamConsole": {
         "title": "CBAM Compliance Console",
@@ -1545,9 +1441,7 @@
           "item3": "Cycle progress tracking"
         },
         "output": "Operational CBAM readiness dashboard per reporting cycle",
-        "targetTeam": "CBAM program leads and compliance operations coordinating multi-supplier preparation",
-        "cta": "Request access",
-        "secondaryCta": "View product"
+        "targetTeam": "CBAM program leads and compliance operations coordinating multi-supplier preparation"
       },
       "ppwr": {
         "title": "Arvenza PPWR and Packaging Compliance Platform",
@@ -1566,9 +1460,7 @@
           "item3": "Article 5 substance checks"
         },
         "output": "An up-to-date Technical File per packaging set",
-        "targetTeam": "Manufacturers and exporters placing packaged products on the EU market",
-        "cta": "Request early access",
-        "secondaryCta": "View product"
+        "targetTeam": "Manufacturers and exporters placing packaged products on the EU market"
       },
       "agriClimate": {
         "title": "Arvenza Agri-Climate Platform",
@@ -1587,13 +1479,10 @@
           "item3": "Land-sector inventory"
         },
         "output": "Traceable field records per parcel and LMU",
-        "targetTeam": "Agrifood companies and supply chain sustainability teams",
-        "cta": "Request early access",
-        "secondaryCta": "View product"
+        "targetTeam": "Agrifood companies and supply chain sustainability teams"
       },
       "eudr": {
         "title": "Arvenza EUDR Due Diligence and Traceability Platform",
-        "poweredBy": "Powered by Arvenza EUDR Due Diligence and Traceability Platform",
         "problem": "Manages EUDR due diligence—from geolocation of places of production to lots and shipments—with mass balance, screening indicators and a hash-chained audit trail",
         "approach": "The factory chain, from goods receipt and stock to production, lots and shipments, is tracked through mass balance. Places of production are recorded as points, polygons or multipolygons; JRC GFC2020 and Whisp screening indicators, (EU) 2025/1093 country benchmarking and six risk criteria support your assessment team's decision",
         "capability": "Arvenza EUDR Due Diligence and Traceability Platform",
@@ -1609,13 +1498,10 @@
           "item3": "Screening indicators"
         },
         "output": "Verified geolocation records at plot level",
-        "targetTeam": "Companies placing cocoa, coffee, oil palm, rubber, soya, wood or cattle products on the EU market",
-        "cta": "Explore product",
-        "secondaryCta": "View product"
+        "targetTeam": "Companies placing cocoa, coffee, oil palm, rubber, soya, wood or cattle products on the EU market"
       },
       "dpp": {
         "title": "Arvenza Digital Product Passport Platform",
-        "poweredBy": "Powered by Arvenza Digital Product Passport Platform",
         "problem": "Prepares digital product passports for the Battery Regulation and ESPR with access classes, four-eyes approval and version snapshots, and publishes them via QR",
         "approach": "The battery area manages carbon footprint (Article 7), recycled content (Article 8), QR access (Article 13) and the Annex XIII data set, while the DPP area runs ESPR sector templates from textiles to cement. Each field is assigned an access class, passports are published through four-eyes approval and every version is preserved as a snapshot",
         "capability": "Arvenza Digital Product Passport Platform",
@@ -1631,14 +1517,12 @@
           "item3": "Access classes per field"
         },
         "output": "Publish-ready digital product passports accessible via QR",
-        "targetTeam": "Manufacturers and importers of EV, LMT and industrial batteries",
-        "cta": "Explore product",
-        "secondaryCta": "View product"
+        "targetTeam": "Manufacturers and importers of EV, LMT and industrial batteries"
       },
       "supplierEvidence": {
         "title": "Supplier Evidence Workflows",
         "problem": "Compliance teams need repeatable supplier outreach, data requests, evidence upload and follow-up workflows shared across CBAM, packaging and product-data programs",
-        "approach": "The Supplier Evidence Workflow roadmap module is planned to unify supplier communication, evidence quality marking and follow-up logic across Arvenza use cases",
+        "approach": "The Supplier Evidence Workflow unifies supplier communication, evidence quality marking and follow-up logic across Arvenza use cases",
         "capability": "Supplier Evidence Workflow",
         "workflowSteps": {
           "step1": "Define supplier scope",
@@ -1652,14 +1536,12 @@
           "item3": "Follow-up queue"
         },
         "output": "Structured supplier evidence trail per product scope",
-        "targetTeam": "Compliance operations, procurement and sustainability teams coordinating supplier data",
-        "cta": "Request access",
-        "secondaryCta": "View product"
+        "targetTeam": "Compliance operations, procurement and sustainability teams coordinating supplier data"
       },
       "esgReporting": {
         "title": "ESG Evidence & Reporting Workspace",
         "problem": "ESG and reporting teams need to coordinate evidence inputs, reporting-cycle documentation and traceability across multiple sustainability workflows",
-        "approach": "The ESG Evidence & Reporting Workspace roadmap module is planned for evidence coordination, reporting inputs and documentation traceability",
+        "approach": "The ESG Evidence & Reporting Workspace brings together evidence coordination, reporting inputs and documentation traceability",
         "capability": "ESG Evidence & Reporting Workspace",
         "workflowSteps": {
           "step1": "Define reporting scope",
@@ -1673,9 +1555,7 @@
           "item3": "Documentation traceability"
         },
         "output": "Structured ESG evidence workspace per reporting cycle",
-        "targetTeam": "ESG, sustainability reporting and compliance teams preparing evidence-led disclosures",
-        "cta": "Follow roadmap",
-        "secondaryCta": "View roadmap module"
+        "targetTeam": "ESG, sustainability reporting and compliance teams preparing evidence-led disclosures"
       },
       "waterEfficiency": {
         "title": "Aquatrack",
@@ -1694,9 +1574,7 @@
           "item3": "Specific consumption and anomalies"
         },
         "output": "A NACE obligation preview per facility",
-        "targetTeam": "Industrial facilities in Türkiye with water efficiency obligations",
-        "cta": "Request access",
-        "secondaryCta": "View product"
+        "targetTeam": "Industrial facilities in Türkiye with water efficiency obligations"
       },
       "cbamAtlas": {
         "title": "Arvenza CBAM Atlas",
@@ -1715,9 +1593,7 @@
           "item3": "570+ CN codes"
         },
         "output": "Embedded emissions per row, with method and period recorded",
-        "targetTeam": "EU importers of CBAM goods",
-        "cta": "Request access",
-        "secondaryCta": "View product"
+        "targetTeam": "EU importers of CBAM goods"
       },
       "lumen": {
         "title": "Arvenza Lumen",
@@ -1736,26 +1612,7 @@
           "item3": "SDG evidence pool"
         },
         "output": "Monthly ISO 14064-1 carbon and ISO 14046 water footprint records",
-        "targetTeam": "Sustainability offices and green campus coordinators",
-        "cta": "Request access",
-        "secondaryCta": "View product"
-      }
-    },
-    "maturity": {
-      "title": "Solution maturity roadmap",
-      "description": "Arvenza starts with a ready CBAM compliance workflow, then extends the same evidence discipline into early-access and roadmap use cases",
-      "items": {
-        "cbamWorkflows": "CBAM Compliance Workflows",
-        "cbamConsole": "CBAM Compliance Console",
-        "ppwr": "PPWR / Packaging Compliance",
-        "agriClimate": "Agri-Climate Platform",
-        "eudr": "EUDR Due Diligence",
-        "dpp": "Digital Product Passport",
-        "supplierEvidence": "Supplier Evidence Workflows",
-        "esgReporting": "ESG Evidence & Reporting Workspace",
-        "waterEfficiency": "Aquatrack",
-        "cbamAtlas": "CBAM Atlas",
-        "lumen": "Lumen"
+        "targetTeam": "Sustainability offices and green campus coordinators"
       }
     },
     "cta": {
@@ -1833,7 +1690,7 @@
           "step2": "Collect supplier packaging evidence",
           "step3": "Prepare PPWR-aligned documentation"
         },
-        "cta": "Request early access",
+        "cta": "Book a Demo",
         "secondaryCta": "View PPWR module",
         "title": "Packaging & FMCG",
         "regulatoryPressure": "PPWR packaging data and supplier evidence preparation",
@@ -1846,7 +1703,7 @@
           "step2": "Organize supplier documentation",
           "step3": "Prepare passport-readiness data"
         },
-        "cta": "Follow roadmap",
+        "cta": "Book a Demo",
         "secondaryCta": "View DPP module",
         "title": "Electronics & Batteries",
         "regulatoryPressure": "Digital Product Passport and component traceability preparation",
@@ -1859,7 +1716,7 @@
           "step2": "Collect farm-level evidence",
           "step3": "Prepare diligence documentation"
         },
-        "cta": "Request early access",
+        "cta": "Book a Demo",
         "secondaryCta": "View Agri-Climate module",
         "title": "Agriculture & Food",
         "regulatoryPressure": "EUDR and agricultural climate evidence expectations",
@@ -1912,14 +1769,14 @@
     "sectors": {
       "label": "Target sectors",
       "title": "Six sectors, one evidence operating model",
-      "description": "Structured regulation workflows for different sectors using the same evidence logic — Ready, Early Access or Roadmap"
+      "description": "Structured regulation workflows for different sectors using the same evidence logic"
     },
     "viewSectorWorkflow": "View sector workflow"
   },
   "companyPage": {
     "eyebrow": "Corporate",
     "title": "A RegTech product brand built for EU sustainability compliance workflows",
-    "description": "Arvenza RegTech is operated by Anka Sustainability B.V., the Netherlands, and is designed to turn supplier evidence, product data and regulatory calculation requirements into structured digital workflows. The product starts with CBAM Calculation Engine and expands through clearly labelled early-access and roadmap modules built around the same evidence model.",
+    "description": "Arvenza RegTech is operated by Anka Sustainability B.V., the Netherlands, and is designed to turn supplier evidence, product data and regulatory calculation requirements into structured digital workflows. The portfolio is anchored by CBAM Calculation Engine and extends to EUDR, Digital Product Passport, PPWR and specialist platforms built on the same evidence model.",
     "cards": {
       "productBrand": {
         "label": "Product brand",
@@ -1931,13 +1788,12 @@
         "kvk": "KvK: 99787784"
       },
       "readyProduct": {
-        "label": "Ready product",
-        "title": "CBAM Calculation Engine",
-        "status": "Ready"
+        "label": "Core product",
+        "title": "CBAM Calculation Engine"
       },
       "roadmapLogic": {
-        "label": "Roadmap logic",
-        "title": "Early-access and roadmap modules extend the same supplier evidence model"
+        "label": "Portfolio logic",
+        "title": "Every platform builds on the same supplier evidence model"
       }
     },
     "whyArvenzaNow": {
@@ -1947,13 +1803,13 @@
       "strip": {
         "item1": "Built on regulatory implementation expertise",
         "item2": "Supplier evidence as the shared operating model",
-        "item3": "Ready CBAM product, broader roadmap"
+        "item3": "CBAM at the core, a full regulation portfolio"
       }
     },
     "sections": {
       "whatIs": {
         "title": "What Arvenza RegTech is",
-        "body": "Arvenza RegTech is a product brand focused on transforming EU sustainability regulation requirements into operational software workflows. CBAM Calculation Engine, EUDR Due Diligence and Digital Product Passport are ready today; PPWR and Agri-Climate run in early access, and CBAM Atlas, Lumen and Aquatrack are available on request."
+        "body": "Arvenza RegTech is a product brand focused on transforming EU sustainability regulation requirements into operational software workflows. The portfolio covers CBAM Calculation Engine, CBAM Atlas, EUDR Due Diligence, Digital Product Passport, PPWR, Agri-Climate, Lumen and Aquatrack."
       },
       "whyNow": {
         "title": "Why now",
@@ -1961,11 +1817,11 @@
       },
       "whyCbamFirst": {
         "title": "Why CBAM Calculation Engine came first",
-        "body": "CBAM creates an immediate need for supplier-level data, embedded emissions calculation, methodology traceability and declaration-ready evidence. That is why Arvenza begins with CBAM Calculation Engine as the ready operational product before extending the same evidence and data infrastructure to early-access and roadmap modules."
+        "body": "CBAM creates an immediate need for supplier-level data, embedded emissions calculation, methodology traceability and declaration-ready evidence. That is why CBAM Calculation Engine sits at the centre of Arvenza, and the same evidence and data infrastructure powers every other platform in the portfolio."
       },
       "roadmapLogic": {
-        "title": "A roadmap built from the same operating model",
-        "body": "The roadmap is not a collection of unrelated modules. CBAM, PPWR, EUDR, Digital Product Passport and ESG evidence workflows all depend on structured supplier communication, product data, evidence quality and documentation traceability. Arvenza's roadmap expands from this shared operating model."
+        "title": "A portfolio built on one operating model",
+        "body": "Arvenza is not a collection of unrelated modules. CBAM, EUDR, PPWR, Digital Product Passport and ESG evidence workflows all depend on structured supplier communication, product data, evidence quality and documentation traceability. Every Arvenza platform is built on this shared operating model."
       },
       "operatedBy": {
         "title": "Operated by Anka Sustainability B.V.",
@@ -2002,12 +1858,12 @@
       "item1": "Netherlands-registered operator",
       "item2": "KvK: 99787784",
       "item3": "Ready CBAM Calculation Engine",
-      "item4": "Early Access modules clearly labelled",
+      "item4": "Regulation references built into every platform",
       "item5": "Built on regulatory implementation expertise",
       "title": "Credibility signals"
     },
     "cta": {
-      "title": "See the ready CBAM product and the broader roadmap",
+      "title": "See CBAM Calculation Engine and the full Arvenza portfolio",
       "body": "Explore CBAM Calculation Engine or request a walkthrough to discuss how Arvenza can structure supplier evidence and regulatory workflows around your organization's needs.",
       "primary": "Explore CBAM Calculation Engine",
       "secondary": "Request a Demo"
@@ -2015,7 +1871,7 @@
     "heroChipsAriaLabel": "Company highlights",
     "heroChips": {
       "item1": "Product brand",
-      "item2": "Ready CBAM engine",
+      "item2": "CBAM Calculation Engine",
       "item3": "Netherlands operator"
     },
     "factPanel": {
@@ -2031,12 +1887,12 @@
           "value": "Supplier evidence and documentation traceability"
         },
         "readyProduct": {
-          "label": "Ready product",
+          "label": "Core product",
           "value": "CBAM Calculation Engine"
         },
         "roadmap": {
-          "label": "Roadmap",
-          "value": "Early access and roadmap modules on shared evidence logic"
+          "label": "Platform portfolio",
+          "value": "EUDR, DPP, PPWR and specialist platforms on shared evidence logic"
         }
       },
       "operatorNote": "Arvenza RegTech is a product brand operated by Anka Sustainability B.V. — not a separate legal entity"
@@ -2533,21 +2389,13 @@
       "workflowEyebrow": "Product workflow",
       "useCasesEyebrow": "Use cases",
       "backToPlatform": "Back to Platform",
-      "pilotNotice": "This module is in structured early access — previews reflect product direction, not full general availability",
-      "comingSoonNotice": "This module is on the product roadmap — previews reflect planned capability direction, not live product availability",
-      "discussPilot": "Request early access",
-      "followRoadmap": "Follow roadmap",
       "requestDemo": "Request a demo",
       "explorePlatform": "Explore Platform",
       "whyEyebrow": "Why this module matters",
       "audienceEyebrow": "Who it is for",
       "outputsEyebrow": "Outputs",
       "architectureEyebrow": "Platform architecture",
-      "earlyAccessNotice": "This module is in structured early access — previews reflect product direction, not full general availability",
-      "availableOnRequestNotice": "This module is available on request — previews show current capability scope; access is coordinated with our team",
-      "roadmapNotice": "This module is on the product roadmap — previews reflect planned capability direction, not live product availability",
       "exploreProduct": "Explore product",
-      "requestAccess": "Request access",
       "viewWorkflow": "View workflow",
       "architectureLayerLabel": "Architecture layer",
       "architectureDataLabel": "Data structured",
@@ -2561,7 +2409,7 @@
       },
       "previewPlaceholder": {
         "title": "Product preview",
-        "description": "Module screenshot available on request — the preview shows the current capability scope."
+        "description": "Product preview — shows the current capability scope."
       }
     },
     "cbamComplianceConsole": {
@@ -2581,7 +2429,7 @@
       },
       "capabilities": {
         "title": "Core capabilities",
-        "description": "Operational visibility across CBAM preparation — complementary to the ready Calculation Engine.",
+        "description": "Operational visibility across CBAM preparation — complementing CBAM Calculation Engine.",
         "items": {
           "item1": {
             "title": "Evidence status overview",
@@ -3261,7 +3109,7 @@
     },
     "supplierEvidence": {
       "eyebrow": "Supplier Evidence Workflow",
-      "title": "Planned shared supplier communication and evidence intake",
+      "title": "Shared supplier communication and evidence intake",
       "description": "A supplier evidence operating model for data requests, document collection, evidence quality checks and follow-up tracking.",
       "chipsAriaLabel": "Supplier workflow highlights",
       "chips": {
@@ -3276,7 +3124,7 @@
       },
       "capabilities": {
         "title": "Core capabilities",
-        "description": "Roadmap module — previews reflect planned product direction.",
+        "description": "One supplier evidence layer shared by every Arvenza platform.",
         "items": {
           "item1": {
             "title": "Supplier data request flows",
@@ -3305,7 +3153,7 @@
         }
       },
       "workflow": {
-        "title": "Planned supplier evidence workflow",
+        "title": "Supplier evidence workflow",
         "description": "Repeatable supplier intake from outreach through evidence validation.",
         "steps": {
           "step1": {
@@ -3331,7 +3179,7 @@
         "items": {
           "item1": {
             "title": "Multi-regulation exporters",
-            "description": "Teams collecting supplier data once and reusing evidence across CBAM and roadmap modules."
+            "description": "Teams collecting supplier data once and reusing evidence across CBAM and other Arvenza platforms."
           },
           "item2": {
             "title": "Procurement and supplier quality",
@@ -3380,7 +3228,7 @@
         "items": {
           "item1": {
             "title": "Multi-regulation exporters",
-            "description": "Teams collecting supplier data once and reusing evidence across CBAM and roadmap modules."
+            "description": "Teams collecting supplier data once and reusing evidence across CBAM and other Arvenza platforms."
           },
           "item2": {
             "title": "Procurement and supplier quality",
@@ -3395,7 +3243,7 @@
     },
     "esgReporting": {
       "eyebrow": "ESG Evidence & Reporting Workspace",
-      "title": "Planned ESG evidence coordination and reporting preparation",
+      "title": "ESG evidence coordination and reporting preparation",
       "description": "A reporting workspace for ESG evidence, source documentation, disclosure preparation and internal review readiness.",
       "chipsAriaLabel": "ESG workspace highlights",
       "chips": {
@@ -3410,7 +3258,7 @@
       },
       "capabilities": {
         "title": "Core capabilities",
-        "description": "Roadmap module — previews reflect planned product direction.",
+        "description": "ESG evidence, reporting inputs and documentation traceability in one workspace.",
         "items": {
           "item1": {
             "title": "ESG evidence library",
@@ -3439,7 +3287,7 @@
         }
       },
       "workflow": {
-        "title": "Planned ESG reporting workflow",
+        "title": "ESG reporting workflow",
         "description": "From evidence collection through reporting input preparation.",
         "steps": {
           "step1": {
@@ -3478,7 +3326,7 @@
         }
       },
       "cta": {
-        "title": "Follow ESG Evidence & Reporting Workspace roadmap"
+        "title": "See the ESG Evidence & Reporting Workspace in a demo"
       },
       "category": "Reporting workspace",
       "why": {
@@ -3486,7 +3334,7 @@
         "description": "ESG disclosure cycles require structured evidence libraries, source documentation and internal review workflows — not ad hoc folder management."
       },
       "outputs": {
-        "title": "Planned outputs",
+        "title": "Outputs",
         "items": {
           "item1": {
             "title": "Disclosure evidence pack",
