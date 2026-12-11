@@ -14,15 +14,26 @@ import { PlatformExpansionStrip } from "@/components/platform/platform-expansion
 import { RegulationStrip } from "@/components/platform/regulation-strip";
 import { SoftwareFoundations } from "@/components/platform/software-foundations";
 import { CbamProductScreenshot } from "@/components/ui/cbam-product-screenshot";
+import { ProductScreenshot } from "@/components/ui/product-screenshot";
 import { buttonVariants } from "@/components/ui/button";
-import { PLATFORM_READY_MODULE } from "@/lib/platform-modules";
+import {
+  PLATFORM_FLAGSHIP_MODULES,
+  PLATFORM_READY_MODULE,
+  platformModulesWithStatus,
+} from "@/lib/platform-modules";
 import { cn } from "@/lib/utils";
 
 const HERO_CHIP_KEYS = ["item1", "item2", "item3"] as const;
 
+const READY_MODULES = platformModulesWithStatus("ready", PLATFORM_FLAGSHIP_MODULES).filter(
+  (module) => module.key !== PLATFORM_READY_MODULE.key
+);
+
 export function PlatformHubPage() {
   const t = useTranslations("platformHub");
   const tStatus = useTranslations("nav.status");
+  const tModules = useTranslations("platformModules");
+  const tItems = useTranslations("home.platformRoadmap.items");
 
   return (
     <>
@@ -129,6 +140,45 @@ export function PlatformHubPage() {
               </div>
             </div>
           </div>
+
+          {READY_MODULES.length > 0 ? (
+            <ul className="mt-5 grid min-w-0 gap-5 md:grid-cols-2">
+              {READY_MODULES.map((module) => (
+                <li
+                  key={module.key}
+                  className="flex min-w-0 flex-col overflow-hidden rounded-[1.25rem] border border-[#2563eb]/18 bg-white shadow-card"
+                >
+                  <div className="border-b border-[#e2e8f0] bg-[#f8fafc] p-4">
+                    <ProductScreenshot
+                      moduleKey={module.key}
+                      presentation="thumbnail"
+                      alt={tModules(`${module.key}.screenshotAlt`)}
+                      className="w-full max-w-full"
+                    />
+                  </div>
+                  <div className="flex flex-1 flex-col p-5 sm:p-6">
+                    <StatusPill variant="ready" label={tStatus("ready")} />
+                    <h3 className="mt-4 text-lg font-bold tracking-[-0.02em] text-[#071225] lg:text-xl">
+                      {tItems(`${module.key}.title`)}
+                    </h3>
+                    <p className="mt-2 flex-1 text-sm leading-relaxed text-[#64748b] lg:text-[15px]">
+                      {tItems(`${module.key}.description`)}
+                    </p>
+                    <Link
+                      href={module.route}
+                      className={cn(
+                        buttonVariants({ variant: "accent-outline", size: "default" }),
+                        "mt-5 inline-flex w-full justify-center gap-2 sm:w-auto sm:self-start"
+                      )}
+                    >
+                      {tModules("shared.exploreProduct")}
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </Link>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          ) : null}
 
           <PlatformExpansionStrip />
 

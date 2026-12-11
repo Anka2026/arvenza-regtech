@@ -22,10 +22,12 @@ const PATHS = [
   "/assets/screenshots/esg-workspace/dashboard.png",
   "/assets/screenshots/esg-workspace/dashboard-en.png",
   "/assets/screenshots/water-efficiency/dashboard.png",
-  ...["en", "tr", "nl"].flatMap((locale) => [
-    `/assets/screenshots/cbam-atlas/dashboard-${locale}.webp`,
-    `/assets/screenshots/lumen/dashboard-${locale}.webp`,
-  ]),
+  ...["en", "tr", "nl"].flatMap((locale) =>
+    ["cbam-engine", "cbam-atlas", "eudr", "dpp", "ppwr", "agri-climate", "lumen"].map(
+      (dir) => `/assets/screenshots/${dir}/dashboard-${locale}.webp`,
+    ),
+  ),
+  "/assets/screenshots/water-efficiency/dashboard-tr.webp",
 ];
 
 const missing = [];

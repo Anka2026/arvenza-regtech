@@ -2,8 +2,6 @@
 import puppeteer from "puppeteer";
 
 const BASE = process.env.SMOKE_BASE_URL ?? "http://localhost:3028";
-const EXPECTED_IMG = "/assets/screenshots/water-efficiency/dashboard.png";
-
 const browser = await puppeteer.launch({
   headless: true,
   args: ["--no-sandbox"],
@@ -11,6 +9,7 @@ const browser = await puppeteer.launch({
 const page = await browser.newPage();
 
 for (const loc of ["en", "tr", "nl"]) {
+  const EXPECTED_IMG = "/assets/screenshots/water-efficiency/dashboard-tr.webp";
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
 

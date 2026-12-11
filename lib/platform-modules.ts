@@ -65,17 +65,17 @@ export const PRODUCT_SCREENSHOT_FOCUS: Record<
 };
 
 export const PLATFORM_MODULE_SCREENSHOTS: Record<PlatformModuleKey, string> = {
-  cbamCalc: "/assets/screenshots/cbam/cbam-calculation-engine-main.png",
+  cbamCalc: "/assets/screenshots/cbam-engine/dashboard-en.webp",
   cbamAtlas: "/assets/screenshots/cbam-atlas/dashboard-en.webp",
   cbamComplianceConsole: "/assets/screenshots/cbam-console/dashboard.png",
-  ppwr: "/assets/screenshots/ppwr/dashboard.png",
-  agriClimate: "/assets/screenshots/agri-climate/dashboard.png",
-  eudr: "/assets/screenshots/eudr/dashboard.png",
-  dpp: "/assets/screenshots/dpp/dashboard.png",
+  ppwr: "/assets/screenshots/ppwr/dashboard-en.webp",
+  agriClimate: "/assets/screenshots/agri-climate/dashboard-en.webp",
+  eudr: "/assets/screenshots/eudr/dashboard-en.webp",
+  dpp: "/assets/screenshots/dpp/dashboard-en.webp",
   lumen: "/assets/screenshots/lumen/dashboard-en.webp",
   supplierEvidence: "/assets/screenshots/supplier-evidence/dashboard.png",
   esgReporting: "/assets/screenshots/esg-workspace/dashboard.png",
-  waterEfficiency: "/assets/screenshots/water-efficiency/dashboard.png",
+  waterEfficiency: "/assets/screenshots/water-efficiency/dashboard-tr.webp",
 };
 
 /** Modules that always use preview placeholder regardless of locale */
@@ -90,13 +90,6 @@ export function shouldUseModulePreviewPlaceholder(
   return PLATFORM_MODULES_PREVIEW_PLACEHOLDER[moduleKey] === true;
 }
 
-/** Turkish-only product UI — same dashboard asset for all locales */
-export const WATER_EFFICIENCY_SCREENSHOT =
-  "/assets/screenshots/water-efficiency/dashboard.png";
-
-/** EUDR Turkish UI — English mock for EN/NL locales */
-export const EUDR_SCREENSHOT_EN = "/assets/screenshots/eudr/dashboard-en.png";
-
 /** Supplier Evidence Turkish UI — English mock for EN/NL locales */
 export const SUPPLIER_SCREENSHOT_EN = "/assets/screenshots/supplier-evidence/dashboard-en.png";
 
@@ -104,8 +97,13 @@ export const SUPPLIER_SCREENSHOT_EN = "/assets/screenshots/supplier-evidence/das
 export const ESG_SCREENSHOT_EN = "/assets/screenshots/esg-workspace/dashboard-en.png";
 
 /** Modules with one localized dashboard per locale: dashboard-{en|tr|nl}.webp */
-const LOCALIZED_DASHBOARD_DIRS: Partial<Record<PlatformModuleKey, string>> = {
+export const LOCALIZED_DASHBOARD_DIRS: Partial<Record<PlatformModuleKey, string>> = {
+  cbamCalc: "/assets/screenshots/cbam-engine",
   cbamAtlas: "/assets/screenshots/cbam-atlas",
+  eudr: "/assets/screenshots/eudr",
+  dpp: "/assets/screenshots/dpp",
+  ppwr: "/assets/screenshots/ppwr",
+  agriClimate: "/assets/screenshots/agri-climate",
   lumen: "/assets/screenshots/lumen",
 };
 
@@ -115,16 +113,10 @@ export function resolveModuleScreenshotPath(
   moduleKey: PlatformModuleKey,
   locale?: string
 ): string | undefined {
-  if (moduleKey === "waterEfficiency") {
-    return WATER_EFFICIENCY_SCREENSHOT;
-  }
   const localizedDir = LOCALIZED_DASHBOARD_DIRS[moduleKey];
   if (localizedDir) {
     const dashboardLocale = locale && LOCALIZED_DASHBOARD_LOCALES.has(locale) ? locale : "en";
     return `${localizedDir}/dashboard-${dashboardLocale}.webp`;
-  }
-  if (moduleKey === "eudr" && locale && locale !== "tr") {
-    return EUDR_SCREENSHOT_EN;
   }
   if (moduleKey === "supplierEvidence" && locale && locale !== "tr") {
     return SUPPLIER_SCREENSHOT_EN;
