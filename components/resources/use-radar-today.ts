@@ -1,17 +1,17 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { RADAR_VERIFIED_ON, isoToUtc, utcDayStart } from "@/lib/regulatory-radar";
+import { utcDayStart } from "@/lib/regulatory-radar";
 
-/**
- * Server HTML renders against the verification date; after mount the visitor's
- * current day takes over so past/upcoming states stay correct over time.
- */
+/** Calendar "today" for the radar — updates with the visitor's current day (and at midnight). */
 export function useRadarToday(): number {
-  const [today, setToday] = useState(() => isoToUtc(RADAR_VERIFIED_ON));
+  const [today, setToday] = useState(() => utcDayStart(new Date()));
 
   useEffect(() => {
-    setToday(utcDayStart(new Date()));
+    const sync = () => setToday(utcDayStart(new Date()));
+    sync();
+    const id = window.setInterval(sync, 60_000);
+    return () => window.clearInterval(id);
   }, []);
 
   return today;
