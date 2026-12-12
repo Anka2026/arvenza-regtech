@@ -194,7 +194,7 @@
       "items": {
         "steelAluminium": "Steel & Aluminium",
         "packagingFmcg": "Packaging & FMCG",
-        "automotive": "Automotive Supply Chains",
+        "automotive": "Automotive supply chains",
         "electronics": "Electronics & Batteries",
         "agriculture": "Agriculture & Food",
         "importers": "Importers & Exporters",
@@ -269,7 +269,7 @@
         },
         "workflow": {
           "title": "Disciplined workflow",
-          "description": "Repeatable reporting-cycle preparation without ad-hoc drift"
+          "description": "A repeatable reporting cycle — without last-minute scrambling"
         }
       },
       "screenshotAlt": "CBAM Calculation Engine dashboard",
@@ -393,7 +393,7 @@
           "name": "Assess",
           "subtitle": "Scope & financial exposure",
           "outcome": "See which products fall under CBAM scope, supplier risks and data gaps in one view.",
-          "capability": "CBAM scope mapping, CN/GTIP code checker, supplier risk overview"
+          "capability": "CBAM scope mapping, CN/HS code checker, supplier risk overview"
         },
         "collect": {
           "name": "Collect",
@@ -474,7 +474,7 @@
     "calculation": {
       "eyebrow": "Embedded Emissions Calculation",
       "title": "Manage CBAM calculations with methodology trails",
-      "description": "Calculate embedded emissions with traceable logic — direct and indirect emissions, indirect emissions from electricitys and default value comparisons maintained in a methodology audit trail.",
+      "description": "Calculate embedded emissions in a step-by-step, traceable way — direct and indirect emissions, indirect emissions from electricity and default-value comparisons kept on the same methodology trail.",
       "screenshotAlt": "CBAM Calculation Engine executive overview",
       "bullets": {
         "item1": "Embedded emissions calculation by product and installation",
@@ -734,7 +734,7 @@
           "name": "Assess",
           "subtitle": "Scope & exposure",
           "customer": "Define CBAM scope, product coverage, supplier risk and data gaps before the reporting cycle starts.",
-          "platform": "Scope mapping, CN/GTIP coverage checks, supplier risk overview"
+          "platform": "Scope mapping, CN/HS coverage checks, supplier risk overview"
         },
         "collect": {
           "name": "Collect",
@@ -764,7 +764,7 @@
           "name": "Monitor",
           "subtitle": "Continuous tracking",
           "customer": "Track missing suppliers, weak data quality, upcoming periods and action queues before they become declaration risk.",
-          "platform": "Executive dashboard, gap tracker, deadline alerts, supplier status overview"
+          "platform": "Management dashboard, gap overview, deadline alerts, supplier status overview"
         }
       }
     },
@@ -784,7 +784,7 @@
     "supplier": {
       "eyebrow": "Supplier data intake",
       "title": "Move supplier data into a controlled intake flow",
-      "description": "Replace inbox and ad-hoc tracking with role-based supplier access, data-request flows, evidence upload steps and completeness visibility.",
+      "description": "Replace inbox clutter and scattered manual tracking with role-based supplier access, data-request flows, evidence upload steps and completeness visibility.",
       "screenshotAlt": "CBAM Calculation Engine workspace",
       "bullets": {
         "item1": "Role-based supplier access with controlled permissions",
@@ -827,7 +827,7 @@
     "calculation": {
       "eyebrow": "Embedded emissions calculation",
       "title": "Run calculations with a methodology audit trail",
-      "description": "Model embedded emissions with traceable logic; direct and indirect allocation, indirect emissions from electricitys, assumptions and default value comparisons held in the same methodology audit trail.",
+      "description": "Model embedded emissions in a step-by-step, traceable way; direct/indirect allocation, indirect emissions from electricity, assumptions and default-value comparisons stay on the same methodology audit trail.",
       "screenshotAlt": "CBAM Calculation Engine executive overview",
       "bullets": {
         "item1": "Embedded emissions by product and installation",
@@ -1082,7 +1082,7 @@
       "supplier": {
         "title": "Supplier Evidence Management",
         "abbreviation": "Supplier Evidence",
-        "description": "Cross-regulation supplier data collection and evidence management — ensuring traceable, validated documentation across your supply chain for audit readiness.",
+        "description": "Supplier data collection and evidence management across regulations — traceable, validated documentation ready for audit.",
         "coverage": [
           "Supplier portals",
           "Evidence validation",
@@ -1644,8 +1644,8 @@
     "fields": {
       "operationalChallenge": "Operational challenge",
       "arvenzaWorkflow": "Arvenza workflow",
-      "relevantCapability": "Relevant capability",
-      "sectorSignal": "Sector signal",
+      "relevantCapability": "Relevant product",
+      "sectorSignal": "Sector need",
       "workflowSummary": "Workflow summary"
     },
     "products": {
@@ -1678,7 +1678,7 @@
         },
         "cta": "Book a Demo",
         "secondaryCta": "Explore CBAM Calculation Engine",
-        "title": "Automotive Supply Chains",
+        "title": "Automotive supply chains",
         "regulatoryPressure": "CBAM material evidence plus expanding product-data requirements",
         "sectorSignal": "Multi-tier supplier complexity across materials and components",
         "operationalChallenge": "Aligning CBAM preparation with broader product and supplier documentation workflows"
@@ -1694,7 +1694,7 @@
         "title": "Packaging & FMCG",
         "regulatoryPressure": "PPWR packaging data and supplier evidence preparation",
         "sectorSignal": "Material-level BOM data and recycled-content documentation needs",
-        "operationalChallenge": "Structuring packaging supplier evidence before requirements become operationally binding"
+        "operationalChallenge": "Structure packaging supplier evidence as requirements take effect"
       },
       "electronicsBatteries": {
         "workflowSteps": {
@@ -1780,19 +1780,19 @@
       "description": "The same operating layer can support supplier outreach, product data collection, calculation inputs, evidence quality checks and documentation traceability across CBAM, PPWR, EUDR and Digital Product Passport workflows."
     },
     "cta": {
-      "title": "See how Arvenza fits your sector workflow",
+      "title": "See how Arvenza works in your sector",
       "primary": "Book a Demo",
       "secondary": "Explore CBAM Calculation Engine"
     },
     "heroChipsAriaLabel": "Industry highlights",
     "heroChips": {
       "item1": "Sector-specific workflows",
-      "item2": "Regulatory pressure mapping",
-      "item3": "Sector design aligned to capability"
+      "item2": "Regulatory load by sector",
+      "item3": "Product match per sector"
     },
     "strategyVisual": {
       "ariaLabel": "Vertical strategy from regulatory pressure to structured workflow",
-      "kicker": "Vertical strategy model",
+      "kicker": "From sector to workflow",
       "steps": {
         "pressure": "Regulatory pressure",
         "evidence": "Supplier evidence",
@@ -1806,7 +1806,7 @@
     },
     "sectors": {
       "label": "Target sectors",
-      "title": "Nine sectors,\none evidence operating model",
+      "title": "Nine sectors,\none evidence model",
       "description": "Structured regulation workflows for different sectors using the same evidence logic"
     },
     "viewSectorWorkflow": "View sector workflow"
@@ -1839,7 +1839,7 @@
       "body": "EU sustainability regulation is moving from interpretation to recurring operational execution. CBAM, PPWR, EUDR and product-data requirements all create repeatable workflows around supplier communication, evidence quality, calculation inputs and documentation traceability. Arvenza RegTech was built to turn that regulatory implementation logic into structured software.",
       "stripAriaLabel": "Credibility highlights",
       "strip": {
-        "item1": "Built on regulatory implementation expertise",
+        "item1": "CBAM Calculation Engine, available now",
         "item2": "Supplier evidence as the shared operating model",
         "item3": "CBAM at the core, a full regulation portfolio"
       }
@@ -3750,8 +3750,8 @@
           "description": "Technical files, declarations and summaries are prepared as editable Word and PDF, each with a revision number"
         },
         "item6": {
-          "title": "Multilingual interface",
-          "description": "Interface and documents work in English and Turkish, so your teams and suppliers can work in their own language"
+          "title": "Bilingual interface",
+          "description": "Turkish and English interface options."
         }
       },
       "quote": "Data is never silently corrected."
