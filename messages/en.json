@@ -103,7 +103,7 @@
       "description": "Accessibility statement for the Arvenza RegTech website."
     },
     "trust": {
-      "title": "Trust Center | Arvenza RegTech",
+      "title": "Security & Data Protection | Arvenza RegTech",
       "description": "Arvenza's infrastructure, access controls, audit trail, data protection approach and legal identity."
     }
   },
@@ -217,7 +217,7 @@
         "about": "About us",
         "legal": "Legal Notice",
         "contact": "Book a Demo",
-        "trust": "Trust Center"
+        "trust": "Security & Data Protection"
       }
     },
     "regulations": "Regulations"
@@ -1297,7 +1297,7 @@
       },
       "data": {
         "label": "How your data is protected",
-        "cta": "Visit the Trust Center"
+        "cta": "See how we protect your data"
       }
     }
   },
@@ -1328,7 +1328,7 @@
       "resources": "Resources",
       "demo": "Book a Demo",
       "imprint": "Legal Notice",
-      "trust": "Trust Center"
+      "trust": "Security & Data Protection"
     },
     "legalLinks": {
       "privacy": "Privacy Policy",
@@ -3705,7 +3705,7 @@
   "trustCenter": {
     "strip": {
       "ariaLabel": "Trust facts",
-      "cta": "Trust Center",
+      "cta": "Security & Data Protection",
       "items": {
         "edge": "Cloudflare edge network",
         "hosting": "Hetzner infrastructure",
@@ -3714,7 +3714,7 @@
       }
     },
     "hero": {
-      "eyebrow": "Trust Center",
+      "eyebrow": "Security & Data Protection",
       "title": "How your data is hosted, who can access it and how it is protected",
       "description": "Clear, verifiable information about Arvenza's infrastructure, access controls, audit trail and approach to data protection.",
       "factsAriaLabel": "Key facts",

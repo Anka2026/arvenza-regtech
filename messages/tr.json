@@ -108,7 +108,7 @@
       }
     },
     "trust": {
-      "title": "Güven Merkezi | Arvenza RegTech",
+      "title": "Güvenlik ve Veri Koruma | Arvenza RegTech",
       "description": "Arvenza'nın altyapısı, erişim kontrolleri, denetim izi, veri koruma yaklaşımı ve hukuki kimliği."
     }
   },
@@ -222,7 +222,7 @@
         "about": "Hakkımızda",
         "legal": "Yasal Bildirim",
         "contact": "Demo Planla",
-        "trust": "Güven Merkezi"
+        "trust": "Güvenlik ve Veri Koruma"
       }
     },
     "regulations": "Regülasyonlar"
@@ -1303,7 +1303,7 @@
       },
       "data": {
         "label": "Verileriniz nasıl korunur",
-        "cta": "Güven Merkezi'ni inceleyin"
+        "cta": "Verilerinizi nasıl koruduğumuzu görün"
       }
     }
   },
@@ -1334,7 +1334,7 @@
       "resources": "Kaynaklar",
       "demo": "Demo Planla",
       "imprint": "Yasal Bildirim",
-      "trust": "Güven Merkezi"
+      "trust": "Güvenlik ve Veri Koruma"
     },
     "legalLinks": {
       "privacy": "Gizlilik Politikası",
@@ -3719,7 +3719,7 @@
   "trustCenter": {
     "strip": {
       "ariaLabel": "Güven bilgileri",
-      "cta": "Güven Merkezi",
+      "cta": "Güvenlik ve Veri Koruma",
       "items": {
         "edge": "Cloudflare uç ağı",
         "hosting": "Hetzner altyapısı",
@@ -3728,7 +3728,7 @@
       }
     },
     "hero": {
-      "eyebrow": "Güven Merkezi",
+      "eyebrow": "Güvenlik ve Veri Koruma",
       "title": "Verileriniz nasıl barındırılır, kim erişir, nasıl korunur",
       "description": "Arvenza'nın altyapısı, erişim kontrolleri, denetim izi ve veri koruma yaklaşımı hakkında açık ve doğrulanabilir bilgiler.",
       "factsAriaLabel": "Öne çıkan bilgiler",

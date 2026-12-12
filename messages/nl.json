@@ -103,7 +103,7 @@
       }
     },
     "trust": {
-      "title": "Vertrouwenscentrum | Arvenza RegTech",
+      "title": "Beveiliging en gegevensbescherming | Arvenza RegTech",
       "description": "Infrastructuur, toegangscontroles, auditspoor, gegevensbescherming en juridische identiteit van Arvenza."
     }
   },
@@ -217,7 +217,7 @@
         "about": "Over ons",
         "legal": "Juridische kennisgeving",
         "contact": "Demo plannen",
-        "trust": "Vertrouwenscentrum"
+        "trust": "Beveiliging en gegevensbescherming"
       }
     },
     "regulations": "Regelgeving"
@@ -1020,7 +1020,8 @@
           "title": "Aangifteklare exports",
           "description": "Geformatteerde outputs voor importeurs, interne goedkeuring en verifier-briefing."
         }
-      }
+      },
+      "description": "Gestructureerde resultaten die teams in terugkerende CBAM-rapportagecycli gebruiken."
     },
     "architecture": {
       "title": "Hoe het samenwerkt met andere modules",
@@ -1301,7 +1302,7 @@
       },
       "data": {
         "label": "Hoe uw data wordt beschermd",
-        "cta": "Naar het Vertrouwenscentrum"
+        "cta": "Bekijk hoe we uw data beschermen"
       }
     }
   },
@@ -1332,7 +1333,7 @@
       "resources": "Resources",
       "demo": "Demo plannen",
       "imprint": "Juridische kennisgeving",
-      "trust": "Vertrouwenscentrum"
+      "trust": "Beveiliging en gegevensbescherming"
     },
     "legalLinks": {
       "privacy": "Privacybeleid",
@@ -2765,7 +2766,10 @@
       "architecture": {
         "title": "Hoe het samenwerkt met andere modules",
         "layerKey": "supplierEvidence",
-        "description": "Agri-Climate Platform gebruikt hetzelfde bewijsmodel en dezelfde perceel-/geolocatiediscipline als EUDR Due Diligence; leveranciers- en perceeldata worden in beide modules volgens dezelfde logica gestructureerd."
+        "description": "Agri-Climate Platform gebruikt hetzelfde bewijsmodel en dezelfde perceel-/geolocatiediscipline als EUDR Due Diligence; leveranciers- en perceeldata worden in beide modules volgens dezelfde logica gestructureerd.",
+        "dataStructured": "Producentenregistraties, activiteitsdata op bedrijfsniveau en scopetoewijzing per grondstof",
+        "evidenceManaged": "Geolocatiedocumentatie, klimaatinput en chain-of-custody-registraties",
+        "outputSupported": "Gestructureerde bewijsdossiers voor de landbouw en verificatieklare samenvattingen"
       },
       "compliance": {
         "title": "Hoe elke vereiste wordt ingevuld",
@@ -2932,7 +2936,10 @@
       "architecture": {
         "title": "Hoe het samenwerkt met andere modules",
         "layerKey": "supplierEvidence",
-        "description": "EUDR Due Diligence deelt het bewijsmodel en de perceel-/geolocatiediscipline van Agri-Climate Platform; leveranciersverklaringen en documenten worden in dezelfde structuur verzameld."
+        "description": "EUDR Due Diligence deelt het bewijsmodel en de perceel-/geolocatiediscipline van Agri-Climate Platform; leveranciersverklaringen en documenten worden in dezelfde structuur verzameld.",
+        "dataStructured": "Leveranciersnetwerken, grondstofscope en geolocatiereferenties",
+        "evidenceManaged": "Due-diligenceverklaringen, perceelbewijs en documentatie van risicoscreening",
+        "outputSupported": "Traceerbaarheidsregisters en reviewklare due-diligencedossiers"
       },
       "compliance": {
         "title": "Hoe elk artikel wordt ingevuld",
@@ -3103,7 +3110,10 @@
       "architecture": {
         "title": "Hoe het samenwerkt met andere modules",
         "layerKey": "productData",
-        "description": "Digital Product Passport gebruikt dezelfde productdata- en bewijsdiscipline als de PPWR-module; toegangsklassen en vier-ogengoedkeuring houden elk gepubliceerd paspoort onder controle."
+        "description": "Digital Product Passport gebruikt dezelfde productdata- en bewijsdiscipline als de PPWR-module; toegangsklassen en vier-ogengoedkeuring houden elk gepubliceerd paspoort onder controle.",
+        "dataStructured": "Productidentiteit, materiaalsamenstelling en registraties van levenscyclusindicatoren",
+        "evidenceManaged": "Duurzaamheidscertificaten, leveranciersverklaringen en nalevingsdocumentatie",
+        "outputSupported": "Paspoortklare databundels en traceerbare documentatie-indexen"
       },
       "compliance": {
         "title": "Hoe elk artikel wordt ingevuld",
@@ -3708,7 +3718,7 @@
   "trustCenter": {
     "strip": {
       "ariaLabel": "Vertrouwensfeiten",
-      "cta": "Vertrouwenscentrum",
+      "cta": "Beveiliging en gegevensbescherming",
       "items": {
         "edge": "Cloudflare edge-netwerk",
         "hosting": "Hetzner-infrastructuur",
@@ -3717,7 +3727,7 @@
       }
     },
     "hero": {
-      "eyebrow": "Vertrouwenscentrum",
+      "eyebrow": "Beveiliging en gegevensbescherming",
       "title": "Hoe uw data wordt gehost, wie er toegang toe heeft en hoe die wordt beschermd",
       "description": "Heldere, verifieerbare informatie over de infrastructuur, toegangscontroles, het auditspoor en de gegevensbescherming van Arvenza.",
       "factsAriaLabel": "Kernfeiten",
