@@ -25,6 +25,18 @@ export function SectionHeading({
   wide = false,
   as: Heading = "h2",
 }: SectionHeadingProps) {
+  if (Heading === "h1") {
+    return (
+      <div className={cn("min-w-0", wide ? "max-w-none" : "max-w-4xl", className)}>
+        {eyebrow && <p className="eyebrow-pill">{eyebrow}</p>}
+        <h1 id={id} className="heading-hero-gradient mt-4 whitespace-pre-line text-balance lg:mt-5">
+          {title}
+        </h1>
+        {description ? <p className="body-lead-hero mt-4 lg:mt-5">{description}</p> : null}
+      </div>
+    );
+  }
+
   return (
     <div className={cn("min-w-0", wide ? "max-w-none" : "max-w-4xl", className)}>
       {eyebrow && (
@@ -48,7 +60,7 @@ export function SectionHeading({
           className={cn(
             "section-heading-description mt-4 text-base leading-relaxed lg:mt-5 lg:text-lg",
             wide ? "max-w-none" : "max-w-3xl",
-            dark ? "text-slate-300" : "text-[#475569]"
+            dark ? "text-slate-300" : "text-[#334155]"
           )}
         >
           {description}

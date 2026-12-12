@@ -12,18 +12,15 @@ interface CbamSignatureVisualProps {
   alt: string;
   className?: string;
   priority?: boolean;
-  /** "dark" when the visual sits on a navy theater hero */
-  tone?: "light" | "dark";
 }
 
 /**
  * The single CBAM Calculation Engine visual used across the site:
  * executive dashboard with the DPP layer in front (Anka software-hero composition).
  */
-export function CbamSignatureVisual({ alt, className, priority = false, tone = "light" }: CbamSignatureVisualProps) {
+export function CbamSignatureVisual({ alt, className, priority = false }: CbamSignatureVisualProps) {
   const locale = useLocale();
   const dppSrc = resolveModuleScreenshotPath("dpp", locale) ?? DPP_FALLBACK;
-  const dark = tone === "dark";
 
   return (
     <div
@@ -39,15 +36,12 @@ export function CbamSignatureVisual({ alt, className, priority = false, tone = "
           className="hero-stage-orb pointer-events-none absolute -right-8 top-8 h-40 w-40 rounded-full bg-[radial-gradient(circle,rgba(99,102,241,0.28),transparent_70%)] blur-2xl"
           aria-hidden="true"
         />
-
         <div
-          className={cn(
-            "hero-locomotive-main relative overflow-hidden rounded-2xl",
-            dark
-              ? "shadow-[0_40px_120px_-40px_rgba(0,0,0,0.75)] ring-1 ring-white/15"
-              : "ring-1 ring-slate-900/10"
-          )}
-        >
+          className="hero-stage-orb pointer-events-none absolute -left-10 bottom-4 h-36 w-36 rounded-full bg-[radial-gradient(circle,rgba(124,58,237,0.2),transparent_70%)] blur-2xl [animation-delay:-7s]"
+          aria-hidden="true"
+        />
+
+        <div className="hero-locomotive-main relative overflow-hidden rounded-2xl ring-1 ring-slate-900/10">
           <SafeImage
             src={CBAM_PRODUCT_SCREENSHOT}
             srcSet={screenshotSrcSet(CBAM_PRODUCT_SCREENSHOT)}
@@ -62,12 +56,7 @@ export function CbamSignatureVisual({ alt, className, priority = false, tone = "
           />
         </div>
 
-        <div
-          className={cn(
-            "hero-locomotive-secondary absolute -bottom-2 left-[-4%] hidden w-[52%] overflow-hidden rounded-xl sm:block",
-            dark ? "shadow-[0_30px_80px_-30px_rgba(0,0,0,0.8)] ring-1 ring-white/20" : "ring-1 ring-white/50"
-          )}
-        >
+        <div className="hero-locomotive-secondary absolute -bottom-2 left-[-4%] hidden w-[52%] overflow-hidden rounded-xl ring-1 ring-white/50 sm:block">
           <SafeImage
             src={dppSrc}
             srcSet={screenshotSrcSet(dppSrc)}

@@ -920,15 +920,15 @@
   }
 
   .body-lead {
-    @apply text-base leading-[1.65] text-[#475569] lg:text-lg lg:leading-[1.65];
+    @apply text-base leading-[1.65] text-[#334155] lg:text-lg lg:leading-[1.65];
   }
 
   .body-lead-hero {
-    @apply max-w-[560px] text-[17px] leading-[1.68] text-[#475569] lg:text-lg;
+    @apply max-w-[560px] text-[17px] leading-[1.68] text-[#334155] lg:text-lg;
   }
 
   .body-sm {
-    @apply text-sm leading-relaxed text-[#64748b];
+    @apply text-sm leading-relaxed text-[#475569];
   }
 
   .card-glass {

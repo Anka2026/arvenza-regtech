@@ -28,7 +28,7 @@ export function EngineeringPrinciples({ id = "principles" }: { id?: string }) {
   const items = PRINCIPLES.filter(({ key }) => t.has(`items.${key}.title`));
 
   return (
-    <section id={id} aria-labelledby={`${id}-heading`} className="calm-section calm-section-dark">
+    <section id={id} aria-labelledby={`${id}-heading`} className="calm-section section-dark-band">
       <PageContainer className="min-w-0">
         <div className="grid gap-8 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-end lg:gap-16">
           <FadeIn>

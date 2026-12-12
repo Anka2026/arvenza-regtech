@@ -13,7 +13,8 @@ import {
   Workflow,
 } from "lucide-react";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
-import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-motif";
+import { SectionWaveEdge } from "@/components/home/orbit-wave-motif";
+import { HeroBackdrop } from "@/components/ui/premium-hero";
 import { SectionHeading } from "@/components/home/section-heading";
 import { FadeIn } from "@/components/ui/fade-in";
 import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
@@ -96,14 +97,10 @@ export function IndustriesPage() {
     <>
       <FullBleedSection
         ariaLabelledby="industries-heading"
-        className="section-industries-hero page-hero-top"
+        parallaxScope
+        className="section-hero-light section-industries-hero page-hero-top"
       >
-        <div className="pointer-events-none absolute inset-0 bg-grid-dots opacity-[0.34]" aria-hidden="true" />
-        <div
-          className="pointer-events-none absolute -left-20 top-16 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(124,58,237,0.16),transparent_70%)] blur-3xl"
-          aria-hidden="true"
-        />
-        <OrbitWaveMotif variant="hero" showOrbit={false} showWaves intensity="subtle" />
+        <HeroBackdrop />
 
         <PageContainer className="section-content min-w-0 page-hero-bottom">
           <div className="grid min-w-0 grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-10">

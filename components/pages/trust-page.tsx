@@ -25,6 +25,7 @@ import { Link } from "@/i18n/routing";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
 import { SectionHeading } from "@/components/home/section-heading";
 import { FadeIn } from "@/components/ui/fade-in";
+import { PremiumHero } from "@/components/ui/premium-hero";
 import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
 import { buttonVariants } from "@/components/ui/button";
 import { balancedGrid } from "@/components/ui/balanced-grid";
@@ -93,33 +94,33 @@ export function TrustPage() {
 
   return (
     <div className="trust-page">
-      <section aria-labelledby="trust-heading" className="trust-hero page-hero-top">
-        <PageContainer className="section-content min-w-0 pb-14 lg:pb-20">
-          <FadeIn immediate>
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#67e8f9]">{t("hero.eyebrow")}</p>
-            <h1
-              id="trust-heading"
-              className="mt-4 max-w-3xl text-balance text-[clamp(2rem,3.2vw+0.75rem,3.25rem)] font-bold leading-[1.08] tracking-[-0.035em] text-white"
-            >
-              {t("hero.title")}
-            </h1>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-300 lg:text-lg">{t("hero.description")}</p>
-          </FadeIn>
-          <FadeIn immediate delay={0.1}>
-            <ul className="mt-8 grid max-w-4xl list-none gap-3 sm:grid-cols-3" aria-label={t("hero.factsAriaLabel")}>
-              {HERO_FACTS.map((key) => (
-                <li
-                  key={key}
-                  className="rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3.5 backdrop-blur-sm"
-                >
-                  <p className="text-sm font-semibold text-white">{t(`hero.facts.${key}.title`)}</p>
-                  <p className="mt-1 text-[13px] leading-snug text-slate-400">{t(`hero.facts.${key}.description`)}</p>
-                </li>
-              ))}
-            </ul>
-          </FadeIn>
-        </PageContainer>
-      </section>
+      <PremiumHero labelledBy="trust-heading">
+        <FadeIn immediate>
+          <p className="eyebrow-pill">{t("hero.eyebrow")}</p>
+        </FadeIn>
+        <FadeIn immediate delay={0.06}>
+          <h1 id="trust-heading" className="heading-hero-gradient mt-4 max-w-3xl text-balance lg:mt-5">
+            {t("hero.title")}
+          </h1>
+        </FadeIn>
+        <FadeIn immediate delay={0.12}>
+          <p className="body-lead-hero mt-4 max-w-2xl lg:mt-5">{t("hero.description")}</p>
+        </FadeIn>
+        <FadeIn immediate delay={0.18}>
+          <ul className="hero-signal-grid mt-7 max-w-4xl sm:!grid-cols-3" aria-label={t("hero.factsAriaLabel")}>
+            {HERO_FACTS.map((key) => (
+              <li key={key}>
+                <article className="hero-signal-card">
+                  <div className="min-w-0">
+                    <p className="text-sm font-semibold leading-snug text-[#071225]">{t(`hero.facts.${key}.title`)}</p>
+                    <p className="mt-1 text-[13px] leading-snug text-[#475569]">{t(`hero.facts.${key}.description`)}</p>
+                  </div>
+                </article>
+              </li>
+            ))}
+          </ul>
+        </FadeIn>
+      </PremiumHero>
 
       <FullBleedSection id="infrastructure" ariaLabelledby="trust-infrastructure-heading" className="section-light home-section-compact">
         <PageContainer className="section-content">

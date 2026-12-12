@@ -5,7 +5,8 @@ import { useTranslations } from "next-intl";
 import { ArrowRight, Library, Search, Sparkles } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
-import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-motif";
+import { SectionWaveEdge } from "@/components/home/orbit-wave-motif";
+import { HeroBackdrop } from "@/components/ui/premium-hero";
 import { SectionHeading } from "@/components/home/section-heading";
 import { FadeIn } from "@/components/ui/fade-in";
 import { buttonVariants } from "@/components/ui/button";
@@ -52,14 +53,10 @@ export function ResourcesPageContent() {
     <>
       <FullBleedSection
         ariaLabelledby="resources-heading"
-        className="section-resources-hero page-hero-top"
+        parallaxScope
+        className="section-hero-light section-resources-hero page-hero-top"
       >
-        <div className="pointer-events-none absolute inset-0 bg-grid-dots opacity-[0.32]" aria-hidden="true" />
-        <div
-          className="pointer-events-none absolute -right-16 top-20 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(124,58,237,0.16),transparent_70%)] blur-3xl"
-          aria-hidden="true"
-        />
-        <OrbitWaveMotif variant="hero" showOrbit={false} showWaves intensity="subtle" />
+        <HeroBackdrop />
 
         <PageContainer className="section-content min-w-0 page-hero-bottom">
           <FadeIn immediate>

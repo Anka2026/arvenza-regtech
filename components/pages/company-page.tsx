@@ -5,6 +5,7 @@ import { Link } from "@/i18n/routing";
 import { ArrowRight, Building2, Calculator, GitBranch, Layers } from "lucide-react";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
 import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-motif";
+import { HeroBackdrop } from "@/components/ui/premium-hero";
 import { FadeIn } from "@/components/ui/fade-in";
 import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
 import { CompanyProductContext } from "@/components/company/company-product-context";
@@ -22,10 +23,12 @@ export function CompanyPage() {
   const t = useTranslations("companyPage");
   return (
     <div className="corporate-page">
-      <FullBleedSection ariaLabelledby="company-heading" className="section-company-hero page-hero-top">
-        <div className="pointer-events-none absolute inset-0 bg-grid-dots opacity-[0.32]" aria-hidden="true" />
-        <div className="pointer-events-none absolute -left-16 top-10 h-64 w-64 rounded-full hero-glow-purple blur-3xl" aria-hidden="true" />
-        <OrbitWaveMotif variant="hero" showOrbit showWaves />
+      <FullBleedSection
+        ariaLabelledby="company-heading"
+        parallaxScope
+        className="section-hero-light section-company-hero page-hero-top"
+      >
+        <HeroBackdrop />
 
         <PageContainer className="section-content min-w-0 page-hero-bottom">
           <div className="grid min-w-0 grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.95fr)] lg:gap-12">

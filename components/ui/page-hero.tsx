@@ -1,7 +1,7 @@
 "use client";
 
 import { FadeIn } from "@/components/ui/fade-in";
-import { Eyebrow } from "@/components/ui/section";
+import { PremiumHero } from "@/components/ui/premium-hero";
 
 interface PageHeroProps {
   eyebrow?: string;
@@ -11,29 +11,14 @@ interface PageHeroProps {
 
 export function PageHero({ eyebrow, title, description }: PageHeroProps) {
   return (
-    <section
-      aria-labelledby="page-hero-heading"
-      className="border-b border-border bg-gradient-section-fade pt-28 pb-14 md:pt-36 md:pb-16"
-    >
-      <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <FadeIn>
-          {eyebrow && (
-            <div className="mb-4">
-              <div className="accent-bar" aria-hidden="true" />
-              <Eyebrow>{eyebrow}</Eyebrow>
-            </div>
-          )}
-          <h1
-            id="page-hero-heading"
-            className="heading-hero max-w-3xl text-4xl text-balance sm:text-5xl"
-          >
-            {title}
-          </h1>
-          {description && (
-            <p className="body-lead mt-5 max-w-2xl">{description}</p>
-          )}
-        </FadeIn>
-      </div>
-    </section>
+    <PremiumHero labelledBy="page-hero-heading">
+      <FadeIn immediate>
+        {eyebrow && <p className="eyebrow-pill">{eyebrow}</p>}
+        <h1 id="page-hero-heading" className="heading-hero-gradient mt-4 max-w-3xl text-balance lg:mt-5">
+          {title}
+        </h1>
+        {description && <p className="body-lead-hero mt-4 max-w-2xl lg:mt-5">{description}</p>}
+      </FadeIn>
+    </PremiumHero>
   );
 }

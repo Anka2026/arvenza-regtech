@@ -8,7 +8,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { CbamSignatureVisual } from "@/components/ui/cbam-signature-visual";
 import { FadeIn } from "@/components/ui/fade-in";
 import { SafeImage } from "@/components/ui/safe-image";
-import { AccentTitle, TheaterHero } from "@/components/ui/theater-hero";
+import { PremiumHero, plainTitle } from "@/components/ui/premium-hero";
 import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
 import { EngineeringPrinciples } from "@/components/platform/engineering-principles";
 import { EuRegulationCards, TurkiyeProgrammes } from "@/components/solutions/regulation-families";
@@ -128,30 +128,37 @@ export function SolutionsPage() {
 
   return (
     <>
-      <TheaterHero labelledBy="solutions-heading">
-        <div className="grid w-full min-w-0 grid-cols-1 items-center gap-12 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
-          <div className="min-w-0">
+      <PremiumHero labelledBy="solutions-heading">
+        <div className="grid w-full min-w-0 grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-10 xl:gap-12">
+          <div className="hero-copy-col min-w-0">
             <FadeIn immediate>
-              <p className="theater-eyebrow">{t("hero.eyebrow")}</p>
-              <h1 id="solutions-heading" className="theater-title">
-                <AccentTitle text={t("hero.title")} accentClassName="theater-title-accent" />
+              <p className="eyebrow-pill">{t("hero.eyebrow")}</p>
+            </FadeIn>
+            <FadeIn immediate delay={0.06}>
+              <h1 id="solutions-heading" className="heading-hero-gradient mt-4 text-balance lg:mt-5">
+                {plainTitle(t("hero.title"))}
               </h1>
             </FadeIn>
-            <FadeIn immediate delay={0.08}>
-              <p className="theater-lead">{t("hero.lead")}</p>
+            <FadeIn immediate delay={0.12}>
+              <p className="body-lead-hero mt-4 lg:mt-5">{t("hero.lead")}</p>
             </FadeIn>
-            <FadeIn immediate delay={0.14}>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
-                <Link href="/demo" className={cn(buttonVariants({ variant: "default", size: "lg" }), "w-full sm:w-auto")}>
-                  {t("hero.ctaPrimary")}
-                </Link>
-                <a href="#mapping" className={cn(buttonVariants({ variant: "inverse", size: "lg" }), "w-full sm:w-auto")}>
-                  {t("hero.ctaSecondary")}
-                </a>
+            <FadeIn immediate delay={0.18}>
+              <div className="hero-cta-panel mt-6">
+                <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
+                  <Link href="/demo" className={cn(buttonVariants({ variant: "default", size: "lg" }), "w-full sm:w-auto")}>
+                    {t("hero.ctaPrimary")}
+                  </Link>
+                  <a
+                    href="#mapping"
+                    className={cn(buttonVariants({ variant: "accent-outline", size: "lg" }), "w-full sm:w-auto")}
+                  >
+                    {t("hero.ctaSecondary")}
+                  </a>
+                </div>
               </div>
             </FadeIn>
-            <FadeIn immediate delay={0.2}>
-              <ul className="theater-facts" aria-label={t("hero.factsAriaLabel")}>
+            <FadeIn immediate delay={0.24}>
+              <ul className="hero-facts" aria-label={t("hero.factsAriaLabel")}>
                 {FACT_KEYS.map((key) => (
                   <li key={key}>
                     <Check strokeWidth={2.4} aria-hidden="true" />
@@ -161,11 +168,11 @@ export function SolutionsPage() {
               </ul>
             </FadeIn>
           </div>
-          <FadeIn immediate delay={0.12} direction="none" className="min-w-0 w-full">
-            <CbamSignatureVisual alt={t("hero.visualAlt")} priority tone="dark" />
+          <FadeIn immediate delay={0.14} direction="none" className="min-w-0 w-full lg:justify-self-end">
+            <CbamSignatureVisual alt={t("hero.visualAlt")} priority className="hero-product-stage-home" />
           </FadeIn>
         </div>
-      </TheaterHero>
+      </PremiumHero>
 
       <nav className="jump-nav" aria-label={t("jump.ariaLabel")}>
         <PageContainer className="min-w-0">
@@ -181,14 +188,14 @@ export function SolutionsPage() {
         </PageContainer>
       </nav>
 
-      <section id="cbam" aria-labelledby="cbam-heading" className="calm-section calm-section-white scroll-mt-32">
+      <section id="cbam" aria-labelledby="cbam-heading" className="calm-section section-light scroll-mt-32">
         <PageContainer className="min-w-0">
           <SectionHead id="cbam-heading" kicker={t("cbam.eyebrow")} title={t("cbam.title")} lead={t("cbam.description")} />
           <CbamFamily />
         </PageContainer>
       </section>
 
-      <section id="eu-regulations" aria-labelledby="eu-heading" className="calm-section calm-section-soft scroll-mt-32">
+      <section id="eu-regulations" aria-labelledby="eu-heading" className="calm-section section-muted scroll-mt-32">
         <PageContainer className="min-w-0">
           <SectionHead
             id="eu-heading"
@@ -202,7 +209,7 @@ export function SolutionsPage() {
         </PageContainer>
       </section>
 
-      <section id="turkiye" aria-labelledby="turkiye-heading" className="calm-section calm-section-white scroll-mt-32">
+      <section id="turkiye" aria-labelledby="turkiye-heading" className="calm-section section-light scroll-mt-32">
         <PageContainer className="min-w-0">
           <TurkiyeProgrammes headingLevel="h2" id="turkiye-heading" />
         </PageContainer>
@@ -212,7 +219,7 @@ export function SolutionsPage() {
         <EngineeringPrinciples id="solutions-principles" />
       </div>
 
-      <section aria-labelledby="structure-heading" className="calm-section calm-section-white">
+      <section aria-labelledby="structure-heading" className="calm-section section-light">
         <PageContainer className="min-w-0">
           <SectionHead id="structure-heading" kicker={tArch("diagramKicker")} title={tArch("title")} lead={tArch("supportingBody")} />
           <FadeIn delay={0.06}>
@@ -221,7 +228,7 @@ export function SolutionsPage() {
         </PageContainer>
       </section>
 
-      <section id="mapping" aria-labelledby="mapping-heading" className="calm-section calm-section-soft scroll-mt-32">
+      <section id="mapping" aria-labelledby="mapping-heading" className="calm-section section-muted scroll-mt-32">
         <PageContainer className="min-w-0">
           <SectionHead
             id="mapping-heading"
@@ -235,9 +242,9 @@ export function SolutionsPage() {
         </PageContainer>
       </section>
 
-      <TrustCenterStrip className="border-y border-[#e2e8f0] bg-white" />
+      <TrustCenterStrip />
 
-      <section aria-label={t("cta.title")} className="calm-section calm-section-white page-end-cap">
+      <section aria-label={t("cta.title")} className="calm-section section-light page-end-cap">
         <PageContainer className="min-w-0">
           <PageCtaBand
             title={t("cta.title")}

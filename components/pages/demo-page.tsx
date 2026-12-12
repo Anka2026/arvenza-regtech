@@ -19,7 +19,8 @@ import {
 } from "lucide-react";
 import { Mail } from "lucide-react";
 import { ContactForm } from "@/components/forms/contact-form";
-import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-motif";
+import { SectionWaveEdge } from "@/components/home/orbit-wave-motif";
+import { HeroBackdrop } from "@/components/ui/premium-hero";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
 import { FadeIn } from "@/components/ui/fade-in";
 import { buttonVariants } from "@/components/ui/button";
@@ -47,11 +48,12 @@ export function DemoPage() {
 
   return (
     <div className="demo-page">
-      <FullBleedSection ariaLabelledby="demo-hero-heading" className="section-demo-hero page-hero-top">
-        <div className="pointer-events-none absolute inset-0 bg-grid-dots opacity-[0.3]" aria-hidden="true" />
-        <div className="pointer-events-none absolute -left-20 top-12 h-64 w-64 rounded-full hero-glow-purple blur-3xl" aria-hidden="true" />
-        <div className="pointer-events-none absolute -right-10 top-24 h-56 w-56 rounded-full hero-glow-cyan blur-3xl" aria-hidden="true" />
-        <OrbitWaveMotif variant="hero" showOrbit showWaves />
+      <FullBleedSection
+        ariaLabelledby="demo-hero-heading"
+        parallaxScope
+        className="section-hero-light section-demo-hero page-hero-top"
+      >
+        <HeroBackdrop />
 
         <PageContainer className="section-content min-w-0 page-hero-bottom">
           <div className="grid min-w-0 grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-10 xl:gap-12">
@@ -156,7 +158,7 @@ export function DemoPage() {
         </PageContainer>
       </FullBleedSection>
 
-      <section aria-labelledby="demo-brief-heading" className="calm-section calm-section-soft !py-12 lg:!py-16">
+      <section aria-labelledby="demo-brief-heading" className="calm-section section-muted !py-12 lg:!py-16">
         <PageContainer className="min-w-0">
           <FadeIn>
             <p className="calm-kicker">{t("brief.eyebrow")}</p>

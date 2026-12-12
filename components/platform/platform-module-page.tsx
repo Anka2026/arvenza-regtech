@@ -14,6 +14,7 @@ import { Link } from "@/i18n/routing";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
 import { SectionHeading } from "@/components/home/section-heading";
 import { FadeIn } from "@/components/ui/fade-in";
+import { HeroBackdrop } from "@/components/ui/premium-hero";
 import { ProductScreenshot } from "@/components/ui/product-screenshot";
 import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
 import { buttonVariants } from "@/components/ui/button";
@@ -123,8 +124,10 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
     <div className="platform-module-page">
       <FullBleedSection
         ariaLabelledby="module-hero-heading"
+        parallaxScope
         className="section-hero-light section-hero-home page-hero-top"
       >
+        <HeroBackdrop />
         <PageContainer className="section-content min-w-0 page-hero-bottom">
           <FadeIn immediate>
             <Link

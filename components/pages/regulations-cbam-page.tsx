@@ -8,6 +8,7 @@ import { SectionHeading } from "@/components/home/section-heading";
 import { FadeIn } from "@/components/ui/fade-in";
 import { CbamProductScreenshot } from "@/components/ui/cbam-product-screenshot";
 import { buttonVariants } from "@/components/ui/button";
+import { HeroBackdrop } from "@/components/ui/premium-hero";
 import { cn } from "@/lib/utils";
 
 const SECTION_KEYS = ["requirements", "supplierData", "emissions", "evidence", "support"] as const;
@@ -17,7 +18,12 @@ export function RegulationsCbamPage() {
 
   return (
     <>
-      <FullBleedSection ariaLabelledby="cbam-reg-heading" className="section-hero-light page-hero-top">
+      <FullBleedSection
+        ariaLabelledby="cbam-reg-heading"
+        parallaxScope
+        className="section-hero-light section-hero-home page-hero-top"
+      >
+        <HeroBackdrop />
         <PageContainer className="section-content min-w-0 pb-10">
           <FadeIn>
             <SectionHeading

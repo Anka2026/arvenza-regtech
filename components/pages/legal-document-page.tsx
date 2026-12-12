@@ -4,7 +4,8 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { Building2, FileText, Hash, Mail, Scale } from "lucide-react";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
-import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-motif";
+import { SectionWaveEdge } from "@/components/home/orbit-wave-motif";
+import { HeroBackdrop } from "@/components/ui/premium-hero";
 import { FadeIn } from "@/components/ui/fade-in";
 
 export type LegalDocumentKey =
@@ -35,9 +36,12 @@ export function LegalDocumentPage({ documentKey }: LegalDocumentPageProps) {
 
   return (
     <div className="legal-page">
-      <FullBleedSection ariaLabelledby="legal-heading" className="section-legal-hero page-hero-top">
-        <div className="pointer-events-none absolute inset-0 bg-grid-dots opacity-[0.24]" aria-hidden="true" />
-        <OrbitWaveMotif variant="legal" orbitAlign="right" intensity="subtle" showOrbit={false} showWaves={false} />
+      <FullBleedSection
+        ariaLabelledby="legal-heading"
+        parallaxScope
+        className="section-hero-light section-legal-hero page-hero-top"
+      >
+        <HeroBackdrop />
 
         <PageContainer className="section-content min-w-0 page-hero-bottom">
           <FadeIn immediate>
@@ -46,10 +50,10 @@ export function LegalDocumentPage({ documentKey }: LegalDocumentPageProps) {
                 <Scale className="h-5 w-5 text-[#7c3aed]" />
               </div>
               <p className="eyebrow-pill mt-4">{t("eyebrow")}</p>
-              <h1 id="legal-heading" className="heading-section-compact mt-4 text-balance">
+              <h1 id="legal-heading" className="heading-hero-gradient mt-4 text-balance">
                 {t("title")}
               </h1>
-              <p className="body-lead mt-4 max-w-3xl">{t("description")}</p>
+              <p className="body-lead-hero mt-4 max-w-3xl">{t("description")}</p>
               <p className="legal-updated-badge mt-5">{t("lastUpdated")}</p>
             </div>
           </FadeIn>
