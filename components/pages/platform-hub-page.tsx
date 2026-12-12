@@ -8,7 +8,6 @@ import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-mo
 import { SectionHeading } from "@/components/home/section-heading";
 import { FadeIn } from "@/components/ui/fade-in";
 import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
-import { StatusPill } from "@/components/pages/shared/status-pill";
 import { PlatformArchitectureDiagram } from "@/components/platform/platform-architecture-diagram";
 import { PlatformExpansionStrip } from "@/components/platform/platform-expansion-strip";
 import { RegulationStrip } from "@/components/platform/regulation-strip";
@@ -96,10 +95,7 @@ export function PlatformHubPage() {
           <div className="core-product-showcase relative mt-6 overflow-hidden rounded-[1.25rem] border border-[#2563eb]/22 bg-gradient-to-br from-[#2563eb]/[0.06] via-white to-[#7c3aed]/[0.05] p-5 shadow-card sm:rounded-[1.75rem] sm:p-8 lg:p-10">
             <div className="grid min-w-0 items-center gap-8 lg:grid-cols-[1fr_1.2fr] lg:gap-10">
               <div className="min-w-0">
-                <div className="flex flex-wrap items-start gap-2.5">
-                  <StatusPill variant="coreProduct" label={t("readyModule.badge")} />
-                </div>
-                <h3 className="mt-5 text-[clamp(1.375rem,2vw+0.5rem,2rem)] font-bold tracking-[-0.03em] text-[#071225]">
+                <h3 className="text-[clamp(1.375rem,2vw+0.5rem,2rem)] font-bold tracking-[-0.03em] text-[#071225]">
                   {t("readyModule.title")}
                 </h3>
                 <p className="mt-4 max-w-3xl text-base leading-relaxed text-[#64748b] lg:text-lg">

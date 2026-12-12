@@ -215,6 +215,9 @@ function defineModule(
 const MODULE_DEFINITIONS: PlatformModuleDefinition[] = [
   defineModule("cbamCalc", "cbam", "ready", "flagship"),
   defineModule("cbamAtlas", "cbam-atlas", "availableOnRequest", "flagship"),
+  defineModule("cbamComplianceConsole", "cbam-console", "availableOnRequest", "flagship", {
+    hubKey: "cbamConsole",
+  }),
   defineModule("eudr", "eudr", "ready", "flagship"),
   defineModule("dpp", "digital-product-passport", "ready", "flagship"),
   defineModule("ppwr", "ppwr", "earlyAccess", "flagship"),
@@ -223,9 +226,7 @@ const MODULE_DEFINITIONS: PlatformModuleDefinition[] = [
   defineModule("waterEfficiency", "water-efficiency", "availableOnRequest", "flagship", {
     showArchitectureSection: false,
   }),
-  defineModule("cbamComplianceConsole", "cbam-console", "availableOnRequest", "workspace", {
-    hubKey: "cbamConsole",
-  }),
+  // Internal/supporting modules — kept off public nav & portfolio surfaces
   defineModule("supplierEvidence", "supplier-evidence", "availableOnRequest", "workspace"),
   defineModule("esgReporting", "esg-workspace", "roadmap", "workspace"),
 ];
@@ -274,6 +275,9 @@ export const PLATFORM_FLAGSHIP_MODULES = PLATFORM_SECONDARY_MODULES.filter(
 export const PLATFORM_WORKSPACE_MODULES = PLATFORM_SECONDARY_MODULES.filter(
   (m) => m.tier === "workspace"
 );
+
+/** Public marketing surfaces: flagships only (no supplier/ESG workspace modules). */
+export const PLATFORM_PUBLIC_MODULES = PLATFORM_FLAGSHIP_MODULES;
 
 export const PLATFORM_STATUS_ORDER: readonly PlatformModuleStatus[] = [
   "ready",

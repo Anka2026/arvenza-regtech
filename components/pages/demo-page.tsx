@@ -104,7 +104,9 @@ export function DemoPage() {
                 <div className="demo-preview-card demo-preview-card-main">
                   <div className="flex items-start justify-between gap-3">
                     <div>
-                      <p className="demo-preview-eyebrow">{t("preview.coreProductBadge")}</p>
+                      {t("preview.coreProductBadge") ? (
+                        <p className="demo-preview-eyebrow">{t("preview.coreProductBadge")}</p>
+                      ) : null}
                       <p className="demo-preview-title">{t("preview.coreProductTitle")}</p>
                     </div>
                     <span className="demo-preview-pill">{t("preview.status")}</span>

@@ -5,7 +5,6 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import {
   PLATFORM_FLAGSHIP_MODULES,
-  PLATFORM_WORKSPACE_MODULES,
   type PlatformModuleDefinition,
 } from "@/lib/platform-modules";
 
@@ -21,12 +20,12 @@ function ModuleColumn({
   return (
     <div>
       <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#64748b]">{label}</p>
-      <ul className="mt-3 space-y-2">
+      <ul className="mt-3 grid gap-2 sm:grid-cols-2">
         {modules.map((m) => (
           <li key={m.key}>
             <Link
               href={m.route}
-              className="platform-expansion-link group flex items-center justify-between gap-3 rounded-lg border border-[#dde5f2]/80 bg-white px-3 py-2.5 transition-colors hover:border-[#7c3aed]/25 hover:bg-[#7c3aed]/[0.03]"
+              className="platform-expansion-link group flex items-center justify-between gap-3 rounded-lg border border-[#dde5f2]/80 bg-white px-3 py-2.5 transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-0.5 hover:border-[#7c3aed]/28 hover:bg-[#7c3aed]/[0.03] hover:shadow-[0_16px_36px_-28px_rgba(124,58,237,0.45)]"
             >
               <span className="min-w-0 text-sm font-medium text-[#071225] group-hover:text-[#7c3aed]">
                 {tNav(`${m.key}.title`)}
@@ -66,9 +65,8 @@ export function PlatformExpansionStrip() {
         </Link>
       </div>
 
-      <div className="mt-6 grid gap-6 lg:grid-cols-[1.4fr_1fr]">
+      <div className="mt-6">
         <ModuleColumn label={t("platformsLabel")} modules={PLATFORM_FLAGSHIP_MODULES} />
-        <ModuleColumn label={t("workspacesLabel")} modules={PLATFORM_WORKSPACE_MODULES} />
       </div>
     </div>
   );

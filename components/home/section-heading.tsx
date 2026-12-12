@@ -34,7 +34,7 @@ export function SectionHeading({
         id={id}
         className={cn(
           compact ? "heading-section-compact" : "heading-section",
-          "text-balance",
+          "whitespace-pre-line text-balance",
           dark ? "text-white" : "text-[#071225]"
         )}
       >

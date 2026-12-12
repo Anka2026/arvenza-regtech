@@ -134,7 +134,7 @@
     "status": {
       "available": "Yayında",
       "ready": "Kullanıma hazır",
-      "coreProduct": "Merkez Ürün",
+      "coreProduct": "",
       "pilot": "Erken Erişim",
       "comingSoon": "Yol Haritası",
       "roadmap": "Yol Haritası",
@@ -144,8 +144,8 @@
     "platformMenu": {
       "featuredLabel": "Öne çıkan ürün",
       "featuredTitle": "CBAM Calculation Engine",
-      "featuredBadge": "Merkez Ürün",
-      "featuredDescription": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt dosyası tek kontrollü iş akışında.",
+      "featuredBadge": "",
+      "featuredDescription": "Tedarikçi veri toplama, gömülü emisyon hesabı\nve beyana hazır CBAM kanıtı tek iş akışında.",
       "featuredCta": "Ürünü İncele",
       "modulesLabel": "Platform Modülleri",
       "modules": {
@@ -188,12 +188,12 @@
       },
       "viewSolutionsCta": "Tüm çözümleri inceleyin",
       "platformsLabel": "Uzman platformlar",
-      "workspacesLabel": "Operasyonel modüller"
+      "workspacesLabel": ""
     },
     "solutionsMenu": {
       "featuredLabel": "Öne Çıkan",
       "featuredTitle": "CBAM Calculation Engine",
-      "featuredBadge": "Merkez Ürün",
+      "featuredBadge": "",
       "areasLabel": "Çözüm alanları",
       "areas": {
         "cbam": "CBAM Calculation Engine",
@@ -216,7 +216,10 @@
         "automotive": "Otomotiv Tedarik Zincirleri",
         "electronics": "Elektronik & Bataryalar",
         "agriculture": "Tarım & Gıda",
-        "importers": "İthalatçılar & İhracatçılar"
+        "importers": "İthalatçılar & İhracatçılar",
+        "furniture": "Mobilya",
+        "paperPulp": "Kağıt & Selüloz",
+        "chemicals": "Kimya"
       }
     },
     "resourcesMenu": {
@@ -263,12 +266,12 @@
     "hero": {
       "eyebrow": "Arvenza RegTech",
       "platformTagline": "AB Sürdürülebilirlik Uyum Platformu",
-      "title": "Tedarikçi verisinden beyana hazır CBAM hesaplamalarına",
+      "title": "Tedarikçi verisinden\nbeyana hazır CBAM hesaplamalarına",
       "description": "Arvenza, ihracatçıların tedarikçi emisyon verilerini toplamasına, gömülü emisyonları hesaplamasına ve denetime hazır CBAM kanıt dosyası hazırlamasına tek yapılandırılmış iş akışı içinde destek olur.",
       "ctaPrimary": "Demo Planla",
       "ctaSecondary": "CBAM Calculation Engine'i Keşfet",
       "platformVision": "Arvenza RegTech; CBAM, PPWR, EUDR, Digital Product Passport ve tedarikçi kanıt iş akışlarını kapsayan AB Sürdürülebilirlik Uyum Platformu vizyonu üzerine inşa edilmiştir.",
-      "productBadge": "Çekirdek Ürün",
+      "productBadge": "",
       "signalsAriaLabel": "Temel iş akışı sinyalleri",
       "signals": {
         "regulatory": {
@@ -331,7 +334,7 @@
       }
     },
     "platformOverview": {
-      "eyebrow": "Merkez Ürün",
+      "eyebrow": "",
       "title": "CBAM Calculation Engine",
       "description": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt dosyası tek kontrollü iş akışında.",
       "cta": "Ürünü İncele",
@@ -341,8 +344,8 @@
       "eyebrow": "Arvenza platformları",
       "title": "Mevzuat ve standartlar için tasarlanmış uzman platformlar",
       "description": "CBAM gömülü emisyonlarından PPWR ambalaj uyumuna, EUDR özen yükümlülüğünden dijital ürün pasaportuna, tarımsal iklim programlarından kampüs sürdürülebilirliğine ve su verimliliğine—Arvenza, her mevzuatın ve standardın talep ettiği veriyi, kanıtı ve onay izini tek bir çalışma alanında toplar",
-      "maturityLegendAriaLabel": "Ürün olgunluk etiketleri",
-      "coreProductLabel": "Merkez Ürün",
+      "maturityLegendAriaLabel": "",
+      "coreProductLabel": "",
       "coreProductTitle": "CBAM Calculation Engine",
       "coreProductDescription": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt dosyası tek kontrollü iş akışında.",
       "coreProductCta": "Ürünü İncele",
@@ -1102,7 +1105,7 @@
       "ctaPrimary": "Demo talep edin"
     },
     "preview": {
-      "coreProductBadge": "Merkez Ürün",
+      "coreProductBadge": "",
       "coreProductTitle": "CBAM Calculation Engine",
       "status": "Hazır",
       "workflowLabel": "Demo iş akışı",
@@ -1372,7 +1375,7 @@
       }
     },
     "readyModule": {
-      "badge": "Merkez Ürün",
+      "badge": "",
       "title": "CBAM Calculation Engine",
       "description": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt dosyası tek kontrollü iş akışında.",
       "exploreCta": "CBAM Calculation Engine'i İncele",
@@ -1654,7 +1657,7 @@
   },
   "industriesPage": {
     "eyebrow": "Sektörler",
-    "title": "AB sürdürülebilirlik mevzuatıyla karşı karşıya olan sektörler için iş akışları",
+    "title": "AB sürdürülebilirlik mevzuatıyla\nkarşı karşıya olan sektörler",
     "description": "Arvenza RegTech; ihracatçıların, üreticilerin ve tedarik zinciri ekiplerinin CBAM ve daha geniş AB sürdürülebilirlik gereklilikleri için tedarikçi kanıtı, ürün verisi ve hesaplama iş akışlarını yapılandırmasına destek olur.",
     "fields": {
       "operationalChallenge": "Operasyonel zorluk",
@@ -1749,6 +1752,45 @@
         "regulatoryPressure": "Ticaret akışları ve CBAM kapsamındaki mallarda beyan hazırlığı",
         "sectorSignal": "CN kodu kapsam eşlemesi ve çok tedarikçili kanıt koordinasyonu",
         "operationalChallenge": "Beyan pencerelerinden önce tedarikçiler genelinde raporlama dönemi hazırlığını izlemek"
+      },
+      "furniture": {
+        "title": "Mobilya",
+        "regulatoryPressure": "ESPR ürün pasaportu ve ahşap tedarik zinciri izlenebilirliği",
+        "sectorSignal": "Malzeme bileşimi, geri dönüştürülmüş içerik ve orman kökenli girdi kanıtı",
+        "operationalChallenge": "Mobilya ürün ailelerinde pasaport alanları ile EUDR ahşap izlenebilirliğini aynı dosyada tutmak",
+        "workflowSteps": {
+          "step1": "Ürün ve malzeme kapsamını haritala",
+          "step2": "Ahşap ve bileşen tedarikçi kanıtını topla",
+          "step3": "Pasaport ve due diligence paketini hazırla"
+        },
+        "cta": "Demo Talep Et",
+        "secondaryCta": "DPP modülünü inceleyin"
+      },
+      "paperPulp": {
+        "title": "Kağıt ve Selüloz",
+        "regulatoryPressure": "PPWR ambalaj verisi ile orman ürünleri due diligence baskısı",
+        "sectorSignal": "Elyaf kökeni, geri dönüştürülmüş içerik ve ambalaj ürün ağacı dokümantasyonu",
+        "operationalChallenge": "Selüloz ve kağıt akışlarında PPWR ambalaj kanıtını EUDR izlenebilirliğiyle hizalamak",
+        "workflowSteps": {
+          "step1": "Elyaf ve ambalaj kapsamını yapılandır",
+          "step2": "Tedarikçi köken ve içerik kanıtını topla",
+          "step3": "PPWR ve due diligence paketini hazırla"
+        },
+        "cta": "Demo Talep Et",
+        "secondaryCta": "PPWR modülünü inceleyin"
+      },
+      "chemicals": {
+        "title": "Kimya",
+        "regulatoryPressure": "CBAM kapsamındaki gübre, hidrojen ve kimyasal ara ürün raporlaması",
+        "sectorSignal": "Tesis düzeyi emisyon girdileri, öncül kimyasallar ve çok tesisli kanıt koordinasyonu",
+        "operationalChallenge": "Çok tesisli kimya portföyünde gömülü emisyon hesabı ile beyan hazırlığını senkron tutmak",
+        "workflowSteps": {
+          "step1": "CN kodları ve tesisleri kapsamla",
+          "step2": "Öncül ve proses emisyon verisini topla",
+          "step3": "Beyana hazır kanıt dosyasını kilitle"
+        },
+        "cta": "Demo Talep Et",
+        "secondaryCta": "CBAM Calculation Engine'i İncele"
       }
     },
     "evidenceStrip": {
@@ -1782,7 +1824,7 @@
     },
     "sectors": {
       "label": "Hedef sektörler",
-      "title": "Altı sektör, tek kanıt operasyon modeli",
+      "title": "Dokuz sektör,\ntek kanıt operasyon modeli",
       "description": "Farklı sektörler için aynı kanıt mantığıyla yapılandırılmış regülasyon iş akışları"
     },
     "viewSectorWorkflow": "Sektör iş akışını inceleyin",
@@ -1810,7 +1852,7 @@
         "kvk": "KvK: 99787784"
       },
       "readyProduct": {
-        "label": "Merkez ürün",
+        "label": "Öne çıkan ürün",
         "title": "CBAM Calculation Engine"
       },
       "roadmapLogic": {
@@ -1909,7 +1951,7 @@
           "value": "Tedarikçi kanıtı ve dokümantasyon izlenebilirliği"
         },
         "readyProduct": {
-          "label": "Merkez ürün",
+          "label": "",
           "value": "CBAM Calculation Engine"
         },
         "roadmap": {

@@ -2,10 +2,13 @@
 
 import {
   ArrowLeftRight,
+  Armchair,
   Car,
   Cpu,
   Factory,
+  FlaskConical,
   Package,
+  ScrollText,
   Sprout,
   Workflow,
 } from "lucide-react";
@@ -55,6 +58,30 @@ const INDUSTRY_CONFIG = [
   {
     key: "importersExporters" as const,
     icon: ArrowLeftRight,
+    capabilities: [
+      { productKey: "cbamEngine" as const, status: "ready" as const },
+      { productKey: "cbamConsole" as const, status: "pilot" as const },
+    ],
+  },
+  {
+    key: "furniture" as const,
+    icon: Armchair,
+    capabilities: [
+      { productKey: "dpp" as const, status: "comingSoon" as const },
+      { productKey: "eudr" as const, status: "comingSoon" as const },
+    ],
+  },
+  {
+    key: "paperPulp" as const,
+    icon: ScrollText,
+    capabilities: [
+      { productKey: "ppwr" as const, status: "pilot" as const },
+      { productKey: "eudr" as const, status: "comingSoon" as const },
+    ],
+  },
+  {
+    key: "chemicals" as const,
+    icon: FlaskConical,
     capabilities: [
       { productKey: "cbamEngine" as const, status: "ready" as const },
       { productKey: "cbamConsole" as const, status: "pilot" as const },
@@ -112,7 +139,7 @@ export function IndustriesPage() {
           <FadeIn>
             <div className="industry-segment-head">
               <span className="industry-segment-badge">{t("sectors.label")}</span>
-              <h2 className="mt-3 text-[clamp(1.125rem,1.5vw+0.5rem,1.375rem)] font-bold tracking-[-0.02em] text-[#071225]">
+              <h2 className="mt-3 whitespace-pre-line text-[clamp(1.125rem,1.5vw+0.5rem,1.375rem)] font-bold tracking-[-0.02em] text-[#071225]">
                 {t("sectors.title")}
               </h2>
               <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#64748b] lg:text-[15px]">

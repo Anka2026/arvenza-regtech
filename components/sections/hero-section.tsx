@@ -33,7 +33,10 @@ export function HeroSection() {
               <p className="mt-3 text-sm font-semibold tracking-wide text-[#4338ca]">{t("platformTagline")}</p>
             </FadeIn>
             <FadeIn staticReveal>
-              <h1 id="hero-heading" className="heading-hero-gradient mt-4 text-balance lg:mt-5">
+              <h1
+                id="hero-heading"
+                className="heading-hero-gradient mt-4 whitespace-pre-line text-balance lg:mt-5"
+              >
                 {t("title")}
               </h1>
             </FadeIn>

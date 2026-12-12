@@ -3,13 +3,10 @@
 import { ArrowRight } from "lucide-react";
 import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/routing";
-import { NavStatusBadge } from "@/components/layout/nav/nav-status-badge";
 import { cn } from "@/lib/utils";
 import {
   PLATFORM_FLAGSHIP_MODULES,
   PLATFORM_READY_MODULE,
-  PLATFORM_SECONDARY_MODULES,
-  PLATFORM_WORKSPACE_MODULES,
   type PlatformModuleDefinition,
   type PlatformModuleRoute,
 } from "@/lib/platform-modules";
@@ -18,9 +15,10 @@ import type { Locale } from "@/i18n/routing";
 
 const ARCHITECTURE_LINK_KEYS = ["platformArchitecture", "evidenceModel", "calculationWorkflow"] as const;
 
+/** Solutions nav: CBAM featured separately + public flagships only (no supplier/ESG). */
 const SOLUTION_KEYS: { key: string; href: PlatformModuleRoute }[] = [
   { key: "cbam", href: PLATFORM_READY_MODULE.route },
-  ...PLATFORM_SECONDARY_MODULES.map((m) => ({ key: m.key, href: m.route })),
+  ...PLATFORM_FLAGSHIP_MODULES.map((m) => ({ key: m.key, href: m.route })),
 ];
 
 const INDUSTRY_KEYS: IndustryNavKey[] = [
@@ -30,6 +28,9 @@ const INDUSTRY_KEYS: IndustryNavKey[] = [
   "electronics",
   "agriculture",
   "importers",
+  "furniture",
+  "paperPulp",
+  "chemicals",
 ];
 
 const RESOURCE_KEYS = [
@@ -86,13 +87,12 @@ export function PlatformDropdownPanel({ onNavigate, className }: PanelProps) {
             {t("featuredLabel")}
           </p>
           <div className="nav-featured-card mt-3">
-            <div className="mb-2 flex flex-wrap items-center gap-2">
-              <NavStatusBadge status="coreProduct" label={t("featuredBadge")} />
-            </div>
             <h3 className="text-base font-semibold leading-snug text-[#071225] lg:text-[17px]">
               {t("featuredTitle")}
             </h3>
-            <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t("featuredDescription")}</p>
+            <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-[#64748b]">
+              {t("featuredDescription")}
+            </p>
             <Link
               href="/platform/cbam"
               onClick={onNavigate}
@@ -122,11 +122,6 @@ export function PlatformDropdownPanel({ onNavigate, className }: PanelProps) {
           </p>
           <ModuleNavList modules={PLATFORM_FLAGSHIP_MODULES} onNavigate={onNavigate} />
 
-          <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#64748b]">
-            {t("workspacesLabel")}
-          </p>
-          <ModuleNavList modules={PLATFORM_WORKSPACE_MODULES} onNavigate={onNavigate} />
-
           <Link
             href="/solutions"
             onClick={onNavigate}
@@ -151,10 +146,7 @@ export function SolutionsDropdownPanel({ onNavigate, className }: PanelProps) {
           {t("featuredLabel")}
         </p>
         <Link href="/platform/cbam" onClick={onNavigate} className="nav-featured-card-compact mt-2 block">
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="text-sm font-semibold text-[#071225]">{t("featuredTitle")}</span>
-            <NavStatusBadge status="coreProduct" label={t("featuredBadge")} />
-          </div>
+          <span className="text-sm font-semibold text-[#071225]">{t("featuredTitle")}</span>
         </Link>
         <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#64748b]">
           {t("areasLabel")}
@@ -180,7 +172,7 @@ export function IndustriesDropdownPanel({ onNavigate, className }: PanelProps) {
   const locale = useLocale() as Locale;
 
   return (
-    <div className={cn("nav-dropdown-panel w-[min(100vw-2rem,320px)]", className)}>
+    <div className={cn("nav-dropdown-panel w-[min(100vw-2rem,340px)]", className)}>
       <ul className="p-2">
         {INDUSTRY_KEYS.map((key) => (
           <li key={key}>

@@ -11,7 +11,6 @@ import { RegulationStrip } from "@/components/platform/regulation-strip";
 import {
   PLATFORM_FLAGSHIP_MODULES,
   PLATFORM_READY_MODULE,
-  PLATFORM_WORKSPACE_MODULES,
   type PlatformModuleDefinition,
   type PlatformModuleKey,
 } from "@/lib/platform-modules";
@@ -45,11 +44,8 @@ const MODULE_ICONS: Record<PlatformModuleKey, typeof TreePine> = {
   waterEfficiency: Droplets,
 };
 
-/** Home portfolio: flagships + console; supplier/ESG stay off the home surface. */
-const HOME_PORTFOLIO_MODULES: PlatformModuleDefinition[] = [
-  ...PLATFORM_FLAGSHIP_MODULES,
-  ...PLATFORM_WORKSPACE_MODULES.filter((m) => m.key === "cbamComplianceConsole"),
-];
+/** Home portfolio: public flagships only (Console included; supplier/ESG off-surface). */
+const HOME_PORTFOLIO_MODULES: PlatformModuleDefinition[] = [...PLATFORM_FLAGSHIP_MODULES];
 
 function PortfolioGrid({ modules }: { modules: readonly PlatformModuleDefinition[] }) {
   const t = useTranslations("home.platformRoadmap");
@@ -122,7 +118,6 @@ export function PlatformRoadmapSection() {
               <div className="home-portfolio-icon">
                 <Calculator className="h-[18px] w-[18px] text-[#A78BFA]" aria-hidden="true" />
               </div>
-              <span className="badge-core-product">{t("coreProductLabel")}</span>
             </div>
             <h3 className="text-lg font-semibold text-[#F8FAFC] lg:text-xl">{t("coreProductTitle")}</h3>
             <p className="mt-2 text-sm leading-relaxed text-[#94A3B8] lg:text-[15px]">

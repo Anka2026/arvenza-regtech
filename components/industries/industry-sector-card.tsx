@@ -42,6 +42,9 @@ const ACCENT_CLASS: Record<IndustryKey, string> = {
   electronicsBatteries: "industry-card-accent-electronics",
   agricultureFood: "industry-card-accent-agri",
   importersExporters: "industry-card-accent-trade",
+  furniture: "industry-card-accent-furniture",
+  paperPulp: "industry-card-accent-paper",
+  chemicals: "industry-card-accent-chemicals",
 };
 
 export interface IndustrySectorCardProps {

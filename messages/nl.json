@@ -129,7 +129,7 @@
     "status": {
       "available": "Beschikbaar",
       "ready": "Gereed",
-      "coreProduct": "Kernproduct",
+      "coreProduct": "",
       "pilot": "Vroege Toegang",
       "comingSoon": "Roadmap",
       "roadmap": "Roadmap",
@@ -139,8 +139,8 @@
     "platformMenu": {
       "featuredLabel": "Uitgelicht product",
       "featuredTitle": "CBAM Calculation Engine",
-      "featuredBadge": "Kernproduct",
-      "featuredDescription": "Leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en aangifteklare CBAM-bewijsdossiers in één gecontroleerde workflow.",
+      "featuredBadge": "",
+      "featuredDescription": "Leveranciersdata, berekening van ingebedde emissies\nen aangifteklare CBAM-bewijslast in één workflow.",
       "featuredCta": "Product bekijken",
       "modulesLabel": "Platformmodules",
       "modules": {
@@ -183,12 +183,12 @@
       },
       "viewSolutionsCta": "Alle oplossingen bekijken",
       "platformsLabel": "Specialistische platforms",
-      "workspacesLabel": "Operationele modules"
+      "workspacesLabel": ""
     },
     "solutionsMenu": {
       "featuredLabel": "Uitgelicht",
       "featuredTitle": "CBAM Calculation Engine",
-      "featuredBadge": "Kernproduct",
+      "featuredBadge": "",
       "areasLabel": "Oplossingsgebieden",
       "areas": {
         "cbam": "CBAM Calculation Engine",
@@ -211,7 +211,10 @@
         "automotive": "Automotive Supply Chains",
         "electronics": "Elektronica & Batterijen",
         "agriculture": "Landbouw & Voeding",
-        "importers": "Importeurs & Exporteurs"
+        "importers": "Importeurs & Exporteurs",
+        "furniture": "Meubels",
+        "paperPulp": "Papier & Pulp",
+        "chemicals": "Chemie"
       }
     },
     "resourcesMenu": {
@@ -258,12 +261,12 @@
     "hero": {
       "eyebrow": "Arvenza RegTech",
       "platformTagline": "EU-platform voor duurzaamheidscompliance",
-      "title": "CBAM-compliance, van leveranciersdata tot aangifteklare berekeningen",
+      "title": "Van leveranciersdata naar\naangifteklare CBAM-berekeningen",
       "description": "Arvenza helpt exporteurs leveranciersemissiedata te verzamelen, embedded emissions te berekenen en auditklare CBAM-bewijsstukken voor te bereiden — in één gestructureerde workflow.",
       "ctaPrimary": "Demo plannen",
       "ctaSecondary": "CBAM Calculation Engine bekijken",
       "platformVision": "Arvenza RegTech is gebouwd op de EU-platform voor duurzaamheidscompliance-visie — met CBAM, PPWR, EUDR, Digital Product Passport en supplier evidence workflows.",
-      "productBadge": "Kernproduct",
+      "productBadge": "",
       "signalsAriaLabel": "Kernworkflowsignalen",
       "signals": {
         "regulatory": {
@@ -326,7 +329,7 @@
       }
     },
     "platformOverview": {
-      "eyebrow": "Kernproduct",
+      "eyebrow": "",
       "title": "CBAM Calculation Engine",
       "description": "Leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en aangifteklare CBAM-bewijsdossiers in één gecontroleerde workflow.",
       "cta": "Product bekijken",
@@ -336,8 +339,8 @@
       "eyebrow": "Arvenza-platforms",
       "title": "Specialistische platforms, ontworpen voor regelgeving en normen",
       "description": "Van CBAM-ingebedde emissies tot PPWR-verpakkingscompliance, van EUDR-zorgvuldigheid tot digitale productpaspoorten, van agrarische klimaatprogramma's tot campusduurzaamheid en waterefficiëntie—Arvenza brengt de data, het bewijs en het goedkeuringsspoor die elke verordening en norm vraagt samen in één werkomgeving",
-      "maturityLegendAriaLabel": "Productrijpheidlabels",
-      "coreProductLabel": "Kernproduct",
+      "maturityLegendAriaLabel": "",
+      "coreProductLabel": "",
       "coreProductTitle": "CBAM Calculation Engine",
       "coreProductDescription": "Leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en aangifteklare CBAM-bewijsdossiers in één gecontroleerde workflow.",
       "coreProductCta": "Product bekijken",
@@ -1101,7 +1104,7 @@
       "ctaPrimary": "Demo aanvragen"
     },
     "preview": {
-      "coreProductBadge": "Kernproduct",
+      "coreProductBadge": "",
       "coreProductTitle": "CBAM Calculation Engine",
       "status": "Gereed",
       "workflowLabel": "Demoworkflow",
@@ -1370,7 +1373,7 @@
       }
     },
     "readyModule": {
-      "badge": "Kernproduct",
+      "badge": "",
       "title": "CBAM Calculation Engine",
       "description": "Leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en aangifteklare CBAM-bewijsdossiers in één gecontroleerde workflow.",
       "exploreCta": "CBAM Calculation Engine bekijken",
@@ -1652,7 +1655,7 @@
   },
   "industriesPage": {
     "eyebrow": "Sectoren",
-    "title": "Sectorworkflows voor EU-duurzaamheidsregelgeving",
+    "title": "Sectorworkflows voor\nEU-duurzaamheidsregelgeving",
     "description": "Arvenza RegTech helpt exporteurs, producenten en supply-chainteams bij het structureren van leveranciersbewijs, productdata en berekeningsworkflows voor CBAM en bredere EU-duurzaamheidsvereisten.",
     "fields": {
       "operationalChallenge": "Operationele uitdaging",
@@ -1747,6 +1750,45 @@
         "regulatoryPressure": "CBAM-aangiftegereedheid over handelsstromen en goederen binnen toepassingsgebied",
         "sectorSignal": "CN-code-scope mapping en multi-leveranciersbewijscoördinatie",
         "operationalChallenge": "Rapportagecyclusgereedheid over leveranciers monitoren vóór aangiftetijdvensters"
+      },
+      "furniture": {
+        "title": "Meubels",
+        "regulatoryPressure": "ESPR-productpaspoort en traceerbaarheid in houtleveringsketens",
+        "sectorSignal": "Materiële samenstelling, gerecyclede inhoud en bewijs van bosherkomst",
+        "operationalChallenge": "Paspoortvelden en EUDR-houtzorgvuldigheid afstemmen over meubelproductfamilies",
+        "workflowSteps": {
+          "step1": "Product- en materiaalscope in kaart brengen",
+          "step2": "Hout- en componentenbewijs verzamelen",
+          "step3": "Paspoort- en due-diligencepakketten voorbereiden"
+        },
+        "cta": "Demo plannen",
+        "secondaryCta": "DPP-module bekijken"
+      },
+      "paperPulp": {
+        "title": "Papier & Pulp",
+        "regulatoryPressure": "PPWR-verpakkingsdata met due diligence voor bosproducten",
+        "sectorSignal": "Vezelherkomst, gerecyclede inhoud en verpakkings-BOM-documentatie",
+        "operationalChallenge": "PPWR-verpakkingsbewijs afstemmen op EUDR-traceerbaarheid in pulp- en papierstromen",
+        "workflowSteps": {
+          "step1": "Vezel- en verpakkingsscope structureren",
+          "step2": "Herkomst- en inhoudsbewijs verzamelen",
+          "step3": "PPWR- en due-diligencepakketten voorbereiden"
+        },
+        "cta": "Demo plannen",
+        "secondaryCta": "PPWR-module bekijken"
+      },
+      "chemicals": {
+        "title": "Chemie",
+        "regulatoryPressure": "CBAM-rapportage voor meststoffen, waterstof en chemische intermediairen",
+        "sectorSignal": "Installatieniveau-emissies, precursorchemicaliën en multi-site bewijs",
+        "operationalChallenge": "Berekening van ingebedde emissies en aangiftegereedheid synchroon houden over chemiesites",
+        "workflowSteps": {
+          "step1": "CN-codes en installaties scopen",
+          "step2": "Precursor- en procesemissies verzamelen",
+          "step3": "Aangifteklare bewijsdossiers vastzetten"
+        },
+        "cta": "Demo plannen",
+        "secondaryCta": "CBAM Calculation Engine bekijken"
       }
     },
     "evidenceStrip": {
@@ -1780,7 +1822,7 @@
     },
     "sectors": {
       "label": "Doelsectoren",
-      "title": "Zes sectoren, één bewijsoperatiemodel",
+      "title": "Negen sectoren,\néén bewijsoperatiemodel",
       "description": "Gestructureerde regelgevingsworkflows voor verschillende sectoren met dezelfde bewijslogica"
     },
     "viewSectorWorkflow": "Sectorworkflow bekijken",
@@ -1808,7 +1850,7 @@
         "kvk": "KvK: 99787784"
       },
       "readyProduct": {
-        "label": "Kernproduct",
+        "label": "Uitgelicht product",
         "title": "CBAM Calculation Engine"
       },
       "roadmapLogic": {
@@ -1907,7 +1949,7 @@
           "value": "Leveranciersbewijs en documentatietraceerbaarheid"
         },
         "readyProduct": {
-          "label": "Kernproduct",
+          "label": "",
           "value": "CBAM Calculation Engine"
         },
         "roadmap": {

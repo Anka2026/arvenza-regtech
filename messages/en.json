@@ -129,7 +129,7 @@
     "status": {
       "available": "Available",
       "ready": "Ready",
-      "coreProduct": "Core Product",
+      "coreProduct": "",
       "pilot": "Early Access",
       "comingSoon": "Roadmap",
       "roadmap": "Roadmap",
@@ -139,8 +139,8 @@
     "platformMenu": {
       "featuredLabel": "Featured product",
       "featuredTitle": "CBAM Calculation Engine",
-      "featuredBadge": "Core Product",
-      "featuredDescription": "Supplier data collection, embedded emissions calculation, methodology traceability and declaration-ready CBAM evidence in one controlled workflow.",
+      "featuredBadge": "",
+      "featuredDescription": "Supplier data, embedded emissions calculation\nand declaration-ready CBAM evidence in one flow.",
       "featuredCta": "Explore Product",
       "modulesLabel": "Platform Modules",
       "modules": {
@@ -183,12 +183,12 @@
       },
       "viewSolutionsCta": "View all solutions",
       "platformsLabel": "Specialist platforms",
-      "workspacesLabel": "Operational modules"
+      "workspacesLabel": ""
     },
     "solutionsMenu": {
       "featuredLabel": "Featured",
       "featuredTitle": "CBAM Calculation Engine",
-      "featuredBadge": "Core Product",
+      "featuredBadge": "",
       "areasLabel": "Solution areas",
       "areas": {
         "cbam": "CBAM Calculation Engine",
@@ -211,7 +211,10 @@
         "automotive": "Automotive Supply Chains",
         "electronics": "Electronics & Batteries",
         "agriculture": "Agriculture & Food",
-        "importers": "Importers & Exporters"
+        "importers": "Importers & Exporters",
+        "furniture": "Furniture",
+        "paperPulp": "Paper & Pulp",
+        "chemicals": "Chemicals"
       }
     },
     "resourcesMenu": {
@@ -258,12 +261,12 @@
     "hero": {
       "eyebrow": "Arvenza RegTech",
       "platformTagline": "EU Sustainability Compliance Platform",
-      "title": "CBAM compliance, from supplier data to declaration-ready calculations",
+      "title": "From supplier data to\ndeclaration-ready CBAM calculations",
       "description": "Arvenza helps exporters collect supplier emission data, calculate embedded emissions and prepare audit-ready CBAM evidence — within a single structured workflow.",
       "ctaPrimary": "Book a Demo",
       "ctaSecondary": "Explore CBAM Calculation Engine",
       "platformVision": "Arvenza RegTech is built on the EU Sustainability Compliance Platform vision — covering CBAM, PPWR, EUDR, Digital Product Passport and supplier evidence workflows.",
-      "productBadge": "Core Product",
+      "productBadge": "",
       "signalsAriaLabel": "Core workflow signals",
       "signals": {
         "regulatory": {
@@ -326,7 +329,7 @@
       }
     },
     "platformOverview": {
-      "eyebrow": "Core Product",
+      "eyebrow": "",
       "title": "CBAM Calculation Engine",
       "description": "Supplier data collection, embedded emissions calculation, methodology traceability and declaration-ready CBAM evidence in one controlled workflow.",
       "cta": "Explore Product",
@@ -336,8 +339,8 @@
       "eyebrow": "Arvenza platforms",
       "title": "Specialist platforms engineered for regulations and standards",
       "description": "From CBAM embedded emissions to PPWR packaging compliance, from EUDR due diligence to digital product passports, from agricultural climate programmes to campus sustainability and water efficiency—Arvenza brings the data, evidence and approval trail each regulation and standard demands into one workspace",
-      "maturityLegendAriaLabel": "Product maturity labels",
-      "coreProductLabel": "Core Product",
+      "maturityLegendAriaLabel": "",
+      "coreProductLabel": "",
       "coreProductTitle": "CBAM Calculation Engine",
       "coreProductDescription": "Supplier data collection, embedded emissions calculation, methodology traceability and declaration-ready CBAM evidence in one controlled workflow.",
       "coreProductCta": "Explore Product",
@@ -1097,7 +1100,7 @@
       "ctaPrimary": "Request a demo"
     },
     "preview": {
-      "coreProductBadge": "Core Product",
+      "coreProductBadge": "",
       "coreProductTitle": "CBAM Calculation Engine",
       "status": "Ready",
       "workflowLabel": "Demo workflow",
@@ -1372,7 +1375,7 @@
       }
     },
     "readyModule": {
-      "badge": "Core Product",
+      "badge": "",
       "title": "CBAM Calculation Engine",
       "description": "Supplier data collection, embedded emissions calculation, methodology traceability and declaration-ready CBAM evidence in one controlled workflow.",
       "exploreCta": "Explore CBAM Calculation Engine",
@@ -1648,7 +1651,7 @@
   },
   "industriesPage": {
     "eyebrow": "Industries",
-    "title": "Sector workflows for EU sustainability regulation",
+    "title": "Sector workflows for\nEU sustainability regulation",
     "description": "Arvenza RegTech helps exporters, manufacturers and supply-chain teams structure supplier evidence, product data and calculation workflows for CBAM and broader EU sustainability requirements.",
     "fields": {
       "operationalChallenge": "Operational challenge",
@@ -1743,6 +1746,45 @@
         "regulatoryPressure": "CBAM declaration readiness across trade flows and goods in scope",
         "sectorSignal": "CN-code scope mapping and multi-supplier evidence coordination",
         "operationalChallenge": "Monitoring reporting-cycle readiness across suppliers before declaration windows"
+      },
+      "furniture": {
+        "title": "Furniture",
+        "regulatoryPressure": "ESPR product passport and timber-supply traceability pressure",
+        "sectorSignal": "Material composition, recycled content and forest-origin evidence",
+        "operationalChallenge": "Keeping passport fields and EUDR timber diligence aligned across furniture product families",
+        "workflowSteps": {
+          "step1": "Map product and material scope",
+          "step2": "Collect timber and component evidence",
+          "step3": "Prepare passport and diligence packs"
+        },
+        "cta": "Book a Demo",
+        "secondaryCta": "View DPP module"
+      },
+      "paperPulp": {
+        "title": "Paper & Pulp",
+        "regulatoryPressure": "PPWR packaging data with forest-product diligence pressure",
+        "sectorSignal": "Fibre origin, recycled content and packaging BOM documentation",
+        "operationalChallenge": "Aligning PPWR packaging evidence with EUDR traceability across pulp and paper flows",
+        "workflowSteps": {
+          "step1": "Structure fibre and packaging scope",
+          "step2": "Collect origin and content evidence",
+          "step3": "Prepare PPWR and diligence packs"
+        },
+        "cta": "Book a Demo",
+        "secondaryCta": "View PPWR module"
+      },
+      "chemicals": {
+        "title": "Chemicals",
+        "regulatoryPressure": "CBAM reporting for fertilisers, hydrogen and chemical intermediates",
+        "sectorSignal": "Installation-level emissions, precursor chemicals and multi-site evidence",
+        "operationalChallenge": "Keeping embedded-emissions calculation and declaration readiness in sync across chemical sites",
+        "workflowSteps": {
+          "step1": "Scope CN codes and installations",
+          "step2": "Collect precursor and process emissions",
+          "step3": "Lock declaration-ready evidence packs"
+        },
+        "cta": "Book a Demo",
+        "secondaryCta": "Explore CBAM Calculation Engine"
       }
     },
     "evidenceStrip": {
@@ -1776,7 +1818,7 @@
     },
     "sectors": {
       "label": "Target sectors",
-      "title": "Six sectors, one evidence operating model",
+      "title": "Nine sectors,\none evidence operating model",
       "description": "Structured regulation workflows for different sectors using the same evidence logic"
     },
     "viewSectorWorkflow": "View sector workflow"
@@ -1796,7 +1838,7 @@
         "kvk": "KvK: 99787784"
       },
       "readyProduct": {
-        "label": "Core product",
+        "label": "Featured product",
         "title": "CBAM Calculation Engine"
       },
       "roadmapLogic": {

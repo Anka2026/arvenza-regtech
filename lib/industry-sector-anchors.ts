@@ -6,7 +6,10 @@ export type IndustrySectorKey =
   | "packagingFmcg"
   | "electronicsBatteries"
   | "agricultureFood"
-  | "importersExporters";
+  | "importersExporters"
+  | "furniture"
+  | "paperPulp"
+  | "chemicals";
 
 export type IndustryNavKey =
   | "steelAluminium"
@@ -14,7 +17,10 @@ export type IndustryNavKey =
   | "packagingFmcg"
   | "electronics"
   | "agriculture"
-  | "importers";
+  | "importers"
+  | "furniture"
+  | "paperPulp"
+  | "chemicals";
 
 const INDUSTRY_SECTOR_ANCHORS: Record<Locale, Record<IndustrySectorKey, string>> = {
   en: {
@@ -24,6 +30,9 @@ const INDUSTRY_SECTOR_ANCHORS: Record<Locale, Record<IndustrySectorKey, string>>
     electronicsBatteries: "electronics-batteries",
     agricultureFood: "agriculture-food",
     importersExporters: "importers-exporters",
+    furniture: "furniture",
+    paperPulp: "paper-pulp",
+    chemicals: "chemicals",
   },
   tr: {
     steelAluminium: "celik-aluminyum",
@@ -32,6 +41,9 @@ const INDUSTRY_SECTOR_ANCHORS: Record<Locale, Record<IndustrySectorKey, string>>
     electronicsBatteries: "elektronik-piller",
     agricultureFood: "tarim-gida",
     importersExporters: "ithalatci-ihracatci",
+    furniture: "mobilya",
+    paperPulp: "kagit-seluloz",
+    chemicals: "kimya",
   },
   nl: {
     steelAluminium: "staal-aluminium",
@@ -40,6 +52,9 @@ const INDUSTRY_SECTOR_ANCHORS: Record<Locale, Record<IndustrySectorKey, string>>
     electronicsBatteries: "elektronica-batterijen",
     agricultureFood: "landbouw-voeding",
     importersExporters: "importeurs-exporteurs",
+    furniture: "meubels",
+    paperPulp: "papier-pulp",
+    chemicals: "chemie",
   },
 };
 
@@ -50,6 +65,9 @@ const NAV_TO_SECTOR: Record<IndustryNavKey, IndustrySectorKey> = {
   electronics: "electronicsBatteries",
   agriculture: "agricultureFood",
   importers: "importersExporters",
+  furniture: "furniture",
+  paperPulp: "paperPulp",
+  chemicals: "chemicals",
 };
 
 export function industrySectorAnchor(

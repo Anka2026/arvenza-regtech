@@ -11,7 +11,6 @@ import { RegulationStrip } from "@/components/platform/regulation-strip";
 import { SolutionShowcaseCard } from "@/components/solutions/solution-showcase-card";
 import {
   PLATFORM_FLAGSHIP_MODULES,
-  PLATFORM_WORKSPACE_MODULES,
   resolveModuleScreenshotPath,
   type PlatformModuleKey,
 } from "@/lib/platform-modules";
@@ -19,7 +18,6 @@ import { solutionKeysForModules } from "@/lib/solution-modules";
 
 const HERO_CHIP_KEYS = ["item1", "item2", "item3"] as const;
 const PLATFORM_KEYS = solutionKeysForModules(PLATFORM_FLAGSHIP_MODULES);
-const WORKSPACE_KEYS = solutionKeysForModules(PLATFORM_WORKSPACE_MODULES);
 const HERO_COLLAGE: PlatformModuleKey[] = ["cbamCalc", "eudr", "dpp"];
 const REGULATION_COUNT = 6;
 
@@ -65,7 +63,6 @@ export function SolutionsPage() {
   const stats = [
     { value: PLATFORM_KEYS.length + 1, label: t("stats.platforms") },
     { value: REGULATION_COUNT, label: t("stats.regulations") },
-    { value: WORKSPACE_KEYS.length, label: t("stats.workspaces") },
   ];
 
   return (
@@ -147,27 +144,6 @@ export function SolutionsPage() {
           <div className="solution-showcase-grid mt-6">
             {PLATFORM_KEYS.map((key, i) => (
               <FadeIn key={key} delay={0.04 + (i % 3) * 0.05} className="h-full">
-                <SolutionShowcaseCard solutionKey={key} />
-              </FadeIn>
-            ))}
-          </div>
-        </PageContainer>
-        <SectionWaveEdge />
-      </FullBleedSection>
-
-      <FullBleedSection className="section-muted solutions-workspaces-section page-end-cap">
-        <OrbitWaveMotif variant="muted" orbitAlign="left" />
-        <PageContainer className="section-content min-w-0 page-section-y">
-          <FadeIn>
-            <SegmentHead
-              eyebrow={tShared("workspaces.eyebrow")}
-              title={tShared("workspaces.title")}
-              description={tShared("workspaces.description")}
-            />
-          </FadeIn>
-          <div className="solution-showcase-grid mt-8">
-            {WORKSPACE_KEYS.map((key, i) => (
-              <FadeIn key={key} delay={0.04 + i * 0.05} className="h-full">
                 <SolutionShowcaseCard solutionKey={key} />
               </FadeIn>
             ))}
