@@ -9,9 +9,9 @@ interface PageCtaBandProps {
   title: string;
   description?: string;
   primaryLabel: string;
-  primaryHref: "/demo" | "/platform/cbam" | "/platform" | "/resources";
+  primaryHref: "/demo" | "/platform/cbam" | "/solutions" | "/resources";
   secondaryLabel?: string;
-  secondaryHref?: "/demo" | "/platform/cbam" | "/platform" | "/resources" | "/solutions";
+  secondaryHref?: "/demo" | "/platform/cbam" | "/solutions" | "/resources" | "/resources/cbam-cn-scope-checker";
   className?: string;
 }
 
@@ -55,8 +55,8 @@ export function PageCtaBand({
               <Link
                 href={secondaryHref}
                 className={cn(
-                  buttonVariants({ variant: "accent-outline", size: "lg" }),
-                  "w-full border-white/40 bg-transparent text-white hover:bg-white/10 sm:w-auto"
+                  buttonVariants({ variant: "inverse", size: "lg" }),
+                  "w-full sm:w-auto"
                 )}
               >
                 {secondaryLabel}

@@ -5,6 +5,7 @@ import { Link } from "@/i18n/routing";
 import { buttonVariants } from "@/components/ui/button";
 import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-motif";
 import { FadeIn } from "@/components/ui/fade-in";
+import { TheaterHero } from "@/components/ui/theater-hero";
 import { CbamProductShowcase } from "@/components/platform/cbam/cbam-product-showcase";
 import { CbamKeyFacts } from "@/components/platform/cbam/cbam-key-facts";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
@@ -46,75 +47,47 @@ export function CbamPlatformPage() {
   const tShared = useTranslations("platformModules.shared");
   return (
     <div className="cbam-platform-page">
-      <section aria-labelledby="cbam-hero-heading" className="section-hero-light">
-        <div className="pointer-events-none absolute inset-0 bg-grid-dots opacity-[0.35]" aria-hidden="true" />
-        <div className="pointer-events-none absolute -left-24 top-16 h-72 w-72 rounded-full hero-glow-purple blur-3xl" aria-hidden="true" />
-        <div className="pointer-events-none absolute -right-16 bottom-8 h-64 w-64 rounded-full hero-glow-cyan blur-3xl" aria-hidden="true" />
-        <OrbitWaveMotif variant="hero" showOrbit showWaves />
-
-        <PageContainer className="section-content min-w-0 page-hero-bottom page-hero-top">
-          <div className="grid w-full min-w-0 grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-10">
-            <div className="min-w-0 max-w-[540px]">
-              <FadeIn immediate>
-                <p className="eyebrow-pill">{t("hero.eyebrow")}</p>
-              </FadeIn>
-              <FadeIn immediate delay={0.06}>
-                <h1 id="cbam-hero-heading" className="heading-hero-gradient mt-4 text-balance lg:mt-5">
-                  {t("hero.title")}
-                </h1>
-              </FadeIn>
-              <FadeIn immediate delay={0.12}>
-                <p className="body-lead-hero mt-4 lg:mt-5">{t("hero.description")}</p>
-              </FadeIn>
-              <FadeIn immediate delay={0.18}>
-                <ul className="mt-5 space-y-2" aria-label={t("hero.trustBulletsAriaLabel")}>
-                  {trustBulletKeys.map((key) => (
-                    <li key={key} className="flex items-start gap-2.5 text-sm text-[#475569]">
-                      <span
-                        className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-[#7c3aed]/10 ring-1 ring-[#7c3aed]/18"
-                        aria-hidden="true"
-                      >
-                        <Check className="h-3 w-3 text-[#7c3aed]" />
-                      </span>
-                      <span>{t(`hero.trustBullets.${key}`)}</span>
-                    </li>
-                  ))}
-                </ul>
-              </FadeIn>
-              <FadeIn immediate delay={0.24}>
-                <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
-                  <Link
-                    href="/demo"
-                    className={cn(buttonVariants({ variant: "default", size: "default" }), "w-full sm:w-auto")}
-                  >
-                    {t("hero.ctaPrimary")}
-                  </Link>
-                  <a
-                    href="#workflow"
-                    className={cn(
-                      buttonVariants({ variant: "accent-outline", size: "default" }),
-                      "w-full sm:w-auto"
-                    )}
-                  >
-                    {t("hero.ctaSecondary")}
-                  </a>
-                </div>
-              </FadeIn>
-            </div>
-
-            <FadeIn immediate delay={0.12} direction="none" className="relative flex min-w-0 w-full justify-center lg:justify-end">
-              <CbamProductShowcase
-                variant="hero"
-                focus="full"
-                alt={t("hero.screenshotAlt")}
-                priority
-                className="w-full"
-              />
+      <TheaterHero labelledBy="cbam-hero-heading">
+        <div className="grid w-full min-w-0 grid-cols-1 items-center gap-12 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
+          <div className="min-w-0">
+            <FadeIn immediate>
+              <p className="theater-eyebrow">{t("hero.eyebrow")}</p>
+              <h1 id="cbam-hero-heading" className="theater-title">
+                {t("hero.title")}
+              </h1>
+            </FadeIn>
+            <FadeIn immediate delay={0.08}>
+              <p className="theater-lead">{t("hero.description")}</p>
+            </FadeIn>
+            <FadeIn immediate delay={0.14}>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
+                <Link href="/demo" className={cn(buttonVariants({ variant: "default", size: "lg" }), "w-full sm:w-auto")}>
+                  {t("hero.ctaPrimary")}
+                </Link>
+                <a href="#workflow" className={cn(buttonVariants({ variant: "inverse", size: "lg" }), "w-full sm:w-auto")}>
+                  {t("hero.ctaSecondary")}
+                </a>
+              </div>
+            </FadeIn>
+            <FadeIn immediate delay={0.2}>
+              <ul className="theater-facts theater-facts-2" aria-label={t("hero.trustBulletsAriaLabel")}>
+                {trustBulletKeys.map((key) => (
+                  <li key={key}>
+                    <Check strokeWidth={2.4} aria-hidden="true" />
+                    <span>{t(`hero.trustBullets.${key}`)}</span>
+                  </li>
+                ))}
+              </ul>
             </FadeIn>
           </div>
-        </PageContainer>
-        <SectionWaveEdge className="opacity-40" />
-      </section>
+
+          <FadeIn immediate delay={0.12} direction="none" className="relative min-w-0 w-full">
+            <div className="theater-stage-frame">
+              <CbamProductShowcase variant="hero" focus="full" alt={t("hero.screenshotAlt")} priority className="w-full" />
+            </div>
+          </FadeIn>
+        </div>
+      </TheaterHero>
 
       <CbamKeyFacts />
 
