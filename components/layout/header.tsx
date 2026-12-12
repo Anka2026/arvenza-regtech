@@ -9,7 +9,6 @@ import { HeaderLogo } from "@/components/brand/logo";
 import { buttonVariants } from "@/components/ui/button";
 import { PageContainer } from "@/components/layout/page-container";
 import {
-  PlatformDropdownPanel,
   SolutionsDropdownPanel,
   IndustriesDropdownPanel,
   ResourcesDropdownPanel,
@@ -24,13 +23,9 @@ const localeLabels: Record<Locale, string> = {
   nl: "NL",
 };
 
-type NavDropdownKey = "platform" | "solutions" | "industries" | "resources" | "company";
+type NavDropdownKey = "solutions" | "industries" | "resources" | "company";
 
-const NAV_HREFS: Record<
-  NavDropdownKey,
-  "/platform" | "/solutions" | "/industries" | "/resources" | "/company"
-> = {
-  platform: "/platform",
+const NAV_HREFS: Record<NavDropdownKey, "/solutions" | "/industries" | "/resources" | "/company"> = {
   solutions: "/solutions",
   industries: "/industries",
   resources: "/resources",
@@ -44,8 +39,7 @@ const NAV_DROPDOWNS: {
   align?: "center" | "start";
 }[] = [
   { key: "company", labelKey: "company", activePaths: ["/company", "/contact"] },
-  { key: "platform", labelKey: "platform", activePaths: ["/platform"] },
-  { key: "solutions", labelKey: "solutions", activePaths: ["/solutions"] },
+  { key: "solutions", labelKey: "solutions", activePaths: ["/solutions", "/platform"] },
   { key: "industries", labelKey: "industries", activePaths: ["/industries"] },
   { key: "resources", labelKey: "resources", activePaths: ["/resources", "/regulations"] },
 ];
@@ -54,7 +48,6 @@ const DROPDOWN_PANELS: Record<
   NavDropdownKey,
   ComponentType<{ onNavigate?: () => void; className?: string }>
 > = {
-  platform: PlatformDropdownPanel,
   solutions: SolutionsDropdownPanel,
   industries: IndustriesDropdownPanel,
   resources: ResourcesDropdownPanel,

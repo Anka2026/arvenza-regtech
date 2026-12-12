@@ -1,27 +1,13 @@
 export const runtime = 'edge';
 
-import { setRequestLocale } from "next-intl/server";
-import type { Metadata } from "next";
-import { pageMetadata } from "@/lib/seo";
-import { getTranslations } from "next-intl/server";
-import { PlatformHubPage } from "@/components/pages/platform-hub-page";
+import { permanentRedirect } from "next/navigation";
 
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}): Promise<Metadata> {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "metadata.platform" });
-  return pageMetadata({ locale, path: "/platform", title: t("title"), description: t("description") });
-}
-
+/** The Platform hub merged into Solutions; module routes under /platform/* remain. */
 export default async function PlatformPage({
   params,
 }: {
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  setRequestLocale(locale);
-  return <PlatformHubPage />;
+  permanentRedirect(`/${locale}/solutions`);
 }

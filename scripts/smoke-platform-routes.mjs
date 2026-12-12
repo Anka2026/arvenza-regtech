@@ -4,7 +4,7 @@ import puppeteer from "puppeteer";
 
 const BASE = process.env.SMOKE_BASE_URL ?? "http://localhost:3028";
 const LOCALES = ["en", "tr", "nl"];
-const EXTRA_PATHS = ["", "/platform", "/solutions", "/demo", "/company", "/industries"];
+const EXTRA_PATHS = ["", "/solutions", "/demo", "/company", "/industries", "/trust", "/resources"];
 const MODULE_SLUGS = [
   "cbam",
   "cbam-atlas",
@@ -21,7 +21,7 @@ const MODULE_SLUGS = [
 const ALL_PATHS = [...EXTRA_PATHS, ...MODULE_SLUGS.map((slug) => `/platform/${slug}`)];
 const PATHS = process.env.SMOKE_PATHS ? process.env.SMOKE_PATHS.split(",") : ALL_PATHS;
 const RAW_KEY_PATTERN =
-  /\b(?:platformModules|softwareShared|platformHub|solutionsPage|home|nav|metadata)\.[a-zA-Z0-9_]+\.[a-zA-Z0-9_.]+/g;
+  /\b(?:platformModules|softwareShared|platformHub|solutionsHub|solutionsPage|home|nav|metadata|demo|companyPage)\.[a-zA-Z0-9_]+\.[a-zA-Z0-9_.]+/g;
 
 async function checkRoute(page, locale, routePath) {
   const url = `${BASE}/${locale}${routePath}`;

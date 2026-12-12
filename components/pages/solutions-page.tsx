@@ -1,185 +1,246 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
-import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-motif";
-import { SectionHeading } from "@/components/home/section-heading";
+import { ArrowRight, Check } from "lucide-react";
+import { Link } from "@/i18n/routing";
+import { PageContainer } from "@/components/layout/page-container";
+import { buttonVariants } from "@/components/ui/button";
+import { CbamSignatureVisual } from "@/components/ui/cbam-signature-visual";
 import { FadeIn } from "@/components/ui/fade-in";
 import { SafeImage } from "@/components/ui/safe-image";
+import { AccentTitle, TheaterHero } from "@/components/ui/theater-hero";
 import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
-import { RegulationStrip } from "@/components/platform/regulation-strip";
-import { SolutionShowcaseCard } from "@/components/solutions/solution-showcase-card";
+import { EngineeringPrinciples } from "@/components/platform/engineering-principles";
+import { EuRegulationCards, TurkiyeProgrammes } from "@/components/solutions/regulation-families";
+import { RegulationMappingTable } from "@/components/solutions/regulation-mapping-table";
+import { TrustCenterStrip } from "@/components/trust/trust-center-strip";
 import {
-  PLATFORM_FLAGSHIP_MODULES,
+  PLATFORM_MODULE_ROUTES,
   resolveModuleScreenshotPath,
   type PlatformModuleKey,
 } from "@/lib/platform-modules";
-import { solutionKeysForModules } from "@/lib/solution-modules";
-import { CBAM_PRODUCT_SCREENSHOT, screenshotSrcSet } from "@/lib/assets";
+import { SCREENSHOTS, screenshotSrcSet } from "@/lib/assets";
+import { cn } from "@/lib/utils";
 
-const HERO_CHIP_KEYS = ["item1", "item2", "item3"] as const;
-const PLATFORM_KEYS = solutionKeysForModules(PLATFORM_FLAGSHIP_MODULES);
-const HERO_COLLAGE: PlatformModuleKey[] = ["cbamCalc", "eudr", "dpp"];
-const REGULATION_COUNT = 6;
+const FACT_KEYS = ["item1", "item2", "item3"] as const;
+const JUMP_LINKS = [
+  { anchor: "cbam", key: "cbam" },
+  { anchor: "eu-regulations", key: "euRegulations" },
+  { anchor: "turkiye", key: "turkiye" },
+  { anchor: "principles", key: "principles" },
+  { anchor: "mapping", key: "mapping" },
+] as const;
+const CBAM_FAMILY = ["cbamCalc", "cbamAtlas", "cbamComplianceConsole"] as const satisfies readonly PlatformModuleKey[];
+const LAYER_KEYS = ["supplierEvidence", "productData", "calculationMethodology", "documentationReporting"] as const;
 
-function HeroCollage({ alt }: { alt: string }) {
-  const locale = useLocale();
-  const [, ...rest] = HERO_COLLAGE.map((key) => resolveModuleScreenshotPath(key, locale));
-  const main = CBAM_PRODUCT_SCREENSHOT;
-
+function SectionHead({ id, kicker, title, lead }: { id: string; kicker: string; title: string; lead?: string }) {
   return (
-    <div className="solutions-hero-collage" role="img" aria-label={alt}>
-      <span className="solutions-hero-collage-glow" aria-hidden="true" />
-      {main ? (
-        <span className="solutions-hero-shot solutions-hero-shot-main">
-          <SafeImage
-            src={main}
-            srcSet={screenshotSrcSet(main)}
-            sizes="(max-width: 1024px) 90vw, 50vw"
-            alt=""
-            fill
-            objectFit="object-top"
-            priority
-          />
-        </span>
-      ) : null}
-      {rest.map((src, index) =>
-        src ? (
-          <span key={src} className={`solutions-hero-shot solutions-hero-shot-${index + 1}`}>
-            <SafeImage
-              src={src}
-              srcSet={screenshotSrcSet(src)}
-              sizes="(max-width: 1024px) 50vw, 25vw"
-              alt=""
-              fill
-              objectFit="object-top"
-              priority
-            />
-          </span>
-        ) : null
-      )}
-    </div>
-  );
-}
-
-function SegmentHead({ eyebrow, title, description }: { eyebrow: string; title: string; description: string }) {
-  return (
-    <div className="solution-segment-head">
-      <span className="solution-segment-badge solution-segment-badge-ready">{eyebrow}</span>
-      <h2 className="mt-3 text-[clamp(1.375rem,2vw+0.5rem,2rem)] font-bold tracking-[-0.025em] text-[#071225]">
+    <FadeIn>
+      <p className="calm-kicker">{kicker}</p>
+      <h2 id={id} className="calm-h2">
         {title}
       </h2>
-      <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#64748b] lg:text-[15px]">{description}</p>
-    </div>
+      {lead ? <p className="calm-lead">{lead}</p> : null}
+    </FadeIn>
   );
 }
 
-export function SolutionsPage() {
-  const t = useTranslations("solutionsPage");
-  const tShared = useTranslations("softwareShared");
+function CbamFamily() {
+  const t = useTranslations("solutionsHub.cbam");
+  const tNames = useTranslations("nav.platformMenu.modules");
+  const tAreas = useTranslations("nav.solutionsMenu.areas");
+  const tModules = useTranslations("platformModules");
+  const tHero = useTranslations("home.hero");
+  const locale = useLocale();
 
-  const stats = [
-    { value: PLATFORM_KEYS.length + 1, label: t("stats.platforms") },
-    { value: REGULATION_COUNT, label: t("stats.regulations") },
-  ];
+  return (
+    <ul className="mt-10 grid list-none gap-5 lg:mt-12 lg:grid-cols-3">
+      {CBAM_FAMILY.map((key, i) => {
+        const src =
+          key === "cbamComplianceConsole" ? SCREENSHOTS.cbamConsole : resolveModuleScreenshotPath(key, locale);
+        const name = key === "cbamCalc" ? tAreas("cbam") : tNames(`${key}.title`);
+        const alt = key === "cbamCalc" ? tHero("screenshotAlt") : tModules(`${key}.screenshotAlt`);
+        return (
+          <li key={key}>
+            <FadeIn delay={i * 0.07} className="h-full">
+              <Link href={PLATFORM_MODULE_ROUTES[key]} className="family-card group">
+                <div className="family-shot">
+                  {src ? (
+                    <SafeImage
+                      src={src}
+                      srcSet={screenshotSrcSet(src)}
+                      sizes="(min-width: 1024px) 33vw, 92vw"
+                      alt={alt}
+                      fill
+                      objectFit="object-top"
+                    />
+                  ) : null}
+                </div>
+                <div className="flex flex-1 flex-col p-6 lg:p-7">
+                  <p className="family-verb">{t(`items.${key}.verb`)}</p>
+                  <h3 className="mt-2 text-xl font-semibold tracking-[-0.02em] text-[#071225]">{name}</h3>
+                  <p className="mt-2 flex-1 text-[15px] leading-relaxed text-[#475569]">{t(`items.${key}.description`)}</p>
+                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#4338ca]">
+                    {t("cta")}
+                    <ArrowRight
+                      className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transform-none"
+                      aria-hidden="true"
+                    />
+                  </span>
+                </div>
+              </Link>
+            </FadeIn>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+function StructureRail() {
+  const t = useTranslations("platformHub.architecture");
+  return (
+    <ol className="arch-rail mt-8 list-none">
+      {LAYER_KEYS.map((key, i) => (
+        <li key={key} className="arch-step">
+          <p className="arch-index">{String(i + 1).padStart(2, "0")}</p>
+          <h3 className="mt-2 text-[15px] font-semibold leading-snug text-[#071225]">{t(`layers.${key}.title`)}</h3>
+          <p className="mt-1.5 text-sm leading-relaxed text-[#64748b]">{t(`layers.${key}.shortDescription`)}</p>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+/** Solutions — the single public portfolio page (formerly Platform hub + Solutions). */
+export function SolutionsPage() {
+  const t = useTranslations("solutionsHub");
+  const tChips = useTranslations("platformHub.heroChips");
+  const tArch = useTranslations("platformHub.architecture");
 
   return (
     <>
-      <FullBleedSection ariaLabelledby="solutions-heading" className="section-solutions-hero page-hero-top">
-        <div className="pointer-events-none absolute inset-0 bg-grid-dots opacity-[0.32]" aria-hidden="true" />
-        <div
-          className="pointer-events-none absolute -right-16 top-20 h-80 w-80 rounded-full bg-[radial-gradient(circle,rgba(124,58,237,0.22),transparent_70%)] blur-3xl"
-          aria-hidden="true"
-        />
-        <div
-          className="pointer-events-none absolute -left-20 bottom-0 h-64 w-64 rounded-full bg-[radial-gradient(circle,rgba(6,182,212,0.18),transparent_70%)] blur-3xl"
-          aria-hidden="true"
-        />
-        <OrbitWaveMotif variant="hero" showOrbit showWaves />
-
-        <PageContainer className="section-content min-w-0 page-hero-bottom">
-          <div className="grid min-w-0 grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-12">
-            <div className="min-w-0">
-              <FadeIn immediate>
-                <SectionHeading
-                  as="h1"
-                  id="solutions-heading"
-                  eyebrow={t("eyebrow")}
-                  title={t("title")}
-                  description={t("description")}
-                  wide
-                />
-                <ul className="mt-5 flex flex-wrap gap-1.5" aria-label={t("heroChipsAriaLabel")}>
-                  {HERO_CHIP_KEYS.map((key) => (
-                    <li key={key}>
-                      <span className="chip-dark solution-hero-chip">
-                        <span className="chip-dot" aria-hidden="true" />
-                        {t(`heroChips.${key}`)}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </FadeIn>
-            </div>
-            <FadeIn immediate delay={0.12} direction="none" className="min-w-0 w-full">
-              <HeroCollage alt={t("heroVisualAlt")} />
+      <TheaterHero labelledBy="solutions-heading">
+        <div className="grid w-full min-w-0 grid-cols-1 items-center gap-12 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
+          <div className="min-w-0">
+            <FadeIn immediate>
+              <p className="theater-eyebrow">{t("hero.eyebrow")}</p>
+              <h1 id="solutions-heading" className="theater-title">
+                <AccentTitle text={t("hero.title")} accentClassName="theater-title-accent" />
+              </h1>
+            </FadeIn>
+            <FadeIn immediate delay={0.08}>
+              <p className="theater-lead">{t("hero.lead")}</p>
+            </FadeIn>
+            <FadeIn immediate delay={0.14}>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
+                <Link href="/demo" className={cn(buttonVariants({ variant: "default", size: "lg" }), "w-full sm:w-auto")}>
+                  {t("hero.ctaPrimary")}
+                </Link>
+                <a href="#mapping" className={cn(buttonVariants({ variant: "inverse", size: "lg" }), "w-full sm:w-auto")}>
+                  {t("hero.ctaSecondary")}
+                </a>
+              </div>
+            </FadeIn>
+            <FadeIn immediate delay={0.2}>
+              <ul className="theater-facts" aria-label={t("hero.factsAriaLabel")}>
+                {FACT_KEYS.map((key) => (
+                  <li key={key}>
+                    <Check strokeWidth={2.4} aria-hidden="true" />
+                    <span>{tChips(key)}</span>
+                  </li>
+                ))}
+              </ul>
             </FadeIn>
           </div>
-        </PageContainer>
-      </FullBleedSection>
-
-      <FullBleedSection className="section-dark-band solutions-stats-band">
-        <div className="pointer-events-none absolute inset-0 dark-section-glow" aria-hidden="true" />
-        <PageContainer className="section-content min-w-0 py-8 lg:py-10">
-          <div className="grid min-w-0 gap-8 lg:grid-cols-[auto_minmax(0,1fr)] lg:items-center lg:gap-12">
-            <dl className="solutions-stats" aria-label={t("stats.ariaLabel")}>
-              {stats.map((stat) => (
-                <div key={stat.label} className="solutions-stat">
-                  <dd className="solutions-stat-value">{stat.value}</dd>
-                  <dt className="solutions-stat-label">{stat.label}</dt>
-                </div>
-              ))}
-            </dl>
-            <RegulationStrip dark />
-          </div>
-        </PageContainer>
-      </FullBleedSection>
-
-      <FullBleedSection className="section-light solutions-platforms-section">
-        <OrbitWaveMotif variant="section" orbitAlign="right" />
-        <PageContainer className="section-content min-w-0 page-section-y">
-          <FadeIn>
-            <SegmentHead
-              eyebrow={tShared("platforms.eyebrow")}
-              title={tShared("platforms.title")}
-              description={tShared("platforms.description")}
-            />
+          <FadeIn immediate delay={0.12} direction="none" className="min-w-0 w-full">
+            <CbamSignatureVisual alt={t("hero.visualAlt")} priority tone="dark" />
           </FadeIn>
-          <FadeIn delay={0.04}>
-            <div className="mt-8">
-              <SolutionShowcaseCard solutionKey="cbamWorkflows" featured />
-            </div>
-          </FadeIn>
-          <div className="solution-showcase-grid mt-6">
-            {PLATFORM_KEYS.map((key, i) => (
-              <FadeIn key={key} delay={(i % 3) * 0.08} className="h-full">
-                <SolutionShowcaseCard solutionKey={key} />
-              </FadeIn>
+        </div>
+      </TheaterHero>
+
+      <nav className="jump-nav" aria-label={t("jump.ariaLabel")}>
+        <PageContainer className="min-w-0">
+          <ul className="jump-nav-list">
+            {JUMP_LINKS.map(({ anchor, key }) => (
+              <li key={anchor}>
+                <a href={`#${anchor}`} className="jump-nav-link">
+                  {t(`jump.${key}`)}
+                </a>
+              </li>
             ))}
-          </div>
+          </ul>
+        </PageContainer>
+      </nav>
 
-          <div className="mt-12 lg:mt-14">
-            <PageCtaBand
-              title={t("cta.title")}
-              primaryLabel={t("cta.primary")}
-              primaryHref="/demo"
-              secondaryLabel={t("cta.secondary")}
-              secondaryHref="/platform/cbam"
-            />
+      <section id="cbam" aria-labelledby="cbam-heading" className="calm-section calm-section-white scroll-mt-32">
+        <PageContainer className="min-w-0">
+          <SectionHead id="cbam-heading" kicker={t("cbam.eyebrow")} title={t("cbam.title")} lead={t("cbam.description")} />
+          <CbamFamily />
+        </PageContainer>
+      </section>
+
+      <section id="eu-regulations" aria-labelledby="eu-heading" className="calm-section calm-section-soft scroll-mt-32">
+        <PageContainer className="min-w-0">
+          <SectionHead
+            id="eu-heading"
+            kicker={t("regulations.eyebrow")}
+            title={t("regulations.title")}
+            lead={t("regulations.description")}
+          />
+          <div className="mt-10 lg:mt-12">
+            <EuRegulationCards layout="rows" />
           </div>
         </PageContainer>
-        <SectionWaveEdge />
-      </FullBleedSection>
+      </section>
+
+      <section id="turkiye" aria-labelledby="turkiye-heading" className="calm-section calm-section-white scroll-mt-32">
+        <PageContainer className="min-w-0">
+          <TurkiyeProgrammes headingLevel="h2" id="turkiye-heading" />
+        </PageContainer>
+      </section>
+
+      <div id="principles" className="scroll-mt-32">
+        <EngineeringPrinciples id="solutions-principles" />
+      </div>
+
+      <section aria-labelledby="structure-heading" className="calm-section calm-section-white">
+        <PageContainer className="min-w-0">
+          <SectionHead id="structure-heading" kicker={tArch("diagramKicker")} title={tArch("title")} lead={tArch("supportingBody")} />
+          <FadeIn delay={0.06}>
+            <StructureRail />
+          </FadeIn>
+        </PageContainer>
+      </section>
+
+      <section id="mapping" aria-labelledby="mapping-heading" className="calm-section calm-section-soft scroll-mt-32">
+        <PageContainer className="min-w-0">
+          <SectionHead
+            id="mapping-heading"
+            kicker={t("mapping.eyebrow")}
+            title={t("mapping.title")}
+            lead={t("mapping.description")}
+          />
+          <div className="mt-10 lg:mt-12">
+            <RegulationMappingTable />
+          </div>
+        </PageContainer>
+      </section>
+
+      <TrustCenterStrip className="border-y border-[#e2e8f0] bg-white" />
+
+      <section aria-label={t("cta.title")} className="calm-section calm-section-white page-end-cap">
+        <PageContainer className="min-w-0">
+          <PageCtaBand
+            title={t("cta.title")}
+            description={t("cta.description")}
+            primaryLabel={t("cta.primary")}
+            primaryHref="/demo"
+            secondaryLabel={t("cta.secondary")}
+            secondaryHref="/resources/cbam-cn-scope-checker"
+          />
+        </PageContainer>
+      </section>
     </>
   );
 }

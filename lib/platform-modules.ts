@@ -28,7 +28,7 @@ export type PlatformModuleKey =
 export type PlatformModuleTier = "flagship" | "workspace";
 
 export type PlatformModuleRoute =
-  | "/platform"
+  | "/solutions"
   | "/platform/cbam"
   | "/platform/cbam-atlas"
   | "/platform/cbam-console"
@@ -291,7 +291,7 @@ export function platformModuleHref(
 ): PlatformModuleRoute {
   const platformModule = PLATFORM_MODULE_BY_KEY[key as PlatformModuleKey];
   if (platformModule) return platformModule.route;
-  return "/platform";
+  return "/solutions";
 }
 
 export function getPlatformModuleBySlug(slug: string): PlatformModuleDefinition | undefined {
@@ -346,7 +346,7 @@ export const ROADMAP_KEY_ROUTES: Record<string, PlatformModuleRoute> = {
 };
 
 export function roadmapModuleHref(key: string): PlatformModuleRoute {
-  return ROADMAP_KEY_ROUTES[key] ?? "/platform";
+  return ROADMAP_KEY_ROUTES[key] ?? "/solutions";
 }
 
 /** @deprecated Use platformModuleHref — kept for migration */

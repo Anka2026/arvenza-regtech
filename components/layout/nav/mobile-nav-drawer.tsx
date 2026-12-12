@@ -6,7 +6,6 @@ import { useTranslations, useLocale } from "next-intl";
 import { ChevronDown, X } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { buttonVariants } from "@/components/ui/button";
-import { PlatformDropdownPanel } from "@/components/layout/nav/nav-dropdown-panels";
 import { SolutionsDropdownPanel } from "@/components/layout/nav/nav-dropdown-panels";
 import { IndustriesDropdownPanel } from "@/components/layout/nav/nav-dropdown-panels";
 import { ResourcesDropdownPanel } from "@/components/layout/nav/nav-dropdown-panels";
@@ -20,25 +19,23 @@ const localeLabels: Record<Locale, string> = {
   nl: "NL",
 };
 
-type NavDropdownKey = "platform" | "solutions" | "industries" | "resources" | "company";
+type NavDropdownKey = "solutions" | "industries" | "resources" | "company";
 
 const TOP_LINKS: {
   key: NavDropdownKey | "regulations";
   labelKey: string;
-  href: "/company" | "/platform" | "/solutions" | "/industries" | "/resources" | "/regulations";
+  href: "/company" | "/solutions" | "/industries" | "/resources" | "/regulations";
   hasPanel?: boolean;
 }[] = [
   { key: "company", labelKey: "company", href: "/company", hasPanel: true },
-  { key: "platform", labelKey: "platform", href: "/platform", hasPanel: true },
   { key: "solutions", labelKey: "solutions", href: "/solutions", hasPanel: true },
   { key: "industries", labelKey: "industries", href: "/industries", hasPanel: true },
   { key: "resources", labelKey: "resources", href: "/resources", hasPanel: true },
   { key: "regulations", labelKey: "regulations", href: "/regulations" },
 ];
 
-const PANELS: Record<NavDropdownKey, typeof PlatformDropdownPanel> = {
+const PANELS: Record<NavDropdownKey, typeof SolutionsDropdownPanel> = {
   company: CompanyDropdownPanel,
-  platform: PlatformDropdownPanel,
   solutions: SolutionsDropdownPanel,
   industries: IndustriesDropdownPanel,
   resources: ResourcesDropdownPanel,

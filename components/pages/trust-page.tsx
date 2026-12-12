@@ -323,7 +323,7 @@ export function TrustPage() {
               primaryLabel={t("cta.primary")}
               primaryHref="/demo"
               secondaryLabel={t("cta.secondary")}
-              secondaryHref="/platform"
+              secondaryHref="/solutions"
             />
           </div>
         </PageContainer>

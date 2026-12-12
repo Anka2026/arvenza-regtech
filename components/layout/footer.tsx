@@ -10,7 +10,6 @@ import { PageContainer } from "@/components/layout/page-container";
 const officeKeys = ["netherlands", "turkey"] as const;
 
 type FooterHref =
-  | "/platform"
   | "/platform/cbam"
   | "/solutions"
   | "/industries"
@@ -49,9 +48,8 @@ export function Footer() {
     {
       title: t("columns.platform"),
       links: [
-        { href: "/platform", label: t("platformLinks.overview") },
+        { href: "/solutions", label: t("platformLinks.overview") },
         { href: "/platform/cbam", label: t("platformLinks.cbam") },
-        { href: "/solutions", label: t("platformLinks.solutions") },
         { href: "/industries", label: t("platformLinks.industries") },
       ],
     },

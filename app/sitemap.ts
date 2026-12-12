@@ -7,7 +7,6 @@ import { SITE_URL } from "@/lib/seo";
 
 const STATIC_PATHS = [
   "",
-  "/platform",
   "/platform/cbam",
   "/solutions",
   "/industries",

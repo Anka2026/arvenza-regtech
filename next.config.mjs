@@ -7,6 +7,12 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  async redirects() {
+    return [
+      { source: "/:locale(en|tr|nl)/platform", destination: "/:locale/solutions", permanent: true },
+      { source: "/platform", destination: "/en/solutions", permanent: true },
+    ];
+  },
 };
 
 export default withNextIntl(nextConfig);
