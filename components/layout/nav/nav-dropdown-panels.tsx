@@ -29,11 +29,11 @@ const INDUSTRY_KEYS: IndustryNavKey[] = [
 ];
 
 const RESOURCE_KEYS = [
-  { key: "regulationUpdates", href: "/regulations" as const },
-  { key: "guides", href: "/resources" as const },
-  { key: "cbamChecklist", href: "/resources" as const },
-  { key: "cbamCnScopeChecker", href: "/resources/cbam-cn-scope-checker" as const },
-  { key: "updates", href: "/resources" as const },
+  { key: "radar", href: "/resources#radar" as const },
+  { key: "updates", href: "/resources#updates" as const },
+  { key: "cnScopeChecker", href: "/resources/cbam-cn-scope-checker" as const },
+  { key: "library", href: "/resources#library" as const },
+  { key: "regulations", href: "/regulations" as const },
 ] as const;
 
 const COMPANY_KEYS = [

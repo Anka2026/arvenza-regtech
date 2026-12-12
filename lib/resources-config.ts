@@ -1,146 +1,31 @@
 import type { LucideIcon } from "lucide-react";
-import {
-  BarChart3,
-  BookOpen,
-  ClipboardCheck,
-  FileText,
-  Fingerprint,
-  ListChecks,
-  Package,
-  Scale,
-  Search,
-  TreePine,
-  Droplets,
-} from "lucide-react";
+import { BookOpen, ClipboardCheck, Droplets, FileText, ListChecks, Scale } from "lucide-react";
+import type { RegulationKey } from "@/lib/regulatory-radar";
 
-export type ResourceCategoryKey =
-  | "tools"
-  | "checklists"
-  | "templates"
-  | "regulatoryNotes"
-  | "implementationGuides";
-
-export type ResourceStatus = "available" | "availableOnRequest" | "inPreparation" | "roadmap";
+export type ResourceFormatKey = "checklist" | "template" | "briefing" | "guide";
 
 export type ResourceKey =
-  | "cbamCnScope"
   | "cbamChecklist"
+  | "scopeAssessmentChecklist"
   | "supplierTemplate"
   | "cbamRegulationBriefing"
   | "embeddedEmissionsGuide"
-  | "scopeAssessmentChecklist"
-  | "ppwrPackaging"
-  | "eudrBrief"
-  | "dppDataModelBrief"
-  | "esgEvidenceStructure"
   | "waterEfficiencyChecklist";
 
-export type ResourceCtaAction = "checker" | "request" | "expand";
-
 export interface ResourceDefinition {
+  /** i18n key under resourcesPage.library.items.* */
   key: ResourceKey;
-  category: ResourceCategoryKey;
-  status: ResourceStatus;
+  format: ResourceFormatKey;
+  regulation: RegulationKey;
   icon: LucideIcon;
-  ctaAction: ResourceCtaAction;
 }
 
-export const RESOURCE_CATEGORIES: readonly (ResourceCategoryKey | "all")[] = [
-  "all",
-  "tools",
-  "checklists",
-  "templates",
-  "regulatoryNotes",
-  "implementationGuides",
-] as const;
-
-export const RESOURCE_LIBRARY: ResourceDefinition[] = [
-  {
-    key: "cbamCnScope",
-    category: "tools",
-    status: "available",
-    icon: Search,
-    ctaAction: "checker",
-  },
-  {
-    key: "cbamChecklist",
-    category: "checklists",
-    status: "available",
-    icon: ClipboardCheck,
-    ctaAction: "request",
-  },
-  {
-    key: "supplierTemplate",
-    category: "templates",
-    status: "available",
-    icon: FileText,
-    ctaAction: "request",
-  },
-  {
-    key: "cbamRegulationBriefing",
-    category: "regulatoryNotes",
-    status: "availableOnRequest",
-    icon: Scale,
-    ctaAction: "request",
-  },
-  {
-    key: "embeddedEmissionsGuide",
-    category: "implementationGuides",
-    status: "availableOnRequest",
-    icon: BookOpen,
-    ctaAction: "request",
-  },
-  {
-    key: "scopeAssessmentChecklist",
-    category: "checklists",
-    status: "availableOnRequest",
-    icon: ListChecks,
-    ctaAction: "request",
-  },
-  {
-    key: "ppwrPackaging",
-    category: "regulatoryNotes",
-    status: "inPreparation",
-    icon: Package,
-    ctaAction: "expand",
-  },
-  {
-    key: "eudrBrief",
-    category: "regulatoryNotes",
-    status: "roadmap",
-    icon: TreePine,
-    ctaAction: "expand",
-  },
-  {
-    key: "dppDataModelBrief",
-    category: "implementationGuides",
-    status: "roadmap",
-    icon: Fingerprint,
-    ctaAction: "expand",
-  },
-  {
-    key: "esgEvidenceStructure",
-    category: "templates",
-    status: "inPreparation",
-    icon: BarChart3,
-    ctaAction: "expand",
-  },
-  {
-    key: "waterEfficiencyChecklist",
-    category: "checklists",
-    status: "availableOnRequest",
-    icon: Droplets,
-    ctaAction: "request",
-  },
+/** Every library item is shared by the team on request; nothing here is a download. */
+export const RESOURCE_LIBRARY: readonly ResourceDefinition[] = [
+  { key: "cbamChecklist", format: "checklist", regulation: "cbam", icon: ClipboardCheck },
+  { key: "scopeAssessmentChecklist", format: "checklist", regulation: "cbam", icon: ListChecks },
+  { key: "supplierTemplate", format: "template", regulation: "cbam", icon: FileText },
+  { key: "cbamRegulationBriefing", format: "briefing", regulation: "cbam", icon: Scale },
+  { key: "embeddedEmissionsGuide", format: "guide", regulation: "cbam", icon: BookOpen },
+  { key: "waterEfficiencyChecklist", format: "checklist", regulation: "turkiye", icon: Droplets },
 ];
-
-const STATUS_ORDER: Record<ResourceStatus, number> = {
-  available: 0,
-  availableOnRequest: 1,
-  inPreparation: 2,
-  roadmap: 3,
-};
-
-export function sortResources(items: ResourceDefinition[]): ResourceDefinition[] {
-  return [...items].sort((a, b) => STATUS_ORDER[a.status] - STATUS_ORDER[b.status]);
-}

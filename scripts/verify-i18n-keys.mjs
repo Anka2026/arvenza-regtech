@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 /**
- * Verify resourcesPage (and common namespaces) keys exist in en/tr/nl messages.
+ * Verify resources hub i18n keys: every locale mirrors the English resourcesPage and
+ * nav.resourcesMenu trees, and every id referenced by lib/regulatory-radar.ts and
+ * lib/resources-config.ts has its texts.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -12,153 +14,70 @@ function loadMessages(locale) {
   return JSON.parse(fs.readFileSync(path.join(ROOT, "messages", `${locale}.json`), "utf8"));
 }
 
-function hasPath(obj, keyPath) {
-  const parts = keyPath.split(".");
-  let cur = obj;
-  for (const p of parts) {
-    if (cur == null || typeof cur !== "object" || !(p in cur)) return false;
-    cur = cur[p];
-  }
-  return typeof cur === "string" && cur.trim().length > 0;
+function flatten(obj, prefix = "") {
+  return Object.entries(obj).flatMap(([key, value]) => {
+    const next = prefix ? `${prefix}.${key}` : key;
+    return value && typeof value === "object" ? flatten(value, next) : [[next, value]];
+  });
 }
 
-const RESOURCE_KEYS = [
-  "cbamCnScope",
-  "cbamChecklist",
-  "supplierTemplate",
-  "cbamRegulationBriefing",
-  "embeddedEmissionsGuide",
-  "scopeAssessmentChecklist",
-  "ppwrPackaging",
-  "eudrBrief",
-  "dppDataModelBrief",
-  "esgEvidenceStructure",
-  "waterEfficiencyChecklist",
+function idsFrom(file, pattern) {
+  const source = fs.readFileSync(path.join(ROOT, file), "utf8");
+  return [...source.matchAll(pattern)].map((m) => m[1]);
+}
+
+const milestoneIds = idsFrom("lib/regulatory-radar.ts", /\{ id: "([A-Za-z]+)"/g);
+const updateKeys = idsFrom("lib/regulatory-radar.ts", /\{ key: "([a-z]+)", sourceUrl/g);
+const libraryKeys = idsFrom("lib/resources-config.ts", /\{ key: "([A-Za-z]+)", format/g);
+
+const REQUIRED = [
+  ...milestoneIds.flatMap((id) => [`radar.milestones.${id}.title`, `radar.milestones.${id}.body`]),
+  ...updateKeys.flatMap((key) =>
+    ["title", "status", "whatChanged", "meaning", "nextStep", "legalReference"].map((f) => `updates.items.${key}.${f}`)
+  ),
+  ...libraryKeys.flatMap((key) =>
+    ["title", "description", "inside.item1", "inside.item2"].map((f) => `library.items.${key}.${f}`)
+  ),
 ];
 
-const RESOURCE_FIELD_KEYS = RESOURCE_KEYS.flatMap((key) => [
-  `resources.${key}.title`,
-  `resources.${key}.description`,
-  `resources.${key}.format`,
-  `resources.${key}.cta`,
-  `resources.${key}.valuePreview.item1`,
-  `resources.${key}.valuePreview.item2`,
-  `resources.${key}.detail`,
-]);
-
-/** Keys referenced by resources page components */
-const REQUIRED_RESOURCES_KEYS = [
-  "eyebrow",
-  "title",
-  "description",
-  "positioning",
-  "heroChipsAriaLabel",
-  "heroChips.item1",
-  "heroChips.item2",
-  "heroChips.item3",
-  "categoryTagsAriaLabel",
-  "categories.all",
-  "categories.tools",
-  "categories.checklists",
-  "categories.templates",
-  "categories.regulatoryNotes",
-  "categories.implementationGuides",
-  "status.available",
-  "status.availableOnRequest",
-  "status.inPreparation",
-  "status.roadmap",
-  "library.title",
-  "library.description",
-  "toolSpotlight.badge",
-  "toolSpotlight.title",
-  "toolSpotlight.description",
-  "toolSpotlight.cta",
-  "toolSpotlight.secondaryCta",
-  "detailPanel.close",
-  "detailPanel.requestAccess",
-  "detailPanel.followRoadmap",
-  "detailPanel.getNotified",
-  "fields.valuePreview",
-  "metadata.formatLabel",
-  "metadata.statusLabel",
-  "leadMagnet.title",
-  "leadMagnet.description",
-  "leadMagnet.cta",
-  "leadMagnet.highlights.item1",
-  "leadMagnet.highlights.item2",
-  "leadMagnet.highlights.item3",
-  "subscribeBenefits.title",
-  "subscribeBenefits.items.item1",
-  "subscribeBenefits.items.item2",
-  "subscribeBenefits.items.item3",
-  "subscribeBenefits.items.item4",
-  "subscribe.title",
-  "subscribe.description",
-  "subscribe.emailLabel",
-  "subscribe.emailPlaceholder",
-  "subscribe.interestLabel",
-  "subscribe.interestPlaceholder",
-  "subscribe.submit",
-  "subscribe.success",
-  "subscribe.contactPrefix",
-  "subscribe.interests.cbam",
-  "subscribe.interests.supplier",
-  "subscribe.interests.ppwr",
-  "subscribe.interests.eudr",
-  "subscribe.interests.dpp",
-  "subscribe.interests.general",
-  "cnScopeChecker.backToResources",
-  "cnScopeChecker.invalidCodeTitle",
-  "cnScopeChecker.invalidCodeMessage",
-  "cnScopeChecker.numericCodeRecommended",
-  "cnScopeChecker.title",
-  "cnScopeChecker.description",
-  "cnScopeChecker.searchLabel",
-  "cnScopeChecker.searchPlaceholder",
-  "cnScopeChecker.examplesAriaLabel",
-  "cnScopeChecker.examples.item1",
-  "cnScopeChecker.examples.item2",
-  "cnScopeChecker.examples.item3",
-  "cnScopeChecker.examples.item4",
-  "cnScopeChecker.loading",
-  "cnScopeChecker.loadError",
-  "cnScopeChecker.notFoundTitle",
-  "cnScopeChecker.notFoundSubtitle",
-  "cnScopeChecker.foundTitle",
-  "cnScopeChecker.foundSubtitle",
-  "cnScopeChecker.searchedCode",
-  "cnScopeChecker.partialMatchNote",
-  "cnScopeChecker.fields.code",
-  "cnScopeChecker.fields.sector",
-  "cnScopeChecker.fields.description",
-  "cnScopeChecker.fields.scopeStatus",
-  "cnScopeChecker.status.included",
-  "cnScopeChecker.status.appearsInScope",
-  "cnScopeChecker.nextStep.included",
-  "cnScopeChecker.nextStep.notFound",
-  "cnScopeChecker.disclaimer",
-  ...RESOURCE_FIELD_KEYS,
-];
-
+const en = loadMessages("en");
+const enResources = new Map(flatten(en.resourcesPage));
+const enNav = new Map(flatten(en.nav.resourcesMenu));
 let failed = false;
+
+if (milestoneIds.length === 0 || updateKeys.length === 0 || libraryKeys.length === 0) {
+  console.error("✗ could not read ids from lib/regulatory-radar.ts or lib/resources-config.ts");
+  process.exit(1);
+}
 
 for (const locale of LOCALES) {
   const messages = loadMessages(locale);
-  const ns = messages.resourcesPage;
-  if (!ns) {
-    console.error(`✗ ${locale}: missing resourcesPage namespace`);
-    failed = true;
-    continue;
+  const resources = new Map(flatten(messages.resourcesPage ?? {}));
+  const nav = new Map(flatten(messages.nav?.resourcesMenu ?? {}));
+  const problems = [];
+
+  for (const key of enResources.keys()) {
+    const value = resources.get(key);
+    if (typeof value !== "string" || !value.trim()) problems.push(`missing resourcesPage.${key}`);
   }
-  const missing = REQUIRED_RESOURCES_KEYS.filter((key) => !hasPath(ns, key));
-  if (missing.length) {
-    console.error(`✗ ${locale}: missing ${missing.length} keys:`);
-    for (const k of missing) console.error(`    resourcesPage.${k}`);
+  for (const key of resources.keys()) {
+    if (!enResources.has(key)) problems.push(`extra resourcesPage.${key}`);
+  }
+  for (const key of enNav.keys()) {
+    if (!nav.get(key)) problems.push(`missing nav.resourcesMenu.${key}`);
+  }
+  for (const key of REQUIRED) {
+    if (!resources.get(key)) problems.push(`missing resourcesPage.${key} (referenced by lib)`);
+  }
+
+  if (problems.length) {
     failed = true;
+    console.error(`✗ ${locale}: ${problems.length} problem(s)`);
+    for (const p of problems) console.error(`    ${p}`);
   } else {
-    console.log(`✓ ${locale}: all ${REQUIRED_RESOURCES_KEYS.length} resourcesPage keys present`);
+    console.log(`✓ ${locale}: ${resources.size} resourcesPage keys, ${REQUIRED.length} data-driven keys present`);
   }
 }
 
 if (failed) process.exit(1);
-console.log("\nAll required resourcesPage i18n keys OK");
+console.log("\nAll resources hub i18n keys OK");

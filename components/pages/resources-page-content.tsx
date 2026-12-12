@@ -1,216 +1,159 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import { useTranslations } from "next-intl";
-import { ArrowRight, Library, Search, Sparkles } from "lucide-react";
-import { Link } from "@/i18n/routing";
+import { useLocale, useTranslations } from "next-intl";
+import { CalendarCheck2, Scale } from "lucide-react";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
-import { SectionWaveEdge } from "@/components/home/orbit-wave-motif";
+import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-motif";
 import { HeroBackdrop } from "@/components/ui/premium-hero";
 import { SectionHeading } from "@/components/home/section-heading";
 import { FadeIn } from "@/components/ui/fade-in";
-import { buttonVariants } from "@/components/ui/button";
+import { RegulatoryRadar } from "@/components/resources/regulatory-radar";
+import { RadarNextDeadlines } from "@/components/resources/radar-next-deadlines";
+import { RegulationUpdateCard } from "@/components/resources/regulation-update-card";
+import { CnScopeFeature } from "@/components/resources/cn-scope-feature";
 import { ResourceLibraryCard } from "@/components/resources/resource-library-card";
-import { ResourceDetailPanel } from "@/components/resources/resource-detail-panel";
-import { ResourcesSubscribePanel } from "@/components/resources/resources-subscribe-panel";
-import {
-  RESOURCE_CATEGORIES,
-  RESOURCE_LIBRARY,
-  sortResources,
-  type ResourceCategoryKey,
-  type ResourceKey,
-} from "@/lib/resources-config";
-import { cn } from "@/lib/utils";
+import { ResourcesContactPanel } from "@/components/resources/resources-contact-panel";
+import { RADAR_VERIFIED_ON, REGULATION_UPDATES, formatRadarDate } from "@/lib/regulatory-radar";
+import { RESOURCE_LIBRARY } from "@/lib/resources-config";
 
-const HERO_CHIP_KEYS = ["item1", "item2", "item3"] as const;
-
-type FilterKey = (typeof RESOURCE_CATEGORIES)[number];
+const HERO_NAV = [
+  { key: "radar", href: "#radar" },
+  { key: "updates", href: "#updates" },
+  { key: "tool", href: "#cn-scope-checker" },
+  { key: "library", href: "#library" },
+] as const;
 
 export function ResourcesPageContent() {
   const t = useTranslations("resourcesPage");
-  const [activeFilter, setActiveFilter] = useState<FilterKey>("all");
-  const [expandedResource, setExpandedResource] = useState<ResourceKey | null>(null);
-
-  const filteredResources = useMemo(() => {
-    const list =
-      activeFilter === "all"
-        ? RESOURCE_LIBRARY
-        : RESOURCE_LIBRARY.filter((r) => r.category === activeFilter);
-    return sortResources(list);
-  }, [activeFilter]);
-
-  const expandedDef = expandedResource
-    ? RESOURCE_LIBRARY.find((r) => r.key === expandedResource)
-    : null;
-
-  const handleExpand = (key: ResourceKey) => {
-    setExpandedResource((prev) => (prev === key ? null : key));
-  };
-
-  const showToolSpotlight = activeFilter === "all" || activeFilter === "tools";
+  const locale = useLocale();
 
   return (
-    <>
+    <div className="resources-hub">
       <FullBleedSection
         ariaLabelledby="resources-heading"
         parallaxScope
         className="section-hero-light section-resources-hero page-hero-top"
       >
         <HeroBackdrop />
-
         <PageContainer className="section-content min-w-0 page-hero-bottom">
-          <FadeIn immediate>
-            <SectionHeading
-              as="h1"
-              id="resources-heading"
-              eyebrow={t("eyebrow")}
-              title={t("title")}
-              description={t("description")}
-              wide
-            />
-            <p className="mt-4 max-w-none text-sm font-medium leading-relaxed text-[#64748b] lg:text-[15px]">
-              {t("positioning")}
-            </p>
-            <ul className="mt-5 flex flex-wrap gap-1.5" aria-label={t("heroChipsAriaLabel")}>
-              {HERO_CHIP_KEYS.map((key) => (
-                <li key={key}>
-                  <span className="chip-dark resource-hero-chip">
-                    <span className="chip-dot" aria-hidden="true" />
-                    {t(`heroChips.${key}`)}
-                  </span>
-                </li>
-              ))}
-            </ul>
-            <div
-              className="mt-6 flex flex-wrap gap-2"
-              role="group"
-              aria-label={t("categoryTagsAriaLabel")}
-            >
-              {RESOURCE_CATEGORIES.map((key) => {
-                const isActive = activeFilter === key;
-                return (
-                  <button
-                    key={key}
-                    type="button"
-                    aria-pressed={isActive}
-                    onClick={() => {
-                      setActiveFilter(key);
-                      setExpandedResource(null);
-                    }}
-                    className={cn(
-                      "resource-category-filter",
-                      isActive && "resource-category-filter-active"
-                    )}
-                  >
-                    {t(`categories.${key}`)}
-                  </button>
-                );
-              })}
-            </div>
-          </FadeIn>
+          <div className="grid min-w-0 grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.78fr)] lg:gap-12">
+            <FadeIn immediate className="min-w-0">
+              <p className="eyebrow-pill">{t("eyebrow")}</p>
+              <h1 id="resources-heading" className="heading-hero-gradient mt-4 text-balance lg:mt-5">
+                {t("title")}
+              </h1>
+              <p className="body-lead-hero mt-4 lg:mt-5">{t("description")}</p>
+              <p className="resources-updated mt-4">
+                <CalendarCheck2 className="h-4 w-4" aria-hidden="true" />
+                {t("lastUpdated", { date: formatRadarDate(RADAR_VERIFIED_ON, locale) })}
+              </p>
+              <nav className="resources-hero-nav mt-6" aria-label={t("heroNavAriaLabel")}>
+                {HERO_NAV.map(({ key, href }) => (
+                  <a key={key} href={href} className="resources-hero-nav-link">
+                    {t(`heroNav.${key}`)}
+                  </a>
+                ))}
+              </nav>
+            </FadeIn>
+            <FadeIn immediate delay={0.12} direction="none" className="min-w-0">
+              <RadarNextDeadlines />
+            </FadeIn>
+          </div>
         </PageContainer>
-        <SectionWaveEdge className="section-wave-edge-compact opacity-45" />
+        <SectionWaveEdge className="opacity-45" />
       </FullBleedSection>
 
-      <FullBleedSection className="section-light resources-section-library section-inner-pad">
+      <FullBleedSection id="radar" ariaLabelledby="radar-heading" className="section-light resources-section scroll-mt-24">
+        <OrbitWaveMotif variant="section" orbitAlign="right" />
         <PageContainer className="section-content min-w-0 page-section-y">
           <FadeIn>
-            <div className="resource-library-head">
-              <div className="resource-library-head-icon" aria-hidden="true">
-                <Library className="h-5 w-5 text-[#7c3aed]" />
-              </div>
-              <div>
-                <h2 className="text-[clamp(1.125rem,1.5vw+0.5rem,1.375rem)] font-bold tracking-[-0.02em] text-[#071225]">
-                  {t("library.title")}
-                </h2>
-                <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#64748b] lg:text-[15px]">
-                  {t("library.description")}
-                </p>
-              </div>
-            </div>
+            <SectionHeading
+              id="radar-heading"
+              eyebrow={t("radar.eyebrow")}
+              title={t("radar.title")}
+              description={t("radar.description")}
+            />
           </FadeIn>
+          <FadeIn delay={0.06} className="mt-7 lg:mt-8">
+            <RegulatoryRadar />
+          </FadeIn>
+        </PageContainer>
+      </FullBleedSection>
 
-          {showToolSpotlight ? (
-            <FadeIn>
-              <div className="resource-tool-spotlight mt-6">
-                <div className="resource-tool-spotlight-glow" aria-hidden="true" />
-                <div className="relative grid min-w-0 gap-6 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center">
-                  <div className="min-w-0">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="resource-tool-spotlight-badge">
-                        <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                        {t("toolSpotlight.badge")}
-                      </span>
-                    </div>
-                    <h3 className="mt-3 text-[clamp(1.125rem,1.5vw+0.5rem,1.375rem)] font-bold tracking-[-0.02em] text-[#071225]">
-                      {t("toolSpotlight.title")}
-                    </h3>
-                    <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#64748b] lg:text-[15px]">
-                      {t("toolSpotlight.description")}
-                    </p>
-                  </div>
-                  <div className="flex flex-col gap-2 sm:flex-row lg:flex-col lg:items-stretch">
-                    <Link
-                      href="/resources/cbam-cn-scope-checker"
-                      className={cn(
-                        buttonVariants({ variant: "default", size: "lg" }),
-                        "inline-flex w-full items-center justify-center gap-2 sm:w-auto lg:min-w-[12rem]"
-                      )}
-                    >
-                      <Search className="h-4 w-4" aria-hidden="true" />
-                      {t("toolSpotlight.cta")}
-                    </Link>
-                    {activeFilter !== "tools" ? (
-                      <button
-                        type="button"
-                        onClick={() => setActiveFilter("tools")}
-                        className={cn(
-                          buttonVariants({ variant: "accent-outline", size: "lg" }),
-                          "inline-flex w-full items-center justify-center sm:w-auto lg:min-w-[12rem]"
-                        )}
-                      >
-                        {t("toolSpotlight.secondaryCta")}
-                      </button>
-                    ) : null}
-                  </div>
-                </div>
-              </div>
-            </FadeIn>
-          ) : null}
+      <FullBleedSection
+        id="updates"
+        ariaLabelledby="updates-heading"
+        className="section-light resources-section resources-section-tint scroll-mt-24"
+      >
+        <PageContainer className="section-content min-w-0 page-section-y">
+          <FadeIn>
+            <SectionHeading
+              id="updates-heading"
+              eyebrow={t("updates.eyebrow")}
+              title={t("updates.title")}
+              description={t("updates.description")}
+            />
+          </FadeIn>
+          <div className="update-grid mt-7 lg:mt-8">
+            {REGULATION_UPDATES.map((update, i) => (
+              <FadeIn key={update.key} delay={(i % 2) * 0.06} className="h-full">
+                <RegulationUpdateCard update={update} />
+              </FadeIn>
+            ))}
+          </div>
+        </PageContainer>
+      </FullBleedSection>
 
-          <div className="resource-library-grid mt-6">
-            {filteredResources.map((resource, i) => (
-              <FadeIn key={resource.key} delay={(i % 3) * 0.08} className="h-full">
-                <ResourceLibraryCard
-                  resourceKey={resource.key}
-                  category={resource.category}
-                  status={resource.status}
-                  icon={resource.icon}
-                  ctaAction={resource.ctaAction}
-                  isExpanded={expandedResource === resource.key}
-                  onExpand={handleExpand}
-                />
+      <FullBleedSection
+        id="cn-scope-checker"
+        ariaLabelledby="tool-heading"
+        className="section-light resources-section scroll-mt-24"
+      >
+        <PageContainer className="section-content min-w-0 page-section-y">
+          <FadeIn>
+            <CnScopeFeature />
+          </FadeIn>
+        </PageContainer>
+      </FullBleedSection>
+
+      <FullBleedSection
+        id="library"
+        ariaLabelledby="library-heading"
+        className="section-light resources-section resources-section-tint scroll-mt-24"
+      >
+        <PageContainer className="section-content min-w-0 page-section-y">
+          <FadeIn>
+            <SectionHeading
+              id="library-heading"
+              eyebrow={t("library.eyebrow")}
+              title={t("library.title")}
+              description={t("library.description")}
+            />
+          </FadeIn>
+          <div className="library-grid mt-7 lg:mt-8">
+            {RESOURCE_LIBRARY.map((resource, i) => (
+              <FadeIn key={resource.key} delay={(i % 3) * 0.06} className="h-full">
+                <ResourceLibraryCard resource={resource} />
               </FadeIn>
             ))}
           </div>
 
-          {expandedDef ? (
-            <FadeIn>
-              <ResourceDetailPanel
-                resourceKey={expandedDef.key}
-                category={expandedDef.category}
-                status={expandedDef.status}
-                onClose={() => setExpandedResource(null)}
-              />
-            </FadeIn>
-          ) : null}
-
-          <FadeIn delay={0.08}>
-            <ResourcesSubscribePanel />
+          <FadeIn delay={0.06} className="mt-8 lg:mt-10">
+            <ResourcesContactPanel />
           </FadeIn>
+
+          <aside className="resources-disclaimer mt-6" aria-labelledby="resources-disclaimer-title">
+            <Scale className="h-4 w-4 shrink-0 text-[#64748b]" aria-hidden="true" />
+            <div>
+              <p id="resources-disclaimer-title" className="resources-disclaimer-title">
+                {t("disclaimer.title")}
+              </p>
+              <p className="resources-disclaimer-body">{t("disclaimer.body")}</p>
+            </div>
+          </aside>
         </PageContainer>
         <SectionWaveEdge />
       </FullBleedSection>
-    </>
+    </div>
   );
 }

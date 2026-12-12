@@ -13,6 +13,7 @@ import { SkipLink } from "@/components/layout/skip-link";
 import { PointerEffects } from "@/components/ui/pointer-effects";
 import "../globals.css";
 import "../motion-system.css";
+import "../resources-hub.css";
 
 const inter = Inter({
   subsets: ["latin"],

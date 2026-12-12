@@ -13,8 +13,8 @@
       "description": "CBAM (SKDM), PPWR, EUDR, Dijital Ürün Pasaportu, tedarikçi kanıt yönetimi ve CSRD/ESRS desteği kapsamında düzenleyici kapsam."
     },
     "resources": {
-      "title": "Arvenza RegTech Kaynaklar | CBAM ve AB Sürdürülebilirlik Regülasyonları",
-      "description": "CBAM, PPWR, EUDR ve Digital Product Passport için pratik kaynaklar, rehberler ve regülasyon güncellemeleri."
+      "title": "Mevzuat Gündemi ve Uyum Kaynakları | Arvenza RegTech",
+      "description": "CBAM (SKDM), EUDR, PPWR, DPP/ESPR ve Türkiye iklim mevzuatı için doğrulanmış kritik tarihler ve son değişiklikler; CBAM CN kapsam kontrolü ve uyum kütüphanesi."
     },
     "cbamCnScopeChecker": {
       "title": "CBAM CN Kodu Kapsam Kontrol Aracı | Arvenza RegTech",
@@ -210,11 +210,11 @@
     },
     "resourcesMenu": {
       "items": {
-        "regulationUpdates": "Düzenleme Güncellemeleri",
-        "guides": "Rehberler",
-        "cbamChecklist": "CBAM Kontrol Listesi",
-        "cbamCnScopeChecker": "CN Kapsam Kontrol Aracı",
-        "updates": "Güncellemeler"
+        "radar": "Mevzuat gündemi",
+        "updates": "Son değişiklikler",
+        "cnScopeChecker": "CN kapsam kontrolü",
+        "library": "Kütüphane",
+        "regulations": "Mevzuat kapsamı"
       }
     },
     "companyMenu": {
@@ -274,7 +274,7 @@
         },
         "workflow": {
           "title": "Disiplinli iş akışı",
-          "description": "Dağınık manuel takip olmadan tekrarlayan çeyreklik hazırlık"
+          "description": "Dağınık manuel takip olmadan tekrarlanabilir raporlama döngüsü hazırlığı"
         }
       },
       "screenshotAlt": "CBAM Calculation Engine panosu",
@@ -1043,10 +1043,10 @@
       "cbam": {
         "title": "CBAM (SKDM) — Sınırda Karbon Düzenleme Mekanizması",
         "abbreviation": "CBAM",
-        "description": "AB'nin sınırda karbon düzenleme mekanizması, ithalatçıların gömülü emisyonları raporlamasını ve CBAM sertifikaları satın almasını gerektirir. Arvenza RegTech, hesaplama, beyan ve doğrulama iş akışlarını denetime hazır dijital süreçlere dönüştürür.",
+        "description": "1 Ocak 2026'dan bu yana yıllık 50 ton eşiğini aşan ithalatçıların CBAM beyan sahibi statüsüne sahip olması, gömülü emisyonları yıllık olarak beyan etmesi ve CBAM sertifikası teslim etmesi gerekir. Arvenza RegTech hesaplama, beyan ve doğrulama süreçlerini denetime hazır dijital iş akışlarına dönüştürür.",
         "coverage": [
           "Gömülü emisyon hesaplama",
-          "Üç aylık beyanlar",
+          "Yıllık CBAM beyanı",
           "Doğrulama desteği",
           "Sertifika takibi"
         ]
@@ -1458,7 +1458,7 @@
       "cbamWorkflows": {
         "title": "CBAM Calculation Engine",
         "poweredBy": "CBAM Calculation Engine ile desteklenir",
-        "problem": "Çeyreklik CBAM hazırlığı; tedarikçi düzeyinde gömülü emisyon verisi, tesis bilgisi, metodoloji izlenebilirliği ve kanıt kalite kontrolleri gerektirir — birçok ekip bunu hâlâ dağınık Excel ve e-posta trafiğinde yönetiyor.",
+        "problem": "Yıllık CBAM beyanı; tedarikçi düzeyinde gömülü emisyon verisi, tesis bilgisi, metodoloji izlenebilirliği ve kanıt kalite kontrolleri gerektirir — birçok ekip bunu hâlâ dağınık Excel ve e-posta trafiğinde yönetiyor.",
         "approach": "CBAM Calculation Engine; tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji notları ve beyana hazır kanıt dosyasını tek kontrollü iş akışında birleştirir.",
         "capability": "CBAM Calculation Engine",
         "workflowSteps": {
@@ -1473,7 +1473,7 @@
           "item3": "Beyana hazır kanıt paketleri"
         },
         "output": "Raporlama dönemi başına denetime hazır CBAM kanıt dosyası",
-        "targetTeam": "Çeyreklik CBAM beyanları hazırlayan ihracat uyumu, sürdürülebilirlik ve tedarik ekipleri"
+        "targetTeam": "Yıllık CBAM beyanlarını hazırlayan ihracat uyumu, sürdürülebilirlik ve tedarik ekipleri"
       },
       "ppwr": {
         "title": "PPWR / Ambalaj Uyumu",
@@ -1670,7 +1670,7 @@
         "title": "Çelik ve Alüminyum",
         "regulatoryPressure": "CBAM kapsamındaki metal ihracatında raporlama baskısı",
         "sectorSignal": "Birden fazla CN kodu ve tedarikçide tesis düzeyi emisyon verisi",
-        "operationalChallenge": "Her çeyreklik raporlama dönemi öncesi tedarikçi emisyon girdileri, tesis referansları ve kanıt kalitesini koordine etmek"
+        "operationalChallenge": "Her raporlama döngüsü öncesinde tedarikçi emisyon girdileri, tesis referansları ve kanıt kalitesini koordine etmek"
       },
       "automotive": {
         "workflowSteps": {
@@ -1953,7 +1953,7 @@
     "sections": {
       "requirements": {
         "title": "CBAM ne gerektirir?",
-        "body": "CBAM, kapsam dahilindeki mallar için gömülü emisyonların tedarikçi verisi, hesaplama metodolojisi ve denetlenebilir kanıtlarla raporlanmasını gerektirir. Hazırlık; ürün kapsamı, tedarikçi katılımı ve yapılandırılmış dokümantasyonu kapsar."
+        "body": "1 Ocak 2026'da başlayan kesin dönemde, yıllık 50 ton eşiğinin üzerinde ithalat yapan CBAM beyan sahipleri kapsamdaki malların gömülü emisyonlarını her yıl 30 Eylül'e kadar beyan eder ve karşılık gelen CBAM sertifikalarını teslim eder. Bu süreç tedarikçi verisine, belgelenmiş bir hesaplama metodolojisine ve denetlenebilir kanıta dayanır."
       },
       "supplierData": {
         "title": "Tedarikçi verisi neden kritik?",
@@ -1980,158 +1980,284 @@
   },
   "resourcesPage": {
     "eyebrow": "Kaynaklar",
-    "title": "Kaynaklar ve uygulama rehberleri",
-    "description": "CBAM hazırlığı, tedarikçi kanıtı ve AB sürdürülebilirlik uyum iş akışları için pratik araçlar, kontrol listeleri, şablonlar ve uygulama notları.",
-    "positioning": "Tedarikçi verisi, hesaplama girdileri ve kanıt iş akışlarını yapılandırmak için ürün destekli kaynaklar — genel blog içeriği değil.",
-    "categoryTagsAriaLabel": "Kaynak kütüphanesi kategorileri",
-    "categories": {
+    "title": "Mevzuat gündemi ve uyum kaynakları",
+    "description": "CBAM (SKDM), EUDR, PPWR, DPP ve Türkiye iklim mevzuatı için doğrulanmış kritik tarihler, son değişiklikler ve pratik araçlar tek sayfada.",
+    "lastUpdated": "Son güncelleme: {date}",
+    "heroNavAriaLabel": "Sayfa bölümleri",
+    "heroNav": {
+      "radar": "Mevzuat radarı",
+      "updates": "Ne değişti",
+      "tool": "CN kapsam kontrolü",
+      "library": "Kütüphane"
+    },
+    "nextDeadlines": {
+      "title": "Yaklaşan tarihler",
+      "inDays": "{count} gün kaldı",
+      "today": "Bugün",
+      "cta": "Radarın tamamını açın"
+    },
+    "regulations": {
+      "cbam": "CBAM",
+      "eudr": "EUDR",
+      "ppwr": "PPWR",
+      "dpp": "DPP / ESPR",
+      "turkiye": "Türkiye"
+    },
+    "radar": {
+      "eyebrow": "Mevzuat radarı",
+      "title": "2026'dan 2028 ve sonrasına kritik tarihler",
+      "description": "CBAM, EUDR, PPWR, DPP/ESPR ve Türkiye için doğrulanmış kilometre taşları. Mevzuata göre filtreleyin; geçmiş tarihler tamamlandı olarak işaretlenir.",
+      "filtersAriaLabel": "Kilometre taşlarını mevzuata göre filtreleyin",
       "all": "Tümü",
-      "cbamGuides": "CBAM Rehberleri",
-      "checklists": "Kontrol listeleri",
-      "sectorBriefings": "Sektör Bilgilendirmeleri",
-      "regulationUpdates": "Regülasyon Güncellemeleri",
-      "tools": "Araçlar",
-      "templates": "Şablonlar",
-      "regulatoryNotes": "Regülasyon notları",
-      "implementationGuides": "Uygulama rehberleri"
+      "today": "Bugün",
+      "band": "2028+",
+      "count": "{count} kilometre taşı",
+      "axisLabel": "2026'dan 2028 ve sonrasına zaman çizelgesi",
+      "listLabel": "Kilometre taşları",
+      "prev": "Önceki kilometre taşları",
+      "next": "Sonraki kilometre taşları",
+      "states": {
+        "past": "Tamamlandı",
+        "next": "Sıradaki",
+        "upcoming": "Yaklaşan"
+      },
+      "certainty": {
+        "earliest": "En erken tarih",
+        "provisional": "Geçici uzlaşı"
+      },
+      "source": "Kaynak",
+      "milestones": {
+        "cbamDefinitive": {
+          "title": "CBAM kesin dönemi başladı",
+          "body": "Yıllık eşiği aşan ithalatçılar için CBAM beyan sahibi statüsü ve sertifika yükümlülüğü devreye girdi."
+        },
+        "cbamAuthorisation": {
+          "title": "Statü başvurusu için geçiş süresi",
+          "body": "31 Mart 2026'ya kadar CBAM beyan sahibi statüsüne başvuran ithalatçılar, karar beklenirken ithalata devam edebildi."
+        },
+        "eudrReview": {
+          "title": "EUDR sadeleştirme incelemesi yayımlandı",
+          "body": "Komisyon inceleme raporunu güncellenmiş kılavuz, SSS ve ürün kapsamına ilişkin taslak düzenlemeyle birlikte yayımladı."
+        },
+        "dppRegistry": {
+          "title": "Dijital Ürün Pasaportu Sicili devrede",
+          "body": "Pasaport tanımlayıcıları için AB sicili, (AB) 2026/1778 sayılı Uygulama Tüzüğü kapsamında test ortamıyla birlikte açıldı."
+        },
+        "ppwrApplication": {
+          "title": "PPWR uygulanmaya başladı",
+          "body": "(AB) 2025/40 sayılı Tüzük, gıda temaslı ambalajlarda PFAS sınırları dahil uygulanmaya başladı."
+        },
+        "trEtsRegulation": {
+          "title": "TR ETS Yönetmeliği yayımlandı",
+          "body": "Yönetmelik Resmî Gazete'de yayımlandı; pilot dönem 2026 ve 2027 emisyonlarını kapsıyor."
+        },
+        "cbamDownstreamDeal": {
+          "title": "CBAM genişlemesinde geçici uzlaşı",
+          "body": "Konsey ve Parlamento, CBAM'in 417 aşağı akış ürününe genişletilmesi ve kaçınmaya karşı kuralların sıkılaştırılması konusunda uzlaştı. Resmî kabul bekleniyor."
+        },
+        "eudrApplication": {
+          "title": "EUDR büyük ve orta ölçekli işletmelere uygulanıyor",
+          "body": "Özen yükümlülüğü büyük ve orta ölçekli işletmeler ile AB Kereste Tüzüğü kapsamındaki mikro ve küçük işletmeler için başlıyor."
+        },
+        "trEtsPlans": {
+          "title": "TR ETS izleme planları için son gün",
+          "body": "Pilot dönemdeki işletmelerin ilk İzleme Metodolojisi Planlarını sunma süresi bu tarihe uzatıldı."
+        },
+        "cbamCertificates": {
+          "title": "CBAM sertifika satışları başlıyor",
+          "body": "Ortak merkezi platformda satışlar, 2026 ve sonrasındaki ithalatın gömülü emisyonlarını kapsayacak şekilde açılıyor."
+        },
+        "batteryPassport": {
+          "title": "Batarya pasaportu zorunlu",
+          "body": "LMT bataryaları, elektrikli araç bataryaları ve 2 kWh üzeri endüstriyel bataryalar için elektronik batarya pasaportu gerekiyor."
+        },
+        "trEtsReport": {
+          "title": "İlk TR ETS emisyon raporları",
+          "body": "İşletmeler doğrulanmış 2026 emisyonlarını ve faaliyet seviyelerini 30 Nisan'a kadar raporluyor."
+        },
+        "eudrMicroSmall": {
+          "title": "EUDR mikro ve küçük işletmelere uygulanıyor",
+          "body": "AB Kereste Tüzüğü kapsamında olmayan mikro ve küçük işletmeler için uygulama tarihi."
+        },
+        "cbamDeclaration": {
+          "title": "İlk yıllık CBAM beyanı",
+          "body": "2026 ithalatı için beyanın sunulması ve karşılık gelen sertifikaların CBAM Sicili'nde teslimi."
+        },
+        "eudrNewProducts": {
+          "title": "Yeni EUDR ürünleri kapsamda",
+          "body": "(AB) 2026/2102 sayılı Yetki Devrine Dayanan Tüzük ile eklenen kahve ekstraktları gibi ürünler kapsama giriyor."
+        },
+        "cbamDownstreamScope": {
+          "title": "CBAM aşağı akış ürünlerini kapsıyor",
+          "body": "Çelik ve alüminyum yoğun 417 aşağı akış ürünü için önerilen başlangıç; resmî kabule bağlı."
+        },
+        "ppwrLabelling": {
+          "title": "Uyumlaştırılmış ambalaj etiketleri",
+          "body": "Ayrıştırma için malzeme bileşimi etiketi zorunlu hale geliyor; uygulama düzenlemeleri gecikirse süre bunların yürürlüğünden 24 ay sonrasına kayar."
+        },
+        "trEtsSurrender": {
+          "title": "2027 için TR ETS tahsisat teslimi",
+          "body": "Doğrulanmış 2027 emisyonlarına karşılık gelen tahsisatlar Kasım 2028'in son iş gününe kadar teslim edilir."
+        },
+        "ppwrRecycledContent": {
+          "title": "Geri dönüştürülmüş içerik hedefleri",
+          "body": "Plastik ambalajda %10–35 asgari geri dönüştürülmüş içerik; uygulama düzenlemesi gecikirse süre yürürlüğünden üç yıl sonrasına kayar."
+        }
+      }
     },
-    "status": {
-      "available": "Erişilebilir",
-      "inPreparation": "Hazırlanıyor",
-      "roadmap": "Yol Haritası",
-      "availableOnRequest": "Talep üzerine erişilebilir"
+    "updates": {
+      "eyebrow": "Ne değişti",
+      "title": "Son değişiklikler ve anlamı",
+      "description": "Her mevzuat için tek kart: güncel durum, ne değiştiği, ithalatçı ve ihracatçılar için anlamı ve önerilen sonraki adım.",
+      "labels": {
+        "whatChanged": "Ne değişti",
+        "meaning": "İthalatçı ve ihracatçılar için anlamı",
+        "nextStep": "Önerilen sonraki adım",
+        "legalReference": "Yasal dayanak"
+      },
+      "officialSource": "Resmi kaynak",
+      "newTab": "yeni sekmede açılır",
+      "verified": "Doğrulandı: {date}",
+      "productsLabel": "İlgili platform",
+      "products": {
+        "cbam": "CBAM Calculation Engine",
+        "cbamAtlas": "CBAM Atlas",
+        "eudr": "EUDR Due Diligence",
+        "ppwr": "PPWR Ambalaj Uyumu",
+        "dpp": "Dijital Ürün Pasaportu",
+        "waterEfficiency": "Aquatrack"
+      },
+      "items": {
+        "cbam": {
+          "title": "CBAM (SKDM) — Sınırda Karbon Düzenleme Mekanizması",
+          "status": "Kesin dönem 1 Ocak 2026'dan bu yana yürürlükte",
+          "whatChanged": "(AB) 2025/2083 sayılı Tüzük; demir-çelik, alüminyum, gübre ve çimento için ithalatçı başına yıllık 50 tonluk tek bir eşik getirdi. Kesin döneme ait varsayılan değerler ve karşılaştırma değerleri (AB) 2025/2621 ve 2025/2620 sayılı Uygulama Tüzükleriyle belirlendi. Konsey ve Parlamento 1 Aralık 2026'da CBAM'in 2028'den itibaren 417 aşağı akış ürününe genişletilmesi konusunda geçici uzlaşıya vardı.",
+          "meaning": "Eşiği aşan ithalatçıların CBAM beyan sahibi statüsüne sahip olması, 1 Şubat 2027'den itibaren sertifika satın alması ve ilk yıllık beyanı 30 Eylül 2027'ye kadar sunması gerekir. Doğrulanmış gerçek emisyon verisi sağlayan AB dışı tedarikçiler, ithalatçının 2026'da %10 ek oranla artırılan varsayılan değerleri kullanmasının önüne geçer.",
+          "nextStep": "2026 kümülatif ithalat kütlesini izleyin, tedarikçilerden doğrulanmış tesis verisi toplayın ve sertifika alımlarını Eylül 2027 son tarihinden önce planlayın. Nihai ürün listesi yayımlandığında aşağı akış ürünlerindeki maruziyetinizi gözden geçirin.",
+          "legalReference": "(AB) 2025/2083 ile değişik (AB) 2023/956 sayılı Tüzük; (AB) 2025/2620 ve 2025/2621 sayılı Uygulama Tüzükleri"
+        },
+        "eudr": {
+          "title": "EUDR — AB Ormansızlaşma Tüzüğü",
+          "status": "Büyük ve orta ölçekli işletmeler için 30 Aralık 2026'dan itibaren uygulanıyor",
+          "whatChanged": "(AB) 2025/2650 sayılı Tüzük uygulamayı bir yıl daha erteledi, özen yükümlülüğünü sadeleştirdi ve düşük riskli ülkelerdeki mikro veya küçük birincil üreticiler için tek seferlik basitleştirilmiş beyan getirdi. Komisyon 4 Mayıs 2026'da sadeleştirme incelemesini güncellenmiş kılavuzla birlikte yayımladı; (AB) 2026/2102 sayılı Yetki Devrine Dayanan Tüzük ürün kapsamını güncelledi.",
+          "meaning": "Sığır, kakao, kahve, palm yağı, kauçuk, soya veya ahşap ürünlerini AB pazarına sunan işletmeler 30 Aralık 2026'dan itibaren coğrafi konum verisine dayanan özen beyanı sunmalıdır; mikro ve küçük işletmeler için tarih 30 Haziran 2027'dir. Türkiye, (AB) 2025/1093 sayılı Uygulama Tüzüğü'nde düşük riskli ülke olarak sınıflandırılmıştır; yine de coğrafi konum ve özen beyanı gereklidir.",
+          "nextStep": "Hangi ürünlerinizin Ek I kapsamında olduğunu belirleyin, tedarikçilerden parsel koordinatlarını toplayın ve 30 Aralık 2026'dan önce AB Bilgi Sistemi'nde özen beyanı gönderimini test edin.",
+          "legalReference": "(AB) 2024/3234 ve (AB) 2025/2650 ile değişik (AB) 2023/1115 sayılı Tüzük; (AB) 2026/2102 sayılı Yetki Devrine Dayanan Tüzük"
+        },
+        "ppwr": {
+          "title": "PPWR — Ambalaj ve Ambalaj Atıkları Tüzüğü",
+          "status": "12 Ağustos 2026'dan bu yana uygulanıyor",
+          "whatChanged": "(AB) 2025/40 sayılı Tüzük, Ambalaj Direktifi'nin yerini AB genelinde doğrudan uygulanan kurallarla aldı. Gıda temaslı ambalajlarda PFAS sınırları, stok eritme süresi tanınmadan 12 Ağustos 2026'dan beri uygulanıyor; Komisyonun C(2026) 3702 sayılı kılavuz bildirimi kritik tarihlerin nasıl uygulanacağını açıklıyor.",
+          "meaning": "Üreticiler ve ithalatçılar piyasaya sundukları ambalajlar için teknik dosya ve AB uygunluk beyanı hazırlamalıdır. Bazı yükümlülükler uygulama düzenlemelerine bağlıdır: uyumlaştırılmış etiketler en erken 12 Ağustos 2028'de, geri dönüştürülebilir tasarım kriterleri ve geri dönüştürülmüş içerik hedefleri en erken 1 Ocak 2030'da uygulanır.",
+          "nextStep": "Bileşen bazında ambalaj envanteri oluşturun, tedarikçilerden PFAS, ağır metal ve geri dönüştürülmüş içerik kanıtı isteyin; etiketleme ve geri dönüştürülmüş içerik uygulama düzenlemelerini takip edin.",
+          "legalReference": "(AB) 2025/40 sayılı Tüzük, Madde 5, 6, 7 ve 12; Komisyon Bildirimi C(2026) 3702"
+        },
+        "dpp": {
+          "title": "DPP / ESPR — Dijital Ürün Pasaportu",
+          "status": "Sicil 20 Temmuz 2026'dan beri aktif; batarya pasaportu 18 Şubat 2027'de",
+          "whatChanged": "Komisyon, (AB) 2026/1778 sayılı Uygulama Tüzüğü kapsamında Dijital Ürün Pasaportu Sicili'ni ve test ortamını devreye aldı. ESPR 2025–2030 çalışma planı çelik, alüminyum, tekstil, mobilya, lastik ve yatakları önceliklendiriyor; satılmayan giyim ve ayakkabıların imha yasağı büyük şirketler için 19 Temmuz 2026'dan beri uygulanıyor.",
+          "meaning": "Pasaportta yer alacak veriler her ürün grubu için yetki devrine dayanan tüzüklerle belirlenecek. Tarihi kesinleşmiş ilk yükümlülük, 18 Şubat 2027'den itibaren LMT, elektrikli araç ve 2 kWh üzeri endüstriyel bataryalar için batarya pasaportudur.",
+          "nextStep": "Benzersiz ürün tanımlayıcıları atayın, malzeme bileşimi ve karbon ayak izi verilerini yapılandırın ve Komisyonun test ortamında kayıt sürecini deneyin.",
+          "legalReference": "(AB) 2024/1781 sayılı Tüzük (ESPR); (AB) 2026/1778 sayılı Uygulama Tüzüğü; (AB) 2023/1542 sayılı Tüzük, Madde 77"
+        },
+        "turkiye": {
+          "title": "Türkiye — İklim Kanunu ve TR ETS",
+          "status": "TR ETS pilot dönemi 2026–2027 emisyonlarını kapsıyor",
+          "whatChanged": "7552 sayılı İklim Kanunu 9 Temmuz 2025'te yürürlüğe girdi; emisyon ticaret sistemi ve Sınırda Karbon Düzenleme Mekanizması (SKDM) için yasal zemin oluşturdu. TR ETS Yönetmeliği 27 Ağustos 2026'da yayımlandı; pilot dönem elektrik, çimento, demir-çelik, alüminyum ve gübre sektörlerindeki kategori B ve C tesisleri kapsıyor.",
+          "meaning": "2026 yalnızca raporlama yılıdır; 2027 için tahsisatlar kıyas değerlerine göre %100 ücretsiz dağıtılır ve Kasım 2028'in son iş gününe kadar teslim edilir. TR ETS için kurulan tesis düzeyindeki izleme altyapısı, AB ithalatçılarının CBAM kapsamında talep ettiği gerçek emisyon verisine de temel oluşturabilir. Ayrıca Su Verimliliği Yönetmeliği (Resmî Gazete, 27 Aralık 2024) sanayi tesisleri için mavi, yeşil ve turkuaz belge seviyeleri tanımlar.",
+          "nextStep": "İlk İzleme Metodolojisi Planını 27 Ocak 2027'ye kadar sunun ve 30 Nisan 2027'de teslim edilecek doğrulanmış 2026 emisyon raporuna hazırlanın.",
+          "legalReference": "7552 sayılı İklim Kanunu; TR ETS Yönetmeliği (Resmî Gazete, sayı 33353); Su Verimliliği Yönetmeliği (Resmî Gazete, sayı 32765)"
+        }
+      }
     },
-    "metadata": {
-      "formatLabel": "Format",
-      "statusLabel": "Durum",
-      "formatGuide": "Rehber"
+    "tool": {
+      "eyebrow": "Öne çıkan araç",
+      "title": "CBAM CN kodu kapsam kontrolü",
+      "description": "Bir CN, HS veya GTİP kodunun (AB) 2023/956 sayılı Tüzük Ek I'de listelenen CBAM ürün kapsamında yer alıp almadığını saniyeler içinde kontrol edin; sektör bağlamı ve kanıt yönlendirmeleriyle birlikte.",
+      "points": {
+        "item1": "8 haneli kod veya ürün anahtar kelimesiyle arama",
+        "item2": "Listelenen her kod için sektör, tanım ve kapsam durumu",
+        "item3": "İlk tarama — gümrük sınıflandırmanızla teyit edin"
+      },
+      "note": "Kapsamda olmak testin yalnızca yarısıdır: yükümlülükler, bir takvim yılındaki kümülatif ithalatınız 50 tonu aştığında başlar (hidrojen ve elektrik hariç).",
+      "cta": "Kapsam kontrolünü açın",
+      "previewLabel": "Örnek arama",
+      "previewQuery": "25231000 — Portland çimentosu",
+      "previewResult": "Listelenen CBAM kapsamında · Çimento"
     },
     "library": {
-      "title": "Kaynak kütüphanesi",
-      "description": "Araçlar, kontrol listeleri, şablonlar, regülasyon notları ve uygulama rehberleri arasında filtreleyerek Arvenza iş akışlarıyla uyumlu kaynakları bulun."
-    },
-    "resources": {
-      "cbamChecklist": {
-        "format": "Kontrol listesi",
-        "valuePreview": {
-          "item1": "Ürün kapsamı ve CN eşleme kontrol noktaları",
-          "item2": "Tedarikçi verisi ve kanıt boşluğu incelemesi"
-        },
-        "title": "CBAM Hazırlık Kontrol Listesi",
-        "description": "Bir sonraki raporlama dönemi öncesinde ürün kapsamı, tedarikçi verisi, hesaplama girdileri ve kanıt boşluklarını yapılandırmak için pratik kontrol listesi.",
-        "cta": "Kontrol listesini talep edin",
-        "detail": "CBAM hazırlığını bir sonraki raporlama dönemi öncesinde yapılandırmak için kontrol listesini talep edin. Ekibimiz aracılığıyla iletilir — otomatik indirme değildir."
+      "eyebrow": "Kütüphane",
+      "title": "Kontrol listeleri, şablonlar ve bilgi notları",
+      "description": "Ekibimizin müşterilerle kullandığı çalışma dokümanları. Her biri talep üzerine, ürünlerinize ve raporlama döngünüze göre uyarlanarak paylaşılır.",
+      "formats": {
+        "checklist": "Kontrol listesi",
+        "template": "Şablon",
+        "briefing": "Bilgi notu",
+        "guide": "Uygulama rehberi"
       },
-      "supplierTemplate": {
-        "format": "Şablon",
-        "valuePreview": {
-          "item1": "Yapılandırılmış tedarikçi iletişim alanları",
-          "item2": "Kanıt ve tesis düzeyinde veri talepleri"
+      "insideLabel": "İçerik",
+      "requestCta": "Ekibimizden talep edin",
+      "items": {
+        "cbamChecklist": {
+          "title": "CBAM hazırlık kontrol listesi",
+          "description": "Ürün kapsamı, 50 ton eşiği, CBAM beyan sahibi statüsü, tedarikçi verisi ve kanıt boşlukları — ilk yıllık beyandan önce tek seferde kontrol edilir.",
+          "inside": {
+            "item1": "Eşik ve beyan sahibi statüsü kontrol noktaları",
+            "item2": "Tedarikçi verisi ve kanıt boşluğu incelemesi"
+          }
         },
-        "title": "Tedarikçi Veri Talep Şablonu",
-        "description": "Faaliyet verisi, ürün bilgisi, emisyon kanıtı ve destekleyici dokümantasyonu toplamak için yapılandırılmış tedarikçi veri talep şablonu.",
-        "cta": "Şablonu talep edin",
-        "detail": "Tedarikçi veri toplamayı standartlaştırmak için şablonu talep edin. Erişim talebinde ekibimiz tarafından paylaşılır — sahte PDF indirme yoktur."
-      },
-      "embeddedEmissionsGuide": {
-        "format": "Uygulama rehberi",
-        "valuePreview": {
-          "item1": "Doğrudan ve dolaylı emisyon veri alanları",
-          "item2": "Faaliyet verisi, tedarikçi kanıtı ve hesaplama girdileri"
+        "scopeAssessmentChecklist": {
+          "title": "CBAM ürün kapsamı değerlendirmesi",
+          "description": "Hangi ithalatın Ek I kapsamına girdiğini doğrulamak için CN kodları, ürün tanımları ve gümrük sınıflandırmasının yapılandırılmış incelemesi.",
+          "inside": {
+            "item1": "CN kodu ve ürün tanımı taraması",
+            "item2": "Gümrük sınıflandırması ve doküman incelemesi"
+          }
         },
-        "title": "Doğrudan ve Dolaylı Gömülü Emisyonlar Rehberi",
-        "description": "CBAM iş akışlarında kullanılan doğrudan emisyonlar, dolaylı emisyonlar, faaliyet verisi, tedarikçi kanıtı ve hesaplama girdileri için pratik rehber.",
-        "cta": "Rehberi talep edin",
-        "detail": "Rehberi ekibimiz aracılığıyla talep edin — erişim talebinde paylaşılır, indirilebilir dosya değildir."
-      },
-      "cbamCnScope": {
-        "format": "Etkileşimli araç",
-        "valuePreview": {
-          "item1": "Ek-I kapsamına göre listelenen CN kodları taraması",
-          "item2": "Sektör bağlamı ve kanıt iş akışı yönlendirmeleri"
+        "supplierTemplate": {
+          "title": "Tedarikçi veri talep şablonu",
+          "description": "AB dışındaki tesisler için faaliyet verisi, üretim rotası, doğrulanmış emisyonlar ve destekleyici belgeleri kapsayan talep paketi.",
+          "inside": {
+            "item1": "Tesis ve üretim rotası alanları",
+            "item2": "Doğrulanmış emisyon ve kanıt talepleri"
+          }
         },
-        "title": "CBAM CN Kod Kapsam Kontrol Aracı",
-        "description": "CN, HS veya GTİP kodunun listelenen CBAM ürün kapsamı içinde yer alıp almadığını kontrol edin; ilgili sektör ve kanıt gerekliliklerini görüntüleyin.",
-        "cta": "Kontrol aracını aç",
-        "detail": "Listelenen CBAM ürün kodlarına karşı ön kapsam taraması yapın. Sonuçlar iç triyaj içindir — hukuki sınıflandırma kararı değildir."
-      },
-      "ppwrPackaging": {
-        "format": "Regülasyon notu",
-        "valuePreview": {
-          "item1": "Ambalaj BOM yapılandırma özeti",
-          "item2": "Geri dönüştürülmüş içerik kanıtı hazırlığı"
+        "cbamRegulationBriefing": {
+          "title": "CBAM kesin dönem bilgi notu",
+          "description": "2026'dan itibaren beyan sahibi yükümlülükleri, sertifika alımı, üç aylık bulundurma şartı ve yıllık beyan döngüsü üzerine özlü bir bilgi notu.",
+          "inside": {
+            "item1": "Yükümlülükler, son tarihler ve sertifika mekaniği",
+            "item2": "Varsayılan değerler ve doğrulanmış gerçek emisyonlar"
+          }
         },
-        "title": "PPWR Ambalaj Verisi Hazırlık Notu",
-        "description": "Ambalaj ürün ağaçları, geri dönüştürülmüş içerik kanıtı, tedarikçi dokümantasyonu ve ambalaj ailesi eşlemesi için hazırlık notu.",
-        "cta": "Notu inceleyin",
-        "detail": "PPWR uyumlu ambalaj verisi iş akışları için hazırlık notu. Geliştirme aşamasında — yayın bildirimi için abone olun."
-      },
-      "eudrBrief": {
-        "format": "Regülasyon notu",
-        "valuePreview": {
-          "item1": "Tedarikçi izlenebilirliği hazırlığı",
-          "item2": "Coğrafi konum ve risk taraması yapısı"
+        "embeddedEmissionsGuide": {
+          "title": "Gömülü emisyon uygulama rehberi",
+          "description": "Doğrudan ve dolaylı gömülü emisyonlar, prekürsörler ve varsayılan değerlerin bir CBAM hesabında nasıl bir araya geldiği.",
+          "inside": {
+            "item1": "Doğrudan, dolaylı ve prekürsör emisyonları",
+            "item2": "Faaliyet verisi ve hesaplama girdileri"
+          }
         },
-        "title": "EUDR Durum Tespiti Başlangıç Notu",
-        "description": "Tedarikçi izlenebilirliği, coğrafi konum kanıtı, risk taraması ve durum tespiti dokümantasyonu için başlangıç notu.",
-        "cta": "Notu inceleyin",
-        "detail": "Arvenza platformundaki planlanan EUDR durum tespiti iş akışlarıyla uyumlu yol haritası başlangıç notu."
-      },
-      "dppDataModelBrief": {
-        "title": "Dijital Ürün Pasaportu Veri Modeli Özeti",
-        "description": "DPP hazırlığı için ürün kimliği, malzeme bileşimi, sürdürülebilirlik kanıtı ve dokümantasyon yapıları hakkında kısa uygulama notu.",
-        "format": "Uygulama özeti",
-        "cta": "Notu inceleyin",
-        "valuePreview": {
-          "item1": "Ürün kimliği ve malzeme bileşimi alanları",
-          "item2": "Pasaport hazırlığı için dokümantasyon yapıları"
-        },
-        "detail": "Dijital Ürün Pasaportu hazırlığı için ürün verisi yapıları hakkında yol haritası özeti."
-      },
-      "esgEvidenceStructure": {
-        "title": "ESG Kanıt Dosya Yapısı",
-        "description": "ESG kaynak dokümantasyonu, kanıt sahipliği, beyan hazırlığı ve iç gözden geçirme hazırlığı için pratik dosya yapısı.",
-        "format": "Şablon yapısı",
-        "cta": "Yapıyı inceleyin",
-        "valuePreview": {
-          "item1": "ESG kanıt kütüphanesi organizasyonu",
-          "item2": "Beyan hazırlığı ve inceleme kontrol noktaları"
-        },
-        "detail": "ESG kanıt ve raporlama iş akışları için şablon yapısı hazırlanmaktadır. Yayınlandığında almak için abone olun."
-      },
-      "cbamRegulationBriefing": {
-        "title": "CBAM Raporlama Gereklilikleri Bilgi Notu",
-        "description": "CBAM raporlama yükümlülükleri, ürün kapsamı, tedarikçi kanıtı ve veri toplamadan beyana hazır hazırlığa geçiş için kısa uygulama notu.",
-        "format": "Regülasyon notu",
-        "cta": "Bilgi notunu talep edin",
-        "valuePreview": {
-          "item1": "Raporlama yükümlülükleri ve ürün kapsamı özeti",
-          "item2": "Tedarikçi kanıtı ve beyana hazır hazırlık adımları"
-        },
-        "detail": "CBAM raporlama hazırlığını yapılandırmak için bilgi notunu ekibimiz aracılığıyla talep edin — otomatik indirme değildir."
-      },
-      "scopeAssessmentChecklist": {
-        "title": "CBAM Ürün Kapsam Değerlendirme Kontrol Listesi",
-        "description": "Raporlama hazırlığı öncesinde CN kodları, ürün açıklamaları, gümrük sınıflandırması ve tedarikçi dokümantasyonunu kontrol etmek için kapsam değerlendirme listesi.",
-        "format": "Kontrol listesi",
-        "cta": "Kontrol listesini talep edin",
-        "valuePreview": {
-          "item1": "CN kodu ve ürün açıklaması taraması",
-          "item2": "Gümrük sınıflandırması ve tedarikçi dokümantasyonu incelemesi"
-        },
-        "detail": "Bir sonraki raporlama dönemi öncesinde kapsam değerlendirmesini yapılandırmak için kontrol listesini talep edin."
-      },
-      "waterEfficiencyChecklist": {
-        "title": "Su Verimliliği Veri Toplama Kontrol Listesi",
-        "description": "Sayaç okumaları, kaynak kayıtları, su dengesi girdileri ve iyileştirme aksiyonu kanıtlarını toplamak için pratik kontrol listesi.",
-        "format": "Kontrol listesi",
-        "cta": "Kontrol listesini talep edin",
-        "valuePreview": {
-          "item1": "Sayaç okumaları ve kaynak kayıtları",
-          "item2": "Su dengesi girdileri ve iyileştirme aksiyonu kanıtları"
-        },
-        "detail": "İş akışı kurulumundan önce su verimliliği veri toplamayı yapılandırmak için kontrol listesini talep edin."
+        "waterEfficiencyChecklist": {
+          "title": "Su verimliliği veri toplama kontrol listesi",
+          "description": "Su Verimliliği Yönetmeliği kapsamında belgelendirmeye hazırlanan tesisler için sayaç okumaları, kaynak kayıtları ve su dengesi girdileri.",
+          "inside": {
+            "item1": "Sayaç hiyerarşisi ve kaynak kayıtları",
+            "item2": "Su dengesi ve iyileştirme kanıtları"
+          }
+        }
       }
+    },
+    "contact": {
+      "title": "Bu güncellemeleri ürünleriniz için mi istiyorsunuz?",
+      "description": "Otomatik bülten göndermiyoruz. Ürünlerinizi ve pazarlarınızı yazın; ekibimiz ilgili bilgi notlarını ve kontrol listelerini sizinle paylaşsın.",
+      "emailCta": "Ekibe e-posta gönderin",
+      "demoCta": "Tanıtım planlayın",
+      "emailSubject": "Mevzuat gündemi – kaynak talebi"
+    },
+    "disclaimer": {
+      "title": "Önemli not",
+      "body": "Bu sayfa yalnızca genel bilgilendirme amaçlıdır ve hukuki danışmanlık niteliği taşımaz. Tarihler ve gereklilikler resmî kaynaklardan özetlenmiş ve belirtilen tarihte doğrulanmıştır; uyum kararları vermeden önce daima AB Resmî Gazetesi'nde veya Resmî Gazete'de yayımlanan resmî metne başvurun."
     },
     "cnScopeChecker": {
       "eyebrow": "Kapsam tarama aracı",
@@ -2169,87 +2295,10 @@
         "appearsInScope": "Listelenen CBAM kapsamında görünüyor (ön tarama)"
       },
       "nextStep": {
-        "included": "Bu kod listelenen CBAM ürün kapsamı içinde görünüyor. Raporlama öncesinde tedarikçi kanıtı, gömülü emisyon verisi ve ürün dokümantasyonunu gözden geçirin.",
+        "included": "Bu kod listelenen CBAM ürün kapsamında yer alıyor. Yükümlülükler, bir takvim yılındaki kümülatif CBAM malı ithalatınız 50 tonu aştığında başlar (hidrojen ve elektrikte her durumda). Raporlamadan önce tedarikçi kanıtlarını, gömülü emisyon verilerini ve ürün belgelerini gözden geçirin.",
         "notFound": "Bu CN/GTİP kodu, AB Tüzüğü 2023/956 Ek-I'de listelenen zorunlu CBAM ürün kapsamı içinde yer almamaktadır. Nihai değerlendirme için ürün tanımı, gümrük sınıflandırması ve teknik inceleme gerekebilir."
       },
       "disclaimer": "Bu araç, listelenen CN/GTİP kodlarına göre ön kapsam taraması sağlar. Nihai CBAM uygulanabilirliği için ürün açıklaması, gümrük sınıflandırması ve teknik inceleme gerekebilir."
-    },
-    "leadMagnet": {
-      "title": "CBAM hazırlık kontrol listesiyle başlayın",
-      "description": "Bir sonraki raporlama dönemi öncesinde ürün kapsamı, tedarikçi veri ihtiyacı, hesaplama girdileri ve kanıt boşluklarını yapılandırmak için kontrol listesini kullanın.",
-      "cta": "Kontrol listesini talep et",
-      "highlights": {
-        "item1": "Bir sonraki raporlama dönemi öncesinde ürün kapsamını haritalayın",
-        "item2": "Tedarikçi verisi ve kanıt boşluklarını erken belirleyin",
-        "item3": "Raporlama başlamadan önce hesaplama girdilerini yapılandırın"
-      }
-    },
-    "subscribeBenefits": {
-      "title": "Abone olduğunuzda neler alırsınız",
-      "items": {
-        "item1": "CBAM raporlama dönemi hatırlatmaları",
-        "item2": "Yeni kaynak bildirimleri",
-        "item3": "Tedarikçi kanıtı iş akışı güncellemeleri",
-        "item4": "Regülasyon yol haritası bilgilendirmeleri"
-      }
-    },
-    "subscribe": {
-      "title": "Regülasyon iş akışı güncellemelerini alın",
-      "description": "Arvenza kaynakları yayınlandıkça CBAM, tedarikçi kanıtı, PPWR, EUDR ve ürün verisi iş akışlarına dair pratik güncellemeleri alın.",
-      "emailLabel": "İş e-postası",
-      "emailPlaceholder": "adınız@şirket.com",
-      "interestLabel": "Ana ilgi alanı",
-      "interestPlaceholder": "Ana ilgi alanınızı seçin",
-      "submit": "Güncellemelere abone ol",
-      "success": "Teşekkürler — iş akışı güncellemelerini e-posta adresinize göndereceğiz.",
-      "contactPrefix": "E-posta mı tercih ediyorsunuz? İletişim",
-      "interests": {
-        "cbam": "CBAM Calculation Engine",
-        "supplier": "Tedarikçi kanıtı iş akışları",
-        "ppwr": "PPWR / Ambalaj Uyumu",
-        "eudr": "EUDR Due Diligence",
-        "dpp": "Digital Product Passport",
-        "general": "Genel ürün demosu"
-      }
-    },
-    "heroChipsAriaLabel": "Kaynak merkezi öne çıkanları",
-    "heroChips": {
-      "item1": "Etkileşimli CN kapsam aracı",
-      "item2": "Talep edilebilir kontrol listeleri",
-      "item3": "Net kaynak durumu"
-    },
-    "fields": {
-      "valuePreview": "Ne elde edersiniz"
-    },
-    "sections": {
-      "available": {
-        "label": "Mevcut",
-        "title": "Talep edilebilir kaynaklar",
-        "description": "CBAM hazırlığı ve tedarikçi iletişimini yapılandırmak için bugün talep edebileceğiniz pratik kontrol listeleri ve şablonlar"
-      },
-      "inPreparation": {
-        "label": "Hazırlanıyor",
-        "title": "Hazırlanan rehberler",
-        "description": "Hazırlanan yapılandırılmış rehberler — yayınlandığında e-posta ile bilgilendirme"
-      },
-      "roadmap": {
-        "label": "Yol Haritası",
-        "title": "Regülasyon bilgilendirmeleri",
-        "description": "Arvenza kaynak kütüphanesini genişletirken PPWR ve EUDR iş akışları için yol haritası bilgilendirmeleri"
-      }
-    },
-    "toolSpotlight": {
-      "badge": "Öne çıkan araç",
-      "title": "CBAM CN Kod Kapsam Kontrol Aracı",
-      "description": "CN, HS veya GTİP kodunun listelenen CBAM ürün kapsamı içinde yer alıp almadığını kontrol edin; ilgili sektör ve kanıt gerekliliklerini görüntüleyin.",
-      "cta": "Kontrol aracını aç",
-      "secondaryCta": "Tüm araçları görüntüleyin"
-    },
-    "detailPanel": {
-      "close": "Kapat",
-      "requestAccess": "Demo üzerinden talep edin",
-      "followRoadmap": "Yol haritası modüllerini inceleyin",
-      "getNotified": "Yayınlandığında bilgilendirilme"
     }
   },
   "legalPage": {

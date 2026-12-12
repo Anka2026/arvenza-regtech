@@ -13,8 +13,8 @@
       "description": "Regulatory coverage across CBAM, PPWR, EUDR, Digital Product Passport, supplier evidence management, and CSRD/ESRS support."
     },
     "resources": {
-      "title": "Arvenza RegTech Resources | CBAM and EU Sustainability Regulations",
-      "description": "Practical resources, guides, and regulation updates for CBAM, PPWR, EUDR, and Digital Product Passport."
+      "title": "Regulatory Agenda and Compliance Resources | Arvenza RegTech",
+      "description": "Verified key dates and recent changes for CBAM, EUDR, PPWR, DPP/ESPR and Türkiye's climate rules, plus the CBAM CN scope checker and a compliance library."
     },
     "cbamCnScopeChecker": {
       "title": "CBAM CN Code Scope Checker | Arvenza RegTech",
@@ -205,11 +205,11 @@
     },
     "resourcesMenu": {
       "items": {
-        "regulationUpdates": "Regulation Updates",
-        "guides": "Guides",
-        "cbamChecklist": "CBAM Checklist",
-        "cbamCnScopeChecker": "CN Scope Checker",
-        "updates": "Updates"
+        "radar": "Regulatory agenda",
+        "updates": "Recent changes",
+        "cnScopeChecker": "CN scope checker",
+        "library": "Library",
+        "regulations": "Regulation coverage"
       }
     },
     "companyMenu": {
@@ -269,7 +269,7 @@
         },
         "workflow": {
           "title": "Disciplined workflow",
-          "description": "Repeatable quarterly preparation without ad-hoc drift"
+          "description": "Repeatable reporting-cycle preparation without ad-hoc drift"
         }
       },
       "screenshotAlt": "CBAM Calculation Engine dashboard",
@@ -1038,10 +1038,10 @@
       "cbam": {
         "title": "CBAM — Carbon Border Adjustment Mechanism",
         "abbreviation": "CBAM / SKDM",
-        "description": "The EU's carbon border adjustment mechanism requires importers to report embedded emissions and purchase CBAM certificates. Arvenza RegTech structures calculation, declaration, and verification workflows into audit-ready digital processes.",
+        "description": "Since 1 January 2026, importers above the 50-tonne annual threshold need authorised CBAM declarant status, declare embedded emissions annually and surrender CBAM certificates. Arvenza RegTech structures calculation, declaration and verification workflows into audit-ready digital processes.",
         "coverage": [
           "Embedded emissions calculation",
-          "Quarterly declarations",
+          "Annual CBAM declaration",
           "Verification support",
           "Certificate tracking"
         ]
@@ -1452,7 +1452,7 @@
       "cbamWorkflows": {
         "title": "CBAM Calculation Engine",
         "poweredBy": "Powered by CBAM Calculation Engine",
-        "problem": "Quarterly CBAM preparation requires supplier-level embedded emissions data, installation information, methodology traceability and evidence quality checks that many teams still manage through fragmented spreadsheets and email threads.",
+        "problem": "Annual CBAM declarations require supplier-level embedded emissions data, installation information, methodology traceability and evidence quality checks that many teams still manage through fragmented spreadsheets and email threads.",
         "approach": "CBAM Calculation Engine structures supplier data collection, embedded emissions calculation, methodology notes and declaration-ready evidence into one controlled workflow.",
         "capability": "CBAM Calculation Engine",
         "workflowSteps": {
@@ -1467,7 +1467,7 @@
           "item3": "Declaration-ready evidence packs"
         },
         "output": "Audit-ready CBAM evidence pack per reporting cycle",
-        "targetTeam": "Export compliance, sustainability and procurement teams preparing quarterly CBAM declarations"
+        "targetTeam": "Export compliance, sustainability and procurement teams preparing annual CBAM declarations"
       },
       "ppwr": {
         "title": "PPWR Packaging Compliance",
@@ -1664,7 +1664,7 @@
         "title": "Steel & Aluminium",
         "regulatoryPressure": "CBAM reporting pressure on metal exports in scope",
         "sectorSignal": "Installation-level emissions data across multiple CN codes and suppliers",
-        "operationalChallenge": "Coordinating supplier emissions inputs, installation references and evidence quality before each quarterly reporting cycle"
+        "operationalChallenge": "Coordinating supplier emissions inputs, installation references and evidence quality before each reporting cycle"
       },
       "automotive": {
         "workflowSteps": {
@@ -1939,7 +1939,7 @@
     "sections": {
       "requirements": {
         "title": "What does CBAM require?",
-        "body": "CBAM requires importers and operators to report embedded emissions for covered goods, supported by supplier data, calculation methodology, and auditable evidence. Preparation spans product scope, supplier engagement, and structured documentation."
+        "body": "In the definitive regime that started on 1 January 2026, authorised CBAM declarants importing above the 50-tonne annual threshold declare the embedded emissions of covered goods each year by 30 September and surrender the matching CBAM certificates. That depends on supplier data, a documented calculation methodology and auditable evidence."
       },
       "supplierData": {
         "title": "Why is supplier data critical?",
@@ -1966,158 +1966,284 @@
   },
   "resourcesPage": {
     "eyebrow": "Resources",
-    "title": "Resources and implementation guides",
-    "description": "Practical tools, checklists, templates and implementation notes for CBAM readiness, supplier evidence and EU sustainability compliance workflows.",
-    "positioning": "Product-backed resources for structuring supplier data, calculation inputs and evidence workflows — not generic blog content.",
-    "categoryTagsAriaLabel": "Resource library categories",
-    "categories": {
+    "title": "Regulatory agenda and compliance resources",
+    "description": "Verified key dates, recent changes and practical tools for CBAM, EUDR, PPWR, DPP and Türkiye's climate rules — in one place.",
+    "lastUpdated": "Last updated: {date}",
+    "heroNavAriaLabel": "Page sections",
+    "heroNav": {
+      "radar": "Regulatory radar",
+      "updates": "What changed",
+      "tool": "CN scope checker",
+      "library": "Library"
+    },
+    "nextDeadlines": {
+      "title": "Next deadlines",
+      "inDays": "in {count, plural, one {# day} other {# days}}",
+      "today": "Today",
+      "cta": "Open the full radar"
+    },
+    "regulations": {
+      "cbam": "CBAM",
+      "eudr": "EUDR",
+      "ppwr": "PPWR",
+      "dpp": "DPP / ESPR",
+      "turkiye": "Türkiye"
+    },
+    "radar": {
+      "eyebrow": "Regulatory radar",
+      "title": "Key dates from 2026 to 2028 and beyond",
+      "description": "Verified milestones across CBAM, EUDR, PPWR, DPP/ESPR and Türkiye. Filter by regulation; dates already passed are marked as completed.",
+      "filtersAriaLabel": "Filter milestones by regulation",
       "all": "All",
-      "cbamGuides": "CBAM Guides",
-      "checklists": "Checklists",
-      "sectorBriefings": "Sector Briefings",
-      "regulationUpdates": "Regulation Updates",
-      "tools": "Tools",
-      "templates": "Templates",
-      "regulatoryNotes": "Regulatory notes",
-      "implementationGuides": "Implementation guides"
+      "today": "Today",
+      "band": "2028+",
+      "count": "{count, plural, one {# milestone} other {# milestones}}",
+      "axisLabel": "Timeline from 2026 to 2028 and beyond",
+      "listLabel": "Milestones",
+      "prev": "Earlier milestones",
+      "next": "Later milestones",
+      "states": {
+        "past": "Completed",
+        "next": "Next",
+        "upcoming": "Upcoming"
+      },
+      "certainty": {
+        "earliest": "Earliest date",
+        "provisional": "Provisional agreement"
+      },
+      "source": "Source",
+      "milestones": {
+        "cbamDefinitive": {
+          "title": "CBAM definitive regime starts",
+          "body": "Importers above the annual threshold need authorised CBAM declarant status, and embedded emissions now carry certificate obligations."
+        },
+        "cbamAuthorisation": {
+          "title": "Declarant status application window",
+          "body": "Importers that applied for authorised CBAM declarant status by 31 March 2026 could keep importing while their application was pending."
+        },
+        "eudrReview": {
+          "title": "EUDR simplification review published",
+          "body": "The Commission published its review report together with updated guidance, FAQs and a draft act on product scope."
+        },
+        "dppRegistry": {
+          "title": "Digital Product Passport Registry live",
+          "body": "The EU registry for passport identifiers opened with a testing environment under Implementing Regulation (EU) 2026/1778."
+        },
+        "ppwrApplication": {
+          "title": "PPWR applies",
+          "body": "Regulation (EU) 2025/40 applies, including PFAS limits for food-contact packaging."
+        },
+        "trEtsRegulation": {
+          "title": "Türkiye ETS Regulation published",
+          "body": "The regulation appeared in the Official Gazette; the pilot phase covers 2026 and 2027 emissions."
+        },
+        "cbamDownstreamDeal": {
+          "title": "Provisional deal on CBAM extension",
+          "body": "Council and Parliament agreed to extend CBAM to 417 downstream goods and tighten anti-circumvention rules. Formal adoption is pending."
+        },
+        "eudrApplication": {
+          "title": "EUDR applies to large and medium operators",
+          "body": "Due diligence obligations start for large and medium operators, and for micro and small operators already covered by the EU Timber Regulation."
+        },
+        "trEtsPlans": {
+          "title": "TR ETS monitoring plans due",
+          "body": "Extended deadline for pilot installations to submit their first monitoring methodology plans."
+        },
+        "cbamCertificates": {
+          "title": "CBAM certificate sales open",
+          "body": "Sales start on the common central platform and cover embedded emissions of imports from 2026 onwards."
+        },
+        "batteryPassport": {
+          "title": "Battery passport mandatory",
+          "body": "LMT batteries, EV batteries and industrial batteries above 2 kWh need an electronic battery passport."
+        },
+        "trEtsReport": {
+          "title": "First TR ETS emissions reports",
+          "body": "Installations report their verified 2026 emissions and activity levels by 30 April."
+        },
+        "eudrMicroSmall": {
+          "title": "EUDR applies to micro and small operators",
+          "body": "Application date for micro and small operators not covered by the EU Timber Regulation."
+        },
+        "cbamDeclaration": {
+          "title": "First annual CBAM declaration",
+          "body": "Declaration for 2026 imports and surrender of the matching certificates in the CBAM Registry."
+        },
+        "eudrNewProducts": {
+          "title": "New EUDR products in scope",
+          "body": "Products added by Delegated Regulation (EU) 2026/2102, such as coffee extracts, come into scope."
+        },
+        "cbamDownstreamScope": {
+          "title": "CBAM covers downstream goods",
+          "body": "Proposed start for 417 steel- and aluminium-intensive downstream goods, subject to formal adoption."
+        },
+        "ppwrLabelling": {
+          "title": "Harmonised packaging labels",
+          "body": "Material composition labels for consumer sorting become mandatory, or 24 months after the implementing acts if that is later."
+        },
+        "trEtsSurrender": {
+          "title": "TR ETS surrender for 2027",
+          "body": "Allowances matching verified 2027 emissions must be surrendered by the last working day of November 2028."
+        },
+        "ppwrRecycledContent": {
+          "title": "Recycled content targets",
+          "body": "Minimum recycled content of 10–35 % in plastic packaging, or three years after the implementing act if that is later."
+        }
+      }
     },
-    "status": {
-      "available": "Available",
-      "inPreparation": "In preparation",
-      "roadmap": "Roadmap",
-      "availableOnRequest": "Available on request"
+    "updates": {
+      "eyebrow": "What changed",
+      "title": "Recent changes and what they mean",
+      "description": "One card per regulation: current status, what changed, what it means for importers and exporters, and the next practical step.",
+      "labels": {
+        "whatChanged": "What changed",
+        "meaning": "What it means for importers and exporters",
+        "nextStep": "Recommended next step",
+        "legalReference": "Legal reference"
+      },
+      "officialSource": "Official source",
+      "newTab": "opens in a new tab",
+      "verified": "Verified: {date}",
+      "productsLabel": "Related platform",
+      "products": {
+        "cbam": "CBAM Calculation Engine",
+        "cbamAtlas": "CBAM Atlas",
+        "eudr": "EUDR Due Diligence",
+        "ppwr": "PPWR Packaging Compliance",
+        "dpp": "Digital Product Passport",
+        "waterEfficiency": "Aquatrack"
+      },
+      "items": {
+        "cbam": {
+          "title": "CBAM — Carbon Border Adjustment Mechanism",
+          "status": "Definitive regime in force since 1 January 2026",
+          "whatChanged": "Regulation (EU) 2025/2083 introduced a single annual threshold of 50 tonnes per importer across iron and steel, aluminium, fertilisers and cement. Default values and benchmarks for the definitive period were set in Implementing Regulations (EU) 2025/2621 and 2025/2620. On 1 December 2026, Council and Parliament reached a provisional deal to extend CBAM to 417 downstream goods from 2028.",
+          "meaning": "Importers above the threshold must hold authorised CBAM declarant status, buy certificates from 1 February 2027 and file their first annual declaration by 30 September 2027. Non-EU suppliers that provide verified actual emissions spare their importers default values, which carry a 10 % mark-up in 2026.",
+          "nextStep": "Track cumulative 2026 import mass, collect verified installation data from suppliers and plan certificate purchases well before the September 2027 deadline. Review downstream exposure once the final product list is published.",
+          "legalReference": "Regulation (EU) 2023/956 as amended by Regulation (EU) 2025/2083; Implementing Regulations (EU) 2025/2620 and 2025/2621"
+        },
+        "eudr": {
+          "title": "EUDR — EU Deforestation Regulation",
+          "status": "Applies from 30 December 2026 for large and medium operators",
+          "whatChanged": "Regulation (EU) 2025/2650 postponed application by another year, streamlined due diligence and introduced a one-time simplified declaration for micro or small primary operators in low-risk countries. The Commission published its simplification review with updated guidance on 4 May 2026, and Delegated Regulation (EU) 2026/2102 adjusted the product scope.",
+          "meaning": "Operators placing cattle, cocoa, coffee, oil palm, rubber, soy or wood products on the EU market need geolocation-backed due diligence statements from 30 December 2026; micro and small operators follow on 30 June 2027. Türkiye is classified as low risk under Implementing Regulation (EU) 2025/1093, but geolocation and a due diligence statement are still required.",
+          "nextStep": "Map which of your products fall under Annex I, collect plot geolocation from suppliers and test due diligence statement submission in the EU Information System before 30 December 2026.",
+          "legalReference": "Regulation (EU) 2023/1115 as amended by Regulations (EU) 2024/3234 and 2025/2650; Delegated Regulation (EU) 2026/2102"
+        },
+        "ppwr": {
+          "title": "PPWR — Packaging and Packaging Waste Regulation",
+          "status": "Applies since 12 August 2026",
+          "whatChanged": "Regulation (EU) 2025/40 replaced the Packaging Directive with rules that apply directly across the EU. PFAS limits for food-contact packaging have applied since 12 August 2026 with no stock-exhaustion period, and Commission Notice C(2026) 3702 clarifies how the key dates apply.",
+          "meaning": "Manufacturers and importers need technical documentation and an EU declaration of conformity for the packaging they place on the market. Several obligations depend on implementing acts: harmonised labels apply from 12 August 2028 at the earliest, design-for-recycling criteria and recycled-content targets from 1 January 2030 at the earliest.",
+          "nextStep": "Build a component-level packaging inventory, request PFAS, heavy-metal and recycled-content evidence from suppliers, and track the labelling and recycled-content implementing acts.",
+          "legalReference": "Regulation (EU) 2025/40, Articles 5, 6, 7 and 12; Commission Notice C(2026) 3702"
+        },
+        "dpp": {
+          "title": "DPP / ESPR — Digital Product Passport",
+          "status": "Registry live since 20 July 2026; battery passport from 18 February 2027",
+          "whatChanged": "The Commission launched the Digital Product Passport Registry and a testing environment under Implementing Regulation (EU) 2026/1778. The ESPR working plan 2025–2030 prioritises steel, aluminium, textiles, furniture, tyres and mattresses, and the ban on destroying unsold apparel and footwear has applied to large companies since 19 July 2026.",
+          "meaning": "Passport data will be defined per product group through delegated acts. The first obligation with a fixed date is the battery passport for LMT, EV and industrial batteries above 2 kWh from 18 February 2027.",
+          "nextStep": "Assign unique product identifiers, structure material composition and carbon footprint data, and test registration in the Commission's testing environment.",
+          "legalReference": "Regulation (EU) 2024/1781 (ESPR); Implementing Regulation (EU) 2026/1778; Regulation (EU) 2023/1542, Article 77"
+        },
+        "turkiye": {
+          "title": "Türkiye — Climate Law and TR ETS",
+          "status": "TR ETS pilot phase covers 2026–2027 emissions",
+          "whatChanged": "Climate Law No. 7552 entered into force on 9 July 2025 and provides the legal basis for an emissions trading system and a border carbon adjustment mechanism (SKDM). The TR ETS Regulation was published on 27 August 2026; the pilot covers category B and C installations in electricity, cement, iron and steel, aluminium and fertilisers.",
+          "meaning": "2026 is a reporting-only year; for 2027, allowances are allocated 100 % free on benchmarks and must be surrendered by the last working day of November 2028. Installation-level monitoring built for TR ETS can also underpin the actual emissions data EU importers request under CBAM. Separately, the Water Efficiency Regulation (Official Gazette, 27 December 2024) sets blue, green and turquoise certificate levels for industrial facilities.",
+          "nextStep": "Submit the first monitoring methodology plan by 27 January 2027 and prepare the verified 2026 emissions report due by 30 April 2027.",
+          "legalReference": "Climate Law No. 7552; TR ETS Regulation (Official Gazette No. 33353); Water Efficiency Regulation (Official Gazette No. 32765)"
+        }
+      }
     },
-    "metadata": {
-      "formatLabel": "Format",
-      "statusLabel": "Status",
-      "formatGuide": "Guide"
+    "tool": {
+      "eyebrow": "Featured tool",
+      "title": "CBAM CN code scope checker",
+      "description": "Check in seconds whether a CN, HS or GTİP code appears in the CBAM product scope listed in Annex I to Regulation (EU) 2023/956, with sector context and evidence pointers.",
+      "points": {
+        "item1": "Search by 8-digit code or product keyword",
+        "item2": "Sector, description and scope status per listed code",
+        "item3": "Initial screening — confirm against your customs classification"
+      },
+      "note": "Being in scope is only half the test: obligations apply once your cumulative imports exceed 50 tonnes in a calendar year (hydrogen and electricity excepted).",
+      "cta": "Open the scope checker",
+      "previewLabel": "Example search",
+      "previewQuery": "25231000 — Portland cement",
+      "previewResult": "Appears in listed CBAM scope · Cement"
     },
     "library": {
-      "title": "Resource library",
-      "description": "Filter by category to find tools, checklists, templates, regulatory notes and implementation guides aligned with Arvenza workflows."
-    },
-    "resources": {
-      "cbamChecklist": {
-        "format": "Checklist",
-        "valuePreview": {
-          "item1": "Product scope and CN mapping checkpoints",
-          "item2": "Supplier data and evidence gap review"
-        },
-        "title": "CBAM Readiness Checklist",
-        "description": "A practical checklist for product scope, supplier data, calculation inputs and evidence gaps before the next reporting cycle.",
-        "cta": "Request checklist",
-        "detail": "Request the checklist to structure CBAM preparation before your next reporting cycle. Delivered through our team — not an automated download."
+      "eyebrow": "Library",
+      "title": "Checklists, templates and briefings",
+      "description": "Working documents our team uses with customers. Each is shared on request and tailored to your products and reporting cycle.",
+      "formats": {
+        "checklist": "Checklist",
+        "template": "Template",
+        "briefing": "Briefing",
+        "guide": "Implementation guide"
       },
-      "supplierTemplate": {
-        "format": "Template",
-        "valuePreview": {
-          "item1": "Structured supplier outreach fields",
-          "item2": "Evidence and installation-level data requests"
+      "insideLabel": "Inside",
+      "requestCta": "Request from our team",
+      "items": {
+        "cbamChecklist": {
+          "title": "CBAM readiness checklist",
+          "description": "Product scope, the 50-tonne threshold, declarant status, supplier data and evidence gaps — checked in one pass before the first annual declaration.",
+          "inside": {
+            "item1": "Threshold and declarant status checkpoints",
+            "item2": "Supplier data and evidence gap review"
+          }
         },
-        "title": "Supplier Data Request Template",
-        "description": "A structured supplier request template for collecting activity data, product information, emissions evidence and supporting documentation.",
-        "cta": "Request template",
-        "detail": "Request the template to standardize supplier data collection. Shared by our team when you request access — no fake PDF download."
-      },
-      "embeddedEmissionsGuide": {
-        "format": "Implementation guide",
-        "valuePreview": {
-          "item1": "Direct and indirect emissions data fields",
-          "item2": "Activity data, supplier evidence and calculation inputs"
+        "scopeAssessmentChecklist": {
+          "title": "CBAM product scope assessment",
+          "description": "A structured review of CN codes, product descriptions and customs classification to confirm which imports fall under Annex I.",
+          "inside": {
+            "item1": "CN code and product description screening",
+            "item2": "Customs classification and documentation review"
+          }
         },
-        "title": "Direct and Indirect Embedded Emissions Guide",
-        "description": "A practical guide to direct emissions, indirect emissions, activity data, supplier evidence and calculation inputs used in CBAM workflows.",
-        "cta": "Request guide",
-        "detail": "Request the guide through our team — shared when you request access, not a downloadable file."
-      },
-      "cbamCnScope": {
-        "format": "Interactive tool",
-        "valuePreview": {
-          "item1": "Annex I scope screening against listed CN codes",
-          "item2": "Sector context and evidence workflow pointers"
+        "supplierTemplate": {
+          "title": "Supplier data request template",
+          "description": "A request pack for non-EU installations covering activity data, production routes, verified emissions and supporting documents.",
+          "inside": {
+            "item1": "Installation and production route fields",
+            "item2": "Verified emissions and evidence requests"
+          }
         },
-        "title": "CBAM CN Code Scope Checker",
-        "description": "Check whether a CN, HS or GTİP code appears in the listed CBAM product scope and review the related sector and evidence implications.",
-        "cta": "Open checker",
-        "detail": "Run an initial scope screening against listed CBAM product codes. Results support internal triage — not a legal classification decision."
-      },
-      "ppwrPackaging": {
-        "format": "Regulatory note",
-        "valuePreview": {
-          "item1": "Packaging BOM structuring overview",
-          "item2": "Recycled-content evidence preparation"
+        "cbamRegulationBriefing": {
+          "title": "CBAM definitive regime briefing",
+          "description": "A concise briefing on declarant obligations, certificate purchases, quarterly holdings and the annual declaration cycle from 2026.",
+          "inside": {
+            "item1": "Obligations, deadlines and certificate mechanics",
+            "item2": "Default values versus verified actual emissions"
+          }
         },
-        "title": "PPWR Packaging Data Preparation Note",
-        "description": "A preparation note for packaging BOMs, recycled-content evidence, supplier documentation and packaging family mapping.",
-        "cta": "View note",
-        "detail": "Preparation note for PPWR-aligned packaging data workflows. In development — subscribe for release notification."
-      },
-      "eudrBrief": {
-        "format": "Regulatory note",
-        "valuePreview": {
-          "item1": "Supplier traceability preparation",
-          "item2": "Geolocation and risk screening structure"
+        "embeddedEmissionsGuide": {
+          "title": "Embedded emissions implementation guide",
+          "description": "How direct and indirect embedded emissions, precursors and default values come together in a CBAM calculation.",
+          "inside": {
+            "item1": "Direct, indirect and precursor emissions",
+            "item2": "Activity data and calculation inputs"
+          }
         },
-        "title": "EUDR Due Diligence Starter Note",
-        "description": "A starter note for supplier traceability, geolocation evidence, risk screening and due-diligence documentation.",
-        "cta": "View note",
-        "detail": "Roadmap starter note aligned with planned EUDR due diligence workflows on the Arvenza platform."
-      },
-      "dppDataModelBrief": {
-        "title": "Digital Product Passport Data Model Brief",
-        "description": "A brief on product identity, material composition, sustainability evidence and documentation structures needed for DPP readiness.",
-        "format": "Implementation brief",
-        "cta": "Read brief",
-        "valuePreview": {
-          "item1": "Product identity and material composition fields",
-          "item2": "Documentation structures for passport readiness"
-        },
-        "detail": "Roadmap brief on product-data structures for Digital Product Passport preparation."
-      },
-      "esgEvidenceStructure": {
-        "title": "ESG Evidence File Structure",
-        "description": "A practical structure for organizing ESG source documentation, evidence ownership, disclosure preparation and internal review readiness.",
-        "format": "Template structure",
-        "cta": "View structure",
-        "valuePreview": {
-          "item1": "ESG evidence library organization",
-          "item2": "Disclosure preparation and review checkpoints"
-        },
-        "detail": "Template structure in preparation for ESG evidence and reporting workflows. Subscribe to receive it when released."
-      },
-      "cbamRegulationBriefing": {
-        "title": "CBAM Reporting Requirements Briefing",
-        "description": "A concise briefing on CBAM reporting obligations, product scope, supplier evidence and the transition from data collection to declaration-ready preparation.",
-        "format": "Regulatory briefing",
-        "cta": "Request briefing",
-        "valuePreview": {
-          "item1": "Reporting obligations and product scope overview",
-          "item2": "Supplier evidence and declaration-ready preparation steps"
-        },
-        "detail": "Request the briefing through our team to structure CBAM reporting preparation — not an automated download."
-      },
-      "scopeAssessmentChecklist": {
-        "title": "CBAM Product Scope Assessment Checklist",
-        "description": "A checklist for screening CN codes, product descriptions, customs classification and supplier documentation before reporting preparation.",
-        "format": "Checklist",
-        "cta": "Request checklist",
-        "valuePreview": {
-          "item1": "CN code and product description screening",
-          "item2": "Customs classification and supplier documentation review"
-        },
-        "detail": "Request the checklist to structure scope assessment before your next reporting cycle."
-      },
-      "waterEfficiencyChecklist": {
-        "title": "Water Efficiency Data Collection Checklist",
-        "description": "A practical checklist for collecting meter readings, source records, water balance inputs and improvement action evidence.",
-        "format": "Checklist",
-        "cta": "Request checklist",
-        "valuePreview": {
-          "item1": "Meter readings and source records",
-          "item2": "Water balance inputs and improvement action evidence"
-        },
-        "detail": "Request the checklist to structure water efficiency data collection before workflow setup."
+        "waterEfficiencyChecklist": {
+          "title": "Water efficiency data collection checklist",
+          "description": "Meter readings, source records and water balance inputs for facilities preparing for certification under Türkiye's Water Efficiency Regulation.",
+          "inside": {
+            "item1": "Meter hierarchy and source records",
+            "item2": "Water balance and improvement evidence"
+          }
+        }
       }
+    },
+    "contact": {
+      "title": "Want these updates for your products?",
+      "description": "We don't send automated newsletters. Write to us with your products and markets, and our team will share the relevant briefings and checklists.",
+      "emailCta": "Email the team",
+      "demoCta": "Book a walkthrough",
+      "emailSubject": "Regulatory agenda – resource request"
+    },
+    "disclaimer": {
+      "title": "Important note",
+      "body": "This page is for general information only and does not constitute legal advice. Dates and requirements are summarised from official sources and were checked on the date shown; always refer to the official text published in the Official Journal of the EU or the Resmî Gazete before making compliance decisions."
     },
     "cnScopeChecker": {
       "eyebrow": "Scope screening tool",
@@ -2155,87 +2281,10 @@
         "appearsInScope": "Appears in listed CBAM scope (initial screening)"
       },
       "nextStep": {
-        "included": "This code appears in the listed CBAM product scope. Review supplier evidence, embedded emissions data and product documentation before reporting.",
+        "included": "This code appears in the listed CBAM product scope. Obligations apply once your cumulative imports of CBAM goods exceed 50 tonnes in a calendar year (for hydrogen and electricity, always). Review supplier evidence, embedded emissions data and product documentation before reporting.",
         "notFound": "This CN code does not fall within the mandatory CBAM product scope listed in Annex I of Regulation (EU) 2023/956. Final determination requires product description, customs classification and technical review."
       },
       "disclaimer": "This tool provides an initial scope screening based on listed CN codes. Final CBAM applicability may require product description, customs classification and technical review."
-    },
-    "leadMagnet": {
-      "title": "Start with the CBAM readiness checklist",
-      "description": "Use the checklist to structure product scope, supplier data needs, calculation inputs and evidence gaps before the next reporting cycle.",
-      "cta": "Request checklist",
-      "highlights": {
-        "item1": "Map product scope before the next reporting cycle",
-        "item2": "Identify supplier data and evidence gaps early",
-        "item3": "Structure calculation inputs before reporting starts"
-      }
-    },
-    "subscribeBenefits": {
-      "title": "What you receive when you subscribe",
-      "items": {
-        "item1": "CBAM reporting-cycle reminders",
-        "item2": "New resource notifications",
-        "item3": "Supplier evidence workflow updates",
-        "item4": "Regulation roadmap briefings"
-      }
-    },
-    "subscribe": {
-      "title": "Get regulation workflow updates",
-      "description": "Receive practical updates on CBAM, supplier evidence, PPWR, EUDR and product-data workflows as Arvenza resources are released.",
-      "emailLabel": "Work email",
-      "emailPlaceholder": "you@company.com",
-      "interestLabel": "Main interest",
-      "interestPlaceholder": "Select your main interest",
-      "submit": "Subscribe for updates",
-      "success": "Thank you — we will send workflow updates to your inbox.",
-      "contactPrefix": "Prefer email? Contact",
-      "interests": {
-        "cbam": "CBAM Calculation Engine",
-        "supplier": "Supplier evidence workflows",
-        "ppwr": "PPWR Packaging Compliance",
-        "eudr": "EUDR Due Diligence",
-        "dpp": "Digital Product Passport",
-        "general": "General product demo"
-      }
-    },
-    "heroChipsAriaLabel": "Resource hub highlights",
-    "heroChips": {
-      "item1": "Interactive CN scope tool",
-      "item2": "Request-ready checklists",
-      "item3": "Clear resource status"
-    },
-    "fields": {
-      "valuePreview": "What you get"
-    },
-    "sections": {
-      "available": {
-        "label": "Available",
-        "title": "Request now",
-        "description": "Practical checklists and templates you can request today to structure CBAM readiness and supplier outreach"
-      },
-      "inPreparation": {
-        "label": "In preparation",
-        "title": "Guides in development",
-        "description": "Structured guides being prepared — subscribe to receive them when released"
-      },
-      "roadmap": {
-        "label": "Roadmap",
-        "title": "Regulation briefings",
-        "description": "Roadmap briefings for PPWR and EUDR workflows as Arvenza extends its resource library"
-      }
-    },
-    "toolSpotlight": {
-      "badge": "Featured tool",
-      "title": "CBAM CN Code Scope Checker",
-      "description": "Check whether a CN, HS or GTİP code appears in the listed CBAM product scope and review the related sector and evidence implications.",
-      "cta": "Open checker",
-      "secondaryCta": "View all tools"
-    },
-    "detailPanel": {
-      "close": "Close",
-      "requestAccess": "Request via demo",
-      "followRoadmap": "View roadmap modules",
-      "getNotified": "Get notified when released"
     }
   },
   "legalPage": {
