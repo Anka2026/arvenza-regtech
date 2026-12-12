@@ -25,9 +25,13 @@ export function CbamProductScreenshot({
 }: CbamProductScreenshotProps) {
   const locale = useLocale();
   const preset = CBAM_SCREENSHOT_FOCUS[focus];
-  const src = LOCALIZED_DASHBOARD_FOCUS.has(focus)
-    ? resolveModuleScreenshotPath("cbamCalc", locale) ?? CBAM_PRODUCT_SCREENSHOT
-    : CBAM_PRODUCT_SCREENSHOT;
+  // Home/hero locomotive uses executive HD master; localized Genel Bakış only for in-page product crops
+  const src =
+    focus === "hero"
+      ? CBAM_PRODUCT_SCREENSHOT
+      : LOCALIZED_DASHBOARD_FOCUS.has(focus)
+        ? resolveModuleScreenshotPath("cbamCalc", locale) ?? CBAM_PRODUCT_SCREENSHOT
+        : CBAM_PRODUCT_SCREENSHOT;
 
   return (
     <BrowserMockup
