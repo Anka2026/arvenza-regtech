@@ -5,8 +5,8 @@
       "description": "Arvenza RegTech helps EU importers, authorised CBAM declarants and their non-EU suppliers collect emissions data, calculate embedded emissions and prepare audit-ready CBAM evidence in one structured workflow."
     },
     "platform": {
-      "title": "Arvenza RegTech Platform | Modular EU Sustainability Compliance Architecture",
-      "description": "Explore the modular Arvenza RegTech platform architecture connecting supplier evidence, product data, calculation inputs and documentation workflows across CBAM and upcoming EU sustainability requirements."
+      "title": "Arvenza RegTech Platform | Modular EU Sustainability Compliance Structure",
+      "description": "Explore the modular Arvenza RegTech platform structure connecting supplier evidence, product data, calculation inputs and documentation workflows across CBAM and upcoming EU sustainability requirements."
     },
     "regulations": {
       "title": "EU Sustainability Regulations | CBAM, PPWR, EUDR — Arvenza RegTech",
@@ -475,7 +475,7 @@
       "eyebrow": "Embedded Emissions Calculation",
       "title": "Manage CBAM calculations with methodology trails",
       "description": "Calculate embedded emissions with traceable logic — direct and indirect emissions, electricity footprints and default value comparisons maintained in a methodology audit trail.",
-      "screenshotAlt": "CBAM Calculation Engine executive intelligence view",
+      "screenshotAlt": "CBAM Calculation Engine executive overview",
       "bullets": {
         "item1": "Embedded emissions calculation by product and installation",
         "item2": "Direct and indirect emissions with clear allocation logic",
@@ -529,7 +529,7 @@
     "trustBlock": {
       "eyebrow": "Trust & Expertise",
       "title": "Built on regulatory implementation expertise",
-      "description": "Arvenza RegTech is developed around practical implementation patterns observed in CBAM, LCA, EPD, supplier evidence and EU sustainability advisory workflows. The product focuses on turning repeated regulatory tasks into structured, traceable digital workflows.",
+      "description": "Arvenza RegTech is built from CBAM, LCA, EPD, supplier-evidence and EU sustainability advisory work as it is done in practice. The product turns repeated regulatory tasks into structured, traceable digital workflows.",
       "cards": {
         "cbamLogic": {
           "title": "CBAM implementation logic",
@@ -540,7 +540,7 @@
           "description": "Supplier outreach, data requests, evidence upload and quality marking shared across compliance modules."
         },
         "productData": {
-          "title": "Product-data documentation practice",
+          "title": "Product-data documentation",
           "description": "Product scope, BOM references and documentation traceability connecting regulatory requirements to operational data."
         }
       }
@@ -580,7 +580,7 @@
     "howItWorks": {
       "eyebrow": "CBAM Workflow",
       "title": "Assess → Collect → Calculate → Evidence → Report → Monitor",
-      "description": "The Arvenza CBAM customer journey structures compliance preparation from initial assessment through ongoing monitoring.",
+      "description": "The Arvenza CBAM preparation path takes compliance from initial assessment through ongoing monitoring.",
       "steps": {
         "assess": {
           "title": "Assess",
@@ -610,8 +610,8 @@
     },
     "regulatoryCoverage": {
       "eyebrow": "Regulatory Scope",
-      "title": "CBAM-First, Across EU Sustainability Regulation",
-      "description": "Arvenza RegTech starts with CBAM compliance and expands toward broader EU sustainability regulation coverage.",
+      "title": "CBAM first — then wider EU sustainability regulation",
+      "description": "Arvenza RegTech starts with CBAM compliance and extends into broader EU sustainability regulation.",
       "statusAvailable": "Available",
       "statusComingSoon": "Roadmap",
       "items": {
@@ -646,9 +646,9 @@
       "items": {
         "workflows": "Audit-Ready Workflows",
         "evidence": "Evidence & Document Management",
-        "modules": "CBAM-First Platform",
-        "traceability": "End-to-End Traceability",
-        "security": "Enterprise-Grade Security"
+        "modules": "CBAM-Led Platform",
+        "traceability": "Full-chain Traceability",
+        "security": "Enterprise Security"
       }
     },
     "cta": {
@@ -828,7 +828,7 @@
       "eyebrow": "Embedded emissions calculation",
       "title": "Run calculations with a methodology audit trail",
       "description": "Model embedded emissions with traceable logic; direct and indirect allocation, electricity footprints, assumptions and default value comparisons held in the same methodology audit trail.",
-      "screenshotAlt": "CBAM Calculation Engine executive intelligence view",
+      "screenshotAlt": "CBAM Calculation Engine executive overview",
       "bullets": {
         "item1": "Embedded emissions by product and installation",
         "item2": "Direct and indirect emissions with explicit allocation logic",
@@ -991,7 +991,7 @@
         },
         "item4": {
           "question": "Can evidence files be shared with external stakeholders?",
-          "answer": "Yes. Outputs can be prepared for importers, internal teams or verifier briefing as structured evidence packs — not ad hoc document folders."
+          "answer": "Yes. Evidence packs can be prepared for importers, internal teams or verifier briefing as structured deliverables — not ad hoc document folders."
         }
       }
     },
@@ -1104,7 +1104,7 @@
     },
     "cta": {
       "title": "Need structured compliance for these regulations?",
-      "description": "Discover how Arvenza RegTech maps regulatory requirements to actionable platform workflows.",
+      "description": "See how Arvenza RegTech turns regulatory requirements into concrete platform workflows.",
       "button": "Explore CBAM Calculation Engine"
     }
   },
@@ -1229,7 +1229,7 @@
         "steps": {
           "step1": "Brief review of needs and current processes",
           "step2": "Product session on CBAM Calculation Engine and related modules",
-          "step3": "Next steps and actionable recommendations"
+          "step3": "Next steps and concrete recommendations"
         }
       },
       "meta": {
@@ -1370,7 +1370,7 @@
   },
   "platformHub": {
     "eyebrow": "Platform",
-    "title": "Modular RegTech architecture for EU sustainability compliance",
+    "title": "Modular RegTech structure for EU sustainability compliance",
     "description": "Arvenza connects CBAM embedded emissions, PPWR packaging compliance, EUDR due diligence, digital product passports, agricultural climate programmes, campus sustainability and water efficiency — with rules traceable to the legal text, supplier evidence and a continuous audit trail.",
     "heroChipsAriaLabel": "Platform highlights",
     "heroChips": {
@@ -1380,11 +1380,11 @@
     },
     "architecture": {
       "title": "One operating model across regulatory workflows",
-      "body": "The platform is structured around recurring regulatory workflow patterns: supplier outreach, data collection, calculation inputs, evidence quality checks, documentation traceability and reporting preparation.",
+      "body": "The platform brings together recurring regulatory work: supplier outreach, data collection, calculation inputs, evidence quality checks, documentation traceability and reporting preparation.",
       "supportingBody": "The same layer logic applies across every Arvenza platform — connecting supplier intake, product references, calculation inputs and reporting documentation in one traceable operating model.",
-      "diagramKicker": "Platform architecture",
-      "diagramAriaLabel": "Platform architecture layers diagram",
-      "flowAriaLabel": "Architecture layer flow",
+      "diagramKicker": "Platform structure",
+      "diagramAriaLabel": "Platform structure layers diagram",
+      "flowAriaLabel": "Platform layer flow",
       "layers": {
         "supplierEvidence": {
           "title": "Supplier Evidence Layer",
@@ -1914,7 +1914,7 @@
     },
     "productContext": {
       "ariaLabel": "Product and operator context",
-      "kicker": "Product architecture context",
+      "kicker": "Product portfolio context",
       "layers": {
         "supplierEvidence": {
           "label": "Operating model",
@@ -3722,7 +3722,7 @@
     },
     "foundations": {
       "eyebrow": "Shared foundations",
-      "title": "Audit-ready architecture in every product",
+      "title": "Audit-ready structure in every product",
       "description": "Every Arvenza product rests on the same engineering principles: data is never silently corrected, every decision is recorded, and every document is retained with its version history.",
       "items": {
         "item1": {
@@ -3735,7 +3735,7 @@
         },
         "item3": {
           "title": "Role-based access and isolation",
-          "description": "Buyer, supplier, reviewer and administrator roles are separated; each organisation's data is isolated in a multi-tenant architecture"
+          "description": "Buyer, supplier, reviewer and administrator roles are separated; each organisation's data is isolated in a multi-tenant structure"
         },
         "item4": {
           "title": "Excel and CSV import",

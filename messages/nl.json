@@ -5,8 +5,8 @@
       "description": "Arvenza RegTech helpt EU-importeurs, toegelaten CBAM-aangevers en hun leveranciers buiten de EU emissiedata te verzamelen, ingebedde emissies te berekenen en auditklare CBAM-bewijsdossiers op te stellen in één gestructureerde workflow."
     },
     "platform": {
-      "title": "Arvenza RegTech Platform | Modulaire EU-duurzaamheidscompliance-architectuur",
-      "description": "Ontdek de modulaire Arvenza RegTech-platformarchitectuur die leveranciersbewijs, productdata, berekeningsinput en documentatieworkflows verbindt voor CBAM en aankomende EU-duurzaamheidsvereisten."
+      "title": "Arvenza RegTech Platform | Modulaire EU-duurzaamheidscompliance-structuur",
+      "description": "Ontdek de modulaire Arvenza RegTech-platformstructuur die leveranciersbewijs, productdata, berekeningsinput en documentatieworkflows verbindt voor CBAM en aankomende EU-duurzaamheidsvereisten."
     },
     "regulations": {
       "title": "EU-duurzaamheidsregelgeving | CBAM, PPWR, EUDR — Arvenza RegTech",
@@ -475,7 +475,7 @@
       "eyebrow": "Berekening van ingebedde emissies",
       "title": "Beheer CBAM-berekeningen met methodologisch spoors",
       "description": "Bereken ingebedde emissies met traceerbare logica — directe en indirecte emissies, elektriciteitsfootprints en vergelijkingen met standaardwaarden onderhouden in een methodologisch auditspoor.",
-      "screenshotAlt": "CBAM Calculation Engine executive intelligence view",
+      "screenshotAlt": "CBAM Calculation Engine managementoverzicht",
       "bullets": {
         "item1": "Berekening van ingebedde emissies per product en installatie",
         "item2": "Directe en indirecte emissies met duidelijke allocatielogica",
@@ -529,7 +529,7 @@
     "trustBlock": {
       "eyebrow": "Vertrouwen & Expertise",
       "title": "Gebouwd vanuit regelgevingsimplementatiepraktijk",
-      "description": "Arvenza RegTech is ontwikkeld rond praktische implementatiepatronen uit CBAM, LCA, EPD, leveranciersbewijs en EU-duurzaamheidsadviesworkflows. Het product richt zich op het omzetten van terugkerende regelgevende taken in gestructureerde en traceerbare digitale workflows.",
+      "description": "Arvenza RegTech is gebouwd op CBAM-, LCA-, EPD-, leveranciersbewijs- en EU-duurzaamheidsadvieswerk zoals dat in de praktijk gebeurt. Het product zet terugkerende regelgevingstaken om in gestructureerde, traceerbare digitale workflows.",
       "cards": {
         "cbamLogic": {
           "title": "CBAM-implementatielogica",
@@ -580,7 +580,7 @@
     "howItWorks": {
       "eyebrow": "CBAM-workflow",
       "title": "Beoordelen → Verzamelen → Berekenen → Bewijs → Rapporteren → Monitoren",
-      "description": "De Arvenza CBAM-klantreis structureert compliance-voorbereiding van initiële beoordeling tot doorlopende monitoring.",
+      "description": "Het Arvenza CBAM-voorbereidingstraject leidt compliance van eerste beoordeling tot doorlopende monitoring.",
       "steps": {
         "assess": {
           "title": "Beoordelen",
@@ -610,8 +610,8 @@
     },
     "regulatoryCoverage": {
       "eyebrow": "Regelgevingsdekking",
-      "title": "CBAM-Eerst, Over de EU-Duurzaamheidsregelgeving",
-      "description": "Arvenza RegTech start met CBAM-compliance en breidt uit naar bredere EU-duurzaamheidsregelgeving.",
+      "title": "Eerst CBAM — daarna bredere EU-duurzaamheidsregelgeving",
+      "description": "Arvenza RegTech start met CBAM-compliance en breidt het bereik uit naar bredere EU-duurzaamheidsregelgeving.",
       "statusAvailable": "Beschikbaar",
       "statusComingSoon": "Roadmap",
       "items": {
@@ -637,18 +637,18 @@
         },
         "csrd": {
           "title": "CSRD / ESRS",
-          "description": "ESG-bewijsopslag, disclosure workflows en gestructureerde rapportage."
+          "description": "ESG-bewijsopslag, openbaarmakingsworkflows en gestructureerde rapportage."
         }
       }
     },
     "valueStrip": {
       "title": "Platformwaarden",
       "items": {
-        "workflows": "Auditklare Workflows",
+        "workflows": "Auditklare workflows",
         "evidence": "Bewijs- & Documentbeheer",
-        "modules": "CBAM-Eerst Platform",
-        "traceability": "End-to-End Traceerbaarheid",
-        "security": "Enterprise-Grade Security"
+        "modules": "CBAM-gericht platform",
+        "traceability": "Volledige keten-traceerbaarheid",
+        "security": "Enterprise-beveiliging"
       }
     },
     "cta": {
@@ -833,7 +833,7 @@
       "eyebrow": "Berekening van ingebedde emissies",
       "title": "Voer berekeningen uit met methodologisch auditspoor",
       "description": "Modelleer ingebedde emissies met traceerbare logica; directe/indirecte allocatie, elektriciteitsfootprints, aannames en vergelijkingen met standaardwaarden in dezelfde methodologisch auditspoor.",
-      "screenshotAlt": "CBAM Calculation Engine executive intelligence view",
+      "screenshotAlt": "CBAM Calculation Engine managementoverzicht",
       "bullets": {
         "item1": "Ingebedde emissies per product en installatie",
         "item2": "Directe en indirecte emissies met expliciete allocatielogica",
@@ -996,7 +996,7 @@
         },
         "item4": {
           "question": "Kunnen bewijsdossiers worden gedeeld met externe stakeholders?",
-          "answer": "Ja. Outputs kunnen worden voorbereid voor importeurs, interne teams of briefing voor verificateurs als gestructureerde bewijspakketten — niet als ad hoc documentmappen."
+          "answer": "Ja. Bewijspakketten kunnen voor importeurs, interne teams of verifier-briefings worden voorbereid als gestructureerde deliverables — niet als ad-hoc documentmappen."
         }
       }
     },
@@ -1109,7 +1109,7 @@
     },
     "cta": {
       "title": "Gestructureerde compliance nodig voor deze regelgeving?",
-      "description": "Ontdek hoe Arvenza RegTech regelgevingsvereisten omzet in actionable platform workflows.",
+      "description": "Bekijk hoe Arvenza RegTech regelgevingsvereisten omzet in concrete platformworkflows.",
       "button": "CBAM Calculation Engine verkennen"
     }
   },
@@ -1375,15 +1375,15 @@
   },
   "platformHub": {
     "eyebrow": "Platform",
-    "title": "Modulaire RegTech-architectuur voor EU-duurzaamheidscompliance",
+    "title": "Modulaire RegTech-structuur voor EU-duurzaamheidscompliance",
     "description": "Arvenza verbindt CBAM-ingebedde emissies, PPWR-verpakkingscompliance, EUDR-zorgvuldigheid, digitale productpaspoorten, agrarische klimaatprogramma's, campusduurzaamheid en waterefficiëntie — met regels die herleidbaar zijn tot de wettekst, leveranciersbewijs en een ononderbroken auditspoor.",
     "architecture": {
       "title": "Eén operatiemodel over regelgevingsworkflows",
       "body": "Het platform is opgebouwd rond terugkerende regelgevingspatronen: leverancierscommunicatie, dataverzameling, berekeningsinput, kwaliteitscontrole van bewijs, documentatietraceerbaarheid en rapportagevoorbereiding.",
       "supportingBody": "Dezelfde lagenlogica geldt voor elk Arvenza-platform — leveranciersintake, productreferenties, berekeningsinput en rapportagedocumentatie in één traceerbaar operationeel model.",
-      "diagramKicker": "Platformarchitectuur",
-      "diagramAriaLabel": "Platformarchitectuur met lagen",
-      "flowAriaLabel": "Architectuurlagenstroom",
+      "diagramKicker": "Platformstructuur",
+      "diagramAriaLabel": "Platformstructuur met lagen",
+      "flowAriaLabel": "Platformlagenstroom",
       "layers": {
         "supplierEvidence": {
           "title": "Leveranciersbewijslaag",
@@ -1927,7 +1927,7 @@
     },
     "productContext": {
       "ariaLabel": "Product- en operatorcontext",
-      "kicker": "Productarchitectuur context",
+      "kicker": "Productportfolio-context",
       "layers": {
         "supplierEvidence": {
           "label": "Operatiemodel",
@@ -3735,7 +3735,7 @@
     },
     "foundations": {
       "eyebrow": "Gedeelde basis",
-      "title": "Auditbestendige architectuur in elk product",
+      "title": "Auditbestendige structuur in elk product",
       "description": "Alle Arvenza-producten rusten op dezelfde technische principes: data wordt nooit stilzwijgend gecorrigeerd, elke beslissing wordt vastgelegd en elk document wordt met zijn versiegeschiedenis bewaard.",
       "items": {
         "item1": {
@@ -3748,7 +3748,7 @@
         },
         "item3": {
           "title": "Rolgebaseerde toegang en isolatie",
-          "description": "Koper-, leveranciers-, reviewer- en beheerdersrollen zijn gescheiden; de data van elke organisatie is geïsoleerd in een multi-tenant architectuur"
+          "description": "Koper-, leveranciers-, reviewer- en beheerdersrollen zijn gescheiden; de data van elke organisatie is geïsoleerd in een multi-tenantstructuur"
         },
         "item4": {
           "title": "Excel- en CSV-import",
