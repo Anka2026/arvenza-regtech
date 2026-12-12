@@ -29,6 +29,7 @@ import {
   Globe2,
   GraduationCap,
 } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 const MODULE_ICONS: Record<PlatformModuleKey, typeof TreePine> = {
   cbamCalc: Calculator,
@@ -44,29 +45,41 @@ const MODULE_ICONS: Record<PlatformModuleKey, typeof TreePine> = {
   waterEfficiency: Droplets,
 };
 
+/** Home portfolio: flagships + console; supplier/ESG stay off the home surface. */
+const HOME_PORTFOLIO_MODULES: PlatformModuleDefinition[] = [
+  ...PLATFORM_FLAGSHIP_MODULES,
+  ...PLATFORM_WORKSPACE_MODULES.filter((m) => m.key === "cbamComplianceConsole"),
+];
+
 function PortfolioGrid({ modules }: { modules: readonly PlatformModuleDefinition[] }) {
   const t = useTranslations("home.platformRoadmap");
 
   return (
-    <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+    <div className="home-portfolio-grid">
       {modules.map((m) => {
         const Icon = MODULE_ICONS[m.key];
+        const twoLineTitle = m.key === "cbamComplianceConsole";
         return (
-          <FadeIn key={m.key} staticReveal>
+          <FadeIn key={m.key} staticReveal className="h-full">
             <Link href={m.route} className="group block h-full">
-              <article className="card-dark h-full opacity-95 transition-colors hover:border-[#7C3AED]/45">
+              <article className="card-dark home-portfolio-card h-full">
                 <div className="mb-2 flex items-start justify-between gap-2">
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#7C3AED]/12 ring-1 ring-[#7C3AED]/20">
+                  <div className="home-portfolio-icon">
                     <Icon className="h-[18px] w-[18px] text-[#A78BFA]" aria-hidden="true" />
                   </div>
                 </div>
-                <h3 className="text-[15px] font-semibold leading-snug text-[#F8FAFC] group-hover:text-white">
+                <h3
+                  className={cn(
+                    "text-[15px] font-semibold leading-snug text-[#F8FAFC] transition-colors group-hover:text-white",
+                    twoLineTitle && "home-portfolio-title-2line",
+                  )}
+                >
                   {t(`items.${m.key}.title`)}
                 </h3>
-                <p className="mt-1 line-clamp-3 text-[13px] leading-snug text-[#94A3B8]">
+                <p className="mt-1 line-clamp-2 text-[13px] leading-snug text-[#94A3B8]">
                   {t(`items.${m.key}.description`)}
                 </p>
-                <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#C4B5FD] group-hover:text-white">
+                <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#C4B5FD] transition-colors group-hover:text-white">
                   {t("moduleExploreCta")}
                   <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
                 </span>
@@ -94,6 +107,7 @@ export function PlatformRoadmapSection() {
             title={t("title")}
             description={t("description")}
             dark
+            wide
             className={sectionHeadSpacing}
           />
         </FadeIn>
@@ -103,15 +117,15 @@ export function PlatformRoadmapSection() {
         </FadeIn>
 
         <FadeIn staticReveal>
-          <article className="card-dark mb-6 border-[#7C3AED]/35 lg:mb-8">
+          <article className="card-dark home-core-product-card mb-6 border-[#7C3AED]/35 lg:mb-8">
             <div className="mb-3 flex flex-wrap items-center gap-2">
-              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#7C3AED]/12 ring-1 ring-[#7C3AED]/20">
+              <div className="home-portfolio-icon">
                 <Calculator className="h-[18px] w-[18px] text-[#A78BFA]" aria-hidden="true" />
               </div>
               <span className="badge-core-product">{t("coreProductLabel")}</span>
             </div>
             <h3 className="text-lg font-semibold text-[#F8FAFC] lg:text-xl">{t("coreProductTitle")}</h3>
-            <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#94A3B8] lg:text-[15px]">
+            <p className="mt-2 text-sm leading-relaxed text-[#94A3B8] lg:text-[15px]">
               {t("coreProductDescription")}
             </p>
             <Link
@@ -130,12 +144,7 @@ export function PlatformRoadmapSection() {
         <p className="mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-[#94A3B8]">
           {t("platformsLabel")}
         </p>
-        <PortfolioGrid modules={PLATFORM_FLAGSHIP_MODULES} />
-
-        <p className="mb-3 mt-6 text-xs font-semibold uppercase tracking-[0.16em] text-[#94A3B8] lg:mt-8">
-          {t("workspacesLabel")}
-        </p>
-        <PortfolioGrid modules={PLATFORM_WORKSPACE_MODULES} />
+        <PortfolioGrid modules={HOME_PORTFOLIO_MODULES} />
       </PageContainer>
       <SectionWaveEdge className="opacity-25" />
     </FullBleedSection>

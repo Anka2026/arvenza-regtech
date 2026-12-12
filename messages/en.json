@@ -183,7 +183,7 @@
       },
       "viewSolutionsCta": "View all solutions",
       "platformsLabel": "Specialist platforms",
-      "workspacesLabel": "Complementary workspaces"
+      "workspacesLabel": "Operational modules"
     },
     "solutionsMenu": {
       "featuredLabel": "Featured",
@@ -345,7 +345,7 @@
       "items": {
         "cbamComplianceConsole": {
           "title": "CBAM Compliance Console",
-          "description": "Evidence and reporting readiness layer for CBAM evidence status, supplier follow-up and reporting-cycle preparation."
+          "description": "Evidence status, supplier follow-up and reporting-period readiness in one control layer."
         },
         "ppwr": {
           "title": "PPWR / Packaging Compliance",
@@ -386,7 +386,7 @@
       },
       "moduleExploreCta": "Explore module",
       "platformsLabel": "Specialist platforms",
-      "workspacesLabel": "Complementary workspaces"
+      "workspacesLabel": "Operational modules"
     },
     "journey": {
       "eyebrow": "CBAM Customer Journey",
@@ -1389,7 +1389,7 @@
       "description": "Every Arvenza product is designed around the actual workflow of a single regulation or standard. It defines which data is collected from whom and with what evidence, which rule rests on which article, and whose approval finalises each record",
       "viewSolutionsCta": "View all solutions",
       "platformsLabel": "Regulation platforms",
-      "workspacesLabel": "Supporting workspaces"
+      "workspacesLabel": "Operational modules"
     }
   },
   "solutionsPage": {
@@ -1642,7 +1642,7 @@
       "ariaLabel": "Portfolio overview",
       "platforms": "Specialist platforms",
       "regulations": "Regulatory instruments",
-      "workspaces": "Complementary workspaces"
+      "workspaces": "Operational modules"
     },
     "heroVisualAlt": "Arvenza product dashboards for CBAM, EUDR and the Digital Product Passport"
   },
@@ -3876,10 +3876,10 @@
       "label": "Specialist platforms"
     },
     "workspaces": {
-      "eyebrow": "Complementary modules",
-      "title": "Workspaces that extend your compliance programme",
+      "eyebrow": "Operational modules",
+      "title": "Workspaces that strengthen your compliance programme",
       "description": "Modules that apply the same data discipline as the core platforms — for import portfolio visibility, supplier evidence and ESG reporting.",
-      "label": "Complementary workspaces"
+      "label": "Operational modules"
     }
   }
 }

@@ -26,8 +26,8 @@ export function HeroSection() {
       <OrbitWaveMotif variant="hero" showOrbit showWaves />
 
       <PageContainer className="section-content min-w-0 page-hero-bottom page-hero-top">
-        <div className="grid w-full min-w-0 grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,44%)_minmax(0,56%)] lg:gap-8 xl:gap-10">
-          <div className="min-w-0 lg:max-w-[540px]">
+        <div className="grid w-full min-w-0 grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-10 xl:gap-12">
+          <div className="hero-copy-col min-w-0">
             <FadeIn staticReveal>
               <p className="eyebrow-pill">{t("eyebrow")}</p>
               <p className="mt-3 text-sm font-semibold tracking-wide text-[#4338ca]">{t("platformTagline")}</p>

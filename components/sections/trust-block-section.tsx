@@ -24,6 +24,7 @@ export function TrustBlockSection() {
             eyebrow={t("eyebrow")}
             title={t("title")}
             description={t("description")}
+            wide
             className={sectionHeadSpacing}
           />
         </FadeIn>
@@ -32,7 +33,7 @@ export function TrustBlockSection() {
             const Icon = credibilityIcons[i];
             return (
               <li key={key}>
-                <article className="credibility-panel-card card-glass flex h-full flex-col p-4">
+                <article className="credibility-panel-card card-glass home-lift-card flex h-full flex-col p-4">
                   <div className="icon-accent-wrap mb-3">
                     <Icon className="h-[19px] w-[19px] text-[#7c3aed]" aria-hidden="true" />
                   </div>

@@ -28,6 +28,7 @@ export function ProblemSection() {
             eyebrow={t("eyebrow")}
             title={t("title")}
             description={t("description")}
+            wide
             className={sectionHeadSpacing}
           />
         </FadeIn>

@@ -183,7 +183,7 @@
       },
       "viewSolutionsCta": "Alle oplossingen bekijken",
       "platformsLabel": "Specialistische platforms",
-      "workspacesLabel": "Aanvullende werkruimtes"
+      "workspacesLabel": "Operationele modules"
     },
     "solutionsMenu": {
       "featuredLabel": "Uitgelicht",
@@ -345,7 +345,7 @@
       "items": {
         "cbamComplianceConsole": {
           "title": "CBAM Compliance Console",
-          "description": "Bewijs- en rapportagecoördinatielaag voor CBAM-bewijsstatus, leveranciersopvolging en rapportagevoorbereiding."
+          "description": "Bewijsstatus, leveranciersopvolging en periodegereedheid in één controlielaag."
         },
         "ppwr": {
           "title": "PPWR / verpakkingscompliance",
@@ -386,7 +386,7 @@
       },
       "moduleExploreCta": "Module verkennen",
       "platformsLabel": "Specialistische platforms",
-      "workspacesLabel": "Aanvullende werkruimtes"
+      "workspacesLabel": "Operationele modules"
     },
     "journey": {
       "eyebrow": "CBAM-klantreis",
@@ -1393,7 +1393,7 @@
       "description": "Elk Arvenza-product is ontworpen rond de werkelijke workflow van één verordening of norm. Het bepaalt welke data van wie en met welk bewijs wordt verzameld, op welk artikel elke regel rust en wiens goedkeuring een dossier definitief maakt",
       "viewSolutionsCta": "Alle oplossingen bekijken",
       "platformsLabel": "Regelgevingsplatforms",
-      "workspacesLabel": "Aanvullende werkruimtes"
+      "workspacesLabel": "Operationele modules"
     }
   },
   "solutionsPage": {
@@ -1646,7 +1646,7 @@
       "ariaLabel": "Portfolio-overzicht",
       "platforms": "Specialistische platforms",
       "regulations": "Regelgevingsinstrumenten",
-      "workspaces": "Aanvullende werkruimtes"
+      "workspaces": "Operationele modules"
     },
     "heroVisualAlt": "Arvenza-productdashboards voor CBAM, EUDR en het Digitaal Productpaspoort"
   },
@@ -3829,10 +3829,10 @@
       "label": "Specialistische platforms"
     },
     "workspaces": {
-      "eyebrow": "Aanvullende modules",
-      "title": "Werkruimtes die uw complianceprogramma verbreden",
+      "eyebrow": "Operationele modules",
+      "title": "Werkruimtes die uw complianceprogramma versterken",
       "description": "Modules met dezelfde datadiscipline als de kernplatforms — voor inzicht in importportefeuilles, leveranciersbewijs en ESG-rapportage.",
-      "label": "Aanvullende werkruimtes"
+      "label": "Operationele modules"
     }
   }
 }

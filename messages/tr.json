@@ -188,7 +188,7 @@
       },
       "viewSolutionsCta": "Tüm çözümleri inceleyin",
       "platformsLabel": "Uzman platformlar",
-      "workspacesLabel": "Tamamlayıcı çalışma alanları"
+      "workspacesLabel": "Operasyonel modüller"
     },
     "solutionsMenu": {
       "featuredLabel": "Öne Çıkan",
@@ -350,7 +350,7 @@
       "items": {
         "cbamComplianceConsole": {
           "title": "CBAM Compliance Console",
-          "description": "CBAM kanıt durumu, tedarikçi takibi ve raporlama dönemi hazırlığı için kanıt ve raporlama hazırlık katmanı."
+          "description": "Kanıt durumu, tedarikçi takibi ve raporlama dönemi hazırlığı tek kontrol katmanında."
         },
         "ppwr": {
           "title": "PPWR / Ambalaj Uyumu",
@@ -391,7 +391,7 @@
       },
       "moduleExploreCta": "Modülü inceleyin",
       "platformsLabel": "Uzman platformlar",
-      "workspacesLabel": "Tamamlayıcı çalışma alanları"
+      "workspacesLabel": "Operasyonel modüller"
     },
     "journey": {
       "eyebrow": "CBAM Müşteri Yolculuğu",
@@ -1395,7 +1395,7 @@
       "description": "Her Arvenza ürünü, bir düzenlemenin ya da standardın gerçek iş akışına göre tasarlandı. Hangi verinin kimden ve hangi kanıtla alınacağı, hangi kuralın hangi maddeye dayandığı ve hangi kaydın kimin onayıyla kesinleşeceği her üründe açıkça tanımlanır",
       "viewSolutionsCta": "Tüm çözümleri inceleyin",
       "platformsLabel": "Mevzuat platformları",
-      "workspacesLabel": "Tamamlayıcı çalışma alanları"
+      "workspacesLabel": "Operasyonel modüller"
     }
   },
   "solutionsPage": {
@@ -1648,7 +1648,7 @@
       "ariaLabel": "Portföy özeti",
       "platforms": "Uzman platform",
       "regulations": "Mevzuat enstrümanı",
-      "workspaces": "Tamamlayıcı çalışma alanı"
+      "workspaces": "Operasyonel modül"
     },
     "heroVisualAlt": "CBAM, EUDR ve Dijital Ürün Pasaportu için Arvenza ürün panelleri"
   },
@@ -3890,10 +3890,10 @@
       "label": "Uzman platformlar"
     },
     "workspaces": {
-      "eyebrow": "Tamamlayıcı modüller",
-      "title": "Uyum programınızı genişleten çalışma alanları",
+      "eyebrow": "Operasyonel modüller",
+      "title": "Uyum programınızı güçlendiren çalışma alanları",
       "description": "Ana platformlarla aynı veri disiplinini paylaşan modüller — ithalat portföyü görünürlüğü, tedarikçi kanıtı ve ESG raporlaması için.",
-      "label": "Tamamlayıcı çalışma alanları"
+      "label": "Operasyonel modüller"
     }
   }
 }

@@ -35,6 +35,7 @@ export function JourneySection() {
             eyebrow={t("eyebrow")}
             title={t("title")}
             description={t("description")}
+            wide
             className={sectionHeadSpacing}
           />
         </FadeIn>
@@ -58,7 +59,7 @@ function JourneyStep({ stepKey, index }: { stepKey: CbamJourneyStepKey; index: n
   const Icon = stepIcons[index];
 
   return (
-    <article className="journey-step-compact">
+    <article className="journey-step-compact home-lift-card">
       <div className="flex items-start gap-3">
         <div className="flex shrink-0 flex-col items-center gap-1.5">
           <span className="step-badge">{stepNum}</span>
