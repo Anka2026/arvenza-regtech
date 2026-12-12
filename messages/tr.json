@@ -38,7 +38,7 @@
     },
     "solutions": {
       "title": "Arvenza RegTech Çözümleri | CBAM, EUDR, DPP ve PPWR",
-      "description": "Mevzuat maddesinden denetime hazır kanıta: CBAM Calculation Engine, CBAM Atlas, CBAM Compliance Console, EUDR, Digital Product Passport ve PPWR platformları."
+      "description": "Mevzuat maddesinden denetime hazır kanıta: CBAM Calculation Engine, CBAM Atlas, EUDR, Digital Product Passport ve PPWR platformları."
     },
     "industries": {
       "title": "Arvenza RegTech Sektörler | AB Regülasyonları için Sektörel Uyum İş Akışları",
@@ -73,10 +73,6 @@
       "description": "Arvenza RegTech web sitesi erişilebilirlik bildirimi."
     },
     "platformModules": {
-      "cbamComplianceConsole": {
-        "title": "CBAM Compliance Console | Kanıt ve Raporlama Hazırlığı",
-        "description": "CBAM Uyum Konsolu — tedarikçi kanıt durumu, hesaplama hazırlığı ve raporlama döngüsü ilerlemesi için operasyonel izleme."
-      },
       "ppwr": {
         "title": "Arvenza PPWR ve Ambalaj Uyum Platformu | PPWR · (AB) 2025/40",
         "description": "Ambalaj konfigürasyonu bazında tedarikçi beyanlarını, madde kısıtlamalarını, Teknik Dosyayı ve AB Uygunluk Beyanını tek, revizyon kontrollü çalışma alanında yönetir."
@@ -98,8 +94,8 @@
         "description": "Türkiye'deki sanayi tesisleri için su verimliliği uyum merkezi: NACE bazlı yükümlülükler, sayaç hiyerarşisi, 5 Adım Sistemi ve belge hazırlık skoru."
       },
       "cbamAtlas": {
-        "title": "Arvenza CBAM Atlas | CBAM · Varsayılan Değerler",
-        "description": "İthalatçılar için AB varsayılan değerleriyle tekli ve toplu CBAM gömülü emisyon hesabı: 570+ CN kodu, Yöntem A ve B, 2026–2030 dönem bantları."
+        "title": "Arvenza CBAM Atlas | Gömülü Emisyon, CBAM Etkisi ve Yükümlülük",
+        "description": "CBAM Atlas: Yöntem A ve B, 570+ CN kodu ve 2026–2030 yıl bantlarıyla satır bazlı ve tedarikçi toplu gömülü emisyon hesabı; CBAM etkisi ve yükümlülük için tek kontrol paneli."
       },
       "lumen": {
         "title": "Arvenza Lumen | ISO 14064-1 · ISO 14046 · THE Impact",
@@ -145,9 +141,6 @@
       "featuredCta": "Ürünü İncele",
       "modulesLabel": "Platform Modülleri",
       "modules": {
-        "cbamComplianceConsole": {
-          "title": "CBAM Compliance Console"
-        },
         "ppwr": {
           "title": "PPWR / Ambalaj Uyumu"
         },
@@ -187,7 +180,6 @@
       "areasLabel": "Çözüm alanları",
       "areas": {
         "cbam": "CBAM Calculation Engine",
-        "cbamComplianceConsole": "CBAM Compliance Console",
         "ppwr": "PPWR / Ambalaj Uyumu",
         "agriClimate": "Agri-Climate Platform",
         "eudr": "EUDR Due Diligence",
@@ -363,10 +355,6 @@
       "coreProductCta": "Ürünü İncele",
       "modulesLabel": "Arvenza portföyü",
       "items": {
-        "cbamComplianceConsole": {
-          "title": "CBAM Compliance Console",
-          "description": "Kanıt durumu, tedarikçi takibi ve dönem hazırlığı tek ekranda."
-        },
         "ppwr": {
           "title": "PPWR / Ambalaj Uyumu",
           "description": "Ambalaj konfigürasyonu bazında Teknik Dosya ve AB Uygunluk Beyanı."
@@ -385,7 +373,7 @@
         },
         "cbamAtlas": {
           "title": "CBAM Atlas",
-          "description": "AB varsayılan değerleriyle tekli ve toplu gömülü emisyon hesabı."
+          "description": "Yöntem A ve B ile gömülü emisyon; CBAM etkisi ve yükümlülük tek kontrol panelinde."
         },
         "lumen": {
           "title": "Lumen",
@@ -695,8 +683,8 @@
         },
         "declare": {
           "title": "Beyan et",
-          "description": "A–I bölümleriyle yıllık beyan hazırlığı; kanıt durumu, tedarikçi takibi ve dönem takvimi CBAM Compliance Console'da tek ekranda.",
-          "alt": "CBAM Compliance Console panosu"
+          "description": "A–I bölümleriyle yıllık beyan hazırlığı CBAM Calculation Engine'de. Beyan öncesinde CBAM Atlas; toplam CBAM etkisini, gömülü emisyonu, CBAM yükümlülüğünü ve tahmini yükümlülüğü tek kontrol panelinde gösterir.",
+          "alt": "CBAM Atlas kontrol paneli: toplam CBAM etkisi, gömülü emisyon ve yükümlülük göstergeleri, izleme eğilimi ve CBAM etkisine göre tedarikçiler"
         }
       }
     },
@@ -784,47 +772,18 @@
         }
       }
     },
-    "complianceTool": {
-      "badge": "İnceleme ve denetim kontrolü",
-      "title": "CBAM Compliance Console",
-      "description": "İnceleme disiplini, onay akışları ve denetim desteği için kontrol katmanı — CBAM Calculation Engine ile aynı kanıt kaydı üzerinde çalışır.",
+    "atlasCompanion": {
+      "kicker": "Engine ile birlikte",
+      "title": "CBAM Atlas",
+      "description": "Engine'deki tesis düzeyindeki çalışmanın yanında portföy düzeyinde CBAM hesabı: gümrük satırları tek tek ya da tedarikçi toplu işlemleriyle; CBAM etkisi ve yükümlülük tek kontrol panelinde.",
       "items": {
-        "item1": "Raporlama dönemleri boyunca kontrol noktaları",
-        "item2": "Beyan penceresinden önce kanıt hazırlık görünürlüğü",
-        "item3": "İç doğrulama ve denetim desteği için yapılandırılmış kontrol görünümleri",
-        "item4": "Tekrarlayan CBAM döngülerini yöneten ekipler için operasyonel takip"
+        "item1": "Satır bazlı hesaplama ve tedarikçi toplu işlemleri (CSV)",
+        "item2": "Yöntem A ve B; 2026–2027 ve 2028–2030 yıl bantları",
+        "item3": "Ülke · CN kodu · rota · yıl anahtarlı varsayılan değer araması",
+        "item4": "Toplam CBAM etkisi, gömülü emisyon ve tahmini yükümlülük"
       },
-      "ui": {
-        "title": "Kontrol katmanı",
-        "queue": {
-          "item1": {
-            "label": "İnceleme kuyruğu",
-            "value": "4 açık",
-            "state": "active"
-          },
-          "item2": {
-            "label": "Kanıt hazırlık",
-            "value": "%68",
-            "state": "active"
-          },
-          "item3": {
-            "label": "Kontrol listesi",
-            "value": "11/14",
-            "state": "done"
-          },
-          "item4": {
-            "label": "Denetim desteği",
-            "value": "Hazır",
-            "state": "done"
-          },
-          "item5": {
-            "label": "Döngü durumu",
-            "value": "Q2 aktif",
-            "state": "pending"
-          }
-        }
-      },
-      "cta": "CBAM Compliance Console'u keşfedin"
+      "cta": "CBAM Atlas'ı inceleyin",
+      "screenshotAlt": "CBAM Atlas kontrol paneli genel görünümü ve temel göstergeler"
     },
     "supplier": {
       "eyebrow": "Tedarikçi veri girişi",
@@ -1066,7 +1025,7 @@
     },
     "architecture": {
       "title": "Diğer modüllerle nasıl çalışır",
-      "description": "CBAM Calculation Engine, tedarikçi verisini ve kanıtı hesaplamaya bağlar. CBAM Atlas'ta varsayılan değerlerle başlayan portföy, tedarikçiye özgü veri geldiğinde Engine'de ayrıntılı hesaba taşınır; CBAM Compliance Console ise Engine'deki tedarikçi ve kanıt durumunu dönem hazırlığı için koordine eder.",
+      "description": "CBAM Calculation Engine, tedarikçi verisini ve kanıtı tesis düzeyinde hesaplamaya ve beyan hazırlığına bağlar. CBAM Atlas ise portföy düzeyinde onunla birlikte çalışır: Yöntem A ve B ile AB varsayılan değerleri üzerinden tek tek ya da tedarikçi toplu işlemleriyle gümrük satırları, CBAM etkisi ve yükümlülük için tek kontrol paneli.",
       "layerKey": "calculationMethodology",
       "dataStructured": "CN kapsamı, tedarikçi girdileri, tesis kayıtları ve raporlama dönemi bağlamı",
       "evidenceManaged": "Tedarikçi beyanları, destekleyici dokümanlar, metodoloji notları ve kalite işaretleri",
@@ -1291,15 +1250,15 @@
     },
     "coverage": {
       "title": "Demo hangi ürün alanlarını kapsayabilir",
-      "subtitle": "Merkezde CBAM Calculation Engine ve CBAM Compliance Console; diğer regülasyon platformları kapsamınıza göre eklenir.",
+      "subtitle": "Merkezde CBAM Calculation Engine ve CBAM Atlas; diğer regülasyon platformları kapsamınıza göre eklenir.",
       "items": {
         "engine": {
           "title": "CBAM Calculation Engine",
           "description": "Tedarikçi verisi, gömülü emisyon hesabı ve beyana hazır kanıt iş akışları tek bir yapılandırılmış hesaplama katmanında."
         },
-        "compliance": {
-          "title": "CBAM Compliance Console",
-          "description": "İnceleme kuyrukları, onaylar, hazırlık izleme ve denetime hazır kontrol görünümleri — engine ile aynı kanıt kaydı üzerinde."
+        "atlas": {
+          "title": "CBAM Atlas",
+          "description": "Yöntem A ve B ile satır bazlı ve tedarikçi toplu gömülü emisyon hesabı; CBAM etkisi ve yükümlülük için tek kontrol paneli."
         },
         "platform": {
           "title": "Regülasyon platformları",
@@ -1360,6 +1319,7 @@
     "platformLinks": {
       "overview": "Tüm çözümler",
       "cbam": "CBAM Calculation Engine",
+      "cbamAtlas": "CBAM Atlas",
       "solutions": "Çözümler",
       "industries": "Sektörler"
     },
@@ -1514,25 +1474,6 @@
         "output": "Raporlama dönemi başına denetime hazır CBAM kanıt dosyası",
         "targetTeam": "Çeyreklik CBAM beyanları hazırlayan ihracat uyumu, sürdürülebilirlik ve tedarik ekipleri"
       },
-      "cbamConsole": {
-        "title": "CBAM Compliance Console",
-        "problem": "Tedarikçi veri toplama başladığında ekiplerin kanıt durumu, takip aksiyonları, hesaplama hazırlığı ve raporlama dönemi ilerlemesine dair net bir operasyonel görünüme ihtiyacı vardır.",
-        "approach": "CBAM Compliance Console; CBAM döngüleri genelinde tedarikçi kanıtı, hesaplama hazırlığı ve raporlama koordinasyonu için izleme ve koordinasyon katmanı olarak konumlanır.",
-        "capability": "CBAM Compliance Console",
-        "workflowSteps": {
-          "step1": "Veri girişini izle",
-          "step2": "Kanıt boşluklarını takip et",
-          "step3": "Takibi koordine et",
-          "step4": "Döngü hazırlığını gözden geçir"
-        },
-        "features": {
-          "item1": "Kanıt durumu görünümü",
-          "item2": "Takip kuyruğu",
-          "item3": "Döngü ilerleme takibi"
-        },
-        "output": "Raporlama dönemi başına operasyonel CBAM hazırlık panosu",
-        "targetTeam": "Çok tedarikçili hazırlığı koordine eden CBAM program liderleri ve uyum operasyon ekipleri"
-      },
       "ppwr": {
         "title": "PPWR / Ambalaj Uyumu",
         "problem": "Ambalaj konfigürasyonu bazında tedarikçi beyanlarını, madde kısıtlamalarını, Teknik Dosyayı ve AB Uygunluk Beyanını tek, revizyon kontrollü çalışma alanında yönetir.",
@@ -1630,22 +1571,22 @@
       },
       "cbamAtlas": {
         "title": "CBAM Atlas",
-        "problem": "İthalatçılar için AB varsayılan değerleriyle tekli ve toplu CBAM gömülü emisyon hesabı: 570+ CN kodu, Yöntem A ve B, 2026–2030 dönem bantları.",
-        "approach": "CBAM Atlas, ithalatçının sevkiyat verisini AB varsayılan değerleri ve kıyas değerleriyle eşleştirir. Her değer ülke, CN kodu, üretim rotası ve yıl anahtarıyla aranır; Yöntem A ve Yöntem B ayrı ayrı uygulanır, 2026–2027 ve 2028–2030 dönem bantları otomatik seçilir. Tekli hesaplama anında sonuç üretir; toplu CSV yüklemesi önce önizlenir, doğrulanır ve ardından kayda alınır.",
-        "capability": "Arvenza CBAM Atlas",
+        "problem": "İthalatçıların çok sayıda gümrük satırı ve tedarikçi genelinde gömülü emisyonu, CBAM etkisini ve yükümlülüğü görmesi gerekir — her satırda doğru varsayılan değer, yöntem ve yıl bandıyla.",
+        "approach": "CBAM Atlas her satırı 570+ CN kodu üzerinde ülke, CN kodu, rota ve yıla göre çözümler; 2026–2027 veya 2028–2030 bandında Yöntem A'yı (tedarikçi gerçek verisi) ya da Yöntem B'yi (benchmark ve varsayılan değerler) uygular ve kayıtlı çalıştırmaları CBAM etkisi ve yükümlülük için tek kontrol panelinde toplar.",
+        "capability": "CBAM Atlas",
         "workflowSteps": {
-          "step1": "Veriyi Girin",
-          "step2": "Önizleyin",
-          "step3": "Hesaplayın",
-          "step4": "Kaydedin"
+          "step1": "Referans kataloğunu doğrula",
+          "step2": "Örnek satırı test et",
+          "step3": "Tedarikçi toplu işlemini çalıştır",
+          "step4": "Kontrol panelini oku"
         },
         "features": {
-          "item1": "Tekli Hesaplama",
-          "item2": "Toplu CSV Hesaplama",
-          "item3": "570+ CN Kodu Kapsamı"
+          "item1": "Satır bazlı hesaplama",
+          "item2": "Tedarikçi toplu işlemleri (CSV)",
+          "item3": "570+ CN kodu"
         },
-        "output": "Satır bazında, yöntemi ve dönemi kayıtlı gömülü emisyon sonuçları",
-        "targetTeam": "CBAM kapsamındaki malları ithal eden AB ithalatçıları"
+        "output": "Yöntemi ve yıl bandı kayıtlı satır bazında gömülü emisyon; CBAM etkisi ve yükümlülük tek kontrol panelinde",
+        "targetTeam": "AB ithalatçıları ve CBAM beyan sahipleri"
       },
       "lumen": {
         "title": "Lumen",
@@ -1710,7 +1651,7 @@
     },
     "products": {
       "cbamEngine": "CBAM Calculation Engine",
-      "cbamConsole": "CBAM Compliance Console",
+      "cbamAtlas": "CBAM Atlas",
       "ppwr": "PPWR / Ambalaj Uyumu",
       "dpp": "Digital Product Passport",
       "agriClimate": "Agri-Climate Platform",
@@ -1786,14 +1727,14 @@
         "workflowSteps": {
           "step1": "CN kodları ve ticaret akışlarını kapsamla",
           "step2": "Tedarikçi kanıt girişini koordine et",
-          "step3": "Raporlama dönemi hazırlığını izle"
+          "step3": "Tedarikçi bazında CBAM etkisini izle"
         },
         "cta": "Demo Planla",
         "secondaryCta": "CBAM Calculation Engine'i inceleyin",
         "title": "İthalatçılar ve İhracatçılar",
         "regulatoryPressure": "Ticaret akışları ve CBAM kapsamındaki mallarda beyan hazırlığı",
         "sectorSignal": "CN kodu kapsam eşlemesi ve çok tedarikçili kanıt koordinasyonu",
-        "operationalChallenge": "Beyan pencerelerinden önce tedarikçiler genelinde raporlama dönemi hazırlığını izlemek"
+        "operationalChallenge": "Beyan pencerelerinden önce tedarikçiler genelinde CBAM etkisini ve tahmini yükümlülüğü görmek"
       },
       "furniture": {
         "title": "Mobilya",
@@ -2526,169 +2467,6 @@
         "article": "Madde",
         "behaviour": "Platform davranışı",
         "deliverable": "Teslimat"
-      }
-    },
-    "cbamComplianceConsole": {
-      "eyebrow": "CBAM Compliance Console",
-      "title": "CBAM kanıt ve raporlama hazırlığı için operasyonel kontrol",
-      "description": "CBAM ekiplerinin tedarikçi takibini, kanıt tamlığını, görev sahipliğini ve raporlama dönemlerine göre hazırlık durumunu koordine etmesi için operasyonel kontrol katmanı.",
-      "chipsAriaLabel": "Konsol öne çıkanları",
-      "chips": {
-        "item1": "Kanıt durumu izleme",
-        "item2": "Raporlama döngüsü koordinasyonu",
-        "item3": "Tedarikçi takip görünürlüğü"
-      },
-      "screenshotAlt": "CBAM Compliance Console pano önizlemesi",
-      "positioning": {
-        "title": "Hesaplama sonuçlarından operasyonel CBAM hazırlığına",
-        "description": "Hesaplama süreci başladığında CBAM ekiplerinin kanıt kalitesi, açık takipler ve raporlama döngüsü hazırlığı için yapılandırılmış bir görünüme ihtiyacı vardır — dağınık manuel takibe geri dönmeden."
-      },
-      "capabilities": {
-        "title": "CBAM operasyonunu tek kontrol katmanında yönetin",
-        "description": "Hesaplama başladıktan sonra tedarikçi takibi, kanıt durumu ve son tarihler tek görünümde.",
-        "items": {
-          "item1": {
-            "title": "Tedarikçi takibi",
-            "description": "Dönem ve tedarikçi bazında iletişim, yanıt ve açık veri taleplerini izleyin."
-          },
-          "item2": {
-            "title": "Kanıt durumu izleme",
-            "description": "Gönderim kalitesi, tamlık işaretleme ve eksik kanıtları döngüler genelinde izleyin."
-          },
-          "item3": {
-            "title": "Görev sahipliği",
-            "description": "İç inceleme görevleri, tedarikçi eylemleri ve eskalasyon sahipliğini atayın ve takip edin."
-          },
-          "item4": {
-            "title": "Son tarih görünürlüğü",
-            "description": "Raporlama dönemi kilometre taşlarını ve beyan penceresi hazırlık takvimini görün."
-          },
-          "item5": {
-            "title": "Eksik veri uyarıları",
-            "description": "Hesaplama incelemesini veya beyan hazırlığını engellemeden önce boşlukları vurgulayın."
-          },
-          "item6": {
-            "title": "Hazırlık özeti",
-            "description": "Veri alımından kanıt paketlemesine kadar birleşik hazırlık görünümü."
-          }
-        }
-      },
-      "workflow": {
-        "title": "Bir CBAM dönemi konsolda nasıl yönetilir",
-        "description": "Dönem tanımından beyan hazırlığının devrine kadar, Calculation Engine iş akışına bağlı dört adım.",
-        "steps": {
-          "step1": {
-            "title": "Raporlama dönemini tanımlayın",
-            "description": "Aktif CBAM dönemi için ürün kapsamı, tedarikçi listesi ve kanıt gereksinimlerini tanımlayın."
-          },
-          "step2": {
-            "title": "Kanıt alımını izleyin",
-            "description": "Tedarikçi gönderimlerini, kalite bayraklarını ve bekleyen veri taleplerini takip edin."
-          },
-          "step3": {
-            "title": "Hesaplama hazırlığını inceleyin",
-            "description": "Gömülü emisyon hesaplaması ve metodoloji incelemesine hazır kayıtları belirleyin."
-          },
-          "step4": {
-            "title": "Beyan hazırlığını devredin",
-            "description": "Gönderim hazırlığı öncesinde nihai kanıt paketlemesi ve dahili onayı koordine edin."
-          }
-        }
-      },
-      "useCases": {
-        "title": "CBAM programını yöneten ekipler için",
-        "items": {
-          "item1": {
-            "title": "CBAM program liderleri",
-            "description": "Birden fazla ürün hattında tedarikçi iletişimi ve çeyreklik raporlama hazırlığını koordine eden ekipler."
-          },
-          "item2": {
-            "title": "Uyum operasyonları",
-            "description": "Kanıt durumunu elle birleştirmeden görmek isteyen uyum ekipleri."
-          },
-          "item3": {
-            "title": "İhracat uyum ekipleri",
-            "description": "CBAM hazırlığını tek bir hesaplama iş akışının ötesine ölçeklendiren kuruluşlar."
-          }
-        }
-      },
-      "cta": {
-        "title": "CBAM Compliance Console erişimi talep edin"
-      },
-      "category": "Operasyonel kontrol",
-      "why": {
-        "title": "Hesaplama sonuçlarından operasyonel CBAM hazırlığına",
-        "description": "Hesaplama süreci başladığında CBAM ekiplerinin kanıt kalitesi, açık takipler ve raporlama döngüsü hazırlığı için yapılandırılmış bir görünüme ihtiyacı vardır — dağınık manuel takibe geri dönmeden."
-      },
-      "outputs": {
-        "title": "Ekiplerin elde ettiği teslimatlar",
-        "description": "Tekrarlayan CBAM döngüleri için yapılandırılmış operasyonel teslimatlar.",
-        "items": {
-          "item1": {
-            "title": "Kanıt tamlığı panosu",
-            "description": "Tedarikçi kanıt durumu ve açık boşlukların dönem bazlı görünümü."
-          },
-          "item2": {
-            "title": "Takip eylem kuyruğu",
-            "description": "Raporlama kapsamına bağlı önceliklendirilmiş tedarikçi ve iç görevler."
-          },
-          "item3": {
-            "title": "Hazırlık özeti",
-            "description": "Hesaplama incelemesi ve beyan hazırlığı öncesinde devredilebilir genel bakış."
-          }
-        }
-      },
-      "architecture": {
-        "title": "Diğer modüllerle nasıl çalışır",
-        "description": "Compliance Console, CBAM Calculation Engine iş akışına bağlıdır: Engine'de oluşan tedarikçi ve kanıt durumunu dönem hazırlığı, son tarihler ve onaylarla birlikte tek görünümde koordine eder.",
-        "layerKey": "documentationReporting",
-        "dataStructured": "Raporlama dönemi kapsamı, tedarikçi listeleri, görev sahipliği ve hazırlık kontrol noktaları",
-        "evidenceManaged": "Kanıt tamlığı durumu, takip kayıtları ve CBAM döngüleri genelinde inceleme kuyrukları",
-        "outputSupported": "Operasyonel hazırlık görünümleri ve beyan hazırlığına koordineli devir"
-      },
-      "audience": {
-        "title": "CBAM programını yöneten ekipler için",
-        "items": {
-          "item1": {
-            "title": "CBAM program liderleri",
-            "description": "Birden fazla ürün hattında tedarikçi iletişimi ve çeyreklik raporlama hazırlığını koordine eden ekipler."
-          },
-          "item2": {
-            "title": "Uyum operasyonları",
-            "description": "Kanıt durumunu elle birleştirmeden görmek isteyen uyum ekipleri."
-          },
-          "item3": {
-            "title": "İhracat uyum ekipleri",
-            "description": "CBAM hazırlığını tek bir hesaplama iş akışının ötesine ölçeklendiren kuruluşlar."
-          }
-        }
-      },
-      "name": "CBAM kanıt ve raporlama hazırlığı için operasyonel kontrol",
-      "compliance": {
-        "title": "Hangi gerekliliği nasıl karşılar",
-        "articleLabel": "Gereklilik",
-        "rows": {
-          "item1": {
-            "article": "Tedarikçi verisinin takibi",
-            "behaviour": "Dönem ve tedarikçi bazında iletişim, yanıt ve açık veri talepleri izlenir.",
-            "deliverable": "Takip eylem kuyruğu"
-          },
-          "item2": {
-            "article": "Kanıt tamlığı",
-            "behaviour": "Gönderim kalitesi, tamlık işaretleme ve eksik kanıtlar döngüler genelinde izlenir.",
-            "deliverable": "Kanıt tamlığı panosu"
-          },
-          "item3": {
-            "article": "Raporlama dönemi takvimi",
-            "behaviour": "Raporlama dönemi kilometre taşları ve beyan penceresi hazırlık takvimi görünür.",
-            "deliverable": "Dönem bazlı hazırlık görünümü"
-          },
-          "item4": {
-            "article": "Eksik veri",
-            "behaviour": "Boşluklar, hesaplama incelemesini veya beyan hazırlığını engellemeden önce vurgulanır.",
-            "deliverable": "Hesaplama incelemesi öncesi devredilebilir hazırlık özeti"
-          }
-        }
       }
     },
     "ppwr": {
@@ -3553,11 +3331,11 @@
       }
     },
     "cbamAtlas": {
-      "eyebrow": "CBAM Atlas · Varsayılan değerler",
-      "category": "CBAM · Varsayılan Değerler",
-      "title": "İthalat portföyünüzün gömülü emisyonlarını saniyeler içinde hesaplayın",
-      "description": "İthalatçılar için AB varsayılan değerleriyle tekli ve toplu CBAM gömülü emisyon hesabı: 570+ CN kodu, Yöntem A ve B, 2026–2030 dönem bantları.",
-      "screenshotAlt": "Toplu hesaplama işleri, sektöre göre gömülü emisyon ve değer arama anahtarını gösteren Arvenza CBAM Atlas paneli",
+      "eyebrow": "CBAM Atlas",
+      "category": "CBAM · Portföy hesabı",
+      "title": "Gömülü emisyon, CBAM etkisi ve yükümlülük tek çalışma alanında",
+      "description": "CBAM gömülü emisyonu için satır bazlı hesaplama ve tedarikçi toplu işlemleri (CSV) — Yöntem A ve B, 570+ CN kodu, 2026–2027 ve 2028–2030 yıl bantları — ve toplam CBAM etkisi, gömülü emisyon ve yükümlülük tek kontrol panelinde.",
+      "screenshotAlt": "CBAM Atlas kontrol paneli: toplam CBAM etkisi, gömülü emisyon ve yükümlülük göstergeleri, izleme eğilimi, program kontrol listesi ve CBAM etkisine göre tedarikçiler",
       "stats": {
         "ariaLabel": "Temel göstergeler",
         "item1": {
@@ -3570,94 +3348,94 @@
         },
         "item3": {
           "value": "2026–2030",
-          "label": "Dönem Bantları"
+          "label": "Yıl Bantları"
         }
       },
       "why": {
-        "title": "Varsayılan değerlerle saniyeler içinde CBAM maruziyeti",
-        "description": "Arvenza CBAM Atlas, ithalatçının elindeki sevkiyat verisinden gömülü emisyonu AB varsayılan değerleri ve kıyas değerleriyle hesaplar. Her değer ülke, CN kodu, üretim rotası ve yıl anahtarıyla çözümlenir; dönem bandı otomatik seçilir, Yöntem A ve Yöntem B ayrı ayrı uygulanır. Tek bir sevkiyat anında hesaplanır; binlerce satırlık CSV dosyası önce önizlenir, doğrulanır ve kuruluşunuzun hesaplama geçmişine kaydedilir. Tedarikçiden gerçek veri geldiğinde aynı portföy Arvenza CBAM Calculation Engine ile ayrıntılı hesaba taşınır."
+        "title": "Gümrük satırından CBAM etkisine",
+        "description": "CBAM Atlas her gümrük satırını referans kataloğuna göre çözümler: 2026–2027 veya 2028–2030 yıl bandında ülke · CN kodu · rota · yıl anahtarlı benchmark ve varsayılan değerler. Yöntem A, tedarikçinin beyan ettiği gerçek gömülü yoğunluğu kullanır; Yöntem B, benchmark ve varsayılan değerlerden oluşan referans yolunu izler. Kayıtlı çalıştırmalar tek kontrol panelini besler: toplam CBAM etkisi, toplam gömülü emisyon, toplam CBAM yükümlülüğü ve referans fiyatla tahmini yükümlülük; yanında izleme eğilimi, CBAM etkisine göre tedarikçiler ve CN bölümüne göre yoğunlaşma. Kontrol paneli rakamları bilgi amaçlıdır, nihai beyan verisi değildir."
       },
       "solves": {
         "items": {
-          "item1": "Tedarikçiden gerçek veri gelmeden önce ithalat portföyünün CBAM maliyetini görmek gerekir, ancak varsayılan değer tabloları dağınık ve dönemlere göre değişkendir.",
-          "item2": "Yüzlerce satırlık sevkiyat listelerinde ülke, CN kodu ve rota eşleşmesi elle yapıldığında hata ve tutarsızlık kaçınılmazdır.",
-          "item3": "Hangi hesabın hangi değer tablosu, yöntem ve dönemle yapıldığı kaydedilmediğinde sonuçlar sonradan savunulamaz."
+          "item1": "Varsayılan değerler ve benchmark'lar ülkeye, CN koduna, rotaya ve yıl bandına göre değişir; bunları gümrük satırlarında elle eşleştirmek hataya açıktır.",
+          "item2": "Tedarikçi satırları tablolar halinde gelir; satır düzeyinde doğrulama olmadan hatalı satırlar fark edilmeden toplamlara karışır.",
+          "item3": "Finans ve uyum ekiplerinin CBAM etkisi ve yükümlülük rakamlarına beyandan sonra değil, önce ihtiyacı vardır."
         }
       },
       "capabilities": {
-        "title": "Varsayılan değerlerle hızlı ve kayıtlı hesaplama",
-        "description": "Her değer ülke, CN kodu, üretim rotası ve yıl anahtarıyla aranır; Yöntem A ve B ayrı uygulanır, dönem bandı otomatik seçilir.",
+        "title": "Kontrol paneli, hesaplama ve referans verisi tek üründe",
+        "description": "Uygulamadaki bölümlerin aynısı: Kontrol Paneli, Satır Bazlı Hesaplama, Tedarikçi Toplu İşlemleri, Çalışma Alanı ve Referans Kataloğu.",
         "items": {
           "item1": {
-            "title": "Tekli Hesaplama",
-            "description": "Ülke, CN kodu, rota ve miktarı girin; gömülü emisyon ve kullanılan varsayılan değer anında görünür."
+            "title": "İzleme eğilimi",
+            "description": "Kayıtlı çalıştırmalardan aylara göre kapsam içi ithalat ve gömülü emisyon; bilgi amaçlıdır, nihai beyan verisi değildir."
           },
           "item2": {
-            "title": "Toplu CSV Hesaplama",
-            "description": "Sevkiyat listesini yükleyin; satırlar önizlenir, doğrulanır ve hatasız olanlar tek işte kaydedilir."
+            "title": "Program kontrol listesi",
+            "description": "Kontrollü sıra: referans kataloğunu doğrula, örnek satırı test et, sonuç özetini incele, toplu CSV işlemini çalıştır."
           },
           "item3": {
-            "title": "570+ CN Kodu Kapsamı",
-            "description": "Demir-çelik, alüminyum, çimento, gübre, hidrojen ve elektrik için varsayılan değer tabloları tek yerde."
+            "title": "CBAM etkisine göre tedarikçiler",
+            "description": "Kayıtlı satırlarda kapsam içi kütle payına göre sıralanan tedarikçiler; yanında CN bölümüne göre yoğunlaşma."
           },
           "item4": {
-            "title": "Anahtarlı Değer Araması",
-            "description": "Her değer ülke · CN kodu · rota · yıl anahtarıyla bulunur; eşleşmeyen satırlar açıkça işaretlenir."
+            "title": "Satır bazlı hesaplama",
+            "description": "CN kodu, menşe ülke, rota, yöntem ve miktarla tek gümrük satırı; sonuç çözümlenen referans değerlerini, gömülü emisyonu, net sertifikaları ve tahmini CBAM maliyetini gösterir."
           },
           "item5": {
-            "title": "Yöntem A ve Yöntem B",
-            "description": "İki hesaplama yöntemi ayrı uygulanır; her sonuçta hangi yöntemin kullanıldığı kayıtlıdır."
+            "title": "Tedarikçi toplu işlemleri (CSV)",
+            "description": "İndirilebilir şablona uygun UTF-8 CSV yükleyin; her satır doğrulanır, sorunlar tedarikçiye göre gruplanır, geçerli satırlar toplu iş olarak kaydedilip işlenir."
           },
           "item6": {
-            "title": "Dönem Bantları",
-            "description": "2026–2027 ve 2028–2030 dönemlerine ait değerler hesaplama yılına göre otomatik seçilir."
+            "title": "Yöntem A ve B",
+            "description": "Yöntem A, tedarikçinin beyan ettiği gerçek gömülü yoğunluğu kullanır; Yöntem B, benchmark ve varsayılan değerleri çözümler. Her sonuç kullanılan yöntemi kaydeder."
           },
           "item7": {
-            "title": "Hesaplama Geçmişi",
-            "description": "Her hesap kuruluşunuz adına saklanır; kim, ne zaman, hangi veriyle hesapladı izlenebilir."
+            "title": "Anahtarlı varsayılan değer araması",
+            "description": "570+ CN kodunda ülke · CN kodu · rota · yıl ile arama; yıl bandı raporlama yılından belirlenir, eşleşmeyen kombinasyonlar işaretlenir."
           },
           "item8": {
-            "title": "Referans Veri Yönetimi",
-            "description": "Varsayılan değer ve kıyas tabloları kaynak çalışma kitabından denetlenebilir biçimde içe aktarılır."
+            "title": "Referans Kataloğu ve Çalışma Alanı",
+            "description": "Kapsam ve içe aktarma denetimiyle CN kodları, benchmark'lar, varsayılan değerler, rotalar ve takma adlar; kayıtlı çalıştırmalar kuruluşunuzun çalışma alanında kalır."
           }
         }
       },
       "workflow": {
-        "title": "Sevkiyat listesinden kayıtlı sonuca",
-        "description": "Veriyi girin veya CSV yükleyin; önizleme ve doğrulamadan sonra sonuçlar yöntem ve dönemiyle kaydedilir.",
+        "title": "Referans verisinden kontrol paneline dört adım",
+        "description": "CBAM Atlas içindeki program kontrol listesiyle aynı sıra.",
         "steps": {
           "step1": {
-            "title": "Veriyi Girin",
-            "description": "Tek bir sevkiyatı formdan girin ya da tüm listeyi CSV olarak yükleyin."
+            "title": "Referans kataloğunu doğrula",
+            "description": "Raporlama yılınız için CN kodları, benchmark'lar, varsayılan değerler ve rotalar."
           },
           "step2": {
-            "title": "Önizleyin",
-            "description": "Satırlar değer tablosuyla eşleştirilir; eksik CN kodu ya da rota anında görünür."
+            "title": "Örnek satırı test et",
+            "description": "Yöntem A veya B, doğru yıl bandı ve varsayılan anahtarlarla satır bazlı hesaplama yapın."
           },
           "step3": {
-            "title": "Hesaplayın",
-            "description": "Doğru dönem bandı ve yöntemle gömülü emisyon satır bazında hesaplanır."
+            "title": "Tedarikçi toplu işlemini çalıştır",
+            "description": "CSV'yi yükleyin, her satırı doğrulayın, tedarikçi etkisini inceleyin; ardından toplu işi kaydedip işleyin."
           },
           "step4": {
-            "title": "Kaydedin",
-            "description": "Sonuçlar hesaplama geçmişine yazılır, portföy toplamları panelde izlenir."
+            "title": "Sonuç özetini oku",
+            "description": "Beyan öncesinde toplam CBAM etkisi, gömülü emisyon ve yükümlülük; eğilim ve tedarikçi görünümleriyle."
           }
         }
       },
       "audience": {
-        "title": "İthalat portföyünü yöneten ekipler için",
+        "title": "CBAM maliyetini taşıyan ekipler için",
         "items": {
           "item1": {
             "title": "CBAM kapsamındaki malları ithal eden AB ithalatçıları"
           },
           "item2": {
-            "title": "Portföy maliyetini hızlıca öngörmesi gereken satın alma ve finans ekipleri"
+            "title": "CBAM beyan sahipleri"
           },
           "item3": {
-            "title": "Müşterileri adına çok sayıda sevkiyatı değerlendiren dolaylı gümrük temsilcileri"
+            "title": "CBAM etkisini tedarikçi bazında izleyen satın alma ve finans ekipleri"
           },
           "item4": {
-            "title": "Tedarikçi verisi gelmeden önce ilk değerlendirmeyi yapan uyum ekipleri"
+            "title": "Beyan öncesinde kapsamı kontrol eden uyum ekipleri"
           }
         }
       },
@@ -3665,16 +3443,16 @@
         "title": "Ekibinizin elde ettikleri",
         "items": {
           "item1": {
-            "title": "Satır bazında, yöntemi ve dönemi kayıtlı gömülü emisyon sonuçları"
+            "title": "Yöntemi ve yıl bandı kayıtlı, satır bazında gömülü emisyon"
           },
           "item2": {
-            "title": "Sektör ve CN koduna göre portföy toplamları"
+            "title": "Kayıtlı her hesaplamada net sertifika ve tahmini CBAM maliyeti"
           },
           "item3": {
-            "title": "Doğrulama sonuçlarıyla saklanan toplu hesaplama işleri"
+            "title": "Toplam CBAM etkisi, gömülü emisyon ve yükümlülük tek kontrol panelinde"
           },
           "item4": {
-            "title": "Kuruluş bazında izlenebilir hesaplama geçmişi"
+            "title": "Kuruluşunuzun kayıtlı çalıştırmaları için tam aktivite kaydı"
           }
         }
       },
@@ -3687,23 +3465,28 @@
         "rows": {
           "item1": {
             "article": "AB varsayılan değerleri",
-            "behaviour": "Her değer ülke · CN kodu · rota · yıl anahtarıyla aranır; eşleşmeyen satırlar açıkça işaretlenir.",
-            "deliverable": "Kullanılan varsayılan değeriyle kayıtlı sonuç"
+            "behaviour": "Ülke · CN kodu · rota · yıl ile arama; eşleşmeyen kombinasyonlar işaretlenir.",
+            "deliverable": "Kullanılan referans değerleriyle sonuçlar"
           },
           "item2": {
             "article": "Hesaplama yöntemi",
-            "behaviour": "Yöntem A ve Yöntem B ayrı uygulanır; her sonuçta kullanılan yöntem kayıtlıdır.",
-            "deliverable": "Satır bazında, yöntemi ve dönemi kayıtlı gömülü emisyon sonuçları"
+            "behaviour": "Tedarikçinin beyan ettiği gerçek veriyle Yöntem A, benchmark ve varsayılan değerlerle Yöntem B.",
+            "deliverable": "Her sonuçta kayıtlı yöntem"
           },
           "item3": {
-            "article": "Dönem bantları",
-            "behaviour": "2026–2027 ve 2028–2030 değerleri hesaplama yılına göre otomatik seçilir.",
-            "deliverable": "Sektör ve CN koduna göre portföy toplamları"
+            "article": "Yıl bantları",
+            "behaviour": "Raporlama yılından 2026–2027 veya 2028–2030 seçilir.",
+            "deliverable": "Her sonuçta kayıtlı yıl bandı"
           },
           "item4": {
+            "article": "Sertifika ve maliyet",
+            "behaviour": "Kayıtlı her hesaplamada net sertifika ve tahmini CBAM maliyeti; gösterilen referans fiyatla tahmini yükümlülük, yalnızca bilgi amaçlı.",
+            "deliverable": "Kontrol panelinde yükümlülük göstergeleri"
+          },
+          "item5": {
             "article": "İzlenebilirlik",
-            "behaviour": "Her hesap kuruluşunuz adına saklanır; referans tablolar kaynak çalışma kitabından denetlenebilir biçimde içe aktarılır.",
-            "deliverable": "Kuruluş bazında izlenebilir hesaplama geçmişi"
+            "behaviour": "Kayıtlı çalıştırmalar kuruluş bazında saklanır; referans verisi içe aktarımları katalogda denetlenir.",
+            "deliverable": "Tam aktivite kaydı"
           }
         }
       }
@@ -4110,21 +3893,27 @@
     },
     "cbam": {
       "eyebrow": "CBAM · (AB) 2023/956",
-      "title": "Hesapla, öngör, yönet",
-      "description": "CBAM döngüsünün üç işi için üç ürün: tedarikçi verisiyle hesaplama, AB varsayılan değerleriyle öngörü ve dönem operasyonu.",
+      "title": "Tesiste hesapla, portföyü bütün olarak gör",
+      "description": "Tek CBAM programı için iki ürün. CBAM Calculation Engine tedarikçi verisinden tesis bazında SEE'ye ve beyan hazırlığına uzanır; CBAM Atlas gömülü emisyonu satır satır ya da tedarikçi toplu işlemleriyle hesaplar, CBAM etkisini ve yükümlülüğü tek kontrol panelinde gösterir.",
       "cta": "Ürünü inceleyin",
       "items": {
         "cbamCalc": {
-          "verb": "Hesapla",
-          "description": "Tedarikçi beyanlarından tesis ve proses bazında SEE'ye, A–I bölümleriyle yıllık beyan hazırlığına; her sonuçta referans veri anlık görüntüsü ve hash kaydı."
+          "verb": "Tesis düzeyinde hesap",
+          "description": "Tedarikçi beyanlarından tesis ve proses bazında gömülü emisyona; yıllık CBAM beyanına hazır.",
+          "points": {
+            "item1": "Öncüller için gerçek veri, yalnız elektrik ve Ek IV yöntemleri",
+            "item2": "Tesis ve proses bazında doğrudan, dolaylı ve toplam SEE",
+            "item3": "A–I bölümleriyle beyan hazırlığı; her sonuçta referans veri anlık görüntüsü ve hash kaydı"
+          }
         },
         "cbamAtlas": {
-          "verb": "Öngör",
-          "description": "AB varsayılan değerleriyle tekli ve toplu gömülü emisyon hesabı; Yöntem A ve B, 2026–2030 dönem bantları."
-        },
-        "cbamComplianceConsole": {
-          "verb": "Yönet",
-          "description": "Kanıt durumu, tedarikçi takibi ve dönem hazırlığı tek ekranda."
+          "verb": "Portföy hesabı ve CBAM etkisi",
+          "description": "Gümrük satırları tek tek ya da tedarikçi toplu işlemleriyle, AB varsayılan değerleri ve benchmark'lar üzerinden çözümlenir; CBAM etkisi ve yükümlülük tek kontrol panelinde.",
+          "points": {
+            "item1": "Satır bazlı hesaplama ve tedarikçi toplu işlemleri (CSV); Yöntem A ve B",
+            "item2": "570+ CN kodunda ülke · CN kodu · rota · yıl anahtarlı varsayılan değerler",
+            "item3": "Kontrol paneli: toplam CBAM etkisi, gömülü emisyon, yükümlülük, öne çıkan tedarikçiler ve CN bölümü yoğunlaşması"
+          }
         }
       }
     },
@@ -4201,8 +3990,8 @@
         },
         "row3": {
           "article": "AB varsayılan değerleri",
-          "behaviour": "Ülke · CN kodu · rota · yıl anahtarlı arama; Yöntem A ve B ayrı uygulanır; 2026–2027 ve 2028–2030 dönem bantları.",
-          "deliverable": "Yöntemi ve dönemi kayıtlı gömülü emisyon sonuçları"
+          "behaviour": "Ülke · CN kodu · rota · yıl anahtarlı arama; tedarikçi gerçek verisiyle Yöntem A, benchmark ve varsayılan değerlerle Yöntem B; 2026–2027 ve 2028–2030 yıl bantları.",
+          "deliverable": "Yöntemi ve yıl bandı kayıtlı gömülü emisyon sonuçları"
         },
         "row4": {
           "article": "Geolokasyon ve 31.12.2020 kesim tarihi",

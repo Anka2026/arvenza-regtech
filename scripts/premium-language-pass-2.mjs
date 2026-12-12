@@ -78,14 +78,6 @@ const CAPS_TITLE = {
 
 const MODULE_COPY = {
   en: {
-    cbamComplianceConsole: {
-      category: "Operational control",
-      name: "Operational control for CBAM evidence and reporting readiness",
-      description:
-        "An operational control layer for CBAM teams to coordinate supplier follow-up, evidence completeness, task ownership and period readiness.",
-      whyDescription:
-        "Once calculation work begins, CBAM teams need a structured view of evidence quality, open follow-ups and reporting-cycle readiness — without falling back to ad-hoc tracking.",
-    },
     ppwr: {
       whyDescription:
         "Arvenza PPWR builds the compliance evidence required by Regulation (EU) 2025/40 around the packaging configuration: one Technical File can cover many products that share the same packaging. For each component, recycled content, heavy metals, REACH/SVHC and PFAS testing are collected from the supplier with supporting proof. The platform classifies readiness as Ready, Partial or Incomplete, and prepares the Technical File, EU Declaration of Conformity, labelling and shipment declaration as bilingual Word and PDF outputs with revision control.",
@@ -116,14 +108,6 @@ const MODULE_COPY = {
     },
   },
   tr: {
-    cbamComplianceConsole: {
-      category: "Operasyonel kontrol",
-      name: "CBAM kanıt ve raporlama hazırlığı için operasyonel kontrol",
-      description:
-        "CBAM ekiplerinin tedarikçi takibini, kanıt tamlığını, görev sahipliğini ve raporlama dönemlerine göre hazırlık durumunu koordine etmesi için operasyonel kontrol katmanı.",
-      whyDescription:
-        "Hesaplama süreci başladığında CBAM ekiplerinin kanıt kalitesi, açık takipler ve raporlama döngüsü hazırlığı için yapılandırılmış bir görünüme ihtiyacı vardır — dağınık manuel takibe geri dönmeden.",
-    },
     ppwr: {
       whyDescription:
         "Arvenza PPWR, Tüzük (AB) 2025/40’ın gerektirdiği uyum kanıtını ambalaj konfigürasyonu etrafında kurar: bir Teknik Dosya, aynı ambalajı kullanan birçok ürünü kapsayabilir. Her bileşen için geri dönüştürülmüş içerik oranı, ağır metaller, REACH/SVHC ve PFAS testi tedarikçiden kanıtıyla alınır. Platform hazırlığı Hazır, Kısmi veya Eksik olarak sınıflandırır; Teknik Dosya, AB Uygunluk Beyanı, etiket ve sevkiyat beyanını Word ve PDF olarak, iki dilde ve revizyon numarasıyla hazırlar.",
@@ -154,14 +138,6 @@ const MODULE_COPY = {
     },
   },
   nl: {
-    cbamComplianceConsole: {
-      category: "Operationele controle",
-      name: "Operationele controle voor CBAM-bewijs en aangiftegereedheid",
-      description:
-        "Een operationele controlielaag waarmee CBAM-teams leveranciersopvolging, bewijsvollledigheid, taakeigendom en periodegereedheid coördineren.",
-      whyDescription:
-        "Zodra berekeningswerk begint, hebben CBAM-teams een gestructureerd zicht nodig op bewijskwaliteit, open opvolgingen en cyclusgereedheid — zonder terug te vallen op ad-hoc tracking.",
-    },
     ppwr: {
       whyDescription:
         "Arvenza PPWR bouwt het compliancebewijs dat Verordening (EU) 2025/40 vereist rond de verpakkingsconfiguratie: één Technisch Dossier kan meerdere producten met dezelfde verpakking dekken. Per component worden recycled content, zware metalen, REACH/SVHC en PFAS-testen met bewijs bij de leverancier opgevraagd. Het platform classificeert gereedheid als Gereed, Gedeeltelijk of Onvolledig en bereidt het Technisch Dossier, de EU-conformiteitsverklaring, labeling en verzendverklaring voor als tweetalige Word- en PDF-outputs met revisiebeheer.",
@@ -342,9 +318,6 @@ for (const locale of ["en", "tr", "nl"]) {
       mod.why.title = WHY_TITLE[locale];
     }
     if (mod.capabilities?.title) mod.capabilities.title = CAPS_TITLE[locale];
-    if (mod.positioning?.description && patch.whyDescription && key === "cbamComplianceConsole") {
-      mod.positioning.description = patch.whyDescription;
-    }
   }
 
   // Unify any remaining capability titles / generic why titles

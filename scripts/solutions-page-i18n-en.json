@@ -54,27 +54,6 @@
       "cta": "Explore CBAM Calculation Engine",
       "secondaryCta": "Book a Demo"
     },
-    "cbamConsole": {
-      "title": "CBAM Compliance Console",
-      "problem": "Once supplier data collection begins, teams need a clear operational view of evidence status, follow-up actions, calculation readiness and reporting-cycle progress",
-      "approach": "The CBAM Compliance Console pilot is positioned as a monitoring and coordination layer for supplier evidence, calculation readiness and reporting preparation across CBAM cycles",
-      "capability": "CBAM Compliance Console",
-      "workflowSteps": {
-        "step1": "Monitor intake",
-        "step2": "Track evidence gaps",
-        "step3": "Coordinate follow-up",
-        "step4": "Review cycle readiness"
-      },
-      "features": {
-        "item1": "Evidence status view",
-        "item2": "Follow-up queue",
-        "item3": "Cycle progress tracking"
-      },
-      "output": "Operational CBAM readiness dashboard per reporting cycle",
-      "targetTeam": "CBAM program leads and compliance operations coordinating multi-supplier preparation",
-      "cta": "Discuss pilot access",
-      "secondaryCta": "View product module"
-    },
     "ppwr": {
       "title": "PPWR / Packaging Compliance",
       "problem": "Packaging teams need to organize material-level BOM data, supplier documentation, recycled-content evidence and product-family logic before PPWR requirements become operationally binding",
@@ -165,7 +144,6 @@
     "description": "Arvenza starts with a ready CBAM compliance workflow, then extends the same evidence discipline into pilot and roadmap use cases",
     "items": {
       "cbamWorkflows": "CBAM Compliance Workflows",
-      "cbamConsole": "CBAM Compliance Console",
       "ppwr": "PPWR / Packaging Compliance",
       "agriClimate": "Agri-Climate Data Workflows",
       "eudr": "EUDR Due Diligence Workflows",

@@ -12,51 +12,6 @@
       "requestDemo": "Demo aanvragen",
       "explorePlatform": "Platform verkennen"
     },
-    "cbamComplianceConsole": {
-      "eyebrow": "CBAM Compliance Console",
-      "title": "Operationele coördinatie voor CBAM-bewijs en rapportagegereedheid",
-      "description": "Een pilotcoördinatielaag voor het monitoren van leveranciersbewijsstatus, berekeningsgereedheid, opvolgacties en voortgang per rapportagecyclus in CBAM-workflows.",
-      "chipsAriaLabel": "Console-hoogtepunten",
-      "chips": {
-        "item1": "Monitoring bewijsstatus",
-        "item2": "Coördinatie rapportagecyclus",
-        "item3": "Zicht op leveranciersopvolging"
-      },
-      "screenshotAlt": "CBAM Compliance Console dashboard",
-      "positioning": {
-        "title": "Van berekeningsoutputs naar operationele CBAM-gereedheid",
-        "description": "Zodra leveranciersdataverzameling en berekeningswerk starten, hebben teams een gestructureerd overzicht nodig van bewijskwaliteit, openstaande opvolgingen en rapportagecyclusgereedheid — zonder terug te vallen op spreadsheettracking."
-      },
-      "capabilities": {
-        "title": "Wat de console is ontworpen om te coördineren",
-        "description": "Pilotcapability gericht op operationele zichtbaarheid in CBAM-voorbereiding — geen vervanging van de gereedstaande Calculation Engine.",
-        "items": {
-          "item1": { "title": "Overzicht bewijsstatus", "description": "Volg leveranciersinzendingen, kwaliteitsmarkering en ontbrekend bewijs per rapportagecyclus." },
-          "item2": { "title": "Signalen berekeningsgereedheid", "description": "Maak zichtbaar welke productlijnen, installaties of leveranciers klaar zijn voor berekeningsreview." },
-          "item3": { "title": "Opvolgactiewachtrij", "description": "Organiseer leverancierscommunicatie, datagaten en interne reviewtaken in één operationeel overzicht." },
-          "item4": { "title": "Voortgang rapportagecyclus", "description": "Monitor voorbereidingsmijlpalen van data-intake tot aangifteklare bewijspakketten." }
-        }
-      },
-      "workflow": {
-        "title": "Hoe teams de console in CBAM-cycli gebruiken",
-        "description": "Gestructureerde coördinatie over terugkerende kwartaalvoorbereiding — verbonden met de Calculation Engine-workflow.",
-        "steps": {
-          "step1": { "title": "Rapportagecyclus afbakenen", "description": "Definieer productscope, leverancierslijst en bewijsvereisten voor de actieve CBAM-periode." },
-          "step2": { "title": "Bewijsintake monitoren", "description": "Volg leveranciersinzendingen, kwaliteitsflags en openstaande dataverzoeken." },
-          "step3": { "title": "Berekeningsgereedheid beoordelen", "description": "Identificeer welke records klaar zijn voor berekening van ingebedde emissies en methodologiereview." },
-          "step4": { "title": "Overdracht aangifte voorbereiden", "description": "Coördineer definitieve bewijspakketten en interne goedkeuring vóór indieningsvoorbereiding." }
-        }
-      },
-      "useCases": {
-        "title": "Voor wie deze pilot bedoeld is",
-        "items": {
-          "item1": { "title": "CBAM-programmaleiders", "description": "Teams die leverancierscommunicatie en kwartaalrapportagevoorbereiding over meerdere productlijnen coördineren." },
-          "item2": { "title": "Compliance operations", "description": "Functies die zicht op bewijsstatus nodig hebben zonder handmatige spreadsheetconsolidatie." },
-          "item3": { "title": "Exportcomplianceteams", "description": "Organisaties die CBAM-voorbereiding opschalen voorbij één enkele berekeningsworkflow." }
-        }
-      },
-      "cta": { "title": "CBAM Compliance Console pilottoegang bespreken met ons team" }
-    },
     "ppwr": {
       "eyebrow": "PPWR / Packaging Compliance",
       "title": "Verpakkingsdata en leveranciersbewijs structureren voor PPWR-gereedheid",
@@ -228,7 +183,6 @@
       "comingSoon": { "label": "Binnenkort" }
     },
     "modules": {
-      "cbamConsole": { "exploreCta": "CBAM Compliance Console bekijken", "screenshotAlt": "CBAM Compliance Console dashboardvoorbeeld" },
       "ppwr": { "exploreCta": "PPWR / Packaging Compliance bekijken", "screenshotAlt": "PPWR verpakkingscompliance dashboardvoorbeeld" },
       "agriClimate": { "exploreCta": "Agri-Climate Platform bekijken", "screenshotAlt": "Agri-Climate Platform dashboardvoorbeeld" },
       "eudr": { "exploreCta": "EUDR-roadmap volgen", "screenshotAlt": "EUDR due diligence dashboardvoorbeeld" },

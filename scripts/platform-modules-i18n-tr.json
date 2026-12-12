@@ -12,51 +12,6 @@
       "requestDemo": "Demo Talep Et",
       "explorePlatform": "Platformu Keşfet"
     },
-    "cbamComplianceConsole": {
-      "eyebrow": "CBAM Compliance Console",
-      "title": "CBAM kanıt ve raporlama hazırlığı için operasyonel koordinasyon",
-      "description": "CBAM iş akışlarında tedarikçi kanıt durumu, hesaplama hazırlığı, takip eylemleri ve raporlama döngüsü ilerlemesini izlemek için pilot koordinasyon katmanı.",
-      "chipsAriaLabel": "Konsol öne çıkanları",
-      "chips": {
-        "item1": "Kanıt durumu izleme",
-        "item2": "Raporlama döngüsü koordinasyonu",
-        "item3": "Tedarikçi takip görünürlüğü"
-      },
-      "screenshotAlt": "CBAM Compliance Console pano önizlemesi",
-      "positioning": {
-        "title": "Hesaplama çıktılarından operasyonel CBAM hazırlığına",
-        "description": "Tedarikçi veri toplama ve hesaplama çalışmaları başladığında ekipler, elektronik tablo takibine geri dönmeden kanıt kalitesi, açık takipler ve raporlama döngüsü hazırlığı için yapılandırılmış bir görünüme ihtiyaç duyar."
-      },
-      "capabilities": {
-        "title": "Konsolun koordine etmek üzere tasarlandığı alanlar",
-        "description": "CBAM hazırlığı genelinde operasyonel görünürlüğe odaklanan pilot yetenek — hazır Calculation Engine'in yerine geçmez.",
-        "items": {
-          "item1": { "title": "Kanıt durumu özeti", "description": "Raporlama döngüleri genelinde tedarikçi gönderimlerini, kalite işaretlemesini ve eksik kanıtları takip edin." },
-          "item2": { "title": "Hesaplama hazırlık sinyalleri", "description": "Hangi ürün hatları, tesisler veya tedarikçilerin hesaplama incelemesine hazır olduğunu görünür kılın." },
-          "item3": { "title": "Takip eylemi kuyruğu", "description": "Tedarikçi iletişimi, veri boşlukları ve dahili inceleme görevlerini tek operasyonel görünümde düzenleyin." },
-          "item4": { "title": "Raporlama döngüsü ilerlemesi", "description": "Veri alımından beyanname hazır kanıt paketlemesine kadar hazırlık kilometre taşlarını izleyin." }
-        }
-      },
-      "workflow": {
-        "title": "Ekipler konsolu CBAM döngülerinde nasıl kullanır",
-        "description": "Tekrarlayan çeyreklik hazırlık genelinde yapılandırılmış koordinasyon — Calculation Engine iş akışına bağlı.",
-        "steps": {
-          "step1": { "title": "Raporlama döngüsünü kapsamla", "description": "Aktif CBAM dönemi için ürün kapsamı, tedarikçi listesi ve kanıt gereksinimlerini tanımlayın." },
-          "step2": { "title": "Kanıt alımını izle", "description": "Tedarikçi gönderimlerini, kalite bayraklarını ve bekleyen veri taleplerini takip edin." },
-          "step3": { "title": "Hesaplama hazırlığını incele", "description": "Gömülü emisyon hesaplaması ve metodoloji incelemesine hazır kayıtları belirleyin." },
-          "step4": { "title": "Beyanname devir teslimini hazırla", "description": "Gönderim hazırlığı öncesinde nihai kanıt paketlemesi ve dahili onayı koordine edin." }
-        }
-      },
-      "useCases": {
-        "title": "Bu pilot kimler için",
-        "items": {
-          "item1": { "title": "CBAM program liderleri", "description": "Birden fazla ürün hattında tedarikçi iletişimi ve çeyreklik raporlama hazırlığını koordine eden ekipler." },
-          "item2": { "title": "Uyum operasyonları", "description": "Manuel elektronik tablo birleştirmesi olmadan kanıt durumuna görünürlük ihtiyaç duyan fonksiyonlar." },
-          "item3": { "title": "İhracat uyum ekipleri", "description": "CBAM hazırlığını tek bir hesaplama iş akışının ötesine ölçeklendiren kuruluşlar." }
-        }
-      },
-      "cta": { "title": "CBAM Compliance Console pilot erişimini ekibimizle görüşün" }
-    },
     "ppwr": {
       "eyebrow": "PPWR / Packaging Compliance",
       "title": "PPWR hazırlığı için ambalaj verilerini ve tedarikçi kanıtını yapılandırın",
@@ -228,7 +183,6 @@
       "comingSoon": { "label": "Yakında" }
     },
     "modules": {
-      "cbamConsole": { "exploreCta": "CBAM Compliance Console'u İncele", "screenshotAlt": "CBAM Compliance Console pano önizlemesi" },
       "ppwr": { "exploreCta": "PPWR / Packaging Compliance'i İncele", "screenshotAlt": "PPWR ambalaj uyumu pano önizlemesi" },
       "agriClimate": { "exploreCta": "Agri-Climate Platform'u İncele", "screenshotAlt": "Agri-Climate Platform pano önizlemesi" },
       "eudr": { "exploreCta": "EUDR yol haritasını takip edin", "screenshotAlt": "EUDR özen yükümlülüğü pano önizlemesi" },

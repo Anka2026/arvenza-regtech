@@ -11,7 +11,6 @@ const PUBLIC = path.join(process.cwd(), "public");
 /** Every master below must also ship a `-1200.webp` sibling for srcSet. */
 const MASTERS = [
   "/assets/screenshots/cbam/cbam-calculation-engine-main.webp",
-  "/assets/screenshots/cbam-console/dashboard.webp",
   ...["en", "tr", "nl"].flatMap((locale) =>
     ["cbam-engine", "cbam-atlas", "eudr", "dpp", "ppwr", "agri-climate", "lumen"].map(
       (dir) => `/assets/screenshots/${dir}/dashboard-${locale}.webp`,

@@ -30,7 +30,8 @@ const JUMP_LINKS = [
   { anchor: "principles", key: "principles" },
   { anchor: "mapping", key: "mapping" },
 ] as const;
-const CBAM_FAMILY = ["cbamCalc", "cbamAtlas", "cbamComplianceConsole"] as const satisfies readonly PlatformModuleKey[];
+const CBAM_FAMILY = ["cbamCalc", "cbamAtlas"] as const satisfies readonly PlatformModuleKey[];
+const FAMILY_POINT_KEYS = ["item1", "item2", "item3"] as const;
 const LAYER_KEYS = ["supplierEvidence", "productData", "calculationMethodology", "documentationReporting"] as const;
 
 function SectionHead({ id, kicker, title, lead }: { id: string; kicker: string; title: string; lead?: string }) {
@@ -54,7 +55,7 @@ function CbamFamily() {
   const locale = useLocale();
 
   return (
-    <ul className="mt-10 grid list-none gap-5 lg:mt-12 lg:grid-cols-3">
+    <ul className="mt-10 grid list-none gap-6 lg:mt-12 lg:grid-cols-2 lg:gap-7">
       {CBAM_FAMILY.map((key, i) => {
         const src = resolveModuleScreenshotPath(key, locale);
         const name = key === "cbamCalc" ? tAreas("cbam") : tNames(`${key}.title`);
@@ -63,23 +64,31 @@ function CbamFamily() {
           <li key={key}>
             <FadeIn delay={i * 0.07} className="h-full">
               <Link href={PLATFORM_MODULE_ROUTES[key]} className="family-card group">
-                <div className="family-shot">
+                <div className="family-shot family-shot-wide">
                   {src ? (
                     <SafeImage
                       src={src}
                       srcSet={screenshotSrcSet(src)}
-                      sizes="(min-width: 1024px) 33vw, 92vw"
+                      sizes="(min-width: 1024px) 48vw, 92vw"
                       alt={alt}
                       fill
                       objectFit="object-top"
                     />
                   ) : null}
                 </div>
-                <div className="flex flex-1 flex-col p-6 lg:p-7">
+                <div className="flex flex-1 flex-col p-6 lg:p-8">
                   <p className="family-verb">{t(`items.${key}.verb`)}</p>
-                  <h3 className="mt-2 text-xl font-semibold tracking-[-0.02em] text-[#071225]">{name}</h3>
-                  <p className="mt-2 flex-1 text-[15px] leading-relaxed text-[#475569]">{t(`items.${key}.description`)}</p>
-                  <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#4338ca]">
+                  <h3 className="mt-2 text-2xl font-semibold tracking-[-0.025em] text-[#071225]">{name}</h3>
+                  <p className="mt-3 text-[15px] leading-relaxed text-[#475569]">{t(`items.${key}.description`)}</p>
+                  <ul className="family-points mt-5 flex-1 list-none">
+                    {FAMILY_POINT_KEYS.map((point) => (
+                      <li key={point}>
+                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#4338ca]" strokeWidth={2.4} aria-hidden="true" />
+                        <span>{t(`items.${key}.points.${point}`)}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-[#4338ca]">
                     {t("cta")}
                     <ArrowRight
                       className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transform-none"

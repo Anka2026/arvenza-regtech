@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils";
 
 const moduleKeys: ModuleScreenshotKey[] = [
   "cbamCalc",
-  "cbamConsole",
+  "cbamAtlas",
   "eudr",
   "ppwr",
   "dpp",

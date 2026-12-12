@@ -63,9 +63,8 @@ const WHY_TITLES = {
     eudr: "Traceable due diligence from plot to shipment",
     dpp: "Regulation-ready product passports with controlled publication",
     waterEfficiency: "Water-efficiency compliance in one controlled workspace",
-    cbamAtlas: "Default-value CBAM exposure in seconds",
+    cbamAtlas: "From customs line to CBAM exposure",
     lumen: "Campus carbon, water, SDG evidence and quality reporting together",
-    cbamComplianceConsole: "From calculation results to operational CBAM readiness",
   },
   tr: {
     ppwr: "Ambalaj konfigürasyonu etrafında kurulan uyum kanıtı",
@@ -73,9 +72,8 @@ const WHY_TITLES = {
     eudr: "Parselden sevkiyata izlenebilir özen yükümlülüğü",
     dpp: "Kontrollü yayımla mevzuata uygun ürün pasaportları",
     waterEfficiency: "Su verimliliği uyumu tek kontrollü çalışma alanında",
-    cbamAtlas: "Varsayılan değerlerle saniyeler içinde CBAM maruziyeti",
+    cbamAtlas: "Gümrük satırından CBAM etkisine",
     lumen: "Kampüs karbonu, su, SDG kanıtı ve kalite raporlaması bir arada",
-    cbamComplianceConsole: "Hesaplama sonuçlarından operasyonel CBAM hazırlığına",
   },
   nl: {
     ppwr: "Compliancebewijs rond de verpakkingsconfiguratie",
@@ -83,9 +81,8 @@ const WHY_TITLES = {
     eudr: "Traceerbare zorgvuldigheid van perceel tot verzending",
     dpp: "Regelgevingsklare productpaspoorten met gecontroleerde publicatie",
     waterEfficiency: "Waterefficiëntie-compliance in één gecontroleerde werkruimte",
-    cbamAtlas: "CBAM-blootstelling met defaultwaarden in seconden",
+    cbamAtlas: "Van douaneregel tot CBAM-impact",
     lumen: "Campus koolstof, water, SDG-bewijs en kwaliteitsrapportage samen",
-    cbamComplianceConsole: "Van berekeningsresultaten naar operationele CBAM-gereedheid",
   },
 };
 
@@ -178,9 +175,6 @@ for (const locale of ["en", "tr", "nl"]) {
 
   for (const [key, title] of Object.entries(WHY_TITLES[locale])) {
     if (data.platformModules[key]?.why) data.platformModules[key].why.title = title;
-    if (data.platformModules[key]?.positioning?.title && key === "cbamComplianceConsole") {
-      data.platformModules[key].positioning.title = title;
-    }
   }
 
   // Update all architecture titles on modules + cbamPlatform

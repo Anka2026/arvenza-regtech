@@ -947,23 +947,6 @@
       0 6px 16px rgba(11, 20, 38, 0.06);
   }
 
-  .home-portfolio-grid {
-    display: grid;
-    gap: 0.75rem;
-  }
-
-  @media (min-width: 640px) {
-    .home-portfolio-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-
-  @media (min-width: 1024px) {
-    .home-portfolio-grid {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
-  }
-
   .home-portfolio-icon {
     display: flex;
     height: 2.25rem;
@@ -1000,10 +983,6 @@
   .home-portfolio-card:hover .home-portfolio-icon {
     background: rgba(124, 58, 237, 0.22);
     box-shadow: inset 0 0 0 1px rgba(196, 181, 253, 0.35);
-  }
-
-  .home-portfolio-title-2line {
-    max-width: 12.5rem;
   }
 
   .home-core-product-card {
@@ -4762,6 +4741,26 @@ body.premium-site-canvas {
 
 .family-card:hover .family-shot img {
   transform: scale(1.025);
+}
+
+.family-shot-wide {
+  aspect-ratio: 16 / 9;
+}
+
+.family-points {
+  display: grid;
+  gap: 0.625rem;
+  border-top: 1px solid #eef2f7;
+  padding-top: 1.125rem;
+}
+
+.family-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: #334155;
 }
 
 /* ── Large regulation cards ── */

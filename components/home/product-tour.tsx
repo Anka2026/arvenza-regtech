@@ -54,8 +54,8 @@ function TourVisual({ step }: { step: StepKey }) {
       </div>
     );
   }
-  const consoleSrc = resolveModuleScreenshotPath("cbamComplianceConsole", locale) ?? SCREENSHOTS.cbamConsole;
-  return <TourScreen src={consoleSrc} alt={t("steps.declare.alt")} />;
+  const atlasSrc = resolveModuleScreenshotPath("cbamAtlas", locale) ?? SCREENSHOTS.cbamAtlas;
+  return <TourScreen src={atlasSrc} alt={t("steps.declare.alt")} />;
 }
 
 /** Scroll-linked tour: steps on the left, the matching product screen held in a sticky stage on the right. */

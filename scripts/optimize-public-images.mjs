@@ -2,7 +2,7 @@
 /**
  * One-off image pipeline for public/ assets (sharp).
  * - Screenshot webp files get a 1200w sibling (`*-1200.webp`) for srcSet.
- * - Legacy PNG masters are converted to webp; the console frame is cropped away.
+ * - Legacy PNG masters are converted to webp.
  * - Portrait and logo are resized to the size they are rendered at (2x).
  *
  * Usage: node scripts/optimize-public-images.mjs
@@ -32,12 +32,6 @@ const conversions = [
   {
     from: "assets/screenshots/cbam/cbam-calculation-engine-main.png",
     to: "assets/screenshots/cbam/cbam-calculation-engine-main.webp",
-  },
-  {
-    from: "assets/screenshots/cbam-console/dashboard.png",
-    to: "assets/screenshots/cbam-console/dashboard.webp",
-    // Asset ships with a baked-in device frame; keep only the application UI.
-    extract: { left: 46, top: 44, width: 1578, height: 853 },
   },
 ];
 

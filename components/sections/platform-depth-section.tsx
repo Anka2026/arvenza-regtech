@@ -9,15 +9,13 @@ import { LEGACY_MODULE_KEY_TO_PLATFORM, legacyModuleHref } from "@/lib/platform-
 import { type ModuleScreenshotKey } from "@/lib/assets";
 import {
   Calculator,
-  Monitor,
+  Globe2,
   TreePine,
   Package,
   Fingerprint,
   Sprout,
   ArrowUpRight,
 } from "lucide-react";
-
-const CBAM_MODULE_KEYS = new Set(["cbamCalc", "cbamConsole"]);
 
 function moduleHref(key: ModuleScreenshotKey) {
   return legacyModuleHref(key);
@@ -27,7 +25,7 @@ const moduleKeys: {
   icon: typeof Calculator;
 }[] = [
   { key: "cbamCalc", icon: Calculator },
-  { key: "cbamConsole", icon: Monitor },
+  { key: "cbamAtlas", icon: Globe2 },
   { key: "eudr", icon: TreePine },
   { key: "ppwr", icon: Package },
   { key: "dpp", icon: Fingerprint },

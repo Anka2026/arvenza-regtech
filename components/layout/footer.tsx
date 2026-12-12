@@ -11,6 +11,7 @@ const officeKeys = ["netherlands", "turkey"] as const;
 
 type FooterHref =
   | "/platform/cbam"
+  | "/platform/cbam-atlas"
   | "/solutions"
   | "/industries"
   | "/regulations"
@@ -50,6 +51,7 @@ export function Footer() {
       links: [
         { href: "/solutions", label: t("platformLinks.overview") },
         { href: "/platform/cbam", label: t("platformLinks.cbam") },
+        { href: "/platform/cbam-atlas", label: t("platformLinks.cbamAtlas") },
         { href: "/industries", label: t("platformLinks.industries") },
       ],
     },

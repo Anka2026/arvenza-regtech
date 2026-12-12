@@ -8,6 +8,7 @@ import {
   CheckCircle2,
   Clock,
   FileCheck,
+  Globe2,
   Layers,
   ListChecks,
   MonitorPlay,
@@ -30,13 +31,13 @@ const previewStepKeys = ["step1", "step2", "step3"] as const;
 const previewModuleKeys = ["module1", "module2", "module3"] as const;
 const expectationKeys = ["item1", "item2", "item3", "item4"] as const;
 const processStepKeys = ["step1", "step2", "step3"] as const;
-const coverageKeys = ["engine", "compliance", "platform"] as const;
+const coverageKeys = ["engine", "atlas", "platform"] as const;
 const audienceKeys = ["item1", "item2", "item3", "item4"] as const;
 const attendeeKeys = ["item1", "item2", "item3"] as const;
 const trustFactKeys = ["hosting", "privacy", "entity"] as const;
 
 const expectationIcons = [Layers, MonitorPlay, FileCheck, Sparkles] as const;
-const coverageIcons = [Calculator, FileCheck, Layers] as const;
+const coverageIcons = [Calculator, Globe2, Layers] as const;
 const audienceIcons = [Users, Workflow, Calculator, Sparkles] as const;
 
 export function DemoPage() {

@@ -21,6 +21,12 @@ const nextConfig = {
         destination: "/en/solutions",
         permanent: true,
       },
+      {
+        source: "/:locale(en|tr|nl)/platform/cbam-console",
+        destination: "/:locale/platform/cbam-atlas",
+        permanent: true,
+      },
+      { source: "/platform/cbam-console", destination: "/en/platform/cbam-atlas", permanent: true },
     ];
   },
 };

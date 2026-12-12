@@ -9,7 +9,6 @@ import {
   Fingerprint,
   Globe2,
   GraduationCap,
-  LayoutDashboard,
   Package,
   Sprout,
   TreePine,
@@ -28,7 +27,6 @@ const FEATURE_KEYS = ["item1", "item2", "item3"] as const;
 const SOLUTION_ICONS: Record<SolutionWorkflowKey, typeof Calculator> = {
   cbamWorkflows: Calculator,
   cbamAtlas: Globe2,
-  cbamConsole: LayoutDashboard,
   ppwr: Package,
   agriClimate: Sprout,
   eudr: TreePine,

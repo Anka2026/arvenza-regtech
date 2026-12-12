@@ -7,6 +7,7 @@ import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-mo
 import { sectionHeadSpacing } from "@/components/home/home-section-shell";
 import { SectionHeading } from "@/components/home/section-heading";
 import { FadeIn } from "@/components/ui/fade-in";
+import { balancedGrid } from "@/components/ui/balanced-grid";
 import {
   PLATFORM_FLAGSHIP_MODULES,
   PLATFORM_READY_MODULE,
@@ -18,7 +19,6 @@ import {
   TreePine,
   Fingerprint,
   ArrowRight,
-  LayoutDashboard,
   Sprout,
   Calculator,
   Droplets,
@@ -30,7 +30,6 @@ import { cn } from "@/lib/utils";
 const MODULE_ICONS: Record<PlatformModuleKey, typeof TreePine> = {
   cbamCalc: Calculator,
   cbamAtlas: Globe2,
-  cbamComplianceConsole: LayoutDashboard,
   ppwr: Package,
   agriClimate: Sprout,
   eudr: TreePine,
@@ -39,19 +38,19 @@ const MODULE_ICONS: Record<PlatformModuleKey, typeof TreePine> = {
   waterEfficiency: Droplets,
 };
 
-/** Home portfolio: public flagships only (Console included). */
+/** Home portfolio: public flagships only. */
 const HOME_PORTFOLIO_MODULES: PlatformModuleDefinition[] = [...PLATFORM_FLAGSHIP_MODULES];
 
 function PortfolioGrid({ modules }: { modules: readonly PlatformModuleDefinition[] }) {
   const t = useTranslations("home.platformRoadmap");
+  const layout = balancedGrid(modules.length);
 
   return (
-    <div className="home-portfolio-grid">
+    <div className={layout.grid}>
       {modules.map((m, i) => {
         const Icon = MODULE_ICONS[m.key];
-        const twoLineTitle = m.key === "cbamComplianceConsole";
         return (
-          <FadeIn key={m.key} delay={(i % 4) * 0.07} className="h-full">
+          <FadeIn key={m.key} delay={(i % 4) * 0.07} className={cn("h-full", layout.item(i))}>
             <Link href={m.route} className="group block h-full">
               <article className="card-dark home-portfolio-card h-full">
                 <div className="mb-2 flex items-start justify-between gap-2">
@@ -59,12 +58,7 @@ function PortfolioGrid({ modules }: { modules: readonly PlatformModuleDefinition
                     <Icon className="h-[18px] w-[18px] text-[#A78BFA]" aria-hidden="true" />
                   </div>
                 </div>
-                <h3
-                  className={cn(
-                    "text-[15px] font-semibold leading-snug text-[#F8FAFC] transition-colors group-hover:text-white",
-                    twoLineTitle && "home-portfolio-title-2line",
-                  )}
-                >
+                <h3 className="text-[15px] font-semibold leading-snug text-[#F8FAFC] transition-colors group-hover:text-white">
                   {t(`items.${m.key}.title`)}
                 </h3>
                 <p className="mt-1 text-[13px] leading-snug text-[#94A3B8]">

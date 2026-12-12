@@ -4,7 +4,6 @@ import type { PlatformModuleDefinition, PlatformModuleKey } from "@/lib/platform
 /** Platform registry key → solutionsPage.solutions.* key */
 export const PLATFORM_TO_SOLUTION_KEY: Record<Exclude<PlatformModuleKey, "cbamCalc">, SolutionWorkflowKey> = {
   cbamAtlas: "cbamAtlas",
-  cbamComplianceConsole: "cbamConsole",
   ppwr: "ppwr",
   agriClimate: "agriClimate",
   eudr: "eudr",
@@ -24,7 +23,6 @@ export const SOLUTION_TO_PLATFORM_KEY: Record<SolutionWorkflowKey, PlatformModul
 export const SOLUTION_ACCENTS: Record<SolutionWorkflowKey, { from: string; to: string; solid: string }> = {
   cbamWorkflows: { from: "#7c3aed", to: "#2563eb", solid: "#7c3aed" },
   cbamAtlas: { from: "#4f46e5", to: "#0ea5e9", solid: "#4f46e5" },
-  cbamConsole: { from: "#6366f1", to: "#a855f7", solid: "#6366f1" },
   eudr: { from: "#059669", to: "#84cc16", solid: "#059669" },
   dpp: { from: "#9333ea", to: "#ec4899", solid: "#9333ea" },
   ppwr: { from: "#d97706", to: "#f43f5e", solid: "#d97706" },

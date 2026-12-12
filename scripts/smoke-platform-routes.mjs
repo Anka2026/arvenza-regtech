@@ -9,7 +9,6 @@ const MODULE_SLUGS = [
   "cbam",
   "cbam-atlas",
   "lumen",
-  "cbam-console",
   "ppwr",
   "agri-climate",
   "eudr",

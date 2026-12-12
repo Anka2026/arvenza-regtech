@@ -60,7 +60,7 @@ const INDUSTRY_CONFIG = [
     icon: ArrowLeftRight,
     capabilities: [
       { productKey: "cbamEngine" as const, status: "ready" as const },
-      { productKey: "cbamConsole" as const, status: "pilot" as const },
+      { productKey: "cbamAtlas" as const, status: "pilot" as const },
     ],
   },
   {
@@ -84,7 +84,7 @@ const INDUSTRY_CONFIG = [
     icon: FlaskConical,
     capabilities: [
       { productKey: "cbamEngine" as const, status: "ready" as const },
-      { productKey: "cbamConsole" as const, status: "pilot" as const },
+      { productKey: "cbamAtlas" as const, status: "pilot" as const },
     ],
   },
 ];

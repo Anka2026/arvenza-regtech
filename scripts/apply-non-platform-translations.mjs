@@ -139,27 +139,6 @@ const trPatch = {
           "Çeyreklik CBAM beyanları hazırlayan ihracat uyumu, sürdürülebilirlik ve tedarik ekipleri",
         secondaryCta: "Demo Talep Et",
       },
-      cbamConsole: {
-        problem:
-          "Tedarikçi veri toplama başladığında ekiplerin kanıt durumu, takip aksiyonları, hesaplama hazırlığı ve raporlama dönemi ilerlemesine dair net bir operasyonel görünüme ihtiyacı vardır",
-        approach:
-          "CBAM Compliance Console pilotu; CBAM döngüleri genelinde tedarikçi kanıtı, hesaplama hazırlığı ve raporlama koordinasyonu için izleme ve koordinasyon katmanı olarak konumlanır",
-        workflowSteps: {
-          step1: "Veri girişini izle",
-          step2: "Kanıt boşluklarını takip et",
-          step3: "Takibi koordine et",
-          step4: "Döngü hazırlığını gözden geçir",
-        },
-        features: {
-          item1: "Kanıt durumu görünümü",
-          item2: "Takip kuyruğu",
-          item3: "Döngü ilerleme takibi",
-        },
-        output: "Raporlama dönemi başına operasyonel CBAM hazırlık panosu",
-        targetTeam:
-          "Çok tedarikçili hazırlığı koordine eden CBAM program liderleri ve uyum operasyon ekipleri",
-        secondaryCta: "Ürün modülünü inceleyin",
-      },
       ppwr: {
         problem:
           "Ambalaj ekipleri; PPWR gereklilikleri operasyonel olarak bağlayıcı hale gelmeden önce malzeme düzeyinde ürün ağacı verisi, tedarikçi dokümantasyonu, geri dönüştürülmüş içerik kanıtı ve ürün ailesi mantığını organize etmelidir",
@@ -493,28 +472,6 @@ const nlPatch = {
           "Exportcompliance-, duurzaamheids- en inkoopteams die kwartaal-CBAM-aangiften voorbereiden",
         cta: "CBAM Calculation Engine bekijken",
         secondaryCta: "Demo aanvragen",
-      },
-      cbamConsole: {
-        problem:
-          "Zodra leveranciersdataverzameling start, hebben teams een helder operationeel overzicht nodig van bewijsstatus, opvolgacties, berekeningsgereedheid en voortgang per rapportagecyclus",
-        approach:
-          "De CBAM Compliance Console-pilot is gepositioneerd als monitoring- en coördinatielaag voor leveranciersbewijs, berekeningsgereedheid en rapportagevoorbereiding over CBAM-cycli",
-        workflowSteps: {
-          step1: "Intake monitoren",
-          step2: "Bewijsgaten volgen",
-          step3: "Opvolging coördineren",
-          step4: "Cyclusgereedheid beoordelen",
-        },
-        features: {
-          item1: "Overzicht bewijsstatus",
-          item2: "Opvolgwachtrij",
-          item3: "Voortgang per cyclus",
-        },
-        output: "Operationeel CBAM-gereedheidsoverzicht per rapportagecyclus",
-        targetTeam:
-          "CBAM-programmaleiders en compliance operations die multi-leveranciersvoorbereiding coördineren",
-        cta: "Pilottoegang bespreken",
-        secondaryCta: "Productmodule bekijken",
       },
       ppwr: {
         problem:

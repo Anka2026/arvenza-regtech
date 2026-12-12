@@ -1,6 +1,6 @@
 ﻿"use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { buttonVariants } from "@/components/ui/button";
 import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-motif";
@@ -11,8 +11,9 @@ import { CbamKeyFacts } from "@/components/platform/cbam/cbam-key-facts";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
 import { SectionHeading } from "@/components/home/section-heading";
 import { ProductFeatureSection } from "@/components/platform/cbam/product-feature-section";
-import { ComplianceControlPanel } from "@/components/platform/cbam/product-ui-compositions";
+import { ScreenCrop, type ScreenCropRegion } from "@/components/ui/screen-crop";
 import { CBAM_JOURNEY_STEP_KEYS } from "@/lib/assets";
+import { resolveModuleScreenshotPath } from "@/lib/platform-modules";
 import { cn } from "@/lib/utils";
 import { balancedGrid } from "@/components/ui/balanced-grid";
 import {
@@ -24,7 +25,7 @@ import {
   Users,
   Building2,
   Truck,
-  ShieldCheck,
+  Globe2,
   Check,
   Layers,
   Briefcase,
@@ -34,7 +35,9 @@ import {
 const trustBulletKeys = ["item1", "item2", "item3", "item4"] as const;
 const challengeKeys = ["item1", "item2", "item3"] as const;
 const challengeIcons = [Mail, Calculator, FileCheck];
-const complianceToolKeys = ["item1", "item2", "item3", "item4"] as const;
+const atlasCompanionKeys = ["item1", "item2", "item3", "item4"] as const;
+/** Sidebar, overview header and the first KPI cards of the CBAM Atlas dashboard. */
+const ATLAS_OVERVIEW_CROP: ScreenCropRegion = { x: 0, y: 0, w: 0.5, h: 0.46 };
 const audienceKeys = ["item1", "item2", "item3", "item4", "item5", "item6"] as const;
 const audienceIcons = [Building2, Briefcase, Factory, Truck, Users, RefreshCw];
 const audienceGrid = balancedGrid(audienceKeys.length);
@@ -45,6 +48,8 @@ const outputKeys = ["item1", "item2", "item3"] as const;
 export function CbamPlatformPage() {
   const t = useTranslations("cbamPlatform");
   const tShared = useTranslations("platformModules.shared");
+  const locale = useLocale();
+  const atlasSrc = resolveModuleScreenshotPath("cbamAtlas", locale);
   return (
     <div className="cbam-platform-page">
       <TheaterHero labelledBy="cbam-hero-heading">
@@ -176,55 +181,57 @@ export function CbamPlatformPage() {
 
           <FadeIn delay={0.1}>
             <aside
-              aria-labelledby="cbam-compliance-tool-heading"
+              aria-labelledby="cbam-atlas-companion-heading"
               className="ax-card mt-5 rounded-xl border border-[#7c3aed]/12 bg-gradient-to-br from-white via-white to-[#7c3aed]/[0.03] p-4 shadow-card lg:mt-6"
             >
-              <div className="grid gap-4 lg:grid-cols-[1fr_220px] lg:items-start">
+              <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] lg:items-center">
                 <div>
                   <div className="flex items-start gap-2.5">
                     <div className="icon-accent-wrap shrink-0 scale-90">
-                      <ShieldCheck className="h-[17px] w-[17px] text-[#7c3aed]" aria-hidden="true" />
+                      <Globe2 className="h-[17px] w-[17px] text-[#7c3aed]" aria-hidden="true" />
                     </div>
                     <div className="min-w-0 flex-1">
                       <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#7c3aed]">
-                        {t("complianceTool.badge")}
+                        {t("atlasCompanion.kicker")}
                       </p>
                       <h3
-                        id="cbam-compliance-tool-heading"
+                        id="cbam-atlas-companion-heading"
                         className="mt-1 text-base font-semibold text-[#071225]"
                       >
-                        {t("complianceTool.title")}
+                        {t("atlasCompanion.title")}
                       </h3>
                       <p className="mt-1.5 max-w-2xl text-xs leading-snug text-[#64748b] lg:text-[13px]">
-                        {t("complianceTool.description")}
+                        {t("atlasCompanion.description")}
                       </p>
                     </div>
                   </div>
                   <ul className="mt-3 grid gap-1.5 sm:grid-cols-2">
-                    {complianceToolKeys.map((key) => (
+                    {atlasCompanionKeys.map((key) => (
                       <li
                         key={key}
                         className="flex items-start gap-2 rounded-lg bg-[#f8fafc]/80 px-2.5 py-2 ring-1 ring-[#dde5f2]/80"
                       >
                         <span className="mt-1 h-1 w-1 shrink-0 rounded-full bg-[#7c3aed]" aria-hidden="true" />
                         <span className="text-xs leading-snug text-[#475569]">
-                          {t(`complianceTool.items.${key}`)}
+                          {t(`atlasCompanion.items.${key}`)}
                         </span>
                       </li>
                     ))}
                   </ul>
                   <Link
-                    href="/platform/cbam-console"
+                    href="/platform/cbam-atlas"
                     className="group mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-[#7c3aed] transition-colors hover:text-[#6d28d9] lg:text-[13px]"
                   >
-                    {t("complianceTool.cta")}
+                    {t("atlasCompanion.cta")}
                     <ArrowRight
                       className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1 motion-reduce:transform-none"
                       aria-hidden="true"
                     />
                   </Link>
                 </div>
-                <ComplianceControlPanel density="compact" />
+                {atlasSrc ? (
+                  <ScreenCrop src={atlasSrc} crop={ATLAS_OVERVIEW_CROP} alt={t("atlasCompanion.screenshotAlt")} />
+                ) : null}
               </div>
             </aside>
           </FadeIn>

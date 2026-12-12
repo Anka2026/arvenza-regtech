@@ -6,7 +6,6 @@ import {
   AlertCircle,
   CheckCircle2,
   Circle,
-  Clock,
   FileCheck,
   Loader2,
   ShieldCheck,
@@ -19,14 +18,12 @@ type UiNamespace =
   | "cbamPlatform.supplier"
   | "cbamPlatform.evidence"
   | "cbamPlatform.monitoring"
-  | "cbamPlatform.complianceTool"
   | "home.supplierPortal"
   | "home.evidence";
 
 const stepKeys = ["item1", "item2", "item3", "item4", "item5"] as const;
 const evidenceKeys = ["item1", "item2", "item3", "item4"] as const;
 const metricKeys = ["item1", "item2", "item3", "item4", "item5"] as const;
-const controlKeys = ["item1", "item2", "item3", "item4", "item5"] as const;
 
 function panelShell(variant: PanelVariant, compact: boolean) {
   return cn(
@@ -334,59 +331,6 @@ export function MonitoringKpiPanel({ variant = "dark", density = "default" }: Mo
           {t("ui.alert")}
         </p>
       </div>
-    </div>
-  );
-}
-
-interface ComplianceControlPanelProps {
-  density?: PanelDensity;
-}
-
-export function ComplianceControlPanel({ density = "default" }: ComplianceControlPanelProps) {
-  const t = useTranslations("cbamPlatform.complianceTool");
-  const compact = density === "compact";
-
-  return (
-    <div
-      className={cn(
-        "overflow-hidden rounded-lg border border-[#dde5f2]/80 bg-[#fafbfc] ring-1 ring-[#dde5f2]/60",
-        compact ? "p-3" : "rounded-xl p-4"
-      )}
-      aria-hidden="true"
-    >
-      <div className={cn("flex items-center gap-2 border-b border-[#eef2f7]", compact ? "pb-2" : "pb-3")}>
-        <ShieldCheck className={cn("text-[#7c3aed]", compact ? "h-3.5 w-3.5" : "h-4 w-4")} />
-        <p className="text-[10px] font-semibold uppercase tracking-[0.12em] text-[#64748b]">
-          {t("ui.title")}
-        </p>
-      </div>
-      <ul className={cn(compact ? "mt-2 space-y-1" : "mt-3 space-y-2")}>
-        {controlKeys.map((key) => {
-          const state = t(`ui.queue.${key}.state`) as "done" | "active" | "pending";
-          const Icon = state === "done" ? CheckCircle2 : state === "active" ? Clock : Circle;
-          return (
-            <li
-              key={key}
-              className={cn(
-                "flex items-center gap-2 rounded-md bg-white ring-1 ring-[#eef2f7]",
-                compact ? "px-2 py-1.5" : "rounded-lg px-3 py-2"
-              )}
-            >
-              <Icon
-                className={cn(
-                  "shrink-0",
-                  compact ? "h-3 w-3" : "h-3.5 w-3.5",
-                  state === "done" ? "text-emerald-500" : state === "active" ? "text-[#7c3aed]" : "text-[#cbd5e1]"
-                )}
-              />
-              <span className="min-w-0 flex-1 truncate text-[11px] font-medium text-[#071225]">
-                {t(`ui.queue.${key}.label`)}
-              </span>
-              <span className="text-[9px] font-medium text-[#64748b]">{t(`ui.queue.${key}.value`)}</span>
-            </li>
-          );
-        })}
-      </ul>
     </div>
   );
 }

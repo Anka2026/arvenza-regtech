@@ -37,10 +37,6 @@
       "description": "CBAM Calculation Engine — supplier data collection, embedded emissions calculation and declaration-ready evidence in one structured workflow."
     },
     "platformModules": {
-      "cbamComplianceConsole": {
-        "title": "CBAM Compliance Console | Evidence and Reporting Readiness",
-        "description": "CBAM Compliance Console — operational monitoring for supplier evidence status, calculation readiness and reporting-cycle progress."
-      },
       "ppwr": {
         "title": "Arvenza PPWR and Packaging Compliance Platform | PPWR · (EU) 2025/40",
         "description": "Manages supplier declarations, substance restrictions, the Technical File and the EU Declaration of Conformity per packaging configuration in one revision-controlled workspace."
@@ -62,8 +58,8 @@
         "description": "A water efficiency compliance centre for industrial facilities in Türkiye: NACE-based obligations, meter hierarchy, the 5-step system and a certificate readiness score."
       },
       "cbamAtlas": {
-        "title": "Arvenza CBAM Atlas | CBAM · Default Values",
-        "description": "Single and bulk CBAM embedded emissions calculation for importers using EU default values: 570+ CN codes, Methods A and B, 2026–2030 period bands."
+        "title": "Arvenza CBAM Atlas | Embedded Emissions, CBAM Impact and Liability",
+        "description": "CBAM Atlas: single and supplier-batch embedded emissions calculation with Methods A and B, 570+ CN codes and 2026–2030 year bands, plus one dashboard for CBAM impact and liability."
       },
       "lumen": {
         "title": "Arvenza Lumen | ISO 14064-1 · ISO 14046 · THE Impact",
@@ -72,7 +68,7 @@
     },
     "solutions": {
       "title": "Arvenza RegTech Solutions | CBAM, EUDR, DPP and PPWR",
-      "description": "From regulatory article to audit-ready evidence: CBAM Calculation Engine, CBAM Atlas, CBAM Compliance Console, EUDR, Digital Product Passport and PPWR platforms."
+      "description": "From regulatory article to audit-ready evidence: CBAM Calculation Engine, CBAM Atlas, EUDR, Digital Product Passport and PPWR platforms."
     },
     "industries": {
       "title": "Arvenza RegTech Industries | Sector Workflows for EU Regulations",
@@ -140,9 +136,6 @@
       "featuredCta": "Explore Product",
       "modulesLabel": "Platform Modules",
       "modules": {
-        "cbamComplianceConsole": {
-          "title": "CBAM Compliance Console"
-        },
         "ppwr": {
           "title": "PPWR Packaging Compliance"
         },
@@ -182,7 +175,6 @@
       "areasLabel": "Solution areas",
       "areas": {
         "cbam": "CBAM Calculation Engine",
-        "cbamComplianceConsole": "CBAM Compliance Console",
         "ppwr": "PPWR Packaging Compliance",
         "agriClimate": "Agri-Climate Platform",
         "eudr": "EUDR Due Diligence",
@@ -358,10 +350,6 @@
       "coreProductCta": "Explore Product",
       "modulesLabel": "Arvenza portfolio",
       "items": {
-        "cbamComplianceConsole": {
-          "title": "CBAM Compliance Console",
-          "description": "Evidence status, supplier follow-up and period readiness on one screen."
-        },
         "ppwr": {
           "title": "PPWR Packaging Compliance",
           "description": "Technical File and EU Declaration of Conformity per packaging configuration."
@@ -380,7 +368,7 @@
         },
         "cbamAtlas": {
           "title": "CBAM Atlas",
-          "description": "Single and bulk embedded emissions calculation with EU default values."
+          "description": "Embedded emissions with Methods A and B, plus CBAM impact and liability on one dashboard."
         },
         "lumen": {
           "title": "Lumen",
@@ -690,8 +678,8 @@
         },
         "declare": {
           "title": "Declare",
-          "description": "Annual declaration preparation across sections A–I; evidence status, supplier follow-up and the period calendar in one view in CBAM Compliance Console.",
-          "alt": "CBAM Compliance Console dashboard"
+          "description": "Annual declaration preparation across sections A–I in CBAM Calculation Engine. Ahead of submission, CBAM Atlas shows total CBAM impact, embedded emissions, CBAM liability and estimated liability on one dashboard.",
+          "alt": "CBAM Atlas dashboard with total CBAM impact, embedded emissions and liability indicators, monitoring trend and top suppliers by CBAM impact"
         }
       }
     },
@@ -779,47 +767,18 @@
         }
       }
     },
-    "complianceTool": {
-      "badge": "Review & audit control",
-      "title": "CBAM Compliance Console",
-      "description": "The control layer for review discipline, approvals and audit support — running alongside CBAM Calculation Engine on the same evidence record.",
+    "atlasCompanion": {
+      "kicker": "Alongside the Engine",
+      "title": "CBAM Atlas",
+      "description": "Portfolio-level CBAM calculation next to installation-level work in the Engine: customs lines one by one or in supplier batches, and one dashboard for CBAM impact and liability.",
       "items": {
-        "item1": "Control checkpoints across reporting periods",
-        "item2": "Evidence readiness visibility before declaration windows",
-        "item3": "Structured control views for internal validation and audit support",
-        "item4": "Operational tracking for teams managing recurring CBAM cycles"
+        "item1": "Single Calculation and Supplier Batch (CSV)",
+        "item2": "Methods A and B, 2026–2027 and 2028–2030 year bands",
+        "item3": "Default value lookups by country · CN code · route · year",
+        "item4": "Total CBAM impact, embedded emissions and estimated liability"
       },
-      "ui": {
-        "title": "Control layer",
-        "queue": {
-          "item1": {
-            "label": "Review queue",
-            "value": "4 open",
-            "state": "active"
-          },
-          "item2": {
-            "label": "Evidence readiness",
-            "value": "68%",
-            "state": "active"
-          },
-          "item3": {
-            "label": "Control checklist",
-            "value": "11/14",
-            "state": "done"
-          },
-          "item4": {
-            "label": "Audit support",
-            "value": "Ready",
-            "state": "done"
-          },
-          "item5": {
-            "label": "Cycle status",
-            "value": "Q2 active",
-            "state": "pending"
-          }
-        }
-      },
-      "cta": "Explore CBAM Compliance Console"
+      "cta": "Explore CBAM Atlas",
+      "screenshotAlt": "CBAM Atlas dashboard overview with key indicators"
     },
     "supplier": {
       "eyebrow": "Supplier data intake",
@@ -1061,7 +1020,7 @@
     },
     "architecture": {
       "title": "How it works with other modules",
-      "description": "CBAM Calculation Engine connects supplier data and evidence to the calculation. A portfolio that starts with default values in CBAM Atlas moves into detailed calculation in the Engine once supplier-specific data arrives, while CBAM Compliance Console coordinates the Engine's supplier and evidence status for period preparation.",
+      "description": "CBAM Calculation Engine connects supplier data and evidence to installation-level calculation and declaration preparation. CBAM Atlas works alongside it at portfolio level: customs lines one by one or in supplier batches, with Methods A and B and EU default values, and one dashboard for CBAM impact and liability.",
       "layerKey": "calculationMethodology",
       "dataStructured": "CN scope, supplier inputs, installation records and reporting-period context",
       "evidenceManaged": "Supplier declarations, supporting documents, methodology notes and quality flags",
@@ -1285,15 +1244,15 @@
     },
     "coverage": {
       "title": "Product areas the demo can cover",
-      "subtitle": "CBAM Calculation Engine and CBAM Compliance Console at the centre — with further regulation platforms added where relevant.",
+      "subtitle": "CBAM Calculation Engine and CBAM Atlas at the centre — with further regulation platforms added where relevant.",
       "items": {
         "engine": {
           "title": "CBAM Calculation Engine",
           "description": "Supplier data, embedded emissions calculation and declaration-ready evidence workflows in one structured calculation layer."
         },
-        "compliance": {
-          "title": "CBAM Compliance Console",
-          "description": "Review queues, approvals, readiness monitoring and audit-ready control views — on the same evidence record as the engine."
+        "atlas": {
+          "title": "CBAM Atlas",
+          "description": "Single and supplier-batch embedded emissions calculation with Methods A and B, and one dashboard for CBAM impact and liability."
         },
         "platform": {
           "title": "Regulation platforms",
@@ -1354,6 +1313,7 @@
     "platformLinks": {
       "overview": "All solutions",
       "cbam": "CBAM Calculation Engine",
+      "cbamAtlas": "CBAM Atlas",
       "solutions": "Solutions",
       "industries": "Industries"
     },
@@ -1508,25 +1468,6 @@
         "output": "Audit-ready CBAM evidence pack per reporting cycle",
         "targetTeam": "Export compliance, sustainability and procurement teams preparing quarterly CBAM declarations"
       },
-      "cbamConsole": {
-        "title": "CBAM Compliance Console",
-        "problem": "Once supplier data collection begins, teams need a clear operational view of evidence status, follow-up actions, calculation readiness and reporting-cycle progress.",
-        "approach": "CBAM Compliance Console is positioned as a monitoring and coordination layer for supplier evidence, calculation readiness and reporting preparation across CBAM cycles.",
-        "capability": "CBAM Compliance Console",
-        "workflowSteps": {
-          "step1": "Monitor intake",
-          "step2": "Track evidence gaps",
-          "step3": "Coordinate follow-up",
-          "step4": "Review cycle readiness"
-        },
-        "features": {
-          "item1": "Evidence status view",
-          "item2": "Follow-up queue",
-          "item3": "Cycle progress tracking"
-        },
-        "output": "Operational CBAM readiness dashboard per reporting cycle",
-        "targetTeam": "CBAM program leads and compliance operations coordinating multi-supplier preparation"
-      },
       "ppwr": {
         "title": "PPWR Packaging Compliance",
         "problem": "Manages supplier declarations, substance restrictions, the Technical File and the EU Declaration of Conformity per packaging configuration in one revision-controlled workspace.",
@@ -1624,22 +1565,22 @@
       },
       "cbamAtlas": {
         "title": "CBAM Atlas",
-        "problem": "Single and bulk CBAM embedded emissions calculation for importers using EU default values: 570+ CN codes, Methods A and B, 2026–2030 period bands.",
-        "approach": "CBAM Atlas matches importer shipment data with EU default values and benchmarks. Each value is looked up by country, CN code, production route and year; Method A and Method B are applied separately, and the 2026–2027 and 2028–2030 period bands are selected automatically. Single calculations return results instantly, while bulk CSV uploads are previewed and validated before they are saved.",
-        "capability": "Arvenza CBAM Atlas",
+        "problem": "Importers need embedded emissions, CBAM impact and liability across many customs lines and suppliers — with the right default value, method and year band on every line.",
+        "approach": "CBAM Atlas resolves each line by country, CN code, route and year across 570+ CN codes, applies Method A (supplier actual data) or Method B (benchmarks and default values) in the 2026–2027 or 2028–2030 band, and rolls saved runs into one dashboard for CBAM impact and liability.",
+        "capability": "CBAM Atlas",
         "workflowSteps": {
-          "step1": "Enter the data",
-          "step2": "Preview",
-          "step3": "Calculate",
-          "step4": "Save"
+          "step1": "Verify the reference catalog",
+          "step2": "Test an example line",
+          "step3": "Run the supplier batch",
+          "step4": "Read the dashboard"
         },
         "features": {
-          "item1": "Single calculation",
-          "item2": "Bulk CSV calculation",
+          "item1": "Single Calculation",
+          "item2": "Supplier Batch (CSV)",
           "item3": "570+ CN codes"
         },
-        "output": "Embedded emissions per row, with method and period recorded",
-        "targetTeam": "EU importers of CBAM goods"
+        "output": "Embedded emissions per line with method and year band, and CBAM impact and liability on one dashboard",
+        "targetTeam": "EU importers and authorised CBAM declarants"
       },
       "lumen": {
         "title": "Lumen",
@@ -1704,7 +1645,7 @@
     },
     "products": {
       "cbamEngine": "CBAM Calculation Engine",
-      "cbamConsole": "CBAM Compliance Console",
+      "cbamAtlas": "CBAM Atlas",
       "ppwr": "PPWR Packaging Compliance",
       "dpp": "Digital Product Passport",
       "agriClimate": "Agri-Climate Platform",
@@ -1780,14 +1721,14 @@
         "workflowSteps": {
           "step1": "Scope CN codes and trade flows",
           "step2": "Coordinate supplier evidence intake",
-          "step3": "Monitor reporting-cycle readiness"
+          "step3": "Track CBAM impact by supplier"
         },
         "cta": "Book a Demo",
         "secondaryCta": "Explore CBAM Calculation Engine",
         "title": "Importers & Exporters",
         "regulatoryPressure": "CBAM declaration readiness across trade flows and goods in scope",
         "sectorSignal": "CN-code scope mapping and multi-supplier evidence coordination",
-        "operationalChallenge": "Monitoring reporting-cycle readiness across suppliers before declaration windows"
+        "operationalChallenge": "Seeing CBAM impact and estimated liability across suppliers before declaration windows"
       },
       "furniture": {
         "title": "Furniture",
@@ -2512,169 +2453,6 @@
         "article": "Article",
         "behaviour": "Platform behaviour",
         "deliverable": "Deliverable"
-      }
-    },
-    "cbamComplianceConsole": {
-      "eyebrow": "CBAM Compliance Console",
-      "title": "Operational control for CBAM evidence and reporting readiness",
-      "description": "An operational control layer for CBAM teams to coordinate supplier follow-up, evidence completeness, task ownership and period readiness.",
-      "chipsAriaLabel": "Console highlights",
-      "chips": {
-        "item1": "Evidence status monitoring",
-        "item2": "Reporting-cycle coordination",
-        "item3": "Supplier follow-up visibility"
-      },
-      "screenshotAlt": "CBAM Compliance Console dashboard",
-      "positioning": {
-        "title": "From calculation results to operational CBAM readiness",
-        "description": "Once calculation work begins, CBAM teams need a structured view of evidence quality, open follow-ups and reporting-cycle readiness — without falling back to ad-hoc tracking."
-      },
-      "capabilities": {
-        "title": "Run CBAM operations from one control layer",
-        "description": "Once calculation is under way, supplier follow-up, evidence status and deadlines sit in one view.",
-        "items": {
-          "item1": {
-            "title": "Evidence status overview",
-            "description": "Track supplier submissions, quality marking and missing evidence across reporting cycles."
-          },
-          "item2": {
-            "title": "Calculation readiness signals",
-            "description": "Surface which product lines, installations or suppliers are ready for calculation review."
-          },
-          "item3": {
-            "title": "Follow-up action queue",
-            "description": "Organize supplier outreach, data gaps and internal review tasks in one operational view."
-          },
-          "item4": {
-            "title": "Reporting-cycle progress",
-            "description": "Monitor preparation milestones from data intake through declaration-ready evidence packaging."
-          },
-          "item5": {
-            "title": "Missing data alerts",
-            "description": "Highlight gaps before they block calculation review or declaration preparation."
-          },
-          "item6": {
-            "title": "Readiness overview",
-            "description": "Consolidated readiness view from data intake through evidence packaging."
-          }
-        }
-      },
-      "workflow": {
-        "title": "How a CBAM period runs in the console",
-        "description": "Four steps connected to the Calculation Engine workflow, from defining the period to handing over declaration preparation.",
-        "steps": {
-          "step1": {
-            "title": "Define the reporting period",
-            "description": "Define product scope, supplier list and evidence requirements for the active CBAM period."
-          },
-          "step2": {
-            "title": "Monitor evidence intake",
-            "description": "Track supplier submissions, quality flags and outstanding data requests."
-          },
-          "step3": {
-            "title": "Review calculation readiness",
-            "description": "Identify which records are ready for embedded emissions calculation and methodology review."
-          },
-          "step4": {
-            "title": "Hand over declaration preparation",
-            "description": "Coordinate final evidence packaging and internal sign-off before submission preparation."
-          }
-        }
-      },
-      "useCases": {
-        "title": "For teams running a CBAM programme",
-        "items": {
-          "item1": {
-            "title": "CBAM program leads",
-            "description": "Teams coordinating supplier outreach and quarterly reporting preparation across multiple product lines."
-          },
-          "item2": {
-            "title": "Compliance operations",
-            "description": "Compliance teams that want to see evidence status without consolidating it by hand."
-          },
-          "item3": {
-            "title": "Export compliance teams",
-            "description": "Organizations scaling CBAM preparation beyond a single calculation workflow."
-          }
-        }
-      },
-      "cta": {
-        "title": "Request access to CBAM Compliance Console"
-      },
-      "category": "Operational control",
-      "why": {
-        "title": "From calculation results to operational CBAM readiness",
-        "description": "Once calculation work begins, CBAM teams need a structured view of evidence quality, open follow-ups and reporting-cycle readiness — without falling back to ad-hoc tracking."
-      },
-      "outputs": {
-        "title": "What teams receive",
-        "description": "Structured operational outputs for recurring CBAM cycles.",
-        "items": {
-          "item1": {
-            "title": "Evidence completeness dashboard",
-            "description": "Period-level view of supplier evidence status and open gaps."
-          },
-          "item2": {
-            "title": "Follow-up action queue",
-            "description": "Prioritized supplier and internal tasks linked to reporting scope."
-          },
-          "item3": {
-            "title": "Readiness summary",
-            "description": "Handoff-ready overview before calculation review and declaration preparation."
-          }
-        }
-      },
-      "architecture": {
-        "title": "How it works with other modules",
-        "description": "The Compliance Console is connected to the CBAM Calculation Engine workflow: it coordinates the supplier and evidence status produced in the Engine together with period readiness, deadlines and approvals in one view.",
-        "layerKey": "documentationReporting",
-        "dataStructured": "Reporting-period scope, supplier lists, task ownership and readiness checkpoints",
-        "evidenceManaged": "Evidence completeness status, follow-up records and review queues across CBAM cycles",
-        "outputSupported": "Operational readiness views and coordinated handoff to declaration preparation"
-      },
-      "audience": {
-        "title": "For teams running a CBAM programme",
-        "items": {
-          "item1": {
-            "title": "CBAM program leads",
-            "description": "Teams coordinating supplier outreach and quarterly reporting preparation across multiple product lines."
-          },
-          "item2": {
-            "title": "Compliance operations",
-            "description": "Compliance teams that want to see evidence status without consolidating it by hand."
-          },
-          "item3": {
-            "title": "Export compliance teams",
-            "description": "Organizations scaling CBAM preparation beyond a single calculation workflow."
-          }
-        }
-      },
-      "name": "Operational control for CBAM evidence and reporting readiness",
-      "compliance": {
-        "title": "How it meets each requirement",
-        "articleLabel": "Requirement",
-        "rows": {
-          "item1": {
-            "article": "Supplier data follow-up",
-            "behaviour": "Supplier outreach, data gaps and internal review tasks are organised in one operational view.",
-            "deliverable": "Follow-up action queue"
-          },
-          "item2": {
-            "article": "Evidence completeness",
-            "behaviour": "Supplier submissions, quality marking and missing evidence are tracked across reporting cycles.",
-            "deliverable": "Evidence completeness dashboard"
-          },
-          "item3": {
-            "article": "Reporting-cycle calendar",
-            "behaviour": "Preparation milestones are monitored from data intake through declaration-ready evidence packaging.",
-            "deliverable": "Period-level readiness view"
-          },
-          "item4": {
-            "article": "Missing data",
-            "behaviour": "Gaps are highlighted before they block calculation review or declaration preparation.",
-            "deliverable": "Handoff-ready readiness summary before calculation review"
-          }
-        }
       }
     },
     "ppwr": {
@@ -3539,11 +3317,11 @@
       }
     },
     "cbamAtlas": {
-      "eyebrow": "CBAM Atlas · Default values",
-      "category": "CBAM · Default Values",
-      "title": "Calculate embedded emissions across your import portfolio in seconds",
-      "description": "Single and bulk CBAM embedded emissions calculation for importers using EU default values: 570+ CN codes, Methods A and B, 2026–2030 period bands.",
-      "screenshotAlt": "Arvenza CBAM Atlas dashboard showing bulk calculation jobs, embedded emissions by sector and the value lookup key",
+      "eyebrow": "CBAM Atlas",
+      "category": "CBAM · Portfolio calculation",
+      "title": "Embedded emissions, CBAM impact and liability in one workspace",
+      "description": "Single Calculation and Supplier Batch (CSV) for CBAM embedded emissions — Methods A and B, 570+ CN codes, 2026–2027 and 2028–2030 year bands — with total CBAM impact, embedded emissions and liability on one dashboard.",
+      "screenshotAlt": "CBAM Atlas dashboard with total CBAM impact, embedded emissions and liability indicators, monitoring trend, program checklist and top suppliers by CBAM impact",
       "stats": {
         "ariaLabel": "Key figures",
         "item1": {
@@ -3556,94 +3334,94 @@
         },
         "item3": {
           "value": "2026–2030",
-          "label": "Period Bands"
+          "label": "Year Bands"
         }
       },
       "why": {
-        "title": "Default-value CBAM exposure in seconds",
-        "description": "Arvenza CBAM Atlas calculates embedded emissions from the importer’s shipment data using EU default and benchmark values. Each value is resolved by country, CN code, production route and year; the period band is selected automatically and Method A and Method B are applied separately. A single shipment is calculated instantly; multi-thousand-row CSV files are previewed, validated and stored in your organisation’s calculation history. When supplier-specific data becomes available, the same portfolio moves into detailed calculation in Arvenza CBAM Calculation Engine."
+        "title": "From customs line to CBAM exposure",
+        "description": "CBAM Atlas resolves every customs line against its reference catalog: benchmarks and default values keyed by country · CN code · route · year, in the 2026–2027 or 2028–2030 year band. Method A uses supplier-declared actual embedded intensity; Method B follows the reference path of benchmarks and default values. Saved runs feed one dashboard — total CBAM impact, total embedded emissions, total CBAM liability and estimated liability at a reference price — with the monitoring trend, top suppliers by CBAM impact and concentration by CN chapter. Dashboard figures are informational, not final declaration values."
       },
       "solves": {
         "items": {
-          "item1": "Importers need to see the CBAM cost of their portfolio before actual supplier data arrives, but default value tables are scattered and change by period.",
-          "item2": "Matching country, CN code and route by hand across hundreds of shipment lines inevitably creates errors and inconsistencies.",
-          "item3": "When nobody records which value table, method and period a calculation used, the results cannot be defended later."
+          "item1": "Default values and benchmarks change by country, CN code, route and year band; matching them by hand across customs lines invites errors.",
+          "item2": "Supplier lines arrive as spreadsheets; without row-level validation, faulty lines reach the totals unnoticed.",
+          "item3": "Finance and compliance teams need CBAM impact and liability figures ahead of submission, not after it."
         }
       },
       "capabilities": {
-        "title": "Fast, recorded calculation with default values",
-        "description": "Each value is looked up by country, CN code, production route and year; Methods A and B are applied separately and the period band is selected automatically.",
+        "title": "Dashboard, calculation and reference data in one product",
+        "description": "The same areas as in the application: Dashboard, Single Calculation, Supplier Batch, Workspace and Reference Catalog.",
         "items": {
           "item1": {
-            "title": "Single calculation",
-            "description": "Enter country, CN code, route and quantity; the embedded emissions and the default value used appear instantly."
+            "title": "Monitoring trend",
+            "description": "In-scope import and embedded emissions by month from saved runs; informational, not a final declaration value."
           },
           "item2": {
-            "title": "Bulk CSV calculation",
-            "description": "Upload a shipment list; rows are previewed and validated, and clean rows are saved in a single job."
+            "title": "Program checklist",
+            "description": "A controlled sequence: verify the reference catalog, test an example line, review the result snapshot, run bulk CSV processing."
           },
           "item3": {
-            "title": "570+ CN codes",
-            "description": "Default value tables for iron and steel, aluminium, cement, fertilisers, hydrogen and electricity in one place."
+            "title": "Top suppliers by CBAM impact",
+            "description": "Suppliers ranked by share of in-scope mass on saved lines, next to concentration by CN chapter."
           },
           "item4": {
-            "title": "Keyed value lookup",
-            "description": "Every value is found by country · CN code · route · year; unmatched rows are clearly flagged."
+            "title": "Single Calculation",
+            "description": "One customs line with CN code, origin country, route, method and quantity; the result shows the reference values resolved, embedded emissions, net certificates and estimated CBAM cost."
           },
           "item5": {
-            "title": "Method A and Method B",
-            "description": "Both calculation methods are applied separately, and every result records which method was used."
+            "title": "Supplier Batch (CSV)",
+            "description": "Upload a UTF-8 CSV built on the downloadable template; every row is validated, issues are grouped by supplier, and valid lines are saved and processed as a batch job."
           },
           "item6": {
-            "title": "Period bands",
-            "description": "Values for the 2026–2027 and 2028–2030 periods are selected automatically from the calculation year."
+            "title": "Methods A and B",
+            "description": "Method A uses supplier-declared actual embedded intensity; Method B resolves benchmarks and default values. Every result records its method."
           },
           "item7": {
-            "title": "Calculation history",
-            "description": "Every calculation is stored for your organisation, so who calculated what, when and with which data stays traceable."
+            "title": "Keyed default value lookup",
+            "description": "Lookups by country · CN code · route · year across 570+ CN codes, with the year band set from the reporting year; combinations without a match are flagged."
           },
           "item8": {
-            "title": "Reference data management",
-            "description": "Default value and benchmark tables are imported from the source workbook in an auditable way."
+            "title": "Reference Catalog and Workspace",
+            "description": "CN codes, benchmarks, default values, routes and aliases with coverage and import audit; saved runs stay in your organisation’s workspace."
           }
         }
       },
       "workflow": {
-        "title": "From shipment list to recorded result",
-        "description": "Enter data or upload a CSV; after preview and validation, results are saved with their method and period.",
+        "title": "Four steps from reference data to dashboard",
+        "description": "The same sequence as the program checklist inside CBAM Atlas.",
         "steps": {
           "step1": {
-            "title": "Enter the data",
-            "description": "Enter a single shipment in the form or upload the whole list as CSV."
+            "title": "Verify the reference catalog",
+            "description": "CN codes, benchmarks, default values and routes for your reporting year."
           },
           "step2": {
-            "title": "Preview",
-            "description": "Rows are matched to the value table; a missing CN code or route shows up immediately."
+            "title": "Test an example line",
+            "description": "Run a Single Calculation with Method A or B, the right year band and default keys."
           },
           "step3": {
-            "title": "Calculate",
-            "description": "Embedded emissions are calculated per row with the correct period band and method."
+            "title": "Run the supplier batch",
+            "description": "Upload the CSV, validate every row, review supplier impact, then save and process the batch."
           },
           "step4": {
-            "title": "Save",
-            "description": "Results are written to the calculation history and portfolio totals appear on the dashboard."
+            "title": "Read the result snapshot",
+            "description": "Total CBAM impact, embedded emissions and liability, with trend and supplier views ahead of submission."
           }
         }
       },
       "audience": {
-        "title": "For teams managing an import portfolio",
+        "title": "For teams that carry CBAM cost",
         "items": {
           "item1": {
             "title": "EU importers of CBAM goods"
           },
           "item2": {
-            "title": "Procurement and finance teams that need a quick view of portfolio cost"
+            "title": "Authorised CBAM declarants"
           },
           "item3": {
-            "title": "Indirect customs representatives assessing many shipments for their clients"
+            "title": "Procurement and finance teams tracking CBAM impact by supplier"
           },
           "item4": {
-            "title": "Compliance teams making a first assessment before supplier data arrives"
+            "title": "Compliance teams checking coverage ahead of submission"
           }
         }
       },
@@ -3651,16 +3429,16 @@
         "title": "What your team gets",
         "items": {
           "item1": {
-            "title": "Embedded emissions per row, with method and period recorded"
+            "title": "Embedded emissions per line, with method and year band recorded"
           },
           "item2": {
-            "title": "Portfolio totals by sector and CN code"
+            "title": "Net certificates and estimated CBAM cost on every saved calculation"
           },
           "item3": {
-            "title": "Bulk calculation jobs kept with their validation results"
+            "title": "Total CBAM impact, embedded emissions and liability on one dashboard"
           },
           "item4": {
-            "title": "A traceable calculation history per organisation"
+            "title": "A full activity record of saved runs for your organisation"
           }
         }
       },
@@ -3673,23 +3451,28 @@
         "rows": {
           "item1": {
             "article": "EU default values",
-            "behaviour": "Every value is found by country · CN code · route · year; unmatched rows are clearly flagged.",
-            "deliverable": "Results recorded with the default value used"
+            "behaviour": "Lookup by country · CN code · route · year; combinations without a match are flagged.",
+            "deliverable": "Results with the reference values used"
           },
           "item2": {
             "article": "Calculation method",
-            "behaviour": "Method A and Method B are applied separately, and every result records which method was used.",
-            "deliverable": "Embedded emissions per row, with method and period recorded"
+            "behaviour": "Method A on supplier-declared actual data, Method B on benchmarks and default values.",
+            "deliverable": "Method recorded on every result"
           },
           "item3": {
-            "article": "Period bands",
-            "behaviour": "Values for 2026–2027 and 2028–2030 are selected automatically from the calculation year.",
-            "deliverable": "Portfolio totals by sector and CN code"
+            "article": "Year bands",
+            "behaviour": "2026–2027 or 2028–2030 selected from the reporting year.",
+            "deliverable": "Year band recorded on every result"
           },
           "item4": {
+            "article": "Certificates and cost",
+            "behaviour": "Net certificates and estimated CBAM cost per saved calculation; estimated liability at a displayed reference price, for information only.",
+            "deliverable": "Liability indicators on the dashboard"
+          },
+          "item5": {
             "article": "Traceability",
-            "behaviour": "Every calculation is stored for your organisation; reference tables are imported from the source workbook in an auditable way.",
-            "deliverable": "A traceable calculation history per organisation"
+            "behaviour": "Saved runs kept per organisation; reference data imports audited in the catalog.",
+            "deliverable": "Full activity record"
           }
         }
       }
@@ -4096,21 +3879,27 @@
     },
     "cbam": {
       "eyebrow": "CBAM · (EU) 2023/956",
-      "title": "Calculate, anticipate, manage",
-      "description": "Three products for the three jobs in the CBAM cycle: calculation with supplier data, anticipation with EU default values, and running the reporting period.",
+      "title": "Calculate per installation, see the whole portfolio",
+      "description": "Two products for one CBAM programme. CBAM Calculation Engine goes from supplier data to SEE per installation and declaration preparation; CBAM Atlas calculates embedded emissions line by line or in supplier batches and shows CBAM impact and liability on one dashboard.",
       "cta": "Explore the product",
       "items": {
         "cbamCalc": {
-          "verb": "Calculate",
-          "description": "From supplier declarations to SEE per installation and process, and annual declaration preparation across sections A–I — with a reference data snapshot and hash on every result."
+          "verb": "Installation-level calculation",
+          "description": "From supplier declarations to embedded emissions per installation and process, ready for the annual CBAM declaration.",
+          "points": {
+            "item1": "Actual, electricity-only and Annex IV methods for precursors",
+            "item2": "Direct, indirect and total SEE per installation and process",
+            "item3": "Declaration preparation across sections A–I, with a reference data snapshot and hash on every result"
+          }
         },
         "cbamAtlas": {
-          "verb": "Anticipate",
-          "description": "Single and bulk embedded emissions calculation with EU default values; Methods A and B, 2026–2030 period bands."
-        },
-        "cbamComplianceConsole": {
-          "verb": "Manage",
-          "description": "Evidence status, supplier follow-up and period readiness in one view."
+          "verb": "Portfolio calculation and exposure",
+          "description": "Customs lines one by one or in supplier batches, resolved against EU default values and benchmarks — with CBAM impact and liability on one dashboard.",
+          "points": {
+            "item1": "Single Calculation and Supplier Batch (CSV), Methods A and B",
+            "item2": "Default values keyed by country · CN code · route · year across 570+ CN codes",
+            "item3": "Dashboard: total CBAM impact, embedded emissions, liability, top suppliers and CN chapter concentration"
+          }
         }
       }
     },
@@ -4187,8 +3976,8 @@
         },
         "row3": {
           "article": "EU default values",
-          "behaviour": "Keyed lookup by country · CN code · route · year; Methods A and B applied separately; 2026–2027 and 2028–2030 period bands.",
-          "deliverable": "Embedded emissions with method and period recorded"
+          "behaviour": "Keyed lookup by country · CN code · route · year; Method A on supplier actual data, Method B on benchmarks and default values; 2026–2027 and 2028–2030 year bands.",
+          "deliverable": "Embedded emissions with method and year band recorded"
         },
         "row4": {
           "article": "Geolocation and the 31.12.2020 cut-off",

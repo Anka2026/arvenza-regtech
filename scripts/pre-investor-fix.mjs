@@ -65,8 +65,6 @@ const TR_FIXES = {
   "resourcesPage.sections.available.title": "Talep edilebilir kaynaklar",
   "companyPage.productContext.layers.roadmap.label": "Yol Haritası",
   "platformModules.shared.whyEyebrow": "Bu modül neden gerekli",
-  "platformModules.cbamComplianceConsole.why.title":
-    "Hesaplama çıktılarından operasyonel CBAM hazırlığına",
   "platformModules.ppwr.why.title": "Ambalaj verisini kanıt ve raporlama hazırlığına dönüştürün",
   "platformModules.agriClimate.why.title": "Çiftlik verisinden doğrulanabilir iklim kanıtına",
   "platformModules.eudr.why.title": "Tedarik zinciri izlenebilirliğini risk temelli kanıta bağlayın",
@@ -75,8 +73,6 @@ const TR_FIXES = {
 
 const EN_WHY = {
   "platformModules.shared.whyEyebrow": "Why this module matters",
-  "platformModules.cbamComplianceConsole.why.title":
-    "From calculation outputs to operational CBAM readiness",
   "platformModules.ppwr.why.title": "Turn packaging data into evidence and reporting readiness",
   "platformModules.agriClimate.why.title": "From farm-level data to verifiable climate evidence",
   "platformModules.eudr.why.title": "Connect supply chain traceability to risk-based evidence",
@@ -85,8 +81,6 @@ const EN_WHY = {
 
 const NL_WHY = {
   "platformModules.shared.whyEyebrow": "Waarom deze module ertoe doet",
-  "platformModules.cbamComplianceConsole.why.title":
-    "Van berekeningsoutput naar operationele CBAM-gereedheid",
   "platformModules.ppwr.why.title": "Verpakkingsdata omzetten in bewijs- en rapportagegereedheid",
   "platformModules.agriClimate.why.title": "Van farm-level data naar verifieerbaar klimatebewijs",
   "platformModules.eudr.why.title": "Supplychain-traceerbaarheid koppelen aan risicogebaseerd bewijs",

@@ -38,7 +38,7 @@
     },
     "solutions": {
       "title": "Arvenza RegTech-oplossingen | CBAM, EUDR, DPP en PPWR",
-      "description": "Van wetsartikel tot auditklaar bewijs: CBAM Calculation Engine, CBAM Atlas, CBAM Compliance Console, EUDR, Digital Product Passport en PPWR-platforms."
+      "description": "Van wetsartikel tot auditklaar bewijs: CBAM Calculation Engine, CBAM Atlas, EUDR, Digital Product Passport en PPWR-platforms."
     },
     "industries": {
       "title": "Arvenza RegTech Sectoren | Sectorworkflows voor EU-regelgeving",
@@ -73,10 +73,6 @@
       "description": "Toegankelijkheidsverklaring voor de Arvenza RegTech website."
     },
     "platformModules": {
-      "cbamComplianceConsole": {
-        "title": "CBAM Compliance Console | Bewijs- en rapportagegereedheid",
-        "description": "CBAM Compliance Console — operationele monitoring van leveranciersbewijs, calculatiegereedheid en voortgang van de rapportagecyclus."
-      },
       "ppwr": {
         "title": "Arvenza PPWR- en Verpakkingscomplianceplatform | PPWR · (EU) 2025/40",
         "description": "Beheert leveranciersverklaringen, stofbeperkingen, het technisch dossier en de EU-conformiteitsverklaring per verpakkingsconfiguratie in één werkomgeving met revisiebeheer."
@@ -98,8 +94,8 @@
         "description": "Een compliancecentrum voor waterefficiëntie van industriële vestigingen in Turkije: verplichtingen op NACE-code, meterhiërarchie, het 5-stappensysteem en een gereedheidsscore voor certificering."
       },
       "cbamAtlas": {
-        "title": "Arvenza CBAM Atlas | CBAM · Standaardwaarden",
-        "description": "Enkelvoudige en bulkberekening van CBAM-ingebedde emissies voor importeurs met EU-standaardwaarden: 570+ GN-codes, Methode A en B, periodebanden 2026–2030."
+        "title": "Arvenza CBAM Atlas | Ingebedde emissies, CBAM-impact en verplichting",
+        "description": "CBAM Atlas: enkelvoudige berekening en leveranciersbatches voor ingebedde emissies met Methode A en B, 570+ GN-codes en jaarbanden 2026–2030, plus één dashboard voor CBAM-impact en verplichting."
       },
       "lumen": {
         "title": "Arvenza Lumen | ISO 14064-1 · ISO 14046 · THE Impact",
@@ -140,9 +136,6 @@
       "featuredCta": "Product bekijken",
       "modulesLabel": "Platformmodules",
       "modules": {
-        "cbamComplianceConsole": {
-          "title": "CBAM Compliance Console"
-        },
         "ppwr": {
           "title": "PPWR Packaging Compliance"
         },
@@ -182,7 +175,6 @@
       "areasLabel": "Oplossingsgebieden",
       "areas": {
         "cbam": "CBAM Calculation Engine",
-        "cbamComplianceConsole": "CBAM Compliance Console",
         "ppwr": "PPWR Packaging Compliance",
         "agriClimate": "Agri-Climate Platform",
         "eudr": "EUDR Due Diligence",
@@ -358,10 +350,6 @@
       "coreProductCta": "Product bekijken",
       "modulesLabel": "Arvenza-portfolio",
       "items": {
-        "cbamComplianceConsole": {
-          "title": "CBAM Compliance Console",
-          "description": "Bewijsstatus, leveranciersopvolging en periodegereedheid op één scherm."
-        },
         "ppwr": {
           "title": "PPWR Packaging Compliance",
           "description": "Technisch dossier en EU-conformiteitsverklaring per verpakkingsconfiguratie."
@@ -380,7 +368,7 @@
         },
         "cbamAtlas": {
           "title": "CBAM Atlas",
-          "description": "Enkelvoudige en bulkberekening van ingebedde emissies met EU-standaardwaarden."
+          "description": "Ingebedde emissies met Methode A en B, en CBAM-impact en verplichting op één dashboard."
         },
         "lumen": {
           "title": "Lumen",
@@ -695,8 +683,8 @@
         },
         "declare": {
           "title": "Aangeven",
-          "description": "Voorbereiding van de jaarlijkse aangifte in secties A–I; bewijsstatus, leveranciersopvolging en periodekalender in één overzicht in CBAM Compliance Console.",
-          "alt": "CBAM Compliance Console dashboard"
+          "description": "Voorbereiding van de jaarlijkse aangifte in secties A–I in CBAM Calculation Engine. Vóór indiening toont CBAM Atlas totale CBAM-impact, ingebedde emissies, CBAM-verplichting en geschatte verplichting op één dashboard.",
+          "alt": "CBAM Atlas-dashboard met totale CBAM-impact, ingebedde emissies en verplichtingsindicatoren, monitoringtrend en topleveranciers naar CBAM-impact"
         }
       }
     },
@@ -784,47 +772,18 @@
         }
       }
     },
-    "complianceTool": {
-      "badge": "Review- en auditcontrole",
-      "title": "CBAM Compliance Console",
-      "description": "De controlelaag voor reviewdiscipline, goedkeuringen en audit-ondersteuning — naast CBAM Calculation Engine op hetzelfde bewijsdossier.",
+    "atlasCompanion": {
+      "kicker": "Naast de Engine",
+      "title": "CBAM Atlas",
+      "description": "CBAM-berekening op portefeuilleniveau naast het werk per installatie in de Engine: douaneregels één voor één of in leveranciersbatches, en één dashboard voor CBAM-impact en verplichting.",
       "items": {
-        "item1": "Controle checkpoints over rapportageperiodes",
-        "item2": "Bewijsgereedheid vóór aangiftetijdvensters",
-        "item3": "Gestructureerde control views voor interne validatie en audit-ondersteuning",
-        "item4": "Operationele tracking voor teams met terugkerende CBAM-cycli"
+        "item1": "Enkelvoudige berekening en leveranciersbatch (CSV)",
+        "item2": "Methode A en B; jaarbanden 2026–2027 en 2028–2030",
+        "item3": "Standaardwaarden opgezocht op land · GN-code · route · jaar",
+        "item4": "Totale CBAM-impact, ingebedde emissies en geschatte verplichting"
       },
-      "ui": {
-        "title": "Controlelaag",
-        "queue": {
-          "item1": {
-            "label": "Reviewwachtrij",
-            "value": "4 openstaand",
-            "state": "active"
-          },
-          "item2": {
-            "label": "Bewijsgereedheid",
-            "value": "68%",
-            "state": "active"
-          },
-          "item3": {
-            "label": "Controlechecklist",
-            "value": "11/14",
-            "state": "done"
-          },
-          "item4": {
-            "label": "Audit-ondersteuning",
-            "value": "Gereed",
-            "state": "done"
-          },
-          "item5": {
-            "label": "Cyclusstatus",
-            "value": "Q2 actief",
-            "state": "pending"
-          }
-        }
-      },
-      "cta": "Ontdek CBAM Compliance Console"
+      "cta": "Ontdek CBAM Atlas",
+      "screenshotAlt": "CBAM Atlas-dashboardoverzicht met kernindicatoren"
     },
     "supplier": {
       "eyebrow": "Leveranciersdata-intake",
@@ -1065,7 +1024,7 @@
     },
     "architecture": {
       "title": "Hoe het samenwerkt met andere modules",
-      "description": "CBAM Calculation Engine verbindt leveranciersdata en bewijs met de berekening. Een portefeuille die in CBAM Atlas met standaardwaarden begint, gaat over naar gedetailleerde berekening in de Engine zodra leveranciersspecifieke data binnenkomt; CBAM Compliance Console coördineert de leveranciers- en bewijsstatus uit de Engine voor de periodevoorbereiding.",
+      "description": "CBAM Calculation Engine verbindt leveranciersdata en bewijs met berekening per installatie en de voorbereiding van de aangifte. CBAM Atlas werkt ernaast op portefeuilleniveau: douaneregels één voor één of in leveranciersbatches, met Methode A en B en EU-standaardwaarden, en één dashboard voor CBAM-impact en verplichting.",
       "layerKey": "calculationMethodology",
       "dataStructured": "CN-scope, leveranciersinputs, installatierecords en rapportageperiode-context",
       "evidenceManaged": "Leveranciersverklaringen, ondersteunende documenten, methodologienotities en kwaliteitsvlaggen",
@@ -1289,15 +1248,15 @@
     },
     "coverage": {
       "title": "Productgebieden die de demo kan behandelen",
-      "subtitle": "CBAM Calculation Engine en CBAM Compliance Console centraal — aangevuld met regelgevingsplatforms waar relevant.",
+      "subtitle": "CBAM Calculation Engine en CBAM Atlas centraal — aangevuld met regelgevingsplatforms waar relevant.",
       "items": {
         "engine": {
           "title": "CBAM Calculation Engine",
           "description": "Leveranciersdata, ingebedde emissieberekening en aangifteklare bewijsworkflows in één gestructureerde berekeningslaag."
         },
-        "compliance": {
-          "title": "CBAM Compliance Console",
-          "description": "Reviewwachtrijen, goedkeuringen, gereedheidsmonitoring en auditklare controleweergaven — op hetzelfde bewijsdossier als de engine."
+        "atlas": {
+          "title": "CBAM Atlas",
+          "description": "Enkelvoudige berekening en leveranciersbatches voor ingebedde emissies met Methode A en B, en één dashboard voor CBAM-impact en verplichting."
         },
         "platform": {
           "title": "Regelgevingsplatforms",
@@ -1358,6 +1317,7 @@
     "platformLinks": {
       "overview": "Alle oplossingen",
       "cbam": "CBAM Calculation Engine",
+      "cbamAtlas": "CBAM Atlas",
       "solutions": "Oplossingen",
       "industries": "Sectoren"
     },
@@ -1512,25 +1472,6 @@
         "output": "Auditklare CBAM-bewijspakket per rapportagecyclus",
         "targetTeam": "Exportcompliance-, duurzaamheids- en inkoopteams die kwartaal-CBAM-aangiften voorbereiden"
       },
-      "cbamConsole": {
-        "title": "CBAM Compliance Console",
-        "problem": "Zodra leveranciersdataverzameling start, hebben teams een helder operationeel overzicht nodig van bewijsstatus, opvolgacties, berekeningsgereedheid en voortgang per rapportagecyclus.",
-        "approach": "CBAM Compliance Console is gepositioneerd als monitoring- en coördinatielaag voor leveranciersbewijs, berekeningsgereedheid en rapportagevoorbereiding over CBAM-cycli.",
-        "capability": "CBAM Compliance Console",
-        "workflowSteps": {
-          "step1": "Intake monitoren",
-          "step2": "Bewijsgaten volgen",
-          "step3": "Opvolging coördineren",
-          "step4": "Cyclusgereedheid beoordelen"
-        },
-        "features": {
-          "item1": "Overzicht bewijsstatus",
-          "item2": "Opvolgwachtrij",
-          "item3": "Voortgang per cyclus"
-        },
-        "output": "Operationeel CBAM-gereedheidsoverzicht per rapportagecyclus",
-        "targetTeam": "CBAM-programmaleiders en compliance operations die multi-leveranciersvoorbereiding coördineren"
-      },
       "ppwr": {
         "title": "PPWR Packaging Compliance",
         "problem": "Beheert leveranciersverklaringen, stofbeperkingen, het technisch dossier en de EU-conformiteitsverklaring per verpakkingsconfiguratie in één werkomgeving met revisiebeheer.",
@@ -1628,22 +1569,22 @@
       },
       "cbamAtlas": {
         "title": "CBAM Atlas",
-        "problem": "Enkelvoudige en bulkberekening van CBAM-ingebedde emissies voor importeurs met EU-standaardwaarden: 570+ GN-codes, Methode A en B, periodebanden 2026–2030.",
-        "approach": "CBAM Atlas koppelt de zendingsdata van de importeur aan EU-standaardwaarden en benchmarks. Elke waarde wordt opgezocht op land, GN-code, productieroute en jaar; Methode A en Methode B worden afzonderlijk toegepast en de periodebanden 2026–2027 en 2028–2030 worden automatisch gekozen. Enkelvoudige berekeningen leveren direct resultaat, terwijl bulkuploads in CSV eerst worden voorvertoond en gevalideerd voordat ze worden opgeslagen.",
-        "capability": "Arvenza CBAM Atlas",
+        "problem": "Importeurs hebben ingebedde emissies, CBAM-impact en verplichting nodig over veel douaneregels en leveranciers — met de juiste standaardwaarde, methode en jaarband op elke regel.",
+        "approach": "CBAM Atlas bepaalt elke regel op land, GN-code, route en jaar over 570+ GN-codes, past Methode A (werkelijke leveranciersdata) of Methode B (benchmarks en standaardwaarden) toe in de band 2026–2027 of 2028–2030, en bundelt opgeslagen berekeningen in één dashboard voor CBAM-impact en verplichting.",
+        "capability": "CBAM Atlas",
         "workflowSteps": {
-          "step1": "Voer de data in",
-          "step2": "Bekijk de voorvertoning",
-          "step3": "Bereken",
-          "step4": "Sla op"
+          "step1": "Referentiecatalogus verifiëren",
+          "step2": "Voorbeeldregel testen",
+          "step3": "Leveranciersbatch uitvoeren",
+          "step4": "Dashboard lezen"
         },
         "features": {
           "item1": "Enkelvoudige berekening",
-          "item2": "Bulkberekening via CSV",
+          "item2": "Leveranciersbatch (CSV)",
           "item3": "570+ GN-codes"
         },
-        "output": "Ingebedde emissies per regel, met vastgelegde methode en periode",
-        "targetTeam": "EU-importeurs van CBAM-goederen"
+        "output": "Ingebedde emissies per regel met methode en jaarband, en CBAM-impact en verplichting op één dashboard",
+        "targetTeam": "EU-importeurs en toegelaten CBAM-aangevers"
       },
       "lumen": {
         "title": "Lumen",
@@ -1708,7 +1649,7 @@
     },
     "products": {
       "cbamEngine": "CBAM Calculation Engine",
-      "cbamConsole": "CBAM Compliance Console",
+      "cbamAtlas": "CBAM Atlas",
       "ppwr": "PPWR Packaging Compliance",
       "dpp": "Digital Product Passport",
       "agriClimate": "Agri-Climate Platform",
@@ -1784,14 +1725,14 @@
         "workflowSteps": {
           "step1": "CN-codes en handelsstromen afbakenen",
           "step2": "Leveranciersbewijs-intake coördineren",
-          "step3": "Rapportagecyclusgereedheid monitoren"
+          "step3": "CBAM-impact per leverancier volgen"
         },
         "cta": "Demo plannen",
         "secondaryCta": "CBAM Calculation Engine bekijken",
         "title": "Importeurs en exporteurs",
         "regulatoryPressure": "CBAM-aangiftegereedheid over handelsstromen en goederen binnen toepassingsgebied",
         "sectorSignal": "CN-code-scope mapping en multi-leveranciersbewijscoördinatie",
-        "operationalChallenge": "Rapportagecyclusgereedheid over leveranciers monitoren vóór aangiftetijdvensters"
+        "operationalChallenge": "CBAM-impact en geschatte verplichting over leveranciers zien vóór aangiftetijdvensters"
       },
       "furniture": {
         "title": "Meubels",
@@ -2524,169 +2465,6 @@
         "article": "Artikel",
         "behaviour": "Platformgedrag",
         "deliverable": "Resultaat"
-      }
-    },
-    "cbamComplianceConsole": {
-      "eyebrow": "CBAM Compliance Console",
-      "title": "Operationele controle voor CBAM-bewijs en rapportagegereedheid",
-      "description": "Een operationele controlielaag waarmee CBAM-teams leveranciersopvolging, bewijsvollledigheid, taakeigendom en periodegereedheid coördineren.",
-      "chipsAriaLabel": "Console-hoogtepunten",
-      "chips": {
-        "item1": "Monitoring bewijsstatus",
-        "item2": "Coördinatie rapportagecyclus",
-        "item3": "Zicht op leveranciersopvolging"
-      },
-      "screenshotAlt": "CBAM Compliance Console dashboard",
-      "positioning": {
-        "title": "Van berekeningsresultaten naar operationele CBAM-gereedheid",
-        "description": "Zodra berekeningswerk begint, hebben CBAM-teams een gestructureerd zicht nodig op bewijskwaliteit, open opvolgingen en cyclusgereedheid — zonder terug te vallen op ad-hoc tracking."
-      },
-      "capabilities": {
-        "title": "Stuur CBAM-operaties aan vanuit één controlelaag",
-        "description": "Zodra de berekening loopt, staan leveranciersopvolging, bewijsstatus en deadlines in één overzicht.",
-        "items": {
-          "item1": {
-            "title": "Overzicht bewijsstatus",
-            "description": "Volg leveranciersinzendingen, kwaliteitsmarkering en ontbrekend bewijs per rapportagecyclus."
-          },
-          "item2": {
-            "title": "Signalen berekeningsgereedheid",
-            "description": "Maak zichtbaar welke productlijnen, installaties of leveranciers klaar zijn voor berekeningsreview."
-          },
-          "item3": {
-            "title": "Opvolgactiewachtrij",
-            "description": "Organiseer leverancierscommunicatie, datagaten en interne reviewtaken in één operationeel overzicht."
-          },
-          "item4": {
-            "title": "Voortgang rapportagecyclus",
-            "description": "Monitor voorbereidingsmijlpalen van data-intake tot aangifteklare bewijspakketten."
-          },
-          "item5": {
-            "title": "Ontbrekende-data-alerts",
-            "description": "Markeer hiaten voordat ze berekeningsreview of aangiftevoorbereiding blokkeren."
-          },
-          "item6": {
-            "title": "Gereedheidsoverzicht",
-            "description": "Geconsolideerd gereedheidsbeeld van data-inname tot bewijspakkettering."
-          }
-        }
-      },
-      "workflow": {
-        "title": "Zo verloopt een CBAM-periode in de console",
-        "description": "Vier stappen, verbonden met de Calculation Engine-workflow, van het definiëren van de periode tot de overdracht van de aangiftevoorbereiding.",
-        "steps": {
-          "step1": {
-            "title": "Rapportageperiode definiëren",
-            "description": "Definieer productscope, leverancierslijst en bewijsvereisten voor de actieve CBAM-periode."
-          },
-          "step2": {
-            "title": "Bewijsintake monitoren",
-            "description": "Volg leveranciersinzendingen, kwaliteitsflags en openstaande dataverzoeken."
-          },
-          "step3": {
-            "title": "Berekeningsgereedheid beoordelen",
-            "description": "Identificeer welke records klaar zijn voor berekening van ingebedde emissies en methodologiereview."
-          },
-          "step4": {
-            "title": "Aangiftevoorbereiding overdragen",
-            "description": "Coördineer definitieve bewijspakketten en interne goedkeuring vóór indieningsvoorbereiding."
-          }
-        }
-      },
-      "useCases": {
-        "title": "Voor teams die een CBAM-programma leiden",
-        "items": {
-          "item1": {
-            "title": "CBAM-programmaleiders",
-            "description": "Teams die leverancierscommunicatie en kwartaalrapportagevoorbereiding over meerdere productlijnen coördineren."
-          },
-          "item2": {
-            "title": "Operationele complianceteams",
-            "description": "Complianceteams die de bewijsstatus willen zien zonder die handmatig samen te voegen."
-          },
-          "item3": {
-            "title": "Exportcomplianceteams",
-            "description": "Organisaties die CBAM-voorbereiding opschalen voorbij één enkele berekeningsworkflow."
-          }
-        }
-      },
-      "cta": {
-        "title": "Toegang aanvragen tot CBAM Compliance Console"
-      },
-      "category": "Operationele controle",
-      "why": {
-        "title": "Van berekeningsresultaten naar operationele CBAM-gereedheid",
-        "description": "Zodra berekeningswerk begint, hebben CBAM-teams een gestructureerd zicht nodig op bewijskwaliteit, open opvolgingen en cyclusgereedheid — zonder terug te vallen op ad-hoc tracking."
-      },
-      "outputs": {
-        "title": "Wat teams ontvangen",
-        "description": "Gestructureerde operationele outputs voor terugkerende CBAM-cycli.",
-        "items": {
-          "item1": {
-            "title": "Bewijsvolledigheidsdashboard",
-            "description": "Periodeniveau-overzicht van leveranciersbewijsstatus en open hiaten."
-          },
-          "item2": {
-            "title": "Opvolgactiewachtrij",
-            "description": "Geprioriteerde leveranciers- en interne taken gekoppeld aan rapportagescope."
-          },
-          "item3": {
-            "title": "Gereedheidssamenvatting",
-            "description": "Overdraagbaar overzicht vóór berekeningsreview en aangiftevoorbereiding."
-          }
-        }
-      },
-      "architecture": {
-        "title": "Hoe het samenwerkt met andere modules",
-        "description": "De Compliance Console is verbonden met de workflow van CBAM Calculation Engine: de leveranciers- en bewijsstatus uit de Engine wordt samen met periodegereedheid, deadlines en goedkeuringen in één overzicht gecoördineerd.",
-        "layerKey": "documentationReporting",
-        "dataStructured": "Rapportageperiode-scope, leverancierslijsten, taakeigenaarschap en gereedheidscontrolepunten",
-        "evidenceManaged": "Bewijsvolledigheidsstatus, opvolgrecords en reviewwachtrijen over CBAM-cycli",
-        "outputSupported": "Operationele gereedheidsviews en gecoördineerde overdracht naar aangiftevoorbereiding"
-      },
-      "audience": {
-        "title": "Voor teams die een CBAM-programma leiden",
-        "items": {
-          "item1": {
-            "title": "CBAM-programmaleiders",
-            "description": "Teams die leverancierscommunicatie en kwartaalrapportagevoorbereiding over meerdere productlijnen coördineren."
-          },
-          "item2": {
-            "title": "Operationele complianceteams",
-            "description": "Complianceteams die de bewijsstatus willen zien zonder die handmatig samen te voegen."
-          },
-          "item3": {
-            "title": "Exportcomplianceteams",
-            "description": "Organisaties die CBAM-voorbereiding opschalen voorbij één enkele berekeningsworkflow."
-          }
-        }
-      },
-      "name": "Operationele controle voor CBAM-bewijs en aangiftegereedheid",
-      "compliance": {
-        "title": "Hoe elke vereiste wordt ingevuld",
-        "articleLabel": "Vereiste",
-        "rows": {
-          "item1": {
-            "article": "Opvolging van leveranciersdata",
-            "behaviour": "Leverancierscommunicatie, datagaten en interne reviewtaken staan in één operationeel overzicht.",
-            "deliverable": "Opvolgactiewachtrij"
-          },
-          "item2": {
-            "article": "Volledigheid van bewijs",
-            "behaviour": "Leveranciersinzendingen, kwaliteitsmarkering en ontbrekend bewijs worden per rapportagecyclus gevolgd.",
-            "deliverable": "Bewijsvolledigheidsdashboard"
-          },
-          "item3": {
-            "article": "Kalender van de rapportagecyclus",
-            "behaviour": "Voorbereidingsmijlpalen worden gevolgd van data-intake tot aangifteklare bewijspakketten.",
-            "deliverable": "Gereedheidsoverzicht per periode"
-          },
-          "item4": {
-            "article": "Ontbrekende data",
-            "behaviour": "Hiaten worden gemarkeerd voordat ze berekeningsreview of aangiftevoorbereiding blokkeren.",
-            "deliverable": "Overdraagbare gereedheidssamenvatting vóór berekeningsreview"
-          }
-        }
       }
     },
     "ppwr": {
@@ -3542,11 +3320,11 @@
       }
     },
     "cbamAtlas": {
-      "eyebrow": "CBAM Atlas · Standaardwaarden",
-      "category": "CBAM · Standaardwaarden",
-      "title": "Bereken de ingebedde emissies van uw importportefeuille in seconden",
-      "description": "Enkelvoudige en bulkberekening van CBAM-ingebedde emissies voor importeurs met EU-standaardwaarden: 570+ GN-codes, Methode A en B, periodebanden 2026–2030.",
-      "screenshotAlt": "Arvenza CBAM Atlas-dashboard met bulktaken, ingebedde emissies per sector en de opzoeksleutel",
+      "eyebrow": "CBAM Atlas",
+      "category": "CBAM · Portefeuilleberekening",
+      "title": "Ingebedde emissies, CBAM-impact en verplichting in één werkruimte",
+      "description": "Enkelvoudige berekening en leveranciersbatch (CSV) voor ingebedde CBAM-emissies — Methode A en B, 570+ GN-codes, jaarbanden 2026–2027 en 2028–2030 — met totale CBAM-impact, ingebedde emissies en verplichting op één dashboard.",
+      "screenshotAlt": "CBAM Atlas-dashboard met totale CBAM-impact, ingebedde emissies en verplichtingsindicatoren, monitoringtrend, programmachecklist en topleveranciers naar CBAM-impact",
       "stats": {
         "ariaLabel": "Kerncijfers",
         "item1": {
@@ -3559,94 +3337,94 @@
         },
         "item3": {
           "value": "2026–2030",
-          "label": "Periodebanden"
+          "label": "Jaarbanden"
         }
       },
       "why": {
-        "title": "CBAM-blootstelling met defaultwaarden in seconden",
-        "description": "Arvenza CBAM Atlas berekent ingebedde emissies uit de verzendgegevens van de importeur met EU-standaard- en benchmarkwaarden. Elke waarde wordt opgelost op land, GN-code, productieroute en jaar; de periodeband wordt automatisch gekozen en Methode A en Methode B worden afzonderlijk toegepast. Eén zending wordt direct berekend; CSV-bestanden met duizenden rijen worden eerst voorvertoond, gevalideerd en in de berekeningshistorie van uw organisatie opgeslagen. Zodra leveranciersspecifieke data beschikbaar is, verhuist hetzelfde portfolio naar gedetailleerde berekening in Arvenza CBAM Calculation Engine."
+        "title": "Van douaneregel tot CBAM-impact",
+        "description": "CBAM Atlas bepaalt elke douaneregel aan de hand van de referentiecatalogus: benchmarks en standaardwaarden op land · GN-code · route · jaar, in de jaarband 2026–2027 of 2028–2030. Methode A gebruikt de door de leverancier opgegeven werkelijke ingebedde intensiteit; Methode B volgt het referentiepad van benchmarks en standaardwaarden. Opgeslagen berekeningen voeden één dashboard — totale CBAM-impact, totale ingebedde emissies, totale CBAM-verplichting en geschatte verplichting tegen een referentieprijs — met de monitoringtrend, topleveranciers naar CBAM-impact en concentratie per GN-hoofdstuk. Dashboardcijfers zijn informatief, geen definitieve aangiftewaarden."
       },
       "solves": {
         "items": {
-          "item1": "Importeurs willen de CBAM-kosten van hun portefeuille zien voordat werkelijke leveranciersdata binnenkomt, maar tabellen met standaardwaarden zijn versnipperd en verschillen per periode.",
-          "item2": "Land, GN-code en route handmatig koppelen over honderden zendingsregels leidt onvermijdelijk tot fouten en inconsistenties.",
-          "item3": "Als niet wordt vastgelegd met welke waardetabel, methode en periode is gerekend, zijn de resultaten later niet te verdedigen."
+          "item1": "Standaardwaarden en benchmarks verschillen per land, GN-code, route en jaarband; ze handmatig koppelen over douaneregels leidt tot fouten.",
+          "item2": "Leveranciersregels komen binnen als spreadsheets; zonder validatie per regel belanden foutieve regels ongemerkt in de totalen.",
+          "item3": "Finance- en complianceteams hebben CBAM-impact en verplichting nodig vóór de indiening, niet erna."
         }
       },
       "capabilities": {
-        "title": "Snelle, vastgelegde berekening met standaardwaarden",
-        "description": "Elke waarde wordt opgezocht op land, GN-code, productieroute en jaar; Methode A en B worden afzonderlijk toegepast en de periodeband wordt automatisch gekozen.",
+        "title": "Dashboard, berekening en referentiedata in één product",
+        "description": "Dezelfde onderdelen als in de applicatie: Dashboard, Enkelvoudige berekening, Leveranciersbatch, Werkruimte en Referentiecatalogus.",
         "items": {
           "item1": {
-            "title": "Enkelvoudige berekening",
-            "description": "Voer land, GN-code, route en hoeveelheid in; de ingebedde emissies en de gebruikte standaardwaarde verschijnen direct."
+            "title": "Monitoringtrend",
+            "description": "Import binnen de reikwijdte en ingebedde emissies per maand uit opgeslagen berekeningen; informatief, geen definitieve aangiftewaarde."
           },
           "item2": {
-            "title": "Bulkberekening via CSV",
-            "description": "Upload een zendingslijst; regels worden voorvertoond en gevalideerd, en foutloze regels worden in één taak opgeslagen."
+            "title": "Programmachecklist",
+            "description": "Een gecontroleerde volgorde: referentiecatalogus verifiëren, voorbeeldregel testen, resultaatoverzicht bekijken, bulk-CSV-verwerking uitvoeren."
           },
           "item3": {
-            "title": "570+ GN-codes",
-            "description": "Tabellen met standaardwaarden voor ijzer en staal, aluminium, cement, kunstmest, waterstof en elektriciteit op één plek."
+            "title": "Topleveranciers naar CBAM-impact",
+            "description": "Leveranciers gerangschikt naar aandeel in de massa binnen de reikwijdte op opgeslagen regels, naast de concentratie per GN-hoofdstuk."
           },
           "item4": {
-            "title": "Opzoeking met sleutel",
-            "description": "Elke waarde wordt gevonden op land · GN-code · route · jaar; regels zonder match worden duidelijk gemarkeerd."
+            "title": "Enkelvoudige berekening",
+            "description": "Eén douaneregel met GN-code, land van oorsprong, route, methode en hoeveelheid; het resultaat toont de gebruikte referentiewaarden, ingebedde emissies, netto certificaten en geschatte CBAM-kosten."
           },
           "item5": {
-            "title": "Methode A en Methode B",
-            "description": "Beide berekeningsmethoden worden apart toegepast en elk resultaat legt vast welke methode is gebruikt."
+            "title": "Leveranciersbatch (CSV)",
+            "description": "Upload een UTF-8-CSV op basis van het downloadbare sjabloon; elke regel wordt gevalideerd, problemen worden per leverancier gegroepeerd en geldige regels worden als batchtaak opgeslagen en verwerkt."
           },
           "item6": {
-            "title": "Periodebanden",
-            "description": "Waarden voor de perioden 2026–2027 en 2028–2030 worden automatisch gekozen op basis van het berekeningsjaar."
+            "title": "Methode A en B",
+            "description": "Methode A gebruikt de door de leverancier opgegeven werkelijke ingebedde intensiteit; Methode B bepaalt benchmarks en standaardwaarden. Elk resultaat legt de methode vast."
           },
           "item7": {
-            "title": "Berekeningshistorie",
-            "description": "Elke berekening wordt voor uw organisatie bewaard, zodat traceerbaar blijft wie wat wanneer en met welke data berekende."
+            "title": "Standaardwaarden op sleutel",
+            "description": "Opzoeken op land · GN-code · route · jaar over 570+ GN-codes, met de jaarband afgeleid van het rapportagejaar; combinaties zonder match worden gemarkeerd."
           },
           "item8": {
-            "title": "Beheer van referentiedata",
-            "description": "Tabellen met standaardwaarden en benchmarks worden controleerbaar geïmporteerd uit het bronwerkboek."
+            "title": "Referentiecatalogus en werkruimte",
+            "description": "GN-codes, benchmarks, standaardwaarden, routes en aliassen met dekking en importaudit; opgeslagen berekeningen blijven in de werkruimte van uw organisatie."
           }
         }
       },
       "workflow": {
-        "title": "Van zendingslijst tot vastgelegd resultaat",
-        "description": "Voer data in of upload een CSV; na voorvertoning en validatie worden resultaten met methode en periode opgeslagen.",
+        "title": "Vier stappen van referentiedata tot dashboard",
+        "description": "Dezelfde volgorde als de programmachecklist in CBAM Atlas.",
         "steps": {
           "step1": {
-            "title": "Voer de data in",
-            "description": "Voer één zending in via het formulier of upload de hele lijst als CSV."
+            "title": "Referentiecatalogus verifiëren",
+            "description": "GN-codes, benchmarks, standaardwaarden en routes voor uw rapportagejaar."
           },
           "step2": {
-            "title": "Bekijk de voorvertoning",
-            "description": "Regels worden gekoppeld aan de waardetabel; een ontbrekende GN-code of route is direct zichtbaar."
+            "title": "Voorbeeldregel testen",
+            "description": "Voer een enkelvoudige berekening uit met Methode A of B, de juiste jaarband en standaardsleutels."
           },
           "step3": {
-            "title": "Bereken",
-            "description": "Ingebedde emissies worden per regel berekend met de juiste periodeband en methode."
+            "title": "Leveranciersbatch uitvoeren",
+            "description": "Upload de CSV, valideer elke regel, bekijk de leveranciersimpact en sla de batch op voor verwerking."
           },
           "step4": {
-            "title": "Sla op",
-            "description": "Resultaten gaan naar de berekeningshistorie en portefeuilletotalen verschijnen op het dashboard."
+            "title": "Resultaatoverzicht lezen",
+            "description": "Totale CBAM-impact, ingebedde emissies en verplichting, met trend- en leveranciersweergaven vóór de indiening."
           }
         }
       },
       "audience": {
-        "title": "Voor teams die een importportefeuille beheren",
+        "title": "Voor teams die CBAM-kosten dragen",
         "items": {
           "item1": {
             "title": "EU-importeurs van CBAM-goederen"
           },
           "item2": {
-            "title": "Inkoop- en financeteams die snel inzicht in portefeuillekosten nodig hebben"
+            "title": "Toegelaten CBAM-aangevers"
           },
           "item3": {
-            "title": "Indirecte douanevertegenwoordigers die veel zendingen voor hun klanten beoordelen"
+            "title": "Inkoop- en financeteams die CBAM-impact per leverancier volgen"
           },
           "item4": {
-            "title": "Complianceteams die een eerste beoordeling maken voordat leveranciersdata binnenkomt"
+            "title": "Complianceteams die de dekking vóór indiening controleren"
           }
         }
       },
@@ -3654,16 +3432,16 @@
         "title": "Wat uw team krijgt",
         "items": {
           "item1": {
-            "title": "Ingebedde emissies per regel, met vastgelegde methode en periode"
+            "title": "Ingebedde emissies per regel, met vastgelegde methode en jaarband"
           },
           "item2": {
-            "title": "Portefeuilletotalen per sector en GN-code"
+            "title": "Netto certificaten en geschatte CBAM-kosten bij elke opgeslagen berekening"
           },
           "item3": {
-            "title": "Bulktaken bewaard met hun validatieresultaten"
+            "title": "Totale CBAM-impact, ingebedde emissies en verplichting op één dashboard"
           },
           "item4": {
-            "title": "Een traceerbare berekeningshistorie per organisatie"
+            "title": "Een volledig activiteitenlogboek van opgeslagen berekeningen voor uw organisatie"
           }
         }
       },
@@ -3676,23 +3454,28 @@
         "rows": {
           "item1": {
             "article": "EU-standaardwaarden",
-            "behaviour": "Elke waarde wordt gevonden op land · GN-code · route · jaar; regels zonder match worden duidelijk gemarkeerd.",
-            "deliverable": "Resultaten vastgelegd met de gebruikte standaardwaarde"
+            "behaviour": "Opzoeken op land · GN-code · route · jaar; combinaties zonder match worden gemarkeerd.",
+            "deliverable": "Resultaten met de gebruikte referentiewaarden"
           },
           "item2": {
             "article": "Berekeningsmethode",
-            "behaviour": "Methode A en Methode B worden apart toegepast en elk resultaat legt vast welke methode is gebruikt.",
-            "deliverable": "Ingebedde emissies per regel, met vastgelegde methode en periode"
+            "behaviour": "Methode A op door de leverancier opgegeven werkelijke data, Methode B op benchmarks en standaardwaarden.",
+            "deliverable": "Methode vastgelegd bij elk resultaat"
           },
           "item3": {
-            "article": "Periodebanden",
-            "behaviour": "Waarden voor 2026–2027 en 2028–2030 worden automatisch gekozen op basis van het berekeningsjaar.",
-            "deliverable": "Portefeuilletotalen per sector en GN-code"
+            "article": "Jaarbanden",
+            "behaviour": "2026–2027 of 2028–2030 gekozen op basis van het rapportagejaar.",
+            "deliverable": "Jaarband vastgelegd bij elk resultaat"
           },
           "item4": {
+            "article": "Certificaten en kosten",
+            "behaviour": "Netto certificaten en geschatte CBAM-kosten per opgeslagen berekening; geschatte verplichting tegen een getoonde referentieprijs, uitsluitend informatief.",
+            "deliverable": "Verplichtingsindicatoren op het dashboard"
+          },
+          "item5": {
             "article": "Traceerbaarheid",
-            "behaviour": "Elke berekening wordt voor uw organisatie bewaard; referentietabellen worden controleerbaar geïmporteerd uit het bronwerkboek.",
-            "deliverable": "Een traceerbare berekeningshistorie per organisatie"
+            "behaviour": "Opgeslagen berekeningen per organisatie bewaard; imports van referentiedata geaudit in de catalogus.",
+            "deliverable": "Volledig activiteitenlogboek"
           }
         }
       }
@@ -4099,21 +3882,27 @@
     },
     "cbam": {
       "eyebrow": "CBAM · (EU) 2023/956",
-      "title": "Berekenen, vooruitzien, beheren",
-      "description": "Drie producten voor de drie taken in de CBAM-cyclus: berekenen met leveranciersdata, vooruitzien met EU-standaardwaarden en de rapportageperiode aansturen.",
+      "title": "Rekenen per installatie, de hele portefeuille in beeld",
+      "description": "Twee producten voor één CBAM-programma. CBAM Calculation Engine gaat van leveranciersdata naar SEE per installatie en de voorbereiding van de aangifte; CBAM Atlas berekent ingebedde emissies per regel of in leveranciersbatches en toont CBAM-impact en verplichting op één dashboard.",
       "cta": "Product bekijken",
       "items": {
         "cbamCalc": {
-          "verb": "Berekenen",
-          "description": "Van leveranciersverklaringen tot SEE per installatie en proces, en voorbereiding van de jaarlijkse aangifte in secties A–I — met momentopname en hash van referentiedata bij elk resultaat."
+          "verb": "Berekening per installatie",
+          "description": "Van leveranciersverklaringen tot ingebedde emissies per installatie en proces, klaar voor de jaarlijkse CBAM-aangifte.",
+          "points": {
+            "item1": "Werkelijke data, alleen elektriciteit en Bijlage IV voor precursoren",
+            "item2": "Directe, indirecte en totale SEE per installatie en proces",
+            "item3": "Voorbereiding van de aangifte in secties A–I, met momentopname en hash van referentiedata bij elk resultaat"
+          }
         },
         "cbamAtlas": {
-          "verb": "Vooruitzien",
-          "description": "Enkelvoudige en bulkberekening van ingebedde emissies met EU-standaardwaarden; Methode A en B, periodebanden 2026–2030."
-        },
-        "cbamComplianceConsole": {
-          "verb": "Beheren",
-          "description": "Bewijsstatus, leveranciersopvolging en periodegereedheid in één overzicht."
+          "verb": "Portefeuilleberekening en CBAM-impact",
+          "description": "Douaneregels één voor één of in leveranciersbatches, bepaald met EU-standaardwaarden en benchmarks — met CBAM-impact en verplichting op één dashboard.",
+          "points": {
+            "item1": "Enkelvoudige berekening en leveranciersbatch (CSV); Methode A en B",
+            "item2": "Standaardwaarden op land · GN-code · route · jaar over 570+ GN-codes",
+            "item3": "Dashboard: totale CBAM-impact, ingebedde emissies, verplichting, topleveranciers en concentratie per GN-hoofdstuk"
+          }
         }
       }
     },
@@ -4190,8 +3979,8 @@
         },
         "row3": {
           "article": "EU-standaardwaarden",
-          "behaviour": "Opzoeking op land · GN-code · route · jaar; Methode A en B apart toegepast; periodebanden 2026–2027 en 2028–2030.",
-          "deliverable": "Ingebedde emissies met vastgelegde methode en periode"
+          "behaviour": "Opzoeken op land · GN-code · route · jaar; Methode A op werkelijke leveranciersdata, Methode B op benchmarks en standaardwaarden; jaarbanden 2026–2027 en 2028–2030.",
+          "deliverable": "Ingebedde emissies met vastgelegde methode en jaarband"
         },
         "row4": {
           "article": "Geolocatie en peildatum 31.12.2020",

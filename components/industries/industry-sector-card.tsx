@@ -16,7 +16,7 @@ type IndustryKey = IndustrySectorKey;
 
 type ProductKey =
   | "cbamEngine"
-  | "cbamConsole"
+  | "cbamAtlas"
   | "ppwr"
   | "dpp"
   | "agriClimate"
@@ -28,7 +28,7 @@ const WORKFLOW_KEYS = ["step1", "step2", "step3"] as const;
 
 const PRODUCT_HREF = {
   cbamEngine: "/platform/cbam",
-  cbamConsole: "/platform/cbam-console",
+  cbamAtlas: "/platform/cbam-atlas",
   ppwr: "/platform/ppwr",
   dpp: "/platform/digital-product-passport",
   agriClimate: "/platform/agri-climate",

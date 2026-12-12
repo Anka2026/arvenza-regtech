@@ -80,8 +80,8 @@ const COPY = {
         declare: {
           title: "Beyan et",
           description:
-            "A–I bölümleriyle yıllık beyan hazırlığı; kanıt durumu, tedarikçi takibi ve dönem takvimi CBAM Compliance Console'da tek ekranda.",
-          alt: "CBAM Compliance Console panosu",
+            "A–I bölümleriyle yıllık beyan hazırlığı CBAM Calculation Engine'de. Beyan öncesinde CBAM Atlas; toplam CBAM etkisini, gömülü emisyonu, CBAM yükümlülüğünü ve tahmini yükümlülüğü tek kontrol panelinde gösterir.",
+          alt: "CBAM Atlas kontrol paneli: toplam CBAM etkisi, gömülü emisyon ve yükümlülük göstergeleri, izleme eğilimi ve CBAM etkisine göre tedarikçiler",
         },
       },
     },
@@ -128,10 +128,6 @@ const COPY = {
             verb: "Öngör",
             description:
               "AB varsayılan değerleriyle tekli ve toplu gömülü emisyon hesabı; Yöntem A ve B, 2026–2030 dönem bantları.",
-          },
-          cbamComplianceConsole: {
-            verb: "Yönet",
-            description: "Kanıt durumu, tedarikçi takibi ve dönem hazırlığı tek ekranda.",
           },
         },
       },
@@ -235,7 +231,7 @@ const COPY = {
     "metadata.solutions": {
       title: "Arvenza RegTech Çözümleri | CBAM, EUDR, DPP ve PPWR",
       description:
-        "Mevzuat maddesinden denetime hazır kanıta: CBAM Calculation Engine, CBAM Atlas, CBAM Compliance Console, EUDR, Digital Product Passport ve PPWR platformları.",
+        "Mevzuat maddesinden denetime hazır kanıta: CBAM Calculation Engine, CBAM Atlas, EUDR, Digital Product Passport ve PPWR platformları.",
     },
     "platformModules.shared.backToSolutions": "Çözümlere dön",
     "platformModules.shared.allSolutions": "Tüm çözümler",
@@ -360,32 +356,6 @@ const COPY = {
           "İzlenebilirlik",
           "Her hesap kuruluşunuz adına saklanır; referans tablolar kaynak çalışma kitabından denetlenebilir biçimde içe aktarılır.",
           "Kuruluş bazında izlenebilir hesaplama geçmişi",
-        ],
-      ]),
-    },
-    "platformModules.cbamComplianceConsole.compliance": {
-      title: "Hangi gerekliliği nasıl karşılar",
-      articleLabel: "Gereklilik",
-      rows: rows([
-        [
-          "Tedarikçi verisinin takibi",
-          "Dönem ve tedarikçi bazında iletişim, yanıt ve açık veri talepleri izlenir.",
-          "Takip eylem kuyruğu",
-        ],
-        [
-          "Kanıt tamlığı",
-          "Gönderim kalitesi, tamlık işaretleme ve eksik kanıtlar döngüler genelinde izlenir.",
-          "Kanıt tamlığı panosu",
-        ],
-        [
-          "Raporlama dönemi takvimi",
-          "Raporlama dönemi kilometre taşları ve beyan penceresi hazırlık takvimi görünür.",
-          "Dönem bazlı hazırlık görünümü",
-        ],
-        [
-          "Eksik veri",
-          "Boşluklar, hesaplama incelemesini veya beyan hazırlığını engellemeden önce vurgulanır.",
-          "Hesaplama incelemesi öncesi devredilebilir hazırlık özeti",
         ],
       ]),
     },
@@ -540,8 +510,8 @@ const COPY = {
         declare: {
           title: "Declare",
           description:
-            "Annual declaration preparation across sections A–I; evidence status, supplier follow-up and the period calendar in one view in CBAM Compliance Console.",
-          alt: "CBAM Compliance Console dashboard",
+            "Annual declaration preparation across sections A–I in CBAM Calculation Engine. Ahead of submission, CBAM Atlas shows total CBAM impact, embedded emissions, CBAM liability and estimated liability on one dashboard.",
+          alt: "CBAM Atlas dashboard with total CBAM impact, embedded emissions and liability indicators, monitoring trend and top suppliers by CBAM impact",
         },
       },
     },
@@ -588,10 +558,6 @@ const COPY = {
             verb: "Anticipate",
             description:
               "Single and bulk embedded emissions calculation with EU default values; Methods A and B, 2026–2030 period bands.",
-          },
-          cbamComplianceConsole: {
-            verb: "Manage",
-            description: "Evidence status, supplier follow-up and period readiness in one view.",
           },
         },
       },
@@ -696,7 +662,7 @@ const COPY = {
     "metadata.solutions": {
       title: "Arvenza RegTech Solutions | CBAM, EUDR, DPP and PPWR",
       description:
-        "From regulatory article to audit-ready evidence: CBAM Calculation Engine, CBAM Atlas, CBAM Compliance Console, EUDR, Digital Product Passport and PPWR platforms.",
+        "From regulatory article to audit-ready evidence: CBAM Calculation Engine, CBAM Atlas, EUDR, Digital Product Passport and PPWR platforms.",
     },
     "platformModules.shared.backToSolutions": "Back to solutions",
     "platformModules.shared.allSolutions": "All solutions",
@@ -821,32 +787,6 @@ const COPY = {
           "Traceability",
           "Every calculation is stored for your organisation; reference tables are imported from the source workbook in an auditable way.",
           "A traceable calculation history per organisation",
-        ],
-      ]),
-    },
-    "platformModules.cbamComplianceConsole.compliance": {
-      title: "How it meets each requirement",
-      articleLabel: "Requirement",
-      rows: rows([
-        [
-          "Supplier data follow-up",
-          "Supplier outreach, data gaps and internal review tasks are organised in one operational view.",
-          "Follow-up action queue",
-        ],
-        [
-          "Evidence completeness",
-          "Supplier submissions, quality marking and missing evidence are tracked across reporting cycles.",
-          "Evidence completeness dashboard",
-        ],
-        [
-          "Reporting-cycle calendar",
-          "Preparation milestones are monitored from data intake through declaration-ready evidence packaging.",
-          "Period-level readiness view",
-        ],
-        [
-          "Missing data",
-          "Gaps are highlighted before they block calculation review or declaration preparation.",
-          "Handoff-ready readiness summary before calculation review",
         ],
       ]),
     },
@@ -1001,8 +941,8 @@ const COPY = {
         declare: {
           title: "Aangeven",
           description:
-            "Voorbereiding van de jaarlijkse aangifte in secties A–I; bewijsstatus, leveranciersopvolging en periodekalender in één overzicht in CBAM Compliance Console.",
-          alt: "CBAM Compliance Console dashboard",
+            "Voorbereiding van de jaarlijkse aangifte in secties A–I in CBAM Calculation Engine. Vóór indiening toont CBAM Atlas totale CBAM-impact, ingebedde emissies, CBAM-verplichting en geschatte verplichting op één dashboard.",
+          alt: "CBAM Atlas-dashboard met totale CBAM-impact, ingebedde emissies en verplichtingsindicatoren, monitoringtrend en topleveranciers naar CBAM-impact",
         },
       },
     },
@@ -1049,10 +989,6 @@ const COPY = {
             verb: "Vooruitzien",
             description:
               "Enkelvoudige en bulkberekening van ingebedde emissies met EU-standaardwaarden; Methode A en B, periodebanden 2026–2030.",
-          },
-          cbamComplianceConsole: {
-            verb: "Beheren",
-            description: "Bewijsstatus, leveranciersopvolging en periodegereedheid in één overzicht.",
           },
         },
       },
@@ -1157,7 +1093,7 @@ const COPY = {
     "metadata.solutions": {
       title: "Arvenza RegTech-oplossingen | CBAM, EUDR, DPP en PPWR",
       description:
-        "Van wetsartikel tot auditklaar bewijs: CBAM Calculation Engine, CBAM Atlas, CBAM Compliance Console, EUDR, Digital Product Passport en PPWR-platforms.",
+        "Van wetsartikel tot auditklaar bewijs: CBAM Calculation Engine, CBAM Atlas, EUDR, Digital Product Passport en PPWR-platforms.",
     },
     "platformModules.shared.backToSolutions": "Terug naar oplossingen",
     "platformModules.shared.allSolutions": "Alle oplossingen",
@@ -1282,32 +1218,6 @@ const COPY = {
           "Traceerbaarheid",
           "Elke berekening wordt voor uw organisatie bewaard; referentietabellen worden controleerbaar geïmporteerd uit het bronwerkboek.",
           "Een traceerbare berekeningshistorie per organisatie",
-        ],
-      ]),
-    },
-    "platformModules.cbamComplianceConsole.compliance": {
-      title: "Hoe elke vereiste wordt ingevuld",
-      articleLabel: "Vereiste",
-      rows: rows([
-        [
-          "Opvolging van leveranciersdata",
-          "Leverancierscommunicatie, datagaten en interne reviewtaken staan in één operationeel overzicht.",
-          "Opvolgactiewachtrij",
-        ],
-        [
-          "Volledigheid van bewijs",
-          "Leveranciersinzendingen, kwaliteitsmarkering en ontbrekend bewijs worden per rapportagecyclus gevolgd.",
-          "Bewijsvolledigheidsdashboard",
-        ],
-        [
-          "Kalender van de rapportagecyclus",
-          "Voorbereidingsmijlpalen worden gevolgd van data-intake tot aangifteklare bewijspakketten.",
-          "Gereedheidsoverzicht per periode",
-        ],
-        [
-          "Ontbrekende data",
-          "Hiaten worden gemarkeerd voordat ze berekeningsreview of aangiftevoorbereiding blokkeren.",
-          "Overdraagbare gereedheidssamenvatting vóór berekeningsreview",
         ],
       ]),
     },

@@ -126,37 +126,28 @@ for (const locale of LOCALES) {
 
   if (locale === "en") {
     d.solutionsPage.solutions.cbamWorkflows.cta = "Explore CBAM Calculation Engine";
-    d.solutionsPage.solutions.cbamConsole.cta = "Request early access";
     d.solutionsPage.solutions.ppwr.cta = "Request early access";
     d.solutionsPage.solutions.agriClimate.cta = "Request early access";
     d.solutionsPage.solutions.eudr.cta = "Follow roadmap";
     d.solutionsPage.solutions.dpp.cta = "Follow roadmap";
     d.metadata.platformModules.ppwr.title =
       "PPWR / Packaging Compliance | Packaging Data and Supplier Evidence";
-    d.metadata.platformModules.cbamComplianceConsole.title =
-      "CBAM Compliance Console | Evidence and Reporting Readiness";
   } else if (locale === "tr") {
     d.solutionsPage.solutions.cbamWorkflows.cta = "CBAM Calculation Engine'i İnceleyin";
-    d.solutionsPage.solutions.cbamConsole.cta = "Erken Erişim Talep Edin";
     d.solutionsPage.solutions.ppwr.cta = "Erken Erişim Talep Edin";
     d.solutionsPage.solutions.agriClimate.cta = "Erken Erişim Talep Edin";
     d.solutionsPage.solutions.eudr.cta = "Yol Haritasını Takip Edin";
     d.solutionsPage.solutions.dpp.cta = "Yol Haritasını Takip Edin";
     d.metadata.platformModules.ppwr.title =
       "PPWR / Ambalaj Uyumu | Ambalaj Verisi ve Tedarikçi Kanıtı";
-    d.metadata.platformModules.cbamComplianceConsole.title =
-      "CBAM Compliance Console | Kanıt ve Raporlama Hazırlığı";
   } else {
     d.solutionsPage.solutions.cbamWorkflows.cta = "CBAM Calculation Engine bekijken";
-    d.solutionsPage.solutions.cbamConsole.cta = "Vroege toegang aanvragen";
     d.solutionsPage.solutions.ppwr.cta = "Vroege toegang aanvragen";
     d.solutionsPage.solutions.agriClimate.cta = "Vroege toegang aanvragen";
     d.solutionsPage.solutions.eudr.cta = "Roadmap volgen";
     d.solutionsPage.solutions.dpp.cta = "Roadmap volgen";
     d.metadata.platformModules.ppwr.title =
       "PPWR / Packaging Compliance | Verpakkingsdata en leveranciersbewijs";
-    d.metadata.platformModules.cbamComplianceConsole.title =
-      "CBAM Compliance Console | Bewijs- en rapportagegereedheid";
   }
 
   save(bundle);

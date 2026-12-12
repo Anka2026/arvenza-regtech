@@ -14,7 +14,8 @@ const TEMPLATE_CROPS: CropSet = {
   table: { x: 0.18, y: 0.645, w: 0.53, h: 0.35 },
 };
 
-const CONSOLE_CROPS: CropSet = {
+/** CBAM Atlas dashboard (1578×853): monitoring trend · program checklist · top suppliers by CBAM impact. */
+const ATLAS_CROPS: CropSet = {
   primary: { x: 0.135, y: 0.3, w: 0.515, h: 0.36 },
   side: { x: 0.65, y: 0.3, w: 0.345, h: 0.36 },
   table: { x: 0.135, y: 0.68, w: 0.43, h: 0.32 },
@@ -39,7 +40,7 @@ export function ModuleDetailPanels({ moduleKey, i18nKey }: { moduleKey: Platform
   const src = resolveModuleScreenshotPath(moduleKey, locale);
   if (!src) return null;
 
-  const crops = moduleKey === "cbamComplianceConsole" ? CONSOLE_CROPS : TEMPLATE_CROPS;
+  const crops = moduleKey === "cbamAtlas" ? ATLAS_CROPS : TEMPLATE_CROPS;
   const alt = t.has("screenshotAlt") ? t("screenshotAlt") : "";
   const [first, second, third] = DETAIL_KEYS;
 

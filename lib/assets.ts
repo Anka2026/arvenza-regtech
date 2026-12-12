@@ -16,10 +16,9 @@ export const CBAM_PRODUCT_SCREENSHOT =
 /** Native size of screenshot masters that are not the standard 2400×1500 */
 const SCREENSHOT_DIMENSIONS: Record<string, { width: number; height: number }> = {
   [CBAM_PRODUCT_SCREENSHOT]: { width: 1672, height: 941 },
-  "/assets/screenshots/cbam-console/dashboard.webp": { width: 1578, height: 853 },
-  "/assets/screenshots/cbam-console/dashboard-en.webp": { width: 1578, height: 853 },
-  "/assets/screenshots/cbam-console/dashboard-tr.webp": { width: 1578, height: 853 },
-  "/assets/screenshots/cbam-console/dashboard-nl.webp": { width: 1578, height: 853 },
+  "/assets/screenshots/cbam-atlas/dashboard-en.webp": { width: 1578, height: 853 },
+  "/assets/screenshots/cbam-atlas/dashboard-tr.webp": { width: 1578, height: 853 },
+  "/assets/screenshots/cbam-atlas/dashboard-nl.webp": { width: 1578, height: 853 },
 };
 
 export function screenshotDimensions(src: string): { width: number; height: number } {
@@ -66,7 +65,7 @@ export const CBAM_SCREENSHOT_FOCUS: Record<
 
 export const SCREENSHOTS = {
   cbamEngine: CBAM_PRODUCT_SCREENSHOT,
-  cbamConsole: "/assets/screenshots/cbam-console/dashboard.webp",
+  cbamAtlas: "/assets/screenshots/cbam-atlas/dashboard-en.webp",
   cbamProduct: CBAM_PRODUCT_SCREENSHOT,
   eudr: "/assets/screenshots/eudr/dashboard-en.webp",
   ppwr: "/assets/screenshots/ppwr/dashboard-en.webp",
@@ -78,7 +77,7 @@ export const PLATFORM_HERO_SCREENSHOT = CBAM_PRODUCT_SCREENSHOT;
 
 export type ModuleKey =
   | "cbamCalc"
-  | "cbamConsole"
+  | "cbamAtlas"
   | "eudr"
   | "ppwr"
   | "dpp"
@@ -88,7 +87,7 @@ export type ModuleScreenshotKey = ModuleKey;
 
 export const MODULE_SCREENSHOTS: Record<ModuleKey, string> = {
   cbamCalc: CBAM_PRODUCT_SCREENSHOT,
-  cbamConsole: SCREENSHOTS.cbamConsole,
+  cbamAtlas: SCREENSHOTS.cbamAtlas,
   eudr: SCREENSHOTS.eudr,
   ppwr: SCREENSHOTS.ppwr,
   dpp: SCREENSHOTS.dpp,
@@ -97,7 +96,7 @@ export const MODULE_SCREENSHOTS: Record<ModuleKey, string> = {
 
 export const MODULE_KEYS: ModuleKey[] = [
   "cbamCalc",
-  "cbamConsole",
+  "cbamAtlas",
   "eudr",
   "ppwr",
   "dpp",
@@ -118,7 +117,6 @@ export type CbamJourneyStepKey = (typeof CBAM_JOURNEY_STEP_KEYS)[number];
 
 /** Platform roadmap modules — CBAM Calculation Engine is separate (ready core product) */
 export const ROADMAP_MODULE_CONFIG = [
-  { key: "cbamComplianceConsole", status: "pilot" as const },
   { key: "ppwr", status: "pilot" as const },
   { key: "agriClimate", status: "pilot" as const },
   { key: "eudr", status: "comingSoon" as const },

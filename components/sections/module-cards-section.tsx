@@ -11,7 +11,7 @@ import { MODULE_KEYS, type ModuleKey } from "@/lib/assets";
 import { legacyModuleHref } from "@/lib/platform-modules";
 import {
   Calculator,
-  LayoutDashboard,
+  Globe2,
   TreePine,
   Package,
   Fingerprint,
@@ -21,7 +21,7 @@ import {
 
 const moduleIcons: Record<ModuleKey, typeof Calculator> = {
   cbamCalc: Calculator,
-  cbamConsole: LayoutDashboard,
+  cbamAtlas: Globe2,
   eudr: TreePine,
   ppwr: Package,
   dpp: Fingerprint,
