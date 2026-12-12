@@ -39,17 +39,34 @@ export function FadeIn({
     if (node.getBoundingClientRect().top < window.innerHeight * 0.92) return;
 
     setState("pending");
+    let done = false;
+    const reveal = () => {
+      if (done) return;
+      done = true;
+      setState("shown");
+      observer.disconnect();
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("hashchange", onScroll);
+    };
+    // Anchor jumps can carry a block from below the fold to above the viewport without ever intersecting
+    const onScroll = () => {
+      if (node.getBoundingClientRect().top < window.innerHeight) reveal();
+    };
     const observer = new IntersectionObserver(
       (entries) => {
-        if (entries.some((entry) => entry.isIntersecting)) {
-          setState("shown");
-          observer.disconnect();
-        }
+        if (entries.some((entry) => entry.isIntersecting)) reveal();
       },
       { rootMargin: "0px 0px -8% 0px" }
     );
     observer.observe(node);
-    return () => observer.disconnect();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("hashchange", onScroll);
+    return () => {
+      done = true;
+      observer.disconnect();
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("hashchange", onScroll);
+    };
   }, [immediate, staticReveal]);
 
   if (staticReveal) {
