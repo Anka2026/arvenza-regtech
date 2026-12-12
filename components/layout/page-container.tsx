@@ -29,6 +29,8 @@ interface FullBleedSectionProps {
   className?: string;
   id?: string;
   ariaLabelledby?: string;
+  /** Page heroes: the orbit motif follows the pointer anywhere inside the section. */
+  parallaxScope?: boolean;
 }
 
 export function FullBleedSection({
@@ -36,11 +38,13 @@ export function FullBleedSection({
   className,
   id,
   ariaLabelledby,
+  parallaxScope = false,
 }: FullBleedSectionProps) {
   return (
     <section
       id={id}
       aria-labelledby={ariaLabelledby}
+      data-parallax-scope={parallaxScope || undefined}
       className={cn("relative isolate w-full overflow-hidden", className)}
     >
       {children}

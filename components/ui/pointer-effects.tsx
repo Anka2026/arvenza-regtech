@@ -19,6 +19,21 @@ export const SPOTLIGHT_SELECTOR = [
 ].join(",");
 
 const PARALLAX_SELECTOR = "[data-parallax]";
+/** Hero sections: the orbit motif drifts with the cursor anywhere inside the hero. */
+const PARALLAX_SCOPE_SELECTOR = "[data-parallax-scope]";
+
+function setPointerVars(el: HTMLElement, event: PointerEvent, prefix: "p" | "scope-p") {
+  const rect = el.getBoundingClientRect();
+  const x = ((event.clientX - rect.left) / rect.width - 0.5) * 2;
+  const y = ((event.clientY - rect.top) / rect.height - 0.5) * 2;
+  el.style.setProperty(`--${prefix}x`, x.toFixed(3));
+  el.style.setProperty(`--${prefix}y`, y.toFixed(3));
+}
+
+function resetPointerVars(el: HTMLElement, prefix: "p" | "scope-p") {
+  el.style.setProperty(`--${prefix}x`, "0");
+  el.style.setProperty(`--${prefix}y`, "0");
+}
 
 /** Feeds cursor position into CSS vars for card spotlights and hero parallax. */
 export function PointerEffects() {
@@ -28,6 +43,7 @@ export function PointerEffects() {
     let frame = 0;
     let lastEvent: PointerEvent | null = null;
     let parallaxEl: HTMLElement | null = null;
+    let scopeEl: HTMLElement | null = null;
 
     const apply = () => {
       frame = 0;
@@ -42,18 +58,14 @@ export function PointerEffects() {
       }
 
       const stage = event.target.closest<HTMLElement>(PARALLAX_SELECTOR);
-      if (parallaxEl && parallaxEl !== stage) {
-        parallaxEl.style.setProperty("--px", "0");
-        parallaxEl.style.setProperty("--py", "0");
-      }
+      if (parallaxEl && parallaxEl !== stage) resetPointerVars(parallaxEl, "p");
       parallaxEl = stage;
-      if (stage) {
-        const rect = stage.getBoundingClientRect();
-        const px = ((event.clientX - rect.left) / rect.width - 0.5) * 2;
-        const py = ((event.clientY - rect.top) / rect.height - 0.5) * 2;
-        stage.style.setProperty("--px", px.toFixed(3));
-        stage.style.setProperty("--py", py.toFixed(3));
-      }
+      if (stage) setPointerVars(stage, event, "p");
+
+      const scope = event.target.closest<HTMLElement>(PARALLAX_SCOPE_SELECTOR);
+      if (scopeEl && scopeEl !== scope) resetPointerVars(scopeEl, "scope-p");
+      scopeEl = scope;
+      if (scope) setPointerVars(scope, event, "scope-p");
     };
 
     const onMove = (event: PointerEvent) => {
