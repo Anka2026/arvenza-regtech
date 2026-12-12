@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { buttonVariants } from "@/components/ui/button";
 import { FadeIn } from "@/components/ui/fade-in";
+import { OrbitWaveMotif } from "@/components/home/orbit-wave-motif";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
 import { cn } from "@/lib/utils";
 
@@ -12,9 +13,14 @@ export function CtaSection() {
 
   return (
     <FullBleedSection ariaLabelledby="cta-heading" className="section-light home-section-compact page-end-cap">
+      <OrbitWaveMotif variant="cta" orbitAlign="center" showOrbit={false} />
       <PageContainer className="section-content">
         <FadeIn>
-          <div className="relative overflow-hidden rounded-[1.75rem] premium-cta-band px-6 py-10 sm:px-9 sm:py-12 lg:px-12 lg:py-14">
+          <div className="relative overflow-hidden rounded-[1.75rem] premium-cta-band px-6 py-8 sm:px-9 sm:py-9 lg:px-12 lg:py-10">
+            <div
+              className="pointer-events-none absolute -bottom-24 left-1/2 h-64 w-[120%] -translate-x-1/2 rounded-full bg-white/10 blur-3xl motion-reduce:animate-none animate-[glow-pulse_8s_ease-in-out_infinite]"
+              aria-hidden="true"
+            />
             <div className="relative z-10 mx-auto max-w-3xl text-center">
               <h2
                 id="cta-heading"
@@ -22,7 +28,7 @@ export function CtaSection() {
               >
                 {t("title")}
               </h2>
-              <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+              <div className="mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <Link
                   href="/demo"
                   className={cn(
@@ -33,10 +39,13 @@ export function CtaSection() {
                   {t("primary")}
                 </Link>
                 <Link
-                  href="/resources/cbam-cn-scope-checker"
-                  className={cn(buttonVariants({ variant: "inverse", size: "lg" }), "w-full sm:w-auto")}
+                  href="/platform/cbam"
+                  className={cn(
+                    buttonVariants({ variant: "accent-outline", size: "lg" }),
+                    "w-full border-white/40 bg-transparent text-white hover:bg-white/10 sm:w-auto"
+                  )}
                 >
-                  {t("checker")}
+                  {t("secondary")}
                 </Link>
               </div>
             </div>

@@ -1,61 +1,99 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Check } from "lucide-react";
 import { Link } from "@/i18n/routing";
+import { FileCheck, GitBranch, Scale, Users } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
-import { CbamSignatureVisual } from "@/components/ui/cbam-signature-visual";
+import { HeroProductStage } from "@/components/home/hero-product-stage";
+import { SectionWaveEdge } from "@/components/home/orbit-wave-motif";
 import { FadeIn } from "@/components/ui/fade-in";
-import { AccentTitle, TheaterHero } from "@/components/ui/theater-hero";
+import { HeroBackdrop, plainTitle } from "@/components/ui/premium-hero";
+import { PageContainer } from "@/components/layout/page-container";
 import { cn } from "@/lib/utils";
 
-const FACT_KEYS = ["item1", "item2", "item3"] as const;
+const signalKeys = ["regulatory", "supplierEvidence", "declarationReady", "workflow"] as const;
+const signalIcons = [Scale, Users, FileCheck, GitBranch] as const;
 
 export function HeroSection() {
   const t = useTranslations("home.hero");
 
   return (
-    <TheaterHero labelledBy="hero-heading">
-      <div className="grid w-full min-w-0 grid-cols-1 items-center gap-12 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
-        <div className="min-w-0">
-          <FadeIn immediate>
-            <p className="theater-eyebrow">{t("eyebrow")}</p>
-            <h1 id="hero-heading" className="theater-title">
-              <AccentTitle text={t("title")} accentClassName="theater-title-accent" />
-            </h1>
-          </FadeIn>
-          <FadeIn immediate delay={0.08}>
-            <p className="theater-lead">{t("lead")}</p>
-          </FadeIn>
-          <FadeIn immediate delay={0.14}>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
-              <Link href="/demo" className={cn(buttonVariants({ variant: "default", size: "lg" }), "w-full sm:w-auto")}>
-                {t("ctaPrimary")}
-              </Link>
-              <Link
-                href="/platform/cbam"
-                className={cn(buttonVariants({ variant: "inverse", size: "lg" }), "w-full sm:w-auto")}
+    <section aria-labelledby="hero-heading" data-parallax-scope className="section-hero-light section-hero-home">
+      <HeroBackdrop />
+
+      <PageContainer className="section-content min-w-0 page-hero-bottom page-hero-top">
+        <div className="grid w-full min-w-0 grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-10 xl:gap-12">
+          <div className="hero-copy-col min-w-0">
+            <FadeIn immediate>
+              <p className="eyebrow-pill">{t("eyebrow")}</p>
+              <p className="mt-3 text-sm font-semibold tracking-wide text-[#4338ca]">{t("platformTagline")}</p>
+            </FadeIn>
+            <FadeIn immediate delay={0.06}>
+              <h1
+                id="hero-heading"
+                className="heading-hero-gradient mt-4 whitespace-pre-line text-balance lg:mt-5"
               >
-                {t("ctaSecondary")}
-              </Link>
-            </div>
-          </FadeIn>
-          <FadeIn immediate delay={0.2}>
-            <ul className="theater-facts" aria-label={t("factsAriaLabel")}>
-              {FACT_KEYS.map((key) => (
-                <li key={key}>
-                  <Check strokeWidth={2.4} aria-hidden="true" />
-                  <span>{t(`facts.${key}`)}</span>
-                </li>
-              ))}
-            </ul>
+                {plainTitle(t("title"))}
+              </h1>
+            </FadeIn>
+            <FadeIn immediate delay={0.12}>
+              <p className="body-lead-hero mt-4 lg:mt-5">{t("description")}</p>
+            </FadeIn>
+
+            <FadeIn immediate delay={0.18}>
+              <div className="hero-cta-panel mt-6">
+                <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
+                  <Link
+                    href="/demo"
+                    className={cn(buttonVariants({ variant: "default", size: "lg" }), "w-full sm:w-auto")}
+                  >
+                    {t("ctaPrimary")}
+                  </Link>
+                  <Link
+                    href="/platform/cbam"
+                    className={cn(
+                      buttonVariants({ variant: "accent-outline", size: "lg" }),
+                      "w-full sm:w-auto"
+                    )}
+                  >
+                    {t("ctaSecondary")}
+                  </Link>
+                </div>
+              </div>
+            </FadeIn>
+
+            <FadeIn immediate delay={0.24}>
+              <ul className="hero-signal-grid mt-6" aria-label={t("signalsAriaLabel")}>
+                {signalKeys.map((key, i) => {
+                  const Icon = signalIcons[i];
+                  return (
+                    <li key={key}>
+                      <article className="hero-signal-card">
+                        <div className="hero-signal-icon" aria-hidden="true">
+                          <Icon className="h-4 w-4 text-[#7c3aed]" />
+                        </div>
+                        <div className="min-w-0">
+                          <p className="text-[13px] font-semibold leading-snug text-[#071225] lg:text-sm">
+                            {t(`signals.${key}.title`)}
+                          </p>
+                          <p className="mt-0.5 text-[11px] leading-relaxed text-[#64748b] lg:text-xs">
+                            {t(`signals.${key}.description`)}
+                          </p>
+                        </div>
+                      </article>
+                    </li>
+                  );
+                })}
+              </ul>
+            </FadeIn>
+          </div>
+
+          <FadeIn immediate delay={0.14} direction="none" className="min-w-0 w-full lg:justify-self-end">
+            <HeroProductStage />
           </FadeIn>
         </div>
-
-        <FadeIn immediate delay={0.12} direction="none" className="min-w-0 w-full">
-          <CbamSignatureVisual alt={t("screenshotAlt")} priority tone="dark" />
-        </FadeIn>
-      </div>
-    </TheaterHero>
+      </PageContainer>
+      <SectionWaveEdge className="opacity-55" />
+    </section>
   );
 }
