@@ -4,7 +4,6 @@ import {
   resolveModuleScreenshotPath,
   PRODUCT_SCREENSHOT_FOCUS,
   resolveModuleScreenshotFocus,
-  moduleScreenshotIncludesChrome,
   shouldUseModulePreviewPlaceholder,
   type PlatformModuleKey,
   type ProductScreenshotFocus,
@@ -22,7 +21,6 @@ type ProductScreenshotProps = Omit<BrowserMockupProps, "src"> & {
   focus?: ProductScreenshotFocus;
   /** hero = full UI for detail pages; thumbnail = hub cards; detail = tight crop */
   presentation?: ProductScreenshotPresentation;
-  showChrome?: boolean;
 };
 
 export function ProductScreenshot({
@@ -45,38 +43,21 @@ export function ProductScreenshot({
     ? resolveModuleScreenshotFocus(moduleKey, presentation, focus)
     : focus ?? "full";
   const preset = PRODUCT_SCREENSHOT_FOCUS[resolvedFocus] ?? PRODUCT_SCREENSHOT_FOCUS.full;
-  const resolvedShowChrome =
-    props.showChrome ?? (moduleKey ? moduleScreenshotIncludesChrome(moduleKey) : true);
-  const { showChrome: _showChrome, ...browserProps } = props;
   const usePreviewPlaceholder =
     !resolvedSrc ||
     (moduleKey != null && shouldUseModulePreviewPlaceholder(moduleKey, locale));
   const previewIcon = moduleKey === "waterEfficiency" ? Droplets : undefined;
 
-  if (usePreviewPlaceholder) {
-    return (
-      <BrowserMockup
-        src={resolvedSrc ?? ""}
-        alt={alt}
-        objectFit={objectFit ?? preset.objectFit}
-        objectPosition={objectPosition ?? preset.objectPosition}
-        showChrome={resolvedShowChrome}
-        placeholder={
-          <ProductPreviewPlaceholder alt={alt} icon={previewIcon} />
-        }
-        {...browserProps}
-      />
-    );
-  }
-
   return (
     <BrowserMockup
-      src={resolvedSrc}
+      src={resolvedSrc ?? ""}
       alt={alt}
       objectFit={objectFit ?? preset.objectFit}
       objectPosition={objectPosition ?? preset.objectPosition}
-      showChrome={resolvedShowChrome}
-      {...browserProps}
+      placeholder={
+        usePreviewPlaceholder ? <ProductPreviewPlaceholder alt={alt} icon={previewIcon} /> : undefined
+      }
+      {...props}
     />
   );
 }

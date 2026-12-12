@@ -15,6 +15,8 @@ interface SafeImageProps {
   height?: number;
   priority?: boolean;
   sizes?: string;
+  /** Responsive candidates for static public assets (e.g. 1200w + 2400w webp) */
+  srcSet?: string;
   objectFit?: "contain" | "cover" | "object-top";
   objectPosition?: string;
   fallbackSrc?: string;
@@ -35,6 +37,7 @@ export function SafeImage({
   height,
   priority,
   sizes,
+  srcSet,
   objectFit = "contain",
   objectPosition,
   fallbackSrc,
@@ -78,10 +81,13 @@ export function SafeImage({
   };
 
   if (isStaticPublicAsset(currentSrc)) {
+    const useSrcSet = srcSet && currentSrc === src;
     return (
       // eslint-disable-next-line @next/next/no-img-element
       <img
         src={currentSrc}
+        srcSet={useSrcSet ? srcSet : undefined}
+        sizes={useSrcSet ? sizes : undefined}
         alt={alt}
         width={fill ? undefined : width}
         height={fill ? undefined : height}

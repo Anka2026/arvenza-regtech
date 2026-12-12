@@ -2,11 +2,11 @@
 
 import { useLocale } from "next-intl";
 import { SafeImage } from "@/components/ui/safe-image";
-import { CBAM_PRODUCT_SCREENSHOT } from "@/lib/assets";
+import { CBAM_PRODUCT_SCREENSHOT, screenshotSrcSet } from "@/lib/assets";
 import { resolveModuleScreenshotPath } from "@/lib/platform-modules";
 import { cn } from "@/lib/utils";
 
-const DPP_FALLBACK = "/assets/screenshots/dpp/dashboard.png";
+const DPP_FALLBACK = "/assets/screenshots/dpp/dashboard-en.webp";
 
 interface CbamSignatureVisualProps {
   alt: string;
@@ -44,9 +44,10 @@ export function CbamSignatureVisual({ alt, className, priority = false }: CbamSi
         <div className="hero-locomotive-main relative overflow-hidden rounded-2xl ring-1 ring-slate-900/10">
           <SafeImage
             src={CBAM_PRODUCT_SCREENSHOT}
+            srcSet={screenshotSrcSet(CBAM_PRODUCT_SCREENSHOT)}
             alt={alt}
-            width={1920}
-            height={1080}
+            width={1672}
+            height={941}
             priority={priority}
             sizes="(max-width: 1024px) 92vw, 56vw"
             className="block h-auto w-full"
@@ -58,6 +59,7 @@ export function CbamSignatureVisual({ alt, className, priority = false }: CbamSi
         <div className="hero-locomotive-secondary absolute -bottom-2 left-[-4%] hidden w-[52%] overflow-hidden rounded-xl ring-1 ring-white/50 sm:block">
           <SafeImage
             src={dppSrc}
+            srcSet={screenshotSrcSet(dppSrc)}
             alt=""
             width={1200}
             height={750}

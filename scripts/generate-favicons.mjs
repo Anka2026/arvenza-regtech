@@ -1,5 +1,5 @@
 /**
- * Builds favicon / app icons from the Arvenza wave mark (public/assets/brand/arvenza-wave.png).
+ * Builds favicon / app icons from the Arvenza wave mark (scripts/source-assets/arvenza-wave.png).
  * Output: app/icon.png (512), app/apple-icon.png (180), app/favicon.ico (16/32/48), .captures/favicon-preview.png
  */
 import fs from "node:fs";
@@ -7,7 +7,7 @@ import path from "node:path";
 import sharp from "sharp";
 
 const root = path.resolve(import.meta.dirname, "..");
-const src = path.join(root, "public/assets/brand/arvenza-wave.png");
+const src = path.join(root, "scripts/source-assets/arvenza-wave.png");
 
 // Wave mark bounds inside the 6144x4096 brand sheet
 const crop = { left: 1820, top: 800, width: 2500, height: 1150 };

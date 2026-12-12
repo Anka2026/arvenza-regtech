@@ -51,30 +51,30 @@ export type ProductScreenshotFocus =
 
 export type ProductScreenshotPresentation = "hero" | "thumbnail" | "detail";
 
-/** Crop/fit presets — hero and nav views use contain so the left app sidebar stays visible */
+/** Crop/fit presets — anchored top-left so the app sidebar stays visible, never letterboxed */
 export const PRODUCT_SCREENSHOT_FOCUS: Record<
   ProductScreenshotFocus,
   { objectPosition: string; objectFit: "contain" | "cover" }
 > = {
-  full: { objectPosition: "left top", objectFit: "contain" },
-  heroNav: { objectPosition: "left top", objectFit: "contain" },
-  sidebar: { objectPosition: "left center", objectFit: "contain" },
-  centerDashboard: { objectPosition: "center top", objectFit: "contain" },
-  thumbnail: { objectPosition: "left top", objectFit: "contain" },
+  full: { objectPosition: "left top", objectFit: "cover" },
+  heroNav: { objectPosition: "left top", objectFit: "cover" },
+  sidebar: { objectPosition: "left center", objectFit: "cover" },
+  centerDashboard: { objectPosition: "center top", objectFit: "cover" },
+  thumbnail: { objectPosition: "left top", objectFit: "cover" },
   detail: { objectPosition: "38% 36%", objectFit: "cover" },
 };
 
 export const PLATFORM_MODULE_SCREENSHOTS: Record<PlatformModuleKey, string> = {
   cbamCalc: "/assets/screenshots/cbam-engine/dashboard-en.webp",
   cbamAtlas: "/assets/screenshots/cbam-atlas/dashboard-en.webp",
-  cbamComplianceConsole: "/assets/screenshots/cbam-console/dashboard.png",
+  cbamComplianceConsole: "/assets/screenshots/cbam-console/dashboard.webp",
   ppwr: "/assets/screenshots/ppwr/dashboard-en.webp",
   agriClimate: "/assets/screenshots/agri-climate/dashboard-en.webp",
   eudr: "/assets/screenshots/eudr/dashboard-en.webp",
   dpp: "/assets/screenshots/dpp/dashboard-en.webp",
   lumen: "/assets/screenshots/lumen/dashboard-en.webp",
-  supplierEvidence: "/assets/screenshots/supplier-evidence/dashboard.png",
-  esgReporting: "/assets/screenshots/esg-workspace/dashboard.png",
+  supplierEvidence: "/assets/screenshots/supplier-evidence/dashboard-tr.webp",
+  esgReporting: "/assets/screenshots/esg-workspace/dashboard-tr.webp",
   waterEfficiency: "/assets/screenshots/water-efficiency/dashboard-tr.webp",
 };
 
@@ -91,10 +91,10 @@ export function shouldUseModulePreviewPlaceholder(
 }
 
 /** Supplier Evidence Turkish UI — English mock for EN/NL locales */
-export const SUPPLIER_SCREENSHOT_EN = "/assets/screenshots/supplier-evidence/dashboard-en.png";
+export const SUPPLIER_SCREENSHOT_EN = "/assets/screenshots/supplier-evidence/dashboard-en.webp";
 
 /** ESG Workspace Turkish UI — English mock for EN/NL locales */
-export const ESG_SCREENSHOT_EN = "/assets/screenshots/esg-workspace/dashboard-en.png";
+export const ESG_SCREENSHOT_EN = "/assets/screenshots/esg-workspace/dashboard-en.webp";
 
 /** Modules with one localized dashboard per locale: dashboard-{en|tr|nl}.webp */
 export const LOCALIZED_DASHBOARD_DIRS: Partial<Record<PlatformModuleKey, string>> = {
@@ -154,15 +154,6 @@ export const PLATFORM_MODULE_THUMBNAIL_FOCUS: Record<PlatformModuleKey, ProductS
   esgReporting: "thumbnail",
   waterEfficiency: "thumbnail",
 };
-
-/** Screenshots that already include browser chrome in the asset — skip synthetic chrome wrapper. */
-export const PLATFORM_MODULE_SCREENSHOT_INCLUDES_CHROME: Partial<Record<PlatformModuleKey, boolean>> = {
-  cbamComplianceConsole: true,
-};
-
-export function moduleScreenshotIncludesChrome(moduleKey: PlatformModuleKey): boolean {
-  return PLATFORM_MODULE_SCREENSHOT_INCLUDES_CHROME[moduleKey] ?? false;
-}
 
 export function resolveModuleScreenshotFocus(
   moduleKey: PlatformModuleKey,

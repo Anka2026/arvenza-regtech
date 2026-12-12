@@ -8,26 +8,28 @@ import path from "node:path";
 
 const PUBLIC = path.join(process.cwd(), "public");
 
-const PATHS = [
-  "/assets/screenshots/cbam/cbam-calculation-engine-main.png",
-  "/assets/screenshots/cbam-console/dashboard.png",
-  "/assets/screenshots/cbam-engine/dashboard.png",
-  "/assets/screenshots/ppwr/dashboard.png",
-  "/assets/screenshots/agri-climate/dashboard.png",
-  "/assets/screenshots/eudr/dashboard.png",
-  "/assets/screenshots/eudr/dashboard-en.png",
-  "/assets/screenshots/dpp/dashboard.png",
-  "/assets/screenshots/supplier-evidence/dashboard.png",
-  "/assets/screenshots/supplier-evidence/dashboard-en.png",
-  "/assets/screenshots/esg-workspace/dashboard.png",
-  "/assets/screenshots/esg-workspace/dashboard-en.png",
-  "/assets/screenshots/water-efficiency/dashboard.png",
+/** Every master below must also ship a `-1200.webp` sibling for srcSet. */
+const MASTERS = [
+  "/assets/screenshots/cbam/cbam-calculation-engine-main.webp",
+  "/assets/screenshots/cbam-console/dashboard.webp",
+  "/assets/screenshots/supplier-evidence/dashboard-tr.webp",
+  "/assets/screenshots/supplier-evidence/dashboard-en.webp",
+  "/assets/screenshots/esg-workspace/dashboard-tr.webp",
+  "/assets/screenshots/esg-workspace/dashboard-en.webp",
   ...["en", "tr", "nl"].flatMap((locale) =>
     ["cbam-engine", "cbam-atlas", "eudr", "dpp", "ppwr", "agri-climate", "lumen"].map(
       (dir) => `/assets/screenshots/${dir}/dashboard-${locale}.webp`,
     ),
   ),
   "/assets/screenshots/water-efficiency/dashboard-tr.webp",
+];
+
+const PATHS = [
+  ...MASTERS,
+  ...MASTERS.map((p) => p.replace(/\.webp$/, "-1200.webp")),
+  "/assets/brand/arvenza-logo-mark-160.webp",
+  "/assets/team/burcu-simsek-800.webp",
+  "/og/arvenza-og.png",
 ];
 
 const missing = [];

@@ -9,7 +9,6 @@ export const ALL_SCREENSHOT_PATHS = [
   ...Object.values(SCREENSHOTS),
   ...Object.values(PLATFORM_MODULE_SCREENSHOTS),
   ...Object.values(MODULE_SCREENSHOTS),
-  "/assets/screenshots/cbam-engine/dashboard.png",
 ] as const;
 
 const uniquePaths = Array.from(new Set(ALL_SCREENSHOT_PATHS));

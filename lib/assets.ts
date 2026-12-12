@@ -1,18 +1,43 @@
 /** Centralized public asset paths — matches files in public/assets */
 
+/** Square brand mark, 160px — rendered at 40–72px */
+const LOGO_MARK = "/assets/brand/arvenza-logo-mark-160.webp";
+
 export const BRAND = {
-  logoMain: "/assets/brand/arvenza-logo-main.jpg",
-  logoMainPng: "/assets/brand/arvenza-logo-main.png",
-  logoSymbol: "/assets/brand/arvenza-logo-header.jpg",
-  logoWhite: "/assets/brand/arvenza-logo-white.png",
-  logoDark: "/assets/brand/arvenza-logo-dark.png",
-  logoHeader: "/assets/brand/arvenza-logo-header.jpg",
-  wave: "/assets/brand/arvenza-wave.png",
+  logoMain: LOGO_MARK,
+  logoSymbol: LOGO_MARK,
+  logoHeader: LOGO_MARK,
 } as const;
 
 /** Master visual for CBAM Calculation Engine — real product UI */
 export const CBAM_PRODUCT_SCREENSHOT =
-  "/assets/screenshots/cbam/cbam-calculation-engine-main.png";
+  "/assets/screenshots/cbam/cbam-calculation-engine-main.webp";
+
+/** Native size of screenshot masters that are not the standard 2400×1500 */
+const SCREENSHOT_DIMENSIONS: Record<string, { width: number; height: number }> = {
+  [CBAM_PRODUCT_SCREENSHOT]: { width: 1672, height: 941 },
+  "/assets/screenshots/cbam-console/dashboard.webp": { width: 1578, height: 853 },
+  "/assets/screenshots/supplier-evidence/dashboard-tr.webp": { width: 1586, height: 992 },
+  "/assets/screenshots/supplier-evidence/dashboard-en.webp": { width: 1920, height: 1200 },
+  "/assets/screenshots/esg-workspace/dashboard-tr.webp": { width: 1920, height: 1200 },
+  "/assets/screenshots/esg-workspace/dashboard-en.webp": { width: 1920, height: 1200 },
+};
+
+export function screenshotDimensions(src: string): { width: number; height: number } {
+  return SCREENSHOT_DIMENSIONS[src] ?? { width: 2400, height: 1500 };
+}
+
+/**
+ * Screenshot webp masters ship with a `-1200.webp` sibling
+ * (scripts/optimize-public-images.mjs); returns a srcSet for both.
+ */
+export function screenshotSrcSet(src: string): string | undefined {
+  if (!src.startsWith("/assets/screenshots/") || !src.endsWith(".webp") || src.endsWith("-1200.webp")) {
+    return undefined;
+  }
+  const { width } = screenshotDimensions(src);
+  return `${src.replace(/\.webp$/, "-1200.webp")} 1200w, ${src} ${width}w`;
+}
 
 export type CbamScreenshotFocus =
   | "full"
@@ -42,14 +67,14 @@ export const CBAM_SCREENSHOT_FOCUS: Record<
 
 export const SCREENSHOTS = {
   cbamEngine: CBAM_PRODUCT_SCREENSHOT,
-  cbamConsole: "/assets/screenshots/cbam-console/dashboard.png",
+  cbamConsole: "/assets/screenshots/cbam-console/dashboard.webp",
   cbamProduct: CBAM_PRODUCT_SCREENSHOT,
-  eudr: "/assets/screenshots/eudr/dashboard.png",
-  ppwr: "/assets/screenshots/ppwr/dashboard.png",
-  dpp: "/assets/screenshots/dpp/dashboard.png",
-  supplierEvidence: "/assets/screenshots/supplier-evidence/dashboard.png",
-  esgWorkspace: "/assets/screenshots/esg-workspace/dashboard.png",
-  agriClimate: "/assets/screenshots/agri-climate/dashboard.png",
+  eudr: "/assets/screenshots/eudr/dashboard-en.webp",
+  ppwr: "/assets/screenshots/ppwr/dashboard-en.webp",
+  dpp: "/assets/screenshots/dpp/dashboard-en.webp",
+  supplierEvidence: "/assets/screenshots/supplier-evidence/dashboard-tr.webp",
+  esgWorkspace: "/assets/screenshots/esg-workspace/dashboard-tr.webp",
+  agriClimate: "/assets/screenshots/agri-climate/dashboard-en.webp",
 } as const;
 
 export const PLATFORM_HERO_SCREENSHOT = CBAM_PRODUCT_SCREENSHOT;
@@ -118,14 +143,5 @@ export const ROADMAP_MODULE_KEYS = ROADMAP_MODULE_CONFIG.map((m) => m.key);
 export type LogoVariant = "main" | "dark" | "white" | "symbol";
 
 export function getLogoSrc(variant: LogoVariant = "main"): string {
-  switch (variant) {
-    case "dark":
-      return BRAND.logoDark;
-    case "white":
-      return BRAND.logoWhite;
-    case "symbol":
-      return BRAND.logoHeader;
-    default:
-      return BRAND.logoMain;
-  }
+  return variant === "symbol" ? BRAND.logoSymbol : BRAND.logoMain;
 }
