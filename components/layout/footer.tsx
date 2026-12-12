@@ -104,7 +104,9 @@ export function Footer() {
             <div className="footer-brand-block">
               <div className="footer-brand-intro">
                 <Link href="/" className="footer-brand-logo" aria-label={tCommon("brandName")}>
-                  <LogoMark size={64} className="h-16 w-16 object-contain sm:h-[72px] sm:w-[72px]" />
+                  <span className="footer-brand-logo-frame">
+                    <LogoMark size={64} className="h-16 w-16 object-contain sm:h-[72px] sm:w-[72px]" />
+                  </span>
                 </Link>
                 <div className="footer-brand-copy">
                   <p className="footer-brand-name">{tCommon("brandName")}</p>

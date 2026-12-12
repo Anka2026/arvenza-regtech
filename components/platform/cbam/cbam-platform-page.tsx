@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
@@ -122,6 +122,7 @@ export function CbamPlatformPage() {
               id="cbam-challenge-heading"
               title={t("challenge.title")}
               description={t("challenge.description")}
+              wide
               className="mb-4 lg:mb-5"
             />
           </FadeIn>
@@ -158,6 +159,7 @@ export function CbamPlatformPage() {
               eyebrow={t("workflow.eyebrow")}
               title={t("workflow.title")}
               description={t("workflow.description")}
+              wide
               className="mb-4 lg:mb-5"
             />
           </FadeIn>
@@ -282,6 +284,7 @@ export function CbamPlatformPage() {
               eyebrow={t("audience.eyebrow")}
               title={t("audience.title")}
               description={t("audience.description")}
+              wide
               className="mb-4 lg:mb-5"
             />
           </FadeIn>
@@ -315,8 +318,9 @@ export function CbamPlatformPage() {
                 eyebrow={t("outputs.eyebrow")}
                 title={t("outputs.title")}
                 description={t.has("outputs.description") ? t("outputs.description") : undefined}
-                className="mb-4 lg:mb-5"
-              />
+                wide
+              className="mb-4 lg:mb-5"
+            />
             </FadeIn>
             <div className="grid gap-3 lg:grid-cols-3">
               {outputKeys.map((key, i) => (
@@ -404,6 +408,7 @@ export function CbamPlatformPage() {
               id="cbam-faq-heading"
               eyebrow={t("faq.eyebrow")}
               title={t("faq.title")}
+              wide
               className="mb-4 lg:mb-5"
             />
           </FadeIn>
@@ -461,3 +466,4 @@ export function CbamPlatformPage() {
     </div>
   );
 }
+

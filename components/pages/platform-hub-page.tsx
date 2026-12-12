@@ -50,6 +50,7 @@ export function PlatformHubPage() {
                   eyebrow={t("eyebrow")}
                   title={t("title")}
                   description={t("description")}
+                  wide
                 />
                 <ul className="mt-5 flex flex-wrap gap-1.5" aria-label={t("heroChipsAriaLabel")}>
                   {HERO_CHIP_KEYS.map((key) => (

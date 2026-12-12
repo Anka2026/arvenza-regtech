@@ -68,8 +68,9 @@ export function ResourcesPageContent() {
               eyebrow={t("eyebrow")}
               title={t("title")}
               description={t("description")}
+              wide
             />
-            <p className="mt-4 max-w-3xl text-sm font-medium leading-relaxed text-[#64748b] lg:text-[15px]">
+            <p className="mt-4 max-w-none text-sm font-medium leading-relaxed text-[#64748b] lg:text-[15px]">
               {t("positioning")}
             </p>
             <ul className="mt-5 flex flex-wrap gap-1.5" aria-label={t("heroChipsAriaLabel")}>
