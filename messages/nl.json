@@ -1352,6 +1352,10 @@
       "turkey": {
         "label": "Kantoor Istanbul",
         "address": "Atakent Mah. / Mithatpaşa Cad.\nÇağla Plaza No: 116 İç Kapı No: 18\nÜmraniye / İstanbul / Türkiye"
+      },
+      "digitalCenter": {
+        "label": "Digitaal Oplossingscentrum",
+        "address": "Üniversite Mah. / Sarıgül Sk. No: 35/1\nAvcılar / İstanbul / Türkiye"
       }
     },
     "contactNote": "Communicatie over Arvenza verloopt via Anka Sustainability B.V.",
@@ -1901,7 +1905,7 @@
     },
     "cta": {
       "title": "Bekijk CBAM Calculation Engine en het volledige Arvenza-portfolio",
-      "body": "Bekijk CBAM Calculation Engine of vraag een demo aan om te bespreken hoe Arvenza leveranciersbewijs en regelgevingsworkflows voor uw organisatie kan structureren.",
+      "body": "Bekijk de CBAM Calculation Engine of zie in een demo de juiste workflow voor uw organisatie.",
       "primary": "CBAM Calculation Engine bekijken",
       "secondary": "Demo plannen"
     },
@@ -4083,7 +4087,7 @@
     },
     "cta": {
       "title": "Bespreek uw complianceprogramma met ons team",
-      "description": "In een sessie van 30 minuten lopen we uw scope, uw huidige data en de relevante producten door.",
+      "description": "In 30 minuten bespreken we samen uw scope, data en de juiste producten.",
       "primary": "Demo plannen",
       "secondary": "Controleer uw GN-code"
     }

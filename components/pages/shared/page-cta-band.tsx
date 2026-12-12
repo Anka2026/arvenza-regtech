@@ -32,12 +32,12 @@ export function PageCtaBand({
           className
         )}
       >
-        <div className="relative z-10 mx-auto max-w-2xl text-center">
+        <div className="relative z-10 mx-auto max-w-4xl text-center text-white">
           <h2 className="text-balance text-[clamp(1.25rem,4vw+0.35rem,2rem)] font-bold tracking-[-0.03em] text-white">
             {title}
           </h2>
           {description && (
-            <p className="mx-auto mt-3 max-w-xl text-pretty text-sm leading-relaxed text-white/88 sm:text-[15px]">
+            <p className="cta-band-lead mx-auto mt-3 max-w-3xl text-sm leading-relaxed text-white sm:text-[15px] lg:whitespace-nowrap">
               {description}
             </p>
           )}

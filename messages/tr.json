@@ -889,7 +889,7 @@
         "item2": "Sürüm ve kaynak takibiyle destekleyici belgeler",
         "item3": "Veri kalitesi bayrakları ve çözüm iş akışı",
         "item4": "Metodoloji notları ve belgelenmiş varsayımlar",
-        "item5": "İthalatçıya hazır teslimat formatı",
+        "item5": "İthalatçıya hazır kanıt formatı",
         "item6": "Doğrulayıcı bilgilendirme paketi derlemesi"
       },
       "ui": {
@@ -942,7 +942,7 @@
             "hint": "3 kalem açık"
           },
           "item2": {
-            "label": "Teslimat hazırlık",
+            "label": "Kanıt hazırlık",
             "value": "%82",
             "hint": "Q2 dönemi"
           },
@@ -996,7 +996,7 @@
         },
         "item4": {
           "question": "Kanıt dosyası dış paydaşlarla paylaşılabilir mi?",
-          "answer": "Evet. Teslimatlar ithalatçı, iç ekip veya doğrulayıcı bilgilendirme için yapılandırılmış kanıt paketleri olarak hazırlanabilir — dağınık belge klasörleri yerine."
+          "answer": "Evet. Kanıt paketleri ithalatçı, iç ekip veya doğrulayıcı bilgilendirme için yapılandırılmış biçimde hazırlanabilir — dağınık belge klasörleri yerine."
         }
       }
     },
@@ -1006,9 +1006,9 @@
       "secondary": "Ürünü inceleyin"
     },
     "outputs": {
-      "eyebrow": "Teslimatlar",
+      "eyebrow": "Kanıt paketleri",
       "title": "Tek ürün akışından beyana hazır kanıt paketleri",
-      "description": "Ekiplerin tekrarlayan CBAM raporlama döngülerinde kullandığı yapılandırılmış teslimatlar.",
+      "description": "Ekiplerin tekrarlayan CBAM raporlama döngülerinde kullandığı yapılandırılmış kanıt paketleri.",
       "items": {
         "item1": {
           "title": "Gömülü emisyon sonuçları",
@@ -1020,7 +1020,7 @@
         },
         "item3": {
           "title": "Beyana hazır dışa aktarımlar",
-          "description": "İthalatçılar, iç onay ve doğrulayıcı brifingi için biçimlendirilmiş teslimatlar."
+          "description": "İthalatçılar, iç onay ve doğrulayıcı brifingi için biçimlendirilmiş kanıt paketleri."
         }
       }
     },
@@ -1353,6 +1353,10 @@
       "turkey": {
         "label": "İstanbul Ofisi",
         "address": "Atakent Mah. / Mithatpaşa Cad.\nÇağla Plaza No: 116 İç Kapı No: 18\nÜmraniye / İstanbul / Türkiye"
+      },
+      "digitalCenter": {
+        "label": "Dijital Çözüm Merkezi",
+        "address": "Üniversite Mah. / Sarıgül Sk. No: 35/1\nAvcılar / İstanbul / Türkiye"
       }
     },
     "contactNote": "Arvenza iletişimleri Anka Sustainability B.V. tarafından yürütülür.",
@@ -1399,12 +1403,12 @@
         "calculationMethodology": {
           "title": "Hesaplama ve Metodoloji Katmanı",
           "shortDescription": "Hesaplama girdileri, metodoloji notları ve izlenebilirlik.",
-          "description": "Hesaplama girdileri, metodoloji notları, varsayılan değer karşılaştırması ve veriyi teslimatlara bağlayan izlenebilirlik."
+          "description": "Hesaplama girdileri, metodoloji notları, varsayılan değer karşılaştırması ve veriyi kanıt paketlerine bağlayan izlenebilirlik."
         },
         "documentationReporting": {
           "title": "Dokümantasyon ve Raporlama Katmanı",
           "shortDescription": "Kanıt dosyaları, raporlama dönemi hazırlığı ve incelemeye hazır paketler.",
-          "description": "Dokümantasyon izlenebilirliği, kanıt dosyaları, raporlama dönemi hazırlığı ve incelemeye hazır iş akışı teslimatları."
+          "description": "Dokümantasyon izlenebilirliği, kanıt dosyaları, raporlama dönemi hazırlığı ve incelemeye hazır iş akışı paketleri."
         }
       }
     },
@@ -1451,7 +1455,7 @@
       "approach": "Yaklaşımımız",
       "capability": "Yetenek",
       "features": "İş akışı odağı",
-      "output": "Teslimat",
+      "output": "Kanıt paketi",
       "targetTeam": "Hedef kitle"
     },
     "solutions": {
@@ -1628,7 +1632,7 @@
     "heroChips": {
       "item1": "Sekiz uzman platform",
       "item2": "Madde düzeyinde iş akışı mantığı",
-      "item3": "Excel, Word ve PDF teslimatlar"
+      "item3": "Excel, Word ve PDF kanıt paketleri"
     },
     "workflowRailAriaLabel": "Çözüm iş akışı adımları",
     "stats": {
@@ -1902,7 +1906,7 @@
     },
     "cta": {
       "title": "CBAM Calculation Engine'i ve tüm Arvenza portföyünü görün",
-      "body": "CBAM Calculation Engine'i inceleyin veya Arvenza'nın tedarikçi kanıtı ve regülasyon iş akışlarını kurumunuzun ihtiyaçlarına göre nasıl yapılandırabileceğini görüşmek için demo talep edin.",
+      "body": "CBAM Calculation Engine'i inceleyin veya kurumunuza uygun iş akışını demo ile görün.",
       "primary": "CBAM Calculation Engine'i İncele",
       "secondary": "Demo Planla"
     },
@@ -2490,14 +2494,14 @@
       "explorePlatform": "Platformu keşfedin",
       "whyEyebrow": "Bağlam",
       "audienceEyebrow": "Kimler için",
-      "outputsEyebrow": "Teslimatlar",
+      "outputsEyebrow": "Kanıt paketleri",
       "architectureEyebrow": "Entegrasyon",
       "exploreProduct": "Ürünü inceleyin",
       "viewWorkflow": "İş akışını inceleyin",
       "architectureLayerLabel": "Operasyon katmanı",
       "architectureDataLabel": "Yapılandırılan veri",
       "architectureEvidenceLabel": "Yönetilen kanıt",
-      "architectureOutputLabel": "Hazırlanan teslimat",
+      "architectureOutputLabel": "Hazırlanan kanıt paketi",
       "architectureLayers": {
         "supplierEvidence": "Tedarikçi kanıtı",
         "productData": "Ürün verisi",
@@ -2510,13 +2514,13 @@
       },
       "backToSolutions": "Çözümlere dön",
       "allSolutions": "Tüm çözümler",
-      "audienceOutputsEyebrow": "Kullanıcılar ve teslimatlar",
+      "audienceOutputsEyebrow": "Kullanıcılar ve kanıt paketleri",
       "audienceOutputsTitle": "Kimler kullanır, ne elde eder",
       "compliance": {
         "eyebrow": "Mevzuat eşlemesi",
         "article": "Madde",
         "behaviour": "Platform davranışı",
-        "deliverable": "Teslimat"
+        "deliverable": "Kanıt paketi"
       }
     },
     "ppwr": {
@@ -3324,7 +3328,7 @@
       },
       "architecture": {
         "title": "Diğer modüllerle nasıl çalışır",
-        "description": "Aquatrack, Arvenza'nın kanıt modelini suya taşır: yapılandırılmış veri girişi, kanıt dokümantasyonu, iş akışı sahipliği ve belgeye hazır teslimatlar aynı mantıkla çalışır.",
+        "description": "Aquatrack, Arvenza'nın kanıt modelini suya taşır: yapılandırılmış veri girişi, kanıt dokümantasyonu, iş akışı sahipliği ve belgeye hazır paketler aynı mantıkla çalışır.",
         "layerKey": "documentationReporting",
         "dataStructured": "Tesis su kaynakları, sayaç kayıtları ve tüketim verisi yapıları",
         "evidenceManaged": "Su dengesi girdileri, iyileştirme aksiyonları ve destekleyici dokümantasyon",
@@ -4002,14 +4006,14 @@
     },
     "mapping": {
       "eyebrow": "Eşleme tablosu",
-      "title": "Mevzuat maddesi, platform davranışı, teslimat",
+      "title": "Mevzuat maddesi, platform davranışı, kanıt paketi",
       "description": "Her satır, ilgili ürün sayfasında yayımlanan özelliklere dayanır.",
-      "caption": "Düzenleme, madde, platform davranışı, teslimat ve ürün eşlemesi",
+      "caption": "Düzenleme, madde, platform davranışı, kanıt paketi ve ürün eşlemesi",
       "columns": {
         "regulation": "Düzenleme",
         "article": "Madde",
         "behaviour": "Platform davranışı",
-        "deliverable": "Teslimat",
+        "deliverable": "Kanıt paketi",
         "product": "Ürün"
       },
       "groups": {
@@ -4084,7 +4088,7 @@
     },
     "cta": {
       "title": "Uyum programınızı ekibimizle görüşün",
-      "description": "30 dakikalık oturumda kapsamınızı, mevcut verinizi ve ilgili ürünleri birlikte ele alalım.",
+      "description": "30 dakikada kapsamınızı, verinizi ve ilgili ürünleri birlikte ele alalım.",
       "primary": "Demo Planla",
       "secondary": "CN kodunuzu kontrol edin"
     }

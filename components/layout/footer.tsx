@@ -7,7 +7,7 @@ import { LogoMark } from "@/components/brand/logo";
 import { OrbitWaveMotif } from "@/components/home/orbit-wave-motif";
 import { PageContainer } from "@/components/layout/page-container";
 
-const officeKeys = ["netherlands", "turkey"] as const;
+const officeKeys = ["netherlands", "turkey", "digitalCenter"] as const;
 
 type FooterHref =
   | "/platform/cbam"

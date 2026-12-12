@@ -1347,6 +1347,10 @@
       "turkey": {
         "label": "Istanbul Office",
         "address": "Atakent Mah. / Mithatpaşa Cad.\nÇağla Plaza No: 116 İç Kapı No: 18\nÜmraniye / İstanbul / Türkiye"
+      },
+      "digitalCenter": {
+        "label": "Digital Solution Center",
+        "address": "Üniversite Mah. / Sarıgül Sk. No: 35/1\nAvcılar / İstanbul / Türkiye"
       }
     },
     "contactNote": "Arvenza communications are handled by Anka Sustainability B.V.",
@@ -1898,7 +1902,7 @@
     },
     "cta": {
       "title": "See CBAM Calculation Engine and the full Arvenza portfolio",
-      "body": "Explore CBAM Calculation Engine or request a demo to discuss how Arvenza can structure supplier evidence and regulatory workflows for your organisation.",
+      "body": "Explore the CBAM Calculation Engine or see the right workflow for your organisation in a demo.",
       "primary": "Explore CBAM Calculation Engine",
       "secondary": "Book a Demo"
     },
@@ -4070,7 +4074,7 @@
     },
     "cta": {
       "title": "Discuss your compliance programme with our team",
-      "description": "In a 30-minute session we walk through your scope, your current data and the products that apply.",
+      "description": "In 30 minutes, cover your scope, data and the right products together.",
       "primary": "Book a Demo",
       "secondary": "Check your CN code"
     }

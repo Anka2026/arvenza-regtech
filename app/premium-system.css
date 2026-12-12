@@ -442,6 +442,7 @@
   /* ── CTA bands ── */
   .premium-cta-band {
     border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #ffffff;
     background: linear-gradient(
       132deg,
       #6d28d9 0%,
@@ -453,6 +454,11 @@
       0 24px 64px rgba(124, 58, 237, 0.32),
       0 8px 24px rgba(37, 99, 235, 0.18),
       inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  }
+
+  .premium-cta-band .cta-band-lead,
+  .demo-cta-band .cta-band-lead {
+    color: rgba(255, 255, 255, 0.94) !important;
   }
 
   .premium-cta-band::before {
@@ -4575,13 +4581,15 @@
 
 .family-shot {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 11;
   overflow: hidden;
   border-bottom: 1px solid #eef2f7;
   background: #f8fafc;
 }
 
 .family-shot img {
+  object-fit: cover;
+  object-position: left top;
   transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -4637,14 +4645,20 @@
 
 .reg-card-media {
   position: relative;
-  min-height: 15rem;
+  min-height: 18rem;
   overflow: hidden;
   background: linear-gradient(160deg, #f3f1fe 0%, #e9eef8 100%);
 }
 
+@media (min-width: 1024px) {
+  .reg-card-media {
+    min-height: 100%;
+  }
+}
+
 .reg-card-media-inner {
   position: absolute;
-  inset: 2rem -18% -12% 2rem;
+  inset: 1.25rem;
   overflow: hidden;
   border-radius: 0.75rem;
   box-shadow:
@@ -4654,7 +4668,7 @@
 }
 
 .reg-card-flip .reg-card-media-inner {
-  inset: 2rem 2rem -12% -18%;
+  inset: 1.25rem;
 }
 
 .reg-card:hover .reg-card-media-inner {

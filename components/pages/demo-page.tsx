@@ -408,7 +408,7 @@ export function DemoPage() {
                   >
                     {t("cta.title")}
                   </h2>
-                  <p className="mt-3 text-sm leading-relaxed text-white/85 lg:text-[15px]">
+                  <p className="cta-band-lead mt-3 text-sm leading-relaxed text-white lg:text-[15px] lg:whitespace-nowrap">
                     {t("cta.description")}
                   </p>
                 </div>
