@@ -71,10 +71,6 @@ const TR_FIXES = {
   "platformModules.agriClimate.why.title": "Çiftlik verisinden doğrulanabilir iklim kanıtına",
   "platformModules.eudr.why.title": "Tedarik zinciri izlenebilirliğini risk temelli kanıta bağlayın",
   "platformModules.dpp.why.title": "Ürün verisini pasaport hazırlığına yapılandırın",
-  "platformModules.supplierEvidence.why.title":
-    "Tedarikçi verisini izlenebilir kanıt akışına dönüştürün",
-  "platformModules.esgReporting.why.title":
-    "ESG dokümantasyonunu raporlamaya hazır kanıt dosyasına dönüştürün",
 };
 
 const EN_WHY = {
@@ -85,8 +81,6 @@ const EN_WHY = {
   "platformModules.agriClimate.why.title": "From farm-level data to verifiable climate evidence",
   "platformModules.eudr.why.title": "Connect supply chain traceability to risk-based evidence",
   "platformModules.dpp.why.title": "Structure product data for passport readiness",
-  "platformModules.supplierEvidence.why.title": "Turn supplier data into traceable evidence workflows",
-  "platformModules.esgReporting.why.title": "Turn ESG documentation into reporting-ready evidence files",
 };
 
 const NL_WHY = {
@@ -97,10 +91,6 @@ const NL_WHY = {
   "platformModules.agriClimate.why.title": "Van farm-level data naar verifieerbaar klimatebewijs",
   "platformModules.eudr.why.title": "Supplychain-traceerbaarheid koppelen aan risicogebaseerd bewijs",
   "platformModules.dpp.why.title": "Productdata structureren voor paspoortgereedheid",
-  "platformModules.supplierEvidence.why.title":
-    "Leveranciersdata omzetten in traceerbare bewijsworkflows",
-  "platformModules.esgReporting.why.title":
-    "ESG-documentatie omzetten in rapportageklare bewijsbestanden",
 };
 
 const RESOURCE_PATCHES = {

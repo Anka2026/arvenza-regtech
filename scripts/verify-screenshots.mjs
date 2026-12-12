@@ -12,10 +12,6 @@ const PUBLIC = path.join(process.cwd(), "public");
 const MASTERS = [
   "/assets/screenshots/cbam/cbam-calculation-engine-main.webp",
   "/assets/screenshots/cbam-console/dashboard.webp",
-  "/assets/screenshots/supplier-evidence/dashboard-tr.webp",
-  "/assets/screenshots/supplier-evidence/dashboard-en.webp",
-  "/assets/screenshots/esg-workspace/dashboard-tr.webp",
-  "/assets/screenshots/esg-workspace/dashboard-en.webp",
   ...["en", "tr", "nl"].flatMap((locale) =>
     ["cbam-engine", "cbam-atlas", "eudr", "dpp", "ppwr", "agri-climate", "lumen"].map(
       (dir) => `/assets/screenshots/${dir}/dashboard-${locale}.webp`,

@@ -17,8 +17,6 @@ import {
   Package,
   TreePine,
   Fingerprint,
-  Users,
-  BarChart3,
   ArrowRight,
   LayoutDashboard,
   Sprout,
@@ -38,12 +36,10 @@ const MODULE_ICONS: Record<PlatformModuleKey, typeof TreePine> = {
   eudr: TreePine,
   dpp: Fingerprint,
   lumen: GraduationCap,
-  supplierEvidence: Users,
-  esgReporting: BarChart3,
   waterEfficiency: Droplets,
 };
 
-/** Home portfolio: public flagships only (Console included; supplier/ESG off-surface). */
+/** Home portfolio: public flagships only (Console included). */
 const HOME_PORTFOLIO_MODULES: PlatformModuleDefinition[] = [...PLATFORM_FLAGSHIP_MODULES];
 
 function PortfolioGrid({ modules }: { modules: readonly PlatformModuleDefinition[] }) {

@@ -14,8 +14,6 @@ const MODULE_SLUGS = [
   "agri-climate",
   "eudr",
   "digital-product-passport",
-  "supplier-evidence",
-  "esg-workspace",
   "water-efficiency",
 ];
 const ALL_PATHS = [...EXTRA_PATHS, ...MODULE_SLUGS.map((slug) => `/platform/${slug}`)];

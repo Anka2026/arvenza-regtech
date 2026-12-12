@@ -93,14 +93,6 @@
         "title": "Arvenza Dijital Ürün Pasaportu Platformu | Batarya Tüzüğü · ESPR",
         "description": "Batarya Tüzüğü ve ESPR için dijital ürün pasaportlarını erişim sınıfları, dört göz onayı ve sürüm anlık görüntüleriyle hazırlar ve QR ile yayımlar."
       },
-      "supplierEvidence": {
-        "title": "Tedarikçi Kanıt İş Akışı | Arvenza",
-        "description": "Platform modülleri genelinde paylaşılan tedarikçi iletişimi, veri talepleri, kanıt yükleme ve takip iş akışları."
-      },
-      "esgReporting": {
-        "title": "ESG Kanıt ve Raporlama Çalışma Alanı | Arvenza",
-        "description": "ESG kanıt koordinasyonu, raporlama girdileri ve dokümantasyon izlenebilirliği çalışma alanı."
-      },
       "waterEfficiency": {
         "title": "Arvenza Aquatrack | Su Verimliliği Uyumu",
         "description": "Türkiye'deki sanayi tesisleri için su verimliliği uyum merkezi: NACE bazlı yükümlülükler, sayaç hiyerarşisi, 5 Adım Sistemi ve belge hazırlık skoru."
@@ -168,12 +160,6 @@
         "dpp": {
           "title": "Digital Product Passport"
         },
-        "supplierEvidence": {
-          "title": "Tedarikçi Kanıt İş Akışı"
-        },
-        "esgReporting": {
-          "title": "ESG Kanıt & Raporlama Çalışma Alanı"
-        },
         "waterEfficiency": {
           "title": "Aquatrack"
         },
@@ -206,8 +192,6 @@
         "agriClimate": "Agri-Climate Platform",
         "eudr": "EUDR Due Diligence",
         "dpp": "Digital Product Passport",
-        "supplierEvidence": "Tedarikçi Veri Toplama & Kanıt İş Akışı",
-        "esgReporting": "ESG Kanıt & Raporlama Çalışma Alanı",
         "waterEfficiency": "Aquatrack",
         "cbamAtlas": "CBAM Atlas",
         "lumen": "Lumen"
@@ -399,10 +383,6 @@
           "title": "Digital Product Passport",
           "description": "Batarya ve ESPR pasaportları; erişim sınıfları ve dört göz onayı."
         },
-        "esgReporting": {
-          "title": "ESG Kanıt & Raporlama Çalışma Alanı",
-          "description": "ESG kanıt koordinasyonu, raporlama girdileri ve dokümantasyon izlenebilirliği çalışma alanı."
-        },
         "cbamAtlas": {
           "title": "CBAM Atlas",
           "description": "AB varsayılan değerleriyle tekli ve toplu gömülü emisyon hesabı."
@@ -414,10 +394,6 @@
         "waterEfficiency": {
           "title": "Aquatrack",
           "description": "Türkiye'deki tesisler için sayaçtan belgeye su verimliliği uyumu."
-        },
-        "supplierEvidence": {
-          "title": "Tedarikçi Kanıt İş Akışı",
-          "description": "Platform modülleri genelinde paylaşılan tedarikçi iletişimi, veri talepleri, kanıt yükleme ve takip iş akışları."
         }
       },
       "moduleExploreCta": "Modülü inceleyin",
@@ -1224,7 +1200,7 @@
       },
       "modulesLabel": "İlgili modüller",
       "modules": {
-        "module1": "Supplier Evidence",
+        "module1": "CBAM Calculation Engine",
         "module2": "Raporlama",
         "module3": "PPWR · EUDR"
       },
@@ -1267,8 +1243,6 @@
         "ppwr": "PPWR",
         "eudr": "EUDR",
         "dpp": "Dijital Ürün Pasaportu",
-        "supplier": "Tedarikçi Kanıtı",
-        "esg": "ESG Raporlama",
         "general": "Genel Platform Tanıtımı",
         "waterEfficiency": "Aquatrack (su verimliliği)",
         "cbamAtlas": "CBAM Atlas",
@@ -1634,44 +1608,6 @@
         },
         "output": "QR ile erişilen, yayına hazır dijital ürün pasaportları",
         "targetTeam": "EV, LMT ve endüstriyel batarya üreticileri ve ithalatçıları"
-      },
-      "supplierEvidence": {
-        "title": "Tedarikçi Kanıt İş Akışları",
-        "problem": "Uyum ekipleri CBAM, ambalaj ve ürün verisi programları genelinde tekrarlanabilir tedarikçi iletişimi, veri talebi, kanıt yükleme ve takip iş akışlarına ihtiyaç duyar.",
-        "approach": "Tedarikçi Kanıt İş Akışı; tedarikçi iletişimi, kanıt kalitesi işaretleme ve takip mantığını Arvenza platformlarında birleştirir.",
-        "capability": "Tedarikçi Kanıt İş Akışı",
-        "workflowSteps": {
-          "step1": "Tedarikçi kapsamını tanımlayın",
-          "step2": "Veri talepleri gönderin",
-          "step3": "Kanıt kalitesini inceleyin",
-          "step4": "Takip eylemlerini izleyin"
-        },
-        "features": {
-          "item1": "Tedarikçi iletişimi",
-          "item2": "Kanıt yükleme",
-          "item3": "Takip kuyruğu"
-        },
-        "output": "Ürün kapsamı başına yapılandırılmış tedarikçi kanıt izi",
-        "targetTeam": "Tedarikçi verisini koordine eden uyum operasyonları, tedarik ve sürdürülebilirlik ekipleri"
-      },
-      "esgReporting": {
-        "title": "ESG Kanıt ve Raporlama Çalışma Alanı",
-        "problem": "ESG ve raporlama ekipleri; kanıt girdilerini, raporlama döngüsü dokümantasyonunu ve birden fazla sürdürülebilirlik iş akışında izlenebilirliği koordine etmek zorundadır.",
-        "approach": "ESG Kanıt ve Raporlama Çalışma Alanı; kanıt koordinasyonu, raporlama girdileri ve dokümantasyon izlenebilirliğini bir araya getirir.",
-        "capability": "ESG Kanıt ve Raporlama Çalışma Alanı",
-        "workflowSteps": {
-          "step1": "Raporlama kapsamını tanımlayın",
-          "step2": "Kanıt girdilerini toplayın",
-          "step3": "Dokümantasyonu yapılandırın",
-          "step4": "İnceleme sonuçlarını hazırlayın"
-        },
-        "features": {
-          "item1": "Kanıt koordinasyonu",
-          "item2": "Raporlama girdileri",
-          "item3": "Dokümantasyon izlenebilirliği"
-        },
-        "output": "Raporlama döngüsü başına yapılandırılmış ESG kanıt çalışma alanı",
-        "targetTeam": "Kanıta dayalı açıklamalar hazırlayan ESG, sürdürülebilirlik raporlama ve uyum ekipleri"
       },
       "waterEfficiency": {
         "title": "Aquatrack",
@@ -3433,278 +3369,6 @@
         }
       }
     },
-    "supplierEvidence": {
-      "eyebrow": "Tedarikçi Kanıt İş Akışı",
-      "title": "Paylaşımlı tedarikçi iletişimi ve kanıt alımı",
-      "description": "Veri talepleri, belge toplama, kanıt kalitesi kontrolleri ve yapılandırılmış takip için tedarikçi kanıtı katmanı.",
-      "chipsAriaLabel": "Tedarikçi iş akışı öne çıkanları",
-      "chips": {
-        "item1": "Yapılandırılmış veri talepleri",
-        "item2": "Kanıt yükleme",
-        "item3": "Takip izleme"
-      },
-      "screenshotAlt": "Tedarikçi kanıt iş akışı pano önizlemesi",
-      "positioning": {
-        "title": "Tedarikçi kanıtı paylaşımlı temeldir",
-        "description": "Arvenza'daki her düzenleyici iş akışı disiplinli tedarikçi iletişimi, yapılandırılmış veri alımı ve kanıt kalite işaretlemesine dayanır — bu modül bu modeli paylaşımlı platform katmanı olarak genişletir."
-      },
-      "capabilities": {
-        "title": "Yetenekler",
-        "description": "Tüm Arvenza platformlarının paylaştığı tek tedarikçi kanıt katmanı.",
-        "items": {
-          "item1": {
-            "title": "Tedarikçi veri talep akışları",
-            "description": "Ürün kapsamı, dönem ve kanıt türüne göre yapılandırılmış talepler gönderin."
-          },
-          "item2": {
-            "title": "Doküman toplama",
-            "description": "Tedarikçi beyanları ve destekleyici dosyaların kontrollü alımı."
-          },
-          "item3": {
-            "title": "Kanıt kalitesi incelemesi",
-            "description": "Tamlık, kalite işaretleri ve çözüm durumunu işaretleyin."
-          },
-          "item4": {
-            "title": "Eksik kanıt takibi",
-            "description": "Aşağı akış hesaplama veya raporlamayı engellemeden önce boşlukları görün."
-          },
-          "item5": {
-            "title": "Tedarikçi hatırlatmaları",
-            "description": "Tedarikçi ağları genelinde iletişim ve takip eylemlerini izleyin."
-          },
-          "item6": {
-            "title": "Denetim izi",
-            "description": "Gönderimler, incelemeler ve değişikliklerin izlenebilir geçmişini koruyun."
-          }
-        }
-      },
-      "workflow": {
-        "title": "Tedarikçi kanıt iş akışı",
-        "description": "İletişimden kanıt doğrulamaya tekrarlanabilir tedarikçi alımı.",
-        "steps": {
-          "step1": {
-            "title": "Veri gereksinimlerini tanımla",
-            "description": "Tedarikçi ve ürün kapsamı başına alanları, kanıt türlerini ve son tarihleri belirleyin."
-          },
-          "step2": {
-            "title": "Yapılandırılmış talepler gönder",
-            "description": "Net veri ve dokümantasyon beklentileriyle tedarikçi iletişimi başlatın."
-          },
-          "step3": {
-            "title": "İncele ve kalite işaretle",
-            "description": "Gönderimleri doğrulayın, boşlukları işaretleyin ve takipleri planlayın."
-          },
-          "step4": {
-            "title": "Aşağı akış modüllerine aktar",
-            "description": "Doğrulanmış kanıtı hesaplama, raporlama ve uyum iş akışlarına yönlendirin."
-          }
-        }
-      },
-      "useCases": {
-        "title": "Kimler için",
-        "items": {
-          "item1": {
-            "title": "Çoklu düzenleme ihracatçıları",
-            "description": "Tedarikçi verisini bir kez toplayıp CBAM ve diğer Arvenza platformları genelinde kanıtı yeniden kullanan ekipler."
-          },
-          "item2": {
-            "title": "Satın alma ve tedarikçi kalitesi",
-            "description": "Ölçekte tedarikçi dokümantasyonunu koordine eden fonksiyonlar."
-          },
-          "item3": {
-            "title": "Uyum operasyonları",
-            "description": "E-posta ve dağınık tedarikçi takibini yapılandırılmış iş akışlarıyla değiştiren gruplar."
-          }
-        }
-      },
-      "cta": {
-        "title": "Tedarikçi Kanıt İş Akışı erişimi talep edin"
-      },
-      "category": "Tedarikçi kanıtı",
-      "why": {
-        "title": "Tedarikçi verisini izlenebilir kanıt akışına dönüştürün",
-        "description": "Uyum ekipleri; CBAM, ambalaj ve ürün verisi programları genelinde tekrarlanabilir tedarikçi iletişimi, veri talebi, kanıt yükleme ve takip iş akışlarına ihtiyaç duyar."
-      },
-      "outputs": {
-        "title": "Ekiplerin elde ettiği teslimatlar",
-        "items": {
-          "item1": {
-            "title": "Yapılandırılmış kanıt izi",
-            "description": "Kalite işaretleme ile kapsam başına tedarikçi kanıt geçmişi."
-          },
-          "item2": {
-            "title": "Takip kuyruğu",
-            "description": "Önceliklendirilmiş tedarikçi eylemleri ve iç inceleme görevleri."
-          },
-          "item3": {
-            "title": "Tamlık özeti",
-            "description": "Aşağı akış iş akışları öncesinde kanıt durumu genel bakışı."
-          }
-        }
-      },
-      "architecture": {
-        "title": "Diğer modüllerle nasıl çalışır",
-        "layerKey": "supplierEvidence",
-        "dataStructured": "Tedarikçi kapsamı, talep şablonları ve gönderim kayıtları",
-        "evidenceManaged": "Beyanlar, yüklenen dokümanlar ve kalite inceleme durumu",
-        "outputSupported": "Aşağı akış modülleri için yapılandırılmış kanıt izleri ve takip kuyrukları",
-        "description": "Bu ürün, Arvenza’nın ortak kanıt modeline bağlanır: tedarikçi verisini yapılandırır, kanıtı yönetir ve ekibinizin inceleme ile sunum için ihtiyaç duyduğu paketleri hazırlar."
-      },
-      "audience": {
-        "title": "Kimler için",
-        "items": {
-          "item1": {
-            "title": "Çoklu düzenleme ihracatçıları",
-            "description": "Tedarikçi verisini bir kez toplayıp CBAM ve diğer Arvenza platformları genelinde kanıtı yeniden kullanan ekipler."
-          },
-          "item2": {
-            "title": "Satın alma ve tedarikçi kalitesi",
-            "description": "Ölçekte tedarikçi dokümantasyonunu koordine eden fonksiyonlar."
-          },
-          "item3": {
-            "title": "Uyum operasyonları",
-            "description": "E-posta ve dağınık tedarikçi takibini yapılandırılmış iş akışlarıyla değiştiren gruplar."
-          }
-        }
-      },
-      "name": "Paylaşımlı tedarikçi iletişimi ve kanıt alımı"
-    },
-    "esgReporting": {
-      "eyebrow": "ESG Kanıt ve Raporlama Çalışma Alanı",
-      "title": "ESG kanıt koordinasyonu ve raporlama hazırlığı",
-      "description": "ESG kanıtları, kaynak dokümantasyonu, beyan hazırlığı ve iç gözden geçirme için raporlama çalışma alanı.",
-      "chipsAriaLabel": "ESG çalışma alanı öne çıkanları",
-      "chips": {
-        "item1": "Kanıt koordinasyonu",
-        "item2": "Raporlama girdileri",
-        "item3": "Dokümantasyon izlenebilirliği"
-      },
-      "screenshotAlt": "ESG kanıt ve raporlama çalışma alanı pano önizlemesi",
-      "positioning": {
-        "title": "ESG raporlaması aynı kanıt disiplinine ihtiyaç duyar",
-        "description": "ESG ve sürdürülebilirlik raporlama fonksiyonları, düzenleyici uyum ekipleriyle aynı tedarikçi kanıtı, veri kalitesi ve dokümantasyon izlenebilirliği zorluklarıyla karşılaşır — tek bir çalışma alanı modelinde yapılandırılır."
-      },
-      "capabilities": {
-        "title": "Yetenekler",
-        "description": "ESG kanıtı, raporlama girdileri ve dokümantasyon izlenebilirliği tek çalışma alanında.",
-        "items": {
-          "item1": {
-            "title": "ESG kanıt kütüphanesi",
-            "description": "Kanıtı beyan konusu, kaynak ve inceleme durumuna göre düzenleyin."
-          },
-          "item2": {
-            "title": "Kaynak dokümantasyonu",
-            "description": "Birincil kaynakları, hesaplamaları ve destekleyici dosyaları beyan kalemlerine bağlayın."
-          },
-          "item3": {
-            "title": "Beyan hazırlığı",
-            "description": "Kanıt destekli taslak beyan içeriğini yapılandırın."
-          },
-          "item4": {
-            "title": "İç inceleme durumu",
-            "description": "İnceleme döngülerini, onayı ve açık soruları izleyin."
-          },
-          "item5": {
-            "title": "Kanıt sahipliği",
-            "description": "Konu bazında kanıt tamlığı sorumluluğunu atayın."
-          },
-          "item6": {
-            "title": "Raporlama hazırlığı",
-            "description": "Yayın pencereleri öncesinde beyan hazırlığı genel bakışı."
-          }
-        }
-      },
-      "workflow": {
-        "title": "ESG raporlama iş akışı",
-        "description": "Kanıt toplamadan raporlama girdisi hazırlığına.",
-        "steps": {
-          "step1": {
-            "title": "Raporlama kapsamını tanımla",
-            "description": "Açıklama gereksinimlerini, veri sahiplerini ve kanıt ihtiyaçlarını haritalayın."
-          },
-          "step2": {
-            "title": "Kanıt topla ve yapılandır",
-            "description": "Kalite işaretlemesiyle tedarikçi ve dahili dokümantasyonu alın."
-          },
-          "step3": {
-            "title": "Raporlama girdilerini hazırla",
-            "description": "Çerçeve uyumlu raporlama hazırlığı için doğrulanmış veriyi düzenleyin."
-          },
-          "step4": {
-            "title": "İncele ve sonuçları paketle",
-            "description": "Dahili onayı koordine edin ve denetime hazır kanıt paketlemesi yapın."
-          }
-        }
-      },
-      "useCases": {
-        "title": "Kimler için",
-        "items": {
-          "item1": {
-            "title": "ESG ve sürdürülebilirlik ekipleri",
-            "description": "İş birimleri genelinde açıklama kanıtını koordine eden fonksiyonlar."
-          },
-          "item2": {
-            "title": "CSRD hazırlık ekipleri",
-            "description": "Raporlama yükümlülükleri öncesinde kanıt yapılandıran kuruluşlar."
-          },
-          "item3": {
-            "title": "Grup uyum fonksiyonları",
-            "description": "Düzenleyici ve gönüllü sürdürülebilirlik raporlama iş akışlarını birleştiren ekipler."
-          }
-        }
-      },
-      "cta": {
-        "title": "ESG Kanıt ve Raporlama Çalışma Alanı için demo planlayın"
-      },
-      "category": "Raporlama çalışma alanı",
-      "why": {
-        "title": "ESG dokümantasyonunu raporlamaya hazır kanıt dosyasına dönüştürün",
-        "description": "ESG beyan döngüleri; yapılandırılmış kanıt kütüphaneleri, kaynak dokümantasyonu ve iç inceleme iş akışları gerektirir — dağınık klasör yönetimine değil."
-      },
-      "outputs": {
-        "title": "Teslimatlar",
-        "items": {
-          "item1": {
-            "title": "Beyan kanıt paketi",
-            "description": "Beyan döngüsü başına yapılandırılmış kanıt paketi."
-          },
-          "item2": {
-            "title": "İnceleme durumu panosu",
-            "description": "İç onay ve açık kalem genel bakışı."
-          },
-          "item3": {
-            "title": "Kaynak izlenebilirlik dizini",
-            "description": "Denetim desteği için bağlantılı dokümantasyon izi."
-          }
-        }
-      },
-      "architecture": {
-        "title": "Diğer modüllerle nasıl çalışır",
-        "layerKey": "documentationReporting",
-        "dataStructured": "Beyan konuları, kanıt taksonomisi ve inceleme kontrol noktaları",
-        "evidenceManaged": "ESG kaynak dokümanları, hesaplamalar ve destekleyici dosyalar",
-        "outputSupported": "Beyan kanıt paketleri ve raporlama hazırlığı özetleri",
-        "description": "Bu ürün, Arvenza’nın ortak kanıt modeline bağlanır: tedarikçi verisini yapılandırır, kanıtı yönetir ve ekibinizin inceleme ile sunum için ihtiyaç duyduğu paketleri hazırlar."
-      },
-      "audience": {
-        "title": "Kimler için",
-        "items": {
-          "item1": {
-            "title": "ESG ve sürdürülebilirlik ekipleri",
-            "description": "İş birimleri genelinde açıklama kanıtını koordine eden fonksiyonlar."
-          },
-          "item2": {
-            "title": "CSRD hazırlık ekipleri",
-            "description": "Raporlama yükümlülükleri öncesinde kanıt yapılandıran kuruluşlar."
-          },
-          "item3": {
-            "title": "Grup uyum fonksiyonları",
-            "description": "Düzenleyici ve gönüllü sürdürülebilirlik raporlama iş akışlarını birleştiren ekipler."
-          }
-        }
-      },
-      "name": "ESG kanıt koordinasyonu ve raporlama hazırlığı"
-    },
     "waterEfficiency": {
       "eyebrow": "Aquatrack · Su verimliliği, Türkiye",
       "category": "Su Verimliliği · Türkiye'ye Özel",
@@ -4267,12 +3931,6 @@
       "title": "Her düzenleme için uzman bir platform",
       "description": "Her Arvenza ürünü, bir düzenlemenin ya da standardın operasyonel gerçekliğine göre tasarlandı: hangi verinin kimden ve hangi kanıtla alınacağı, her kuralın hangi maddeye dayandığı ve hangi kaydın kimin onayıyla kapanacağı açıkça tanımlanır.",
       "label": "Uzman platformlar"
-    },
-    "workspaces": {
-      "eyebrow": "Operasyonel modüller",
-      "title": "Uyum programınızı güçlendiren çalışma alanları",
-      "description": "Ana platformlarla aynı veri disiplinini paylaşan modüller — ithalat portföyü görünürlüğü, tedarikçi kanıtı ve ESG raporlaması için.",
-      "label": "Operasyonel modüller"
     }
   },
   "trustCenter": {

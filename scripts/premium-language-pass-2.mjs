@@ -86,22 +86,6 @@ const MODULE_COPY = {
       whyDescription:
         "Once calculation work begins, CBAM teams need a structured view of evidence quality, open follow-ups and reporting-cycle readiness — without falling back to ad-hoc tracking.",
     },
-    supplierEvidence: {
-      category: "Supplier evidence",
-      name: "Shared supplier communication and evidence intake",
-      description:
-        "A supplier-evidence operating layer for data requests, document collection, quality checks and structured follow-up.",
-      whyDescription:
-        "Compliance teams need repeatable supplier communication, data requests, evidence upload and follow-up across CBAM, packaging and product-data programmes.",
-    },
-    esgReporting: {
-      category: "Reporting workspace",
-      name: "ESG evidence coordination and reporting readiness",
-      description:
-        "A reporting workspace for ESG evidence, source documentation, disclosure preparation and internal review.",
-      whyDescription:
-        "ESG disclosure cycles require structured evidence libraries, source documentation and internal review workflows — not fragmented folder management.",
-    },
     ppwr: {
       whyDescription:
         "Arvenza PPWR builds the compliance evidence required by Regulation (EU) 2025/40 around the packaging configuration: one Technical File can cover many products that share the same packaging. For each component, recycled content, heavy metals, REACH/SVHC and PFAS testing are collected from the supplier with supporting proof. The platform classifies readiness as Ready, Partial or Incomplete, and prepares the Technical File, EU Declaration of Conformity, labelling and shipment declaration as bilingual Word and PDF outputs with revision control.",
@@ -140,22 +124,6 @@ const MODULE_COPY = {
       whyDescription:
         "Hesaplama süreci başladığında CBAM ekiplerinin kanıt kalitesi, açık takipler ve raporlama döngüsü hazırlığı için yapılandırılmış bir görünüme ihtiyacı vardır — dağınık manuel takibe geri dönmeden.",
     },
-    supplierEvidence: {
-      category: "Tedarikçi kanıtı",
-      name: "Paylaşımlı tedarikçi iletişimi ve kanıt alımı",
-      description:
-        "Veri talepleri, belge toplama, kanıt kalitesi kontrolleri ve yapılandırılmış takip için tedarikçi kanıtı katmanı.",
-      whyDescription:
-        "Uyum ekipleri; CBAM, ambalaj ve ürün verisi programları genelinde tekrarlanabilir tedarikçi iletişimi, veri talebi, kanıt yükleme ve takip iş akışlarına ihtiyaç duyar.",
-    },
-    esgReporting: {
-      category: "Raporlama çalışma alanı",
-      name: "ESG kanıt koordinasyonu ve raporlama hazırlığı",
-      description:
-        "ESG kanıtları, kaynak dokümantasyonu, beyan hazırlığı ve iç gözden geçirme için raporlama çalışma alanı.",
-      whyDescription:
-        "ESG beyan döngüleri; yapılandırılmış kanıt kütüphaneleri, kaynak dokümantasyonu ve iç inceleme iş akışları gerektirir — dağınık klasör yönetimine değil.",
-    },
     ppwr: {
       whyDescription:
         "Arvenza PPWR, Tüzük (AB) 2025/40’ın gerektirdiği uyum kanıtını ambalaj konfigürasyonu etrafında kurar: bir Teknik Dosya, aynı ambalajı kullanan birçok ürünü kapsayabilir. Her bileşen için geri dönüştürülmüş içerik oranı, ağır metaller, REACH/SVHC ve PFAS testi tedarikçiden kanıtıyla alınır. Platform hazırlığı Hazır, Kısmi veya Eksik olarak sınıflandırır; Teknik Dosya, AB Uygunluk Beyanı, etiket ve sevkiyat beyanını Word ve PDF olarak, iki dilde ve revizyon numarasıyla hazırlar.",
@@ -193,22 +161,6 @@ const MODULE_COPY = {
         "Een operationele controlielaag waarmee CBAM-teams leveranciersopvolging, bewijsvollledigheid, taakeigendom en periodegereedheid coördineren.",
       whyDescription:
         "Zodra berekeningswerk begint, hebben CBAM-teams een gestructureerd zicht nodig op bewijskwaliteit, open opvolgingen en cyclusgereedheid — zonder terug te vallen op ad-hoc tracking.",
-    },
-    supplierEvidence: {
-      category: "Leveranciersbewijs",
-      name: "Gedeelde leverancierscommunicatie en bewijsintake",
-      description:
-        "Een leveranciersbewijs-operatielaag voor dataverzoeken, documentverzameling, kwaliteitscontroles en gestructureerde opvolging.",
-      whyDescription:
-        "Compliance-teams hebben herhaalbare leverancierscommunicatie, dataverzoeken, bewijsuploads en opvolging nodig over CBAM-, verpakkings- en productdataprogramma’s.",
-    },
-    esgReporting: {
-      category: "Rapportagewerkruimte",
-      name: "ESG-bewijscoördinatie en rapportagegereedheid",
-      description:
-        "Een rapportagewerkruimte voor ESG-bewijs, brondocumentatie, disclosurevoorbereiding en interne review.",
-      whyDescription:
-        "ESG-disclosurecycli vragen om gestructureerde bewijsbibliotheken, brondocumentatie en interne reviewworkflows — niet om versnipperd mappenbeheer.",
     },
     ppwr: {
       whyDescription:

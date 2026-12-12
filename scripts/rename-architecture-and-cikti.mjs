@@ -66,8 +66,6 @@ const WHY_TITLES = {
     cbamAtlas: "Default-value CBAM exposure in seconds",
     lumen: "Campus carbon, water, SDG evidence and quality reporting together",
     cbamComplianceConsole: "From calculation results to operational CBAM readiness",
-    supplierEvidence: "Turn supplier data into traceable evidence workflows",
-    esgReporting: "Turn ESG documentation into reporting-ready evidence files",
   },
   tr: {
     ppwr: "Ambalaj konfigürasyonu etrafında kurulan uyum kanıtı",
@@ -78,8 +76,6 @@ const WHY_TITLES = {
     cbamAtlas: "Varsayılan değerlerle saniyeler içinde CBAM maruziyeti",
     lumen: "Kampüs karbonu, su, SDG kanıtı ve kalite raporlaması bir arada",
     cbamComplianceConsole: "Hesaplama sonuçlarından operasyonel CBAM hazırlığına",
-    supplierEvidence: "Tedarikçi verisini izlenebilir kanıt akışına dönüştürün",
-    esgReporting: "ESG dokümantasyonunu raporlamaya hazır kanıt dosyasına dönüştürün",
   },
   nl: {
     ppwr: "Compliancebewijs rond de verpakkingsconfiguratie",
@@ -90,8 +86,6 @@ const WHY_TITLES = {
     cbamAtlas: "CBAM-blootstelling met defaultwaarden in seconden",
     lumen: "Campus koolstof, water, SDG-bewijs en kwaliteitsrapportage samen",
     cbamComplianceConsole: "Van berekeningsresultaten naar operationele CBAM-gereedheid",
-    supplierEvidence: "Leveranciersdata omzetten in traceerbare bewijsworkflows",
-    esgReporting: "ESG-documentatie omzetten in rapportageklare bewijsbestanden",
   },
 };
 

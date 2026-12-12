@@ -39,22 +39,6 @@ const conversions = [
     // Asset ships with a baked-in device frame; keep only the application UI.
     extract: { left: 46, top: 44, width: 1578, height: 853 },
   },
-  {
-    from: "assets/screenshots/supplier-evidence/dashboard.png",
-    to: "assets/screenshots/supplier-evidence/dashboard-tr.webp",
-  },
-  {
-    from: "assets/screenshots/supplier-evidence/dashboard-en.png",
-    to: "assets/screenshots/supplier-evidence/dashboard-en.webp",
-  },
-  {
-    from: "assets/screenshots/esg-workspace/dashboard.png",
-    to: "assets/screenshots/esg-workspace/dashboard-tr.webp",
-  },
-  {
-    from: "assets/screenshots/esg-workspace/dashboard-en.png",
-    to: "assets/screenshots/esg-workspace/dashboard-en.webp",
-  },
 ];
 
 for (const { from, to, extract } of conversions) {

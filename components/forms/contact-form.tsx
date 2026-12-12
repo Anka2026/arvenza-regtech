@@ -201,8 +201,6 @@ export function ContactForm({ namespace = "contact", variant = "default", classN
                     "ppwr",
                     "lumen",
                     "waterEfficiency",
-                    "supplier",
-                    "esg",
                     "general",
                   ] as const
                 ).map((i) => (

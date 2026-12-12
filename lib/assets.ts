@@ -20,10 +20,6 @@ const SCREENSHOT_DIMENSIONS: Record<string, { width: number; height: number }> =
   "/assets/screenshots/cbam-console/dashboard-en.webp": { width: 1578, height: 853 },
   "/assets/screenshots/cbam-console/dashboard-tr.webp": { width: 1578, height: 853 },
   "/assets/screenshots/cbam-console/dashboard-nl.webp": { width: 1578, height: 853 },
-  "/assets/screenshots/supplier-evidence/dashboard-tr.webp": { width: 1586, height: 992 },
-  "/assets/screenshots/supplier-evidence/dashboard-en.webp": { width: 1920, height: 1200 },
-  "/assets/screenshots/esg-workspace/dashboard-tr.webp": { width: 1920, height: 1200 },
-  "/assets/screenshots/esg-workspace/dashboard-en.webp": { width: 1920, height: 1200 },
 };
 
 export function screenshotDimensions(src: string): { width: number; height: number } {
@@ -75,8 +71,6 @@ export const SCREENSHOTS = {
   eudr: "/assets/screenshots/eudr/dashboard-en.webp",
   ppwr: "/assets/screenshots/ppwr/dashboard-en.webp",
   dpp: "/assets/screenshots/dpp/dashboard-en.webp",
-  supplierEvidence: "/assets/screenshots/supplier-evidence/dashboard-tr.webp",
-  esgWorkspace: "/assets/screenshots/esg-workspace/dashboard-tr.webp",
   agriClimate: "/assets/screenshots/agri-climate/dashboard-en.webp",
 } as const;
 
@@ -88,8 +82,6 @@ export type ModuleKey =
   | "eudr"
   | "ppwr"
   | "dpp"
-  | "supplier"
-  | "esg"
   | "agri";
 
 export type ModuleScreenshotKey = ModuleKey;
@@ -100,8 +92,6 @@ export const MODULE_SCREENSHOTS: Record<ModuleKey, string> = {
   eudr: SCREENSHOTS.eudr,
   ppwr: SCREENSHOTS.ppwr,
   dpp: SCREENSHOTS.dpp,
-  supplier: SCREENSHOTS.supplierEvidence,
-  esg: SCREENSHOTS.esgWorkspace,
   agri: SCREENSHOTS.agriClimate,
 };
 
@@ -111,8 +101,6 @@ export const MODULE_KEYS: ModuleKey[] = [
   "eudr",
   "ppwr",
   "dpp",
-  "supplier",
-  "esg",
   "agri",
 ];
 
@@ -135,8 +123,6 @@ export const ROADMAP_MODULE_CONFIG = [
   { key: "agriClimate", status: "pilot" as const },
   { key: "eudr", status: "comingSoon" as const },
   { key: "dpp", status: "comingSoon" as const },
-  { key: "supplier", status: "comingSoon" as const },
-  { key: "esgReporting", status: "comingSoon" as const },
 ] as const;
 
 export type RoadmapModuleKey = (typeof ROADMAP_MODULE_CONFIG)[number]["key"];

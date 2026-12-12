@@ -11,6 +11,16 @@ const nextConfig = {
     return [
       { source: "/:locale(en|tr|nl)/platform", destination: "/:locale/solutions", permanent: true },
       { source: "/platform", destination: "/en/solutions", permanent: true },
+      {
+        source: "/:locale(en|tr|nl)/platform/:slug(supplier-evidence|esg-workspace)",
+        destination: "/:locale/solutions",
+        permanent: true,
+      },
+      {
+        source: "/platform/:slug(supplier-evidence|esg-workspace)",
+        destination: "/en/solutions",
+        permanent: true,
+      },
     ];
   },
 };

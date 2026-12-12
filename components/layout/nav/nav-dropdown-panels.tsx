@@ -10,7 +10,6 @@ import type { Locale } from "@/i18n/routing";
 
 type SolutionGroupKey = "cbam" | "eu" | "turkiye";
 
-/** Public solutions only — workspace modules (supplier evidence, ESG) stay off navigation. */
 const SOLUTION_GROUPS: { key: SolutionGroupKey; modules: readonly PlatformModuleKey[] }[] = [
   { key: "cbam", modules: ["cbamCalc", "cbamAtlas", "cbamComplianceConsole"] },
   { key: "eu", modules: ["eudr", "dpp", "ppwr"] },

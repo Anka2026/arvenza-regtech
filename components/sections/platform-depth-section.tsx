@@ -13,8 +13,6 @@ import {
   TreePine,
   Package,
   Fingerprint,
-  Users,
-  BarChart3,
   Sprout,
   ArrowUpRight,
 } from "lucide-react";
@@ -33,8 +31,6 @@ const moduleKeys: {
   { key: "eudr", icon: TreePine },
   { key: "ppwr", icon: Package },
   { key: "dpp", icon: Fingerprint },
-  { key: "supplier", icon: Users },
-  { key: "esg", icon: BarChart3 },
   { key: "agri", icon: Sprout },
 ];
 

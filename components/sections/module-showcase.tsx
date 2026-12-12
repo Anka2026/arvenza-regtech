@@ -15,8 +15,6 @@ const moduleKeys: ModuleScreenshotKey[] = [
   "eudr",
   "ppwr",
   "dpp",
-  "supplier",
-  "esg",
   "agri",
 ];
 

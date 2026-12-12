@@ -56,10 +56,6 @@ const COPY = {
     platformsTitle: "A dedicated platform for every regulation",
     platformsDescription:
       "Each Arvenza product is engineered around the operating reality of one regulation or standard — who supplies which data, which evidence is required, which article underpins each rule, and whose approval closes the record.",
-    workspacesEyebrow: "Operational modules",
-    workspacesTitle: "Workspaces that strengthen your compliance programme",
-    workspacesDescription:
-      "Modules that apply the same data discipline as the core platforms — for import portfolio visibility, supplier evidence and ESG reporting.",
     featuredSectionLabel: "Featured",
     featuredSectionTitle: "Featured platforms",
     featuredSectionDescription:
@@ -84,10 +80,6 @@ const COPY = {
     platformsTitle: "Her düzenleme için uzman bir platform",
     platformsDescription:
       "Her Arvenza ürünü, bir düzenlemenin ya da standardın operasyonel gerçekliğine göre tasarlandı: hangi verinin kimden ve hangi kanıtla alınacağı, her kuralın hangi maddeye dayandığı ve hangi kaydın kimin onayıyla kapanacağı açıkça tanımlanır.",
-    workspacesEyebrow: "Operasyonel modüller",
-    workspacesTitle: "Uyum programınızı güçlendiren çalışma alanları",
-    workspacesDescription:
-      "Ana platformlarla aynı veri disiplinini paylaşan modüller — ithalat portföyü görünürlüğü, tedarikçi kanıtı ve ESG raporlaması için.",
     featuredSectionLabel: "Öne çıkan",
     featuredSectionTitle: "Öne çıkan platformlar",
     featuredSectionDescription:
@@ -112,10 +104,6 @@ const COPY = {
     platformsTitle: "Een dedicated platform voor elke verordening",
     platformsDescription:
       "Elk Arvenza-product is ontworpen rond de operationele realiteit van één verordening of norm: welke data van wie en met welk bewijs wordt verzameld, op welk artikel elke regel rust, en wiens goedkeuring een dossier definitief maakt.",
-    workspacesEyebrow: "Operationele modules",
-    workspacesTitle: "Werkruimtes die uw complianceprogramma versterken",
-    workspacesDescription:
-      "Modules met dezelfde datadiscipline als de kernplatforms — voor inzicht in importportefeuilles, leveranciersbewijs en ESG-rapportage.",
     featuredSectionLabel: "Uitgelicht",
     featuredSectionTitle: "Uitgelichte platforms",
     featuredSectionDescription:
@@ -255,9 +243,6 @@ function syncLocale(locale, messages, anka) {
     };
   }
 
-  if (roadmapItems.supplier && !roadmapItems.supplierEvidence) {
-    roadmapItems.supplierEvidence = roadmapItems.supplier;
-  }
   delete roadmapItems.supplier;
 
   const regs = anka.showcase.regulations;
@@ -278,12 +263,6 @@ function syncLocale(locale, messages, anka) {
       title: c.platformsTitle,
       description: c.platformsDescription,
       label: c.platformsLabel,
-    },
-    workspaces: {
-      eyebrow: c.workspacesEyebrow,
-      title: c.workspacesTitle,
-      description: c.workspacesDescription,
-      label: c.workspacesLabel,
     },
   };
 

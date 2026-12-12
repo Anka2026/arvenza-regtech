@@ -22,11 +22,6 @@ const PASS = {
     "softwareShared.platforms.description":
       "Each Arvenza product is engineered around the operating reality of one regulation or standard — who supplies which data, which evidence is required, which article underpins each rule, and whose approval closes the record.",
     "softwareShared.platforms.label": "Specialist platforms",
-    "softwareShared.workspaces.eyebrow": "Complementary modules",
-    "softwareShared.workspaces.title": "Workspaces that extend your compliance programme",
-    "softwareShared.workspaces.description":
-      "Modules that apply the same data discipline as the core platforms — for import portfolio visibility, supplier evidence and ESG reporting.",
-    "softwareShared.workspaces.label": "Complementary workspaces",
     "softwareShared.foundations.eyebrow": "Shared foundations",
     "softwareShared.foundations.title": "Audit-ready architecture in every product",
     "softwareShared.foundations.description":
@@ -85,11 +80,6 @@ const PASS = {
     "softwareShared.platforms.description":
       "Her Arvenza ürünü, bir düzenlemenin ya da standardın operasyonel gerçekliğine göre tasarlandı: hangi verinin kimden ve hangi kanıtla alınacağı, her kuralın hangi maddeye dayandığı ve hangi kaydın kimin onayıyla kapanacağı açıkça tanımlanır.",
     "softwareShared.platforms.label": "Uzman platformlar",
-    "softwareShared.workspaces.eyebrow": "Tamamlayıcı modüller",
-    "softwareShared.workspaces.title": "Uyum programınızı genişleten çalışma alanları",
-    "softwareShared.workspaces.description":
-      "Ana platformlarla aynı veri disiplinini paylaşan modüller — ithalat portföyü görünürlüğü, tedarikçi kanıtı ve ESG raporlaması için.",
-    "softwareShared.workspaces.label": "Tamamlayıcı çalışma alanları",
     "softwareShared.foundations.eyebrow": "Ortak altyapı",
     "softwareShared.foundations.title": "Her üründe denetime dayanıklı mimari",
     "softwareShared.foundations.description":
@@ -154,11 +144,6 @@ const PASS = {
     "softwareShared.platforms.description":
       "Elk Arvenza-product is ontworpen rond de operationele realiteit van één verordening of norm: welke data van wie en met welk bewijs wordt verzameld, op welk artikel elke regel rust, en wiens goedkeuring een dossier definitief maakt.",
     "softwareShared.platforms.label": "Specialistische platforms",
-    "softwareShared.workspaces.eyebrow": "Aanvullende modules",
-    "softwareShared.workspaces.title": "Werkruimtes die uw complianceprogramma verbreden",
-    "softwareShared.workspaces.description":
-      "Modules met dezelfde datadiscipline als de kernplatforms — voor inzicht in importportefeuilles, leveranciersbewijs en ESG-rapportage.",
-    "softwareShared.workspaces.label": "Aanvullende werkruimtes",
     "softwareShared.foundations.eyebrow": "Gedeelde basis",
     "softwareShared.foundations.title": "Auditbestendige architectuur in elk product",
     "softwareShared.foundations.description":
@@ -218,17 +203,8 @@ const PASS = {
 
 // Exact string replacements for residual awkward phrasing in body copy
 const REPLACE = {
-  en: [
-    [
-      "The Supplier Evidence Workflow unifies supplier communication, evidence quality marking and follow-up logic across Arvenza use cases",
-      "The Supplier Evidence Workflow unifies supplier communication, evidence quality marking and follow-up logic across Arvenza platforms",
-    ],
-  ],
+  en: [],
   tr: [
-    [
-      "Tedarikçi Kanıt İş Akışı; tedarikçi iletişimi, kanıt kalite işaretleme ve takip mantığını Arvenza kullanım senaryolarında birleştirir",
-      "Tedarikçi Kanıt İş Akışı; tedarikçi iletişimi, kanıt kalitesi işaretleme ve takip mantığını Arvenza platformlarında birleştirir",
-    ],
     [
       "Regülasyon baskısından operasyonel iş akışına kullanım senaryosu akışı",
       "Regülasyon baskısından operasyonel iş akışına senaryo diyagramı",

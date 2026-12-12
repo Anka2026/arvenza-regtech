@@ -15,8 +15,6 @@ import {
   TreePine,
   Package,
   Fingerprint,
-  Users,
-  BarChart3,
   Sprout,
   ArrowUpRight,
 } from "lucide-react";
@@ -27,8 +25,6 @@ const moduleIcons: Record<ModuleKey, typeof Calculator> = {
   eudr: TreePine,
   ppwr: Package,
   dpp: Fingerprint,
-  supplier: Users,
-  esg: BarChart3,
   agri: Sprout,
 };
 

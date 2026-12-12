@@ -4,7 +4,6 @@ import type { CSSProperties } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import {
   ArrowRight,
-  BarChart3,
   Calculator,
   Droplets,
   Fingerprint,
@@ -14,7 +13,6 @@ import {
   Package,
   Sprout,
   TreePine,
-  Users,
 } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { SafeImage } from "@/components/ui/safe-image";
@@ -36,8 +34,6 @@ const SOLUTION_ICONS: Record<SolutionWorkflowKey, typeof Calculator> = {
   eudr: TreePine,
   dpp: Fingerprint,
   lumen: GraduationCap,
-  supplierEvidence: Users,
-  esgReporting: BarChart3,
   waterEfficiency: Droplets,
 };
 

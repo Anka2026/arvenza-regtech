@@ -44,10 +44,6 @@ const PATCHES = {
     "platformHub.sections.comingSoon.title": "Yol haritası modülleri",
     "platformHub.sections.comingSoon.label": "Yol Haritası",
     "platformHub.modules.ppwr.exploreCta": "PPWR Ambalaj Uyumunu İnceleyin",
-    "platformHub.modules.supplierEvidence.exploreCta":
-      "Tedarikçi Kanıt İş Akışı yol haritasını inceleyin",
-    "platformHub.modules.esgReporting.exploreCta":
-      "ESG Kanıt ve Raporlama Çalışma Alanı yol haritasını inceleyin",
     "solutionsPage.sections.ready.label": "Kullanıma hazır",
     "solutionsPage.sections.roadmap.label": "Yol Haritası",
     "companyPage.cards.readyProduct.status": "Kullanıma hazır",
@@ -55,8 +51,6 @@ const PATCHES = {
     "resourcesPage.status.available": "Erişilebilir",
     "resourcesPage.status.inPreparation": "Hazırlanıyor",
     "platformModules.ppwr.eyebrow": "PPWR / Ambalaj Uyumu",
-    "platformModules.supplierEvidence.eyebrow": "Tedarikçi Kanıt İş Akışı",
-    "platformModules.esgReporting.eyebrow": "ESG Kanıt ve Raporlama Çalışma Alanı",
     "metadata.platformModules.dpp.description":
       "Planlanan Dijital Ürün Pasaportu modülü — ürün veri yapıları, tedarikçi kanıt katmanları ve dokümantasyon izlenebilirliği.",
   },

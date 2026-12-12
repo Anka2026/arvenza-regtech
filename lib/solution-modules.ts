@@ -10,8 +10,6 @@ export const PLATFORM_TO_SOLUTION_KEY: Record<Exclude<PlatformModuleKey, "cbamCa
   eudr: "eudr",
   dpp: "dpp",
   lumen: "lumen",
-  supplierEvidence: "supplierEvidence",
-  esgReporting: "esgReporting",
   waterEfficiency: "waterEfficiency",
 };
 
@@ -33,8 +31,6 @@ export const SOLUTION_ACCENTS: Record<SolutionWorkflowKey, { from: string; to: s
   agriClimate: { from: "#16a34a", to: "#ca8a04", solid: "#16a34a" },
   lumen: { from: "#0284c7", to: "#6366f1", solid: "#0284c7" },
   waterEfficiency: { from: "#0891b2", to: "#3b82f6", solid: "#0891b2" },
-  supplierEvidence: { from: "#0d9488", to: "#2563eb", solid: "#0d9488" },
-  esgReporting: { from: "#10b981", to: "#0ea5e9", solid: "#10b981" },
 };
 
 export function solutionKeysForModules(modules: readonly PlatformModuleDefinition[]): SolutionWorkflowKey[] {

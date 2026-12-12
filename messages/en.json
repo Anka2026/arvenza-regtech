@@ -57,14 +57,6 @@
         "title": "Arvenza Digital Product Passport Platform | Battery Regulation · ESPR",
         "description": "Prepares digital product passports for the Battery Regulation and ESPR with access classes, four-eyes approval and version snapshots, and publishes them via QR."
       },
-      "supplierEvidence": {
-        "title": "Supplier Evidence Workflow | Arvenza",
-        "description": "Supplier communication, data requests, evidence upload and follow-up workflows shared across platform modules."
-      },
-      "esgReporting": {
-        "title": "ESG Evidence & Reporting Workspace | Arvenza",
-        "description": "ESG evidence coordination, reporting inputs and documentation traceability workspace."
-      },
       "waterEfficiency": {
         "title": "Arvenza Aquatrack | Water Efficiency Compliance",
         "description": "A water efficiency compliance centre for industrial facilities in Türkiye: NACE-based obligations, meter hierarchy, the 5-step system and a certificate readiness score."
@@ -163,12 +155,6 @@
         "dpp": {
           "title": "Digital Product Passport"
         },
-        "supplierEvidence": {
-          "title": "Supplier Evidence Workflow"
-        },
-        "esgReporting": {
-          "title": "ESG Evidence & Reporting Workspace"
-        },
         "waterEfficiency": {
           "title": "Aquatrack"
         },
@@ -201,8 +187,6 @@
         "agriClimate": "Agri-Climate Platform",
         "eudr": "EUDR Due Diligence",
         "dpp": "Digital Product Passport",
-        "supplierEvidence": "Supplier Data Collection & Evidence Workflow",
-        "esgReporting": "ESG Evidence & Reporting Workspace",
         "waterEfficiency": "Aquatrack",
         "cbamAtlas": "CBAM Atlas",
         "lumen": "Lumen"
@@ -394,10 +378,6 @@
           "title": "Digital Product Passport",
           "description": "Battery and ESPR passports with access classes and four-eyes approval."
         },
-        "esgReporting": {
-          "title": "ESG Evidence & Reporting Workspace",
-          "description": "ESG evidence coordination, reporting inputs and documentation traceability workspace."
-        },
         "cbamAtlas": {
           "title": "CBAM Atlas",
           "description": "Single and bulk embedded emissions calculation with EU default values."
@@ -409,10 +389,6 @@
         "waterEfficiency": {
           "title": "Aquatrack",
           "description": "Water efficiency compliance from meter to certificate for facilities in Türkiye."
-        },
-        "supplierEvidence": {
-          "title": "Supplier Evidence Workflow",
-          "description": "Supplier communication, data requests, evidence upload and follow-up workflows shared across platform modules."
         }
       },
       "moduleExploreCta": "Explore module",
@@ -1219,7 +1195,7 @@
       },
       "modulesLabel": "Related modules",
       "modules": {
-        "module1": "Supplier Evidence",
+        "module1": "CBAM Calculation Engine",
         "module2": "Reporting",
         "module3": "PPWR · EUDR"
       }
@@ -1261,8 +1237,6 @@
         "ppwr": "PPWR",
         "eudr": "EUDR",
         "dpp": "Digital Product Passport",
-        "supplier": "Supplier Evidence",
-        "esg": "ESG Reporting",
         "general": "General Platform Overview",
         "waterEfficiency": "Aquatrack (water efficiency)",
         "cbamAtlas": "CBAM Atlas",
@@ -1628,44 +1602,6 @@
         },
         "output": "Publish-ready digital product passports accessible via QR",
         "targetTeam": "Manufacturers and importers of EV, LMT and industrial batteries"
-      },
-      "supplierEvidence": {
-        "title": "Supplier Evidence Workflows",
-        "problem": "Compliance teams need repeatable supplier outreach, data requests, evidence upload and follow-up workflows shared across CBAM, packaging and product-data programs.",
-        "approach": "The Supplier Evidence Workflow unifies supplier communication, evidence quality marking and follow-up logic across Arvenza platforms.",
-        "capability": "Supplier Evidence Workflow",
-        "workflowSteps": {
-          "step1": "Define supplier scope",
-          "step2": "Issue data requests",
-          "step3": "Review evidence quality",
-          "step4": "Track follow-up actions"
-        },
-        "features": {
-          "item1": "Supplier outreach",
-          "item2": "Evidence upload",
-          "item3": "Follow-up queue"
-        },
-        "output": "Structured supplier evidence trail per product scope",
-        "targetTeam": "Compliance operations, procurement and sustainability teams coordinating supplier data"
-      },
-      "esgReporting": {
-        "title": "ESG Evidence & Reporting Workspace",
-        "problem": "ESG and reporting teams need to coordinate evidence inputs, reporting-cycle documentation and traceability across multiple sustainability workflows.",
-        "approach": "The ESG Evidence & Reporting Workspace brings together evidence coordination, reporting inputs and documentation traceability.",
-        "capability": "ESG Evidence & Reporting Workspace",
-        "workflowSteps": {
-          "step1": "Define reporting scope",
-          "step2": "Collect evidence inputs",
-          "step3": "Structure documentation",
-          "step4": "Prepare review outputs"
-        },
-        "features": {
-          "item1": "Evidence coordination",
-          "item2": "Reporting inputs",
-          "item3": "Documentation traceability"
-        },
-        "output": "Structured ESG evidence workspace per reporting cycle",
-        "targetTeam": "ESG, sustainability reporting and compliance teams preparing evidence-led disclosures"
       },
       "waterEfficiency": {
         "title": "Aquatrack",
@@ -3419,278 +3355,6 @@
         }
       }
     },
-    "supplierEvidence": {
-      "eyebrow": "Supplier Evidence Workflow",
-      "title": "Shared supplier communication and evidence intake",
-      "description": "A supplier-evidence operating layer for data requests, document collection, quality checks and structured follow-up.",
-      "chipsAriaLabel": "Supplier workflow highlights",
-      "chips": {
-        "item1": "Structured data requests",
-        "item2": "Evidence upload",
-        "item3": "Follow-up tracking"
-      },
-      "screenshotAlt": "Supplier evidence workflow dashboard preview",
-      "positioning": {
-        "title": "Supplier evidence is the shared foundation",
-        "description": "Every regulatory workflow in Arvenza depends on disciplined supplier communication, structured data intake and evidence quality marking — this module extends that model as a shared platform layer."
-      },
-      "capabilities": {
-        "title": "Capabilities",
-        "description": "One supplier evidence layer shared by every Arvenza platform.",
-        "items": {
-          "item1": {
-            "title": "Supplier data request flows",
-            "description": "Issue structured requests by product scope, period and evidence type."
-          },
-          "item2": {
-            "title": "Document collection",
-            "description": "Controlled intake of supplier declarations and supporting files."
-          },
-          "item3": {
-            "title": "Evidence quality review",
-            "description": "Mark completeness, quality flags and resolution status."
-          },
-          "item4": {
-            "title": "Missing evidence tracking",
-            "description": "Surface gaps before they block downstream calculation or reporting."
-          },
-          "item5": {
-            "title": "Supplier reminders",
-            "description": "Track outreach and follow-up actions across supplier networks."
-          },
-          "item6": {
-            "title": "Audit trail",
-            "description": "Maintain traceable history of submissions, reviews and changes."
-          }
-        }
-      },
-      "workflow": {
-        "title": "Supplier evidence workflow",
-        "description": "Repeatable supplier intake from outreach through evidence validation.",
-        "steps": {
-          "step1": {
-            "title": "Define data requirements",
-            "description": "Specify fields, evidence types and deadlines per supplier and product scope."
-          },
-          "step2": {
-            "title": "Send structured requests",
-            "description": "Issue supplier outreach with clear data and documentation expectations."
-          },
-          "step3": {
-            "title": "Review and mark quality",
-            "description": "Validate submissions, flag gaps and schedule follow-ups."
-          },
-          "step4": {
-            "title": "Feed downstream modules",
-            "description": "Route validated evidence into calculation, reporting and compliance workflows."
-          }
-        }
-      },
-      "useCases": {
-        "title": "Who it is for",
-        "items": {
-          "item1": {
-            "title": "Multi-regulation exporters",
-            "description": "Teams collecting supplier data once and reusing evidence across CBAM and other Arvenza platforms."
-          },
-          "item2": {
-            "title": "Procurement and supplier quality",
-            "description": "Functions coordinating supplier documentation at scale."
-          },
-          "item3": {
-            "title": "Compliance operations",
-            "description": "Groups replacing email-and-spreadsheet supplier tracking with structured workflows."
-          }
-        }
-      },
-      "cta": {
-        "title": "Request access to Supplier Evidence Workflow"
-      },
-      "category": "Supplier evidence",
-      "why": {
-        "title": "Turn supplier data into traceable evidence workflows",
-        "description": "Compliance teams need repeatable supplier communication, data requests, evidence upload and follow-up across CBAM, packaging and product-data programmes."
-      },
-      "outputs": {
-        "title": "What teams receive",
-        "items": {
-          "item1": {
-            "title": "Structured evidence trail",
-            "description": "Per-scope supplier evidence history with quality marking."
-          },
-          "item2": {
-            "title": "Follow-up queue",
-            "description": "Prioritized supplier actions and internal review tasks."
-          },
-          "item3": {
-            "title": "Completeness summary",
-            "description": "Overview of evidence status before downstream workflows."
-          }
-        }
-      },
-      "architecture": {
-        "title": "How it works with other modules",
-        "layerKey": "supplierEvidence",
-        "dataStructured": "Supplier scope, request templates and submission records",
-        "evidenceManaged": "Declarations, uploaded documents and quality review status",
-        "outputSupported": "Structured evidence trails and follow-up queues for downstream modules",
-        "description": "This product connects to the shared Arvenza evidence model — structuring supplier data, managing proof and preparing the packages your team needs for review and submission."
-      },
-      "audience": {
-        "title": "Who it is for",
-        "items": {
-          "item1": {
-            "title": "Multi-regulation exporters",
-            "description": "Teams collecting supplier data once and reusing evidence across CBAM and other Arvenza platforms."
-          },
-          "item2": {
-            "title": "Procurement and supplier quality",
-            "description": "Functions coordinating supplier documentation at scale."
-          },
-          "item3": {
-            "title": "Compliance operations",
-            "description": "Groups replacing email-and-spreadsheet supplier tracking with structured workflows."
-          }
-        }
-      },
-      "name": "Shared supplier communication and evidence intake"
-    },
-    "esgReporting": {
-      "eyebrow": "ESG Evidence & Reporting Workspace",
-      "title": "ESG evidence coordination and reporting preparation",
-      "description": "A reporting workspace for ESG evidence, source documentation, disclosure preparation and internal review.",
-      "chipsAriaLabel": "ESG workspace highlights",
-      "chips": {
-        "item1": "Evidence coordination",
-        "item2": "Reporting inputs",
-        "item3": "Documentation traceability"
-      },
-      "screenshotAlt": "ESG evidence and reporting workspace preview",
-      "positioning": {
-        "title": "ESG reporting needs the same evidence discipline",
-        "description": "ESG and sustainability reporting functions face the same supplier evidence, data quality and documentation traceability challenges as regulatory compliance teams — structured in one workspace model."
-      },
-      "capabilities": {
-        "title": "Capabilities",
-        "description": "ESG evidence, reporting inputs and documentation traceability in one workspace.",
-        "items": {
-          "item1": {
-            "title": "ESG evidence library",
-            "description": "Organize evidence by disclosure topic, source and review status."
-          },
-          "item2": {
-            "title": "Source documentation",
-            "description": "Link primary sources, calculations and supporting files to disclosure items."
-          },
-          "item3": {
-            "title": "Disclosure preparation",
-            "description": "Structure draft disclosure content with evidence backing."
-          },
-          "item4": {
-            "title": "Internal review status",
-            "description": "Track review cycles, sign-off and open questions."
-          },
-          "item5": {
-            "title": "Evidence ownership",
-            "description": "Assign responsibility for evidence completeness by topic."
-          },
-          "item6": {
-            "title": "Reporting readiness",
-            "description": "Overview of disclosure readiness before publication windows."
-          }
-        }
-      },
-      "workflow": {
-        "title": "ESG reporting workflow",
-        "description": "From evidence collection through reporting input preparation.",
-        "steps": {
-          "step1": {
-            "title": "Define reporting scope",
-            "description": "Map disclosure requirements, data owners and evidence needs."
-          },
-          "step2": {
-            "title": "Collect and structure evidence",
-            "description": "Intake supplier and internal documentation with quality marking."
-          },
-          "step3": {
-            "title": "Prepare reporting inputs",
-            "description": "Organize validated data for framework-aligned reporting preparation."
-          },
-          "step4": {
-            "title": "Review and package outputs",
-            "description": "Coordinate internal sign-off and audit-ready evidence packaging."
-          }
-        }
-      },
-      "useCases": {
-        "title": "Who it is for",
-        "items": {
-          "item1": {
-            "title": "ESG and sustainability teams",
-            "description": "Functions coordinating disclosure evidence across business units."
-          },
-          "item2": {
-            "title": "CSRD preparation teams",
-            "description": "Organizations structuring evidence ahead of reporting obligations."
-          },
-          "item3": {
-            "title": "Group compliance functions",
-            "description": "Teams connecting regulatory and voluntary sustainability reporting workflows."
-          }
-        }
-      },
-      "cta": {
-        "title": "See the ESG Evidence & Reporting Workspace in a demo"
-      },
-      "category": "Reporting workspace",
-      "why": {
-        "title": "Turn ESG documentation into reporting-ready evidence files",
-        "description": "ESG disclosure cycles require structured evidence libraries, source documentation and internal review workflows — not fragmented folder management."
-      },
-      "outputs": {
-        "title": "Deliverables",
-        "items": {
-          "item1": {
-            "title": "Disclosure evidence pack",
-            "description": "Structured evidence bundle per disclosure cycle."
-          },
-          "item2": {
-            "title": "Review status dashboard",
-            "description": "Internal sign-off and open item overview."
-          },
-          "item3": {
-            "title": "Source traceability index",
-            "description": "Linked documentation trail for audit support."
-          }
-        }
-      },
-      "architecture": {
-        "title": "How it works with other modules",
-        "layerKey": "documentationReporting",
-        "dataStructured": "Disclosure topics, evidence taxonomy and review checkpoints",
-        "evidenceManaged": "ESG source documents, calculations and supporting files",
-        "outputSupported": "Disclosure evidence packs and reporting readiness summaries",
-        "description": "This product connects to the shared Arvenza evidence model — structuring supplier data, managing proof and preparing the packages your team needs for review and submission."
-      },
-      "audience": {
-        "title": "Who it is for",
-        "items": {
-          "item1": {
-            "title": "ESG and sustainability teams",
-            "description": "Functions coordinating disclosure evidence across business units."
-          },
-          "item2": {
-            "title": "CSRD preparation teams",
-            "description": "Organizations structuring evidence ahead of reporting obligations."
-          },
-          "item3": {
-            "title": "Group compliance functions",
-            "description": "Teams connecting regulatory and voluntary sustainability reporting workflows."
-          }
-        }
-      },
-      "name": "ESG evidence coordination and reporting readiness"
-    },
     "waterEfficiency": {
       "eyebrow": "Aquatrack · Water efficiency, Türkiye",
       "category": "Water Efficiency · Türkiye Only",
@@ -4253,12 +3917,6 @@
       "title": "A dedicated platform for every regulation",
       "description": "Each Arvenza product is engineered around the operating reality of one regulation or standard — who supplies which data, which evidence is required, which article underpins each rule, and whose approval closes the record.",
       "label": "Specialist platforms"
-    },
-    "workspaces": {
-      "eyebrow": "Operational modules",
-      "title": "Workspaces that strengthen your compliance programme",
-      "description": "Modules that apply the same data discipline as the core platforms — for import portfolio visibility, supplier evidence and ESG reporting.",
-      "label": "Operational modules"
     }
   },
   "trustCenter": {

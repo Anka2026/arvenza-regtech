@@ -93,14 +93,6 @@
         "title": "Arvenza Platform voor Digitale Productpaspoorten | Batterijverordening · ESPR",
         "description": "Stelt digitale productpaspoorten op voor de Batterijverordening en ESPR met toegangsklassen, vier-ogengoedkeuring en versiemomentopnames, en publiceert ze via QR."
       },
-      "supplierEvidence": {
-        "title": "Leveranciersbewijsworkflow | Arvenza",
-        "description": "Leverancierscommunicatie, dataverzoeken, bewijsupload en opvolgworkflows gedeeld over platformmodules."
-      },
-      "esgReporting": {
-        "title": "ESG-bewijs- en rapportagewerkruimte | Arvenza",
-        "description": "Werkruimte voor ESG-bewijscoördinatie, rapportage-inputs en documentatietraceerbaarheid."
-      },
       "waterEfficiency": {
         "title": "Arvenza Aquatrack | Waterefficiëntiecompliance",
         "description": "Een compliancecentrum voor waterefficiëntie van industriële vestigingen in Turkije: verplichtingen op NACE-code, meterhiërarchie, het 5-stappensysteem en een gereedheidsscore voor certificering."
@@ -163,12 +155,6 @@
         "dpp": {
           "title": "Digital Product Passport"
         },
-        "supplierEvidence": {
-          "title": "Leveranciersbewijsworkflow"
-        },
-        "esgReporting": {
-          "title": "ESG-bewijs & rapportagewerkruimte"
-        },
         "waterEfficiency": {
           "title": "Aquatrack"
         },
@@ -201,8 +187,6 @@
         "agriClimate": "Agri-Climate Platform",
         "eudr": "EUDR Due Diligence",
         "dpp": "Digital Product Passport Platform",
-        "supplierEvidence": "Leveranciersdata & Bewijsworkflow",
-        "esgReporting": "ESG-bewijs & Rapportagewerkruimte",
         "waterEfficiency": "Aquatrack",
         "cbamAtlas": "CBAM Atlas",
         "lumen": "Lumen"
@@ -394,10 +378,6 @@
           "title": "Digital Product Passport",
           "description": "Batterij- en ESPR-paspoorten met toegangsklassen en vier-ogengoedkeuring."
         },
-        "esgReporting": {
-          "title": "ESG-bewijs & rapportagewerkruimte",
-          "description": "Werkruimte voor ESG-bewijscoördinatie, rapportage-inputs en documentatietraceerbaarheid."
-        },
         "cbamAtlas": {
           "title": "CBAM Atlas",
           "description": "Enkelvoudige en bulkberekening van ingebedde emissies met EU-standaardwaarden."
@@ -409,10 +389,6 @@
         "waterEfficiency": {
           "title": "Aquatrack",
           "description": "Waterefficiëntiecompliance van meter tot certificaat voor vestigingen in Turkije."
-        },
-        "supplierEvidence": {
-          "title": "Leveranciersbewijsworkflow",
-          "description": "Leverancierscommunicatie, dataverzoeken, bewijsupload en opvolgworkflows gedeeld over platformmodules."
         }
       },
       "moduleExploreCta": "Module verkennen",
@@ -1223,7 +1199,7 @@
       },
       "modulesLabel": "Gerelateerde modules",
       "modules": {
-        "module1": "Supplier Evidence",
+        "module1": "CBAM Calculation Engine",
         "module2": "Rapportage",
         "module3": "PPWR · EUDR"
       }
@@ -1265,8 +1241,6 @@
         "ppwr": "PPWR",
         "eudr": "EUDR",
         "dpp": "Digital Product Passport",
-        "supplier": "Supplier Evidence",
-        "esg": "ESG-rapportage",
         "general": "Algemeen Platform Overzicht",
         "waterEfficiency": "Aquatrack (water-efficiëntie)",
         "cbamAtlas": "CBAM Atlas",
@@ -1632,44 +1606,6 @@
         },
         "output": "Publicatieklare digitale productpaspoorten, toegankelijk via QR",
         "targetTeam": "Producenten en importeurs van EV-, LMT- en industriële batterijen"
-      },
-      "supplierEvidence": {
-        "title": "Leveranciersbewijsworkflows",
-        "problem": "Compliance-teams hebben herhaalbare leverancierscommunicatie, dataverzoeken, bewijsupload en opvolgworkflows nodig in CBAM-, verpakking- en productdataprogramma's.",
-        "approach": "De Leveranciersbewijsworkflow verenigt leverancierscommunicatie, bewijskwaliteitsmarkering en opvolglogica over Arvenza-platforms.",
-        "capability": "Leveranciersbewijsworkflow",
-        "workflowSteps": {
-          "step1": "Leveranciersscope definiëren",
-          "step2": "Dataverzoeken versturen",
-          "step3": "Bewijskwaliteit beoordelen",
-          "step4": "Opvolgacties volgen"
-        },
-        "features": {
-          "item1": "Leverancierscommunicatie",
-          "item2": "Bewijsupload",
-          "item3": "Opvolgqueue"
-        },
-        "output": "Gestructureerd leveranciersbewijsspoor per productscope",
-        "targetTeam": "Compliance-operaties, inkoop en duurzaamheidsteams die leveranciersdata coördineren"
-      },
-      "esgReporting": {
-        "title": "ESG-bewijs- en rapportagewerkruimte",
-        "problem": "ESG- en rapportageteams moeten bewijsinputs, documentatie per rapportagecyclus en traceerbaarheid over meerdere duurzaamheidsworkflows coördineren.",
-        "approach": "De ESG-bewijs- en rapportagewerkruimte brengt bewijscoördinatie, rapportage-inputs en documentatietraceerbaarheid samen.",
-        "capability": "ESG-bewijs- en rapportagewerkruimte",
-        "workflowSteps": {
-          "step1": "Rapportagescope definiëren",
-          "step2": "Bewijsinputs verzamelen",
-          "step3": "Documentatie structureren",
-          "step4": "Reviewoutputs voorbereiden"
-        },
-        "features": {
-          "item1": "Bewiscoördinatie",
-          "item2": "Rapportage-inputs",
-          "item3": "Documentatie-traceerbaarheid"
-        },
-        "output": "Gestructureerde ESG-bewijswerkruimte per rapportagecyclus",
-        "targetTeam": "ESG-, duurzaamheidsrapportage- en compliance-teams die op bewijs gebaseerde disclosures voorbereiden"
       },
       "waterEfficiency": {
         "title": "Aquatrack",
@@ -3422,228 +3358,6 @@
         }
       }
     },
-    "supplierEvidence": {
-      "eyebrow": "Supplier Evidence Workflow",
-      "title": "Gedeelde leverancierscommunicatie en bewijsintake",
-      "description": "Een leveranciersbewijs-operatielaag voor dataverzoeken, documentverzameling, kwaliteitscontroles en gestructureerde opvolging.",
-      "chipsAriaLabel": "Leveranciersworkflow-hoogtepunten",
-      "chips": {
-        "item1": "Gestructureerde dataverzoeken",
-        "item2": "Bewijsupload",
-        "item3": "Opvolgtracking"
-      },
-      "screenshotAlt": "Supplier evidence workflow dashboard preview",
-      "positioning": {
-        "title": "Leveranciersbewijs is het gedeelde fundament",
-        "description": "Elke regelgevingsworkflow in Arvenza steunt op gedisciplineerde leverancierscommunicatie, gestructureerde data-intake en kwaliteitsmarkering van bewijs — deze module breidt dat model uit als gedeelde platformlaag."
-      },
-      "capabilities": {
-        "title": "Functionaliteiten",
-        "description": "Eén leveranciersbewijslaag, gedeeld door elk Arvenza-platform.",
-        "items": {
-          "item1": {
-            "title": "Leverancierscommunicatiesjablonen",
-            "description": "Gestructureerde verzoekformaten voor data op installatieniveau en ondersteunend bewijs."
-          },
-          "item2": {
-            "title": "Bewijsupload en intake",
-            "description": "Organiseer leveranciersinzendingen met bestandsreferenties en metadata."
-          },
-          "item3": {
-            "title": "Kwaliteitsmarkering en gaten",
-            "description": "Markeer onvolledige inzendingen en activeer opvolgacties."
-          },
-          "item4": {
-            "title": "Cross-module bewishergebruik",
-            "description": "Koppel leveranciersrecords aan CBAM-, PPWR-, EUDR- en andere moduleworkflows."
-          }
-        }
-      },
-      "workflow": {
-        "title": "Leveranciersbewijsworkflow",
-        "description": "Herhaalbare leveranciersintake van communicatie tot bewijsvalidatie.",
-        "steps": {
-          "step1": {
-            "title": "Datavereisten definiëren",
-            "description": "Specificeer velden, bewijstypen en deadlines per leverancier en productscope."
-          },
-          "step2": {
-            "title": "Gestructureerde verzoeken versturen",
-            "description": "Start leverancierscommunicatie met duidelijke data- en documentatieverwachtingen."
-          },
-          "step3": {
-            "title": "Kwaliteit beoordelen en markeren",
-            "description": "Valideer inzendingen, markeer gaten en plan opvolgingen."
-          },
-          "step4": {
-            "title": "Doorvoeren naar downstream modules",
-            "description": "Routeer gevalideerd bewijs naar berekenings-, rapportage- en complianceworkflows."
-          }
-        }
-      },
-      "useCases": {
-        "title": "Voor wie",
-        "items": {
-          "item1": {
-            "title": "Multi-regelgeving exporteurs",
-            "description": "Teams die leveranciersdata één keer verzamelen en bewijs hergebruiken over CBAM en andere Arvenza-platforms."
-          },
-          "item2": {
-            "title": "Inkoop en leverancierskwaliteit",
-            "description": "Functies die leveranciersdocumentatie op schaal coördineren."
-          },
-          "item3": {
-            "title": "Operationele complianceteams",
-            "description": "Groepen die e-mail- en ad-hoc tracking van leveranciers vervangen door gestructureerde workflows."
-          }
-        }
-      },
-      "cta": {
-        "title": "Toegang aanvragen tot Leveranciersbewijsworkflow"
-      },
-      "category": "Leveranciersbewijs",
-      "why": {
-        "title": "Leveranciersdata omzetten in traceerbare bewijsworkflows",
-        "description": "Compliance-teams hebben herhaalbare leverancierscommunicatie, dataverzoeken, bewijsuploads en opvolging nodig over CBAM-, verpakkings- en productdataprogramma’s."
-      },
-      "outputs": {
-        "title": "Wat teams ontvangen"
-      },
-      "architecture": {
-        "title": "Hoe het samenwerkt met andere modules",
-        "layerKey": "supplierEvidence",
-        "description": "Dit product sluit aan op het gedeelde Arvenza-bewijsmodel: het structureert leveranciersdata, beheert bewijs en bereidt de pakketten voor die uw team nodig heeft voor review en indiening."
-      },
-      "audience": {
-        "title": "Voor wie",
-        "items": {
-          "item1": {
-            "title": "Multi-regelgeving exporteurs",
-            "description": "Teams die leveranciersdata één keer verzamelen en bewijs hergebruiken over CBAM en andere Arvenza-platforms."
-          },
-          "item2": {
-            "title": "Inkoop en leverancierskwaliteit",
-            "description": "Functies die leveranciersdocumentatie op schaal coördineren."
-          },
-          "item3": {
-            "title": "Operationele complianceteams",
-            "description": "Groepen die e-mail- en ad-hoc tracking van leveranciers vervangen door gestructureerde workflows."
-          }
-        }
-      },
-      "name": "Gedeelde leverancierscommunicatie en bewijsintake"
-    },
-    "esgReporting": {
-      "eyebrow": "ESG Evidence & Reporting Workspace",
-      "title": "ESG-bewijscoördinatie en rapportagevoorbereiding",
-      "description": "Een rapportagewerkruimte voor ESG-bewijs, brondocumentatie, disclosurevoorbereiding en interne review.",
-      "chipsAriaLabel": "ESG-workspace-hoogtepunten",
-      "chips": {
-        "item1": "Bewijscoördinatie",
-        "item2": "Rapportage-inputs",
-        "item3": "Documentatietraceerbaarheid"
-      },
-      "screenshotAlt": "ESG evidence and reporting workspace preview",
-      "positioning": {
-        "title": "ESG-rapportage vereist dezelfde bewijsdiscipline",
-        "description": "ESG- en duurzaamheidsrapportagefuncties staan voor dezelfde uitdagingen rond leveranciersbewijs, datakwaliteit en documentatietraceerbaarheid als compliance teams — gestructureerd in één workspacemodel."
-      },
-      "capabilities": {
-        "title": "Functionaliteiten",
-        "description": "ESG-bewijs, rapportage-inputs en documentatietraceerbaarheid in één werkruimte.",
-        "items": {
-          "item1": {
-            "title": "Bewijscoördinatie",
-            "description": "Organiseer ESG-gerelateerd leveranciers- en intern bewijs in gestructureerde workflows."
-          },
-          "item2": {
-            "title": "Voorbereiding rapportage-inputs",
-            "description": "Structureer berekeningsinput en data-inputs afgestemd op rapportagekaders en interne reviewcycli."
-          },
-          "item3": {
-            "title": "Documentatietraceerbaarheid",
-            "description": "Koppel bewijsbestanden aan rapportageregels met reviewstatus."
-          },
-          "item4": {
-            "title": "Reviewklare workspace-outputs",
-            "description": "Bundel gecoördineerd bewijs voor audit- en disclosurevoorbereiding."
-          }
-        }
-      },
-      "workflow": {
-        "title": "ESG-rapportageworkflow",
-        "description": "Van bewijsverzameling tot voorbereiding van rapportage-inputs.",
-        "steps": {
-          "step1": {
-            "title": "Rapportagescope definiëren",
-            "description": "Breng disclosurevereisten, data-eigenaren en bewijsbehoeften in kaart."
-          },
-          "step2": {
-            "title": "Bewijs verzamelen en structureren",
-            "description": "Neem leveranciers- en interne documentatie op met kwaliteitsmarkering."
-          },
-          "step3": {
-            "title": "Rapportage-inputs voorbereiden",
-            "description": "Organiseer gevalideerde data voor kaderafgestemde rapportagevoorbereiding."
-          },
-          "step4": {
-            "title": "Outputs reviewen en bundelen",
-            "description": "Coördineer interne goedkeuring en auditklare bewijspakketten."
-          }
-        }
-      },
-      "useCases": {
-        "title": "Voor wie",
-        "items": {
-          "item1": {
-            "title": "ESG- en duurzaamheidsteams",
-            "description": "Functies die disclosurebewijs coördineren over business units."
-          },
-          "item2": {
-            "title": "CSRD-voorbereidingsteams",
-            "description": "Organisaties die bewijs structureren vóór rapportageverplichtingen."
-          },
-          "item3": {
-            "title": "Groepscompliancefuncties",
-            "description": "Teams die regelgevings- en vrijwillige duurzaamheidsrapportageworkflows verbinden."
-          }
-        }
-      },
-      "cta": {
-        "title": "Bekijk de ESG-bewijs- en rapportagewerkruimte in een demo"
-      },
-      "category": "Rapportagewerkruimte",
-      "why": {
-        "title": "ESG-documentatie omzetten in rapportageklare bewijsbestanden",
-        "description": "ESG-disclosurecycli vragen om gestructureerde bewijsbibliotheken, brondocumentatie en interne reviewworkflows — niet om versnipperd mappenbeheer."
-      },
-      "outputs": {
-        "title": "Deliverables"
-      },
-      "architecture": {
-        "title": "Hoe het samenwerkt met andere modules",
-        "layerKey": "documentationReporting",
-        "description": "Dit product sluit aan op het gedeelde Arvenza-bewijsmodel: het structureert leveranciersdata, beheert bewijs en bereidt de pakketten voor die uw team nodig heeft voor review en indiening."
-      },
-      "audience": {
-        "title": "Voor wie",
-        "items": {
-          "item1": {
-            "title": "ESG- en duurzaamheidsteams",
-            "description": "Functies die disclosurebewijs coördineren over business units."
-          },
-          "item2": {
-            "title": "CSRD-voorbereidingsteams",
-            "description": "Organisaties die bewijs structureren vóór rapportageverplichtingen."
-          },
-          "item3": {
-            "title": "Groepscompliancefuncties",
-            "description": "Teams die regelgevings- en vrijwillige duurzaamheidsrapportageworkflows verbinden."
-          }
-        }
-      },
-      "name": "ESG-bewijscoördinatie en rapportagegereedheid"
-    },
     "waterEfficiency": {
       "eyebrow": "Aquatrack · Waterefficiëntie, Turkije",
       "category": "Waterefficiëntie · Alleen voor Turkije",
@@ -4206,12 +3920,6 @@
       "title": "Een dedicated platform voor elke verordening",
       "description": "Elk Arvenza-product is ontworpen rond de operationele realiteit van één verordening of norm: welke data van wie en met welk bewijs wordt verzameld, op welk artikel elke regel rust, en wiens goedkeuring een dossier definitief maakt.",
       "label": "Specialistische platforms"
-    },
-    "workspaces": {
-      "eyebrow": "Operationele modules",
-      "title": "Werkruimtes die uw complianceprogramma versterken",
-      "description": "Modules met dezelfde datadiscipline als de kernplatforms — voor inzicht in importportefeuilles, leveranciersbewijs en ESG-rapportage.",
-      "label": "Operationele modules"
     }
   },
   "trustCenter": {

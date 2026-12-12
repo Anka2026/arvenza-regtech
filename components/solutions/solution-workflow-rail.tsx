@@ -14,8 +14,6 @@ export type SolutionWorkflowKey =
   | "eudr"
   | "dpp"
   | "lumen"
-  | "supplierEvidence"
-  | "esgReporting"
   | "waterEfficiency";
 
 interface SolutionWorkflowRailProps {

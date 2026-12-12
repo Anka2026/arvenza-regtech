@@ -20,8 +20,6 @@ export type PlatformModuleKey =
   | "eudr"
   | "dpp"
   | "lumen"
-  | "supplierEvidence"
-  | "esgReporting"
   | "waterEfficiency";
 
 /** flagship = dedicated regulation platform; workspace = supporting module on the same data model */
@@ -37,8 +35,6 @@ export type PlatformModuleRoute =
   | "/platform/eudr"
   | "/platform/digital-product-passport"
   | "/platform/lumen"
-  | "/platform/supplier-evidence"
-  | "/platform/esg-workspace"
   | "/platform/water-efficiency";
 
 export type ProductScreenshotFocus =
@@ -73,8 +69,6 @@ export const PLATFORM_MODULE_SCREENSHOTS: Record<PlatformModuleKey, string> = {
   eudr: "/assets/screenshots/eudr/dashboard-en.webp",
   dpp: "/assets/screenshots/dpp/dashboard-en.webp",
   lumen: "/assets/screenshots/lumen/dashboard-en.webp",
-  supplierEvidence: "/assets/screenshots/supplier-evidence/dashboard-tr.webp",
-  esgReporting: "/assets/screenshots/esg-workspace/dashboard-tr.webp",
   waterEfficiency: "/assets/screenshots/water-efficiency/dashboard-tr.webp",
 };
 
@@ -89,12 +83,6 @@ export function shouldUseModulePreviewPlaceholder(
   if (!moduleKey) return false;
   return PLATFORM_MODULES_PREVIEW_PLACEHOLDER[moduleKey] === true;
 }
-
-/** Supplier Evidence Turkish UI — English mock for EN/NL locales */
-export const SUPPLIER_SCREENSHOT_EN = "/assets/screenshots/supplier-evidence/dashboard-en.webp";
-
-/** ESG Workspace Turkish UI — English mock for EN/NL locales */
-export const ESG_SCREENSHOT_EN = "/assets/screenshots/esg-workspace/dashboard-en.webp";
 
 /** Modules with one localized dashboard per locale: dashboard-{en|tr|nl}.webp */
 export const LOCALIZED_DASHBOARD_DIRS: Partial<Record<PlatformModuleKey, string>> = {
@@ -119,12 +107,6 @@ export function resolveModuleScreenshotPath(
     const dashboardLocale = locale && LOCALIZED_DASHBOARD_LOCALES.has(locale) ? locale : "en";
     return `${localizedDir}/dashboard-${dashboardLocale}.webp`;
   }
-  if (moduleKey === "supplierEvidence" && locale && locale !== "tr") {
-    return SUPPLIER_SCREENSHOT_EN;
-  }
-  if (moduleKey === "esgReporting" && locale && locale !== "tr") {
-    return ESG_SCREENSHOT_EN;
-  }
   return PLATFORM_MODULE_SCREENSHOTS[moduleKey];
 }
 
@@ -137,8 +119,6 @@ export const PLATFORM_MODULE_SCREENSHOT_FOCUS: Record<PlatformModuleKey, Product
   eudr: "full",
   dpp: "full",
   lumen: "full",
-  supplierEvidence: "full",
-  esgReporting: "full",
   waterEfficiency: "full",
 };
 
@@ -151,8 +131,6 @@ export const PLATFORM_MODULE_THUMBNAIL_FOCUS: Record<PlatformModuleKey, ProductS
   eudr: "thumbnail",
   dpp: "thumbnail",
   lumen: "thumbnail",
-  supplierEvidence: "thumbnail",
-  esgReporting: "thumbnail",
   waterEfficiency: "thumbnail",
 };
 
@@ -218,9 +196,6 @@ const MODULE_DEFINITIONS: PlatformModuleDefinition[] = [
   defineModule("waterEfficiency", "water-efficiency", "availableOnRequest", "flagship", {
     showArchitectureSection: false,
   }),
-  // Internal/supporting modules — kept off public nav & portfolio surfaces
-  defineModule("supplierEvidence", "supplier-evidence", "availableOnRequest", "workspace"),
-  defineModule("esgReporting", "esg-workspace", "roadmap", "workspace"),
 ];
 
 export const PLATFORM_MODULES = MODULE_DEFINITIONS;
@@ -268,7 +243,7 @@ export const PLATFORM_WORKSPACE_MODULES = PLATFORM_SECONDARY_MODULES.filter(
   (m) => m.tier === "workspace"
 );
 
-/** Public marketing surfaces: flagships only (no supplier/ESG workspace modules). */
+/** Public marketing surfaces: flagship platforms only. */
 export const PLATFORM_PUBLIC_MODULES = PLATFORM_FLAGSHIP_MODULES;
 
 export const PLATFORM_STATUS_ORDER: readonly PlatformModuleStatus[] = [
@@ -307,8 +282,6 @@ export const LEGACY_MODULE_KEY_ROUTES = {
   agri: "/platform/agri-climate",
   eudr: "/platform/eudr",
   dpp: "/platform/digital-product-passport",
-  supplier: "/platform/supplier-evidence",
-  esg: "/platform/esg-workspace",
   water: "/platform/water-efficiency",
 } as const satisfies Record<string, PlatformModuleRoute>;
 
@@ -323,8 +296,6 @@ export const LEGACY_MODULE_KEY_TO_PLATFORM: Record<
   agri: "agriClimate",
   eudr: "eudr",
   dpp: "dpp",
-  supplier: "supplierEvidence",
-  esg: "esgReporting",
   water: "waterEfficiency",
 };
 
@@ -341,8 +312,6 @@ export const ROADMAP_KEY_ROUTES: Record<string, PlatformModuleRoute> = {
   agriClimate: "/platform/agri-climate",
   eudr: "/platform/eudr",
   dpp: "/platform/digital-product-passport",
-  supplier: "/platform/supplier-evidence",
-  esgReporting: "/platform/esg-workspace",
   waterEfficiency: "/platform/water-efficiency",
 };
 
@@ -359,7 +328,5 @@ export const PLATFORM_MODULE_ANCHORS = {
   agriClimate: "agri-climate-platform",
   eudr: "eudr-due-diligence",
   dpp: "digital-product-passport",
-  supplierEvidence: "supplier-evidence-workflow",
-  esgReporting: "esg-evidence-reporting",
   waterEfficiency: "water-efficiency-management",
 } as const;

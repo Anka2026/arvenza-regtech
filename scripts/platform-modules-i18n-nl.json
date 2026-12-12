@@ -220,88 +220,6 @@
         }
       },
       "cta": { "title": "Digital Product Passport-roadmap volgen" }
-    },
-    "supplierEvidence": {
-      "eyebrow": "Supplier Evidence Workflow",
-      "title": "Geplande gedeelde leverancierscommunicatie en bewijsintake",
-      "description": "Een roadmapmodule voor leverancierscommunicatie, gestructureerde dataverzoeken, bewijsupload, kwaliteitsmarkering en opvolgworkflows gedeeld over platformmodules.",
-      "chipsAriaLabel": "Leveranciersworkflow-hoogtepunten",
-      "chips": { "item1": "Gestructureerde dataverzoeken", "item2": "Bewijsupload", "item3": "Opvolgtracking" },
-      "screenshotAlt": "Supplier evidence workflow dashboard preview",
-      "positioning": {
-        "title": "Leveranciersbewijs is het gedeelde fundament",
-        "description": "Elke regelgevingsworkflow in Arvenza steunt op gedisciplineerde leverancierscommunicatie, gestructureerde data-intake en kwaliteitsmarkering van bewijs — deze module breidt dat model uit als gedeelde platformlaag."
-      },
-      "capabilities": {
-        "title": "Geplande capability-richting",
-        "description": "Roadmapmodule — previews weerspiegelen geplande productrichting.",
-        "items": {
-          "item1": { "title": "Leverancierscommunicatiesjablonen", "description": "Gestructureerde verzoekformaten voor data op installatieniveau en ondersteunend bewijs." },
-          "item2": { "title": "Bewijsupload en intake", "description": "Organiseer leveranciersinzendingen met bestandsreferenties en metadata." },
-          "item3": { "title": "Kwaliteitsmarkering en gaten", "description": "Markeer onvolledige inzendingen en activeer opvolgacties." },
-          "item4": { "title": "Cross-module bewishergebruik", "description": "Koppel leveranciersrecords aan CBAM-, PPWR-, EUDR- en andere moduleworkflows." }
-        }
-      },
-      "workflow": {
-        "title": "Geplande leveranciersbewijsworkflow",
-        "description": "Herhaalbare leveranciersintake van communicatie tot bewijsvalidatie.",
-        "steps": {
-          "step1": { "title": "Datavereisten definiëren", "description": "Specificeer velden, bewijstypen en deadlines per leverancier en productscope." },
-          "step2": { "title": "Gestructureerde verzoeken versturen", "description": "Start leverancierscommunicatie met duidelijke data- en documentatieverwachtingen." },
-          "step3": { "title": "Kwaliteit beoordelen en markeren", "description": "Valideer inzendingen, markeer gaten en plan opvolgingen." },
-          "step4": { "title": "Doorvoeren naar downstream modules", "description": "Routeer gevalideerd bewijs naar berekenings-, rapportage- en complianceworkflows." }
-        }
-      },
-      "useCases": {
-        "title": "Beoogde use cases",
-        "items": {
-          "item1": { "title": "Multi-regelgeving exporteurs", "description": "Teams die leveranciersdata één keer verzamelen en bewijs hergebruiken over CBAM- en roadmapmodules." },
-          "item2": { "title": "Inkoop en leverancierskwaliteit", "description": "Functies die leveranciersdocumentatie op schaal coördineren." },
-          "item3": { "title": "Compliance operations", "description": "Groepen die e-mail- en spreadsheettracking van leveranciers vervangen door gestructureerde workflows." }
-        }
-      },
-      "cta": { "title": "Supplier Evidence Workflow-roadmap volgen" }
-    },
-    "esgReporting": {
-      "eyebrow": "ESG Evidence & Reporting Workspace",
-      "title": "Geplande ESG-bewijscoördinatie en rapportagevoorbereiding",
-      "description": "Een roadmapmodule voor ESG-bewijscoördinatie, rapportage-inputs, documentatietraceerbaarheid en reviewklare workspace-outputs.",
-      "chipsAriaLabel": "ESG-workspace-hoogtepunten",
-      "chips": { "item1": "Bewijscoördinatie", "item2": "Rapportage-inputs", "item3": "Documentatietraceerbaarheid" },
-      "screenshotAlt": "ESG evidence and reporting workspace preview",
-      "positioning": {
-        "title": "ESG-rapportage vereist dezelfde bewijsdiscipline",
-        "description": "ESG- en duurzaamheidsrapportagefuncties staan voor dezelfde uitdagingen rond leveranciersbewijs, datakwaliteit en documentatietraceerbaarheid als compliance teams — gestructureerd in één workspacemodel."
-      },
-      "capabilities": {
-        "title": "Geplande capability-richting",
-        "description": "Roadmapmodule — previews weerspiegelen geplande productrichting.",
-        "items": {
-          "item1": { "title": "Bewijscoördinatie", "description": "Organiseer ESG-gerelateerd leveranciers- en intern bewijs in gestructureerde workflows." },
-          "item2": { "title": "Voorbereiding rapportage-inputs", "description": "Structureer berekeningsinput en data-inputs afgestemd op rapportagekaders en interne reviewcycli." },
-          "item3": { "title": "Documentatietraceerbaarheid", "description": "Koppel bewijsbestanden aan rapportageregels met reviewstatus." },
-          "item4": { "title": "Reviewklare workspace-outputs", "description": "Bundel gecoördineerd bewijs voor audit- en disclosurevoorbereiding." }
-        }
-      },
-      "workflow": {
-        "title": "Geplande ESG-rapportageworkflow",
-        "description": "Van bewijsverzameling tot voorbereiding van rapportage-inputs.",
-        "steps": {
-          "step1": { "title": "Rapportagescope definiëren", "description": "Breng disclosurevereisten, data-eigenaren en bewijsbehoeften in kaart." },
-          "step2": { "title": "Bewijs verzamelen en structureren", "description": "Neem leveranciers- en interne documentatie op met kwaliteitsmarkering." },
-          "step3": { "title": "Rapportage-inputs voorbereiden", "description": "Organiseer gevalideerde data voor kaderafgestemde rapportagevoorbereiding." },
-          "step4": { "title": "Outputs reviewen en bundelen", "description": "Coördineer interne goedkeuring en auditklare bewijspakketten." }
-        }
-      },
-      "useCases": {
-        "title": "Beoogde use cases",
-        "items": {
-          "item1": { "title": "ESG- en duurzaamheidsteams", "description": "Functies die disclosurebewijs coördineren over business units." },
-          "item2": { "title": "CSRD-voorbereidingsteams", "description": "Organisaties die bewijs structureren vóór rapportageverplichtingen." },
-          "item3": { "title": "Groepscompliancefuncties", "description": "Teams die regelgevings- en vrijwillige duurzaamheidsrapportageworkflows verbinden." }
-        }
-      },
-      "cta": { "title": "ESG Evidence & Reporting Workspace-roadmap volgen" }
     }
   },
   "platformHub": {
@@ -314,9 +232,7 @@
       "ppwr": { "exploreCta": "PPWR / Packaging Compliance bekijken", "screenshotAlt": "PPWR verpakkingscompliance dashboardvoorbeeld" },
       "agriClimate": { "exploreCta": "Agri-Climate Platform bekijken", "screenshotAlt": "Agri-Climate Platform dashboardvoorbeeld" },
       "eudr": { "exploreCta": "EUDR-roadmap volgen", "screenshotAlt": "EUDR due diligence dashboardvoorbeeld" },
-      "dpp": { "exploreCta": "Digital Product Passport-roadmap volgen", "screenshotAlt": "Digital Product Passport dashboardvoorbeeld" },
-      "supplierEvidence": { "exploreCta": "Supplier Evidence Workflow-roadmap volgen", "screenshotAlt": "Supplier evidence workflow dashboardvoorbeeld" },
-      "esgReporting": { "exploreCta": "ESG Evidence & Reporting Workspace-roadmap volgen", "screenshotAlt": "ESG evidence and reporting workspace dashboardvoorbeeld" }
+      "dpp": { "exploreCta": "Digital Product Passport-roadmap volgen", "screenshotAlt": "Digital Product Passport dashboardvoorbeeld" }
     }
   }
 }
