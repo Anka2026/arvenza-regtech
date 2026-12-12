@@ -9,7 +9,9 @@ import {
   Clock,
   FileCheck,
   Layers,
+  ListChecks,
   MonitorPlay,
+  ShieldCheck,
   Sparkles,
   Users,
   Workflow,
@@ -30,6 +32,8 @@ const expectationKeys = ["item1", "item2", "item3", "item4"] as const;
 const processStepKeys = ["step1", "step2", "step3"] as const;
 const coverageKeys = ["engine", "compliance", "platform"] as const;
 const audienceKeys = ["item1", "item2", "item3", "item4"] as const;
+const attendeeKeys = ["item1", "item2", "item3"] as const;
+const trustFactKeys = ["hosting", "privacy", "entity"] as const;
 
 const expectationIcons = [Layers, MonitorPlay, FileCheck, Sparkles] as const;
 const coverageIcons = [Calculator, FileCheck, Layers] as const;
@@ -38,6 +42,7 @@ const audienceIcons = [Users, Workflow, Calculator, Sparkles] as const;
 export function DemoPage() {
   const t = useTranslations("demo");
   const tCommon = useTranslations("common");
+  const tTrust = useTranslations("trustCenter.strip");
 
   return (
     <div className="demo-page">
@@ -148,8 +153,79 @@ export function DemoPage() {
             </FadeIn>
           </div>
         </PageContainer>
-        <SectionWaveEdge className="opacity-45" />
       </FullBleedSection>
+
+      <section aria-labelledby="demo-brief-heading" className="calm-section calm-section-soft !py-12 lg:!py-16">
+        <PageContainer className="min-w-0">
+          <FadeIn>
+            <p className="calm-kicker">{t("brief.eyebrow")}</p>
+            <h2 id="demo-brief-heading" className="calm-h2">
+              {t("brief.title")}
+            </h2>
+          </FadeIn>
+          <div className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+            <FadeIn className="h-full">
+              <article className="demo-brief-card">
+                <Clock className="h-5 w-5 text-[#4338ca]" aria-hidden="true" />
+                <h3 className="demo-brief-label">{t("brief.duration.label")}</h3>
+                <p className="mt-2 text-3xl font-semibold tracking-[-0.03em] text-[#071225]">
+                  {t("expectations.meta.duration.value")}
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-[#64748b]">{t("expectations.meta.format.value")}</p>
+              </article>
+            </FadeIn>
+            <FadeIn delay={0.05} className="h-full">
+              <article className="demo-brief-card">
+                <ListChecks className="h-5 w-5 text-[#4338ca]" aria-hidden="true" />
+                <h3 className="demo-brief-label">{t("brief.agenda.label")}</h3>
+                <ol className="mt-3 space-y-2.5">
+                  {processStepKeys.map((key, index) => (
+                    <li key={key} className="flex items-start gap-2.5 text-sm leading-snug text-[#334155]">
+                      <span className="mt-px text-xs font-semibold tabular-nums text-[#0891b2]">0{index + 1}</span>
+                      <span>{t(`expectations.process.steps.${key}`)}</span>
+                    </li>
+                  ))}
+                </ol>
+              </article>
+            </FadeIn>
+            <FadeIn delay={0.1} className="h-full">
+              <article className="demo-brief-card">
+                <Users className="h-5 w-5 text-[#4338ca]" aria-hidden="true" />
+                <h3 className="demo-brief-label">{t("brief.attendees.label")}</h3>
+                <ul className="mt-3 space-y-2.5">
+                  {attendeeKeys.map((key) => (
+                    <li key={key} className="flex items-start gap-2.5 text-sm leading-snug text-[#334155]">
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0891b2]" aria-hidden="true" />
+                      <span>{t(`brief.attendees.items.${key}`)}</span>
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            </FadeIn>
+            <FadeIn delay={0.15} className="h-full">
+              <article className="demo-brief-card">
+                <ShieldCheck className="h-5 w-5 text-[#4338ca]" aria-hidden="true" />
+                <h3 className="demo-brief-label">{t("brief.data.label")}</h3>
+                <ul className="mt-3 space-y-2 text-sm leading-snug text-[#334155]">
+                  {trustFactKeys.map((key) => (
+                    <li key={key}>{tTrust(`items.${key}`)}</li>
+                  ))}
+                </ul>
+                <Link
+                  href="/trust"
+                  className="group mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#4338ca] hover:text-[#312e81]"
+                >
+                  {t("brief.data.cta")}
+                  <ArrowRight
+                    className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transform-none"
+                    aria-hidden="true"
+                  />
+                </Link>
+              </article>
+            </FadeIn>
+          </div>
+        </PageContainer>
+      </section>
 
       <FullBleedSection ariaLabelledby="demo-form-heading" className="section-light demo-section-form section-inner-pad">
         <PageContainer className="section-content min-w-0 page-section-y-tight">

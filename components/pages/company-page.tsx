@@ -91,6 +91,10 @@ export function CompanyPage() {
       <FullBleedSection className="section-light company-section-narrative page-end-cap">
         <OrbitWaveMotif variant="section" orbitAlign="left" />
         <PageContainer className="section-content min-w-0 page-section-y">
+          <div className="mb-5 lg:mb-6">
+            <CompanyLeadershipSection />
+          </div>
+
           <FadeIn>
             <article className="company-why-now-panel">
               <div className="company-why-now-panel-glow" aria-hidden="true" />
@@ -175,10 +179,6 @@ export function CompanyPage() {
               </ul>
             </div>
           </FadeIn>
-
-          <div className="page-stack-gap">
-            <CompanyLeadershipSection />
-          </div>
 
           <div className="page-stack-gap">
             <PageCtaBand
