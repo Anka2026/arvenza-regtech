@@ -6,9 +6,9 @@ import { CBAM_PRODUCT_SCREENSHOT } from "@/lib/assets";
 import { resolveModuleScreenshotPath } from "@/lib/platform-modules";
 import { cn } from "@/lib/utils";
 
-/** Anka software-hero composition: CBAM Engine as locomotive + Atlas as secondary layer. */
+/** Anka software-hero: CBAM Engine primary + DPP secondary layer. */
 const CBAM_HERO_EXECUTIVE = CBAM_PRODUCT_SCREENSHOT;
-const ATLAS_FALLBACK = "/assets/screenshots/cbam-atlas/dashboard-tr.webp";
+const DPP_FALLBACK = "/assets/screenshots/dpp/dashboard.png";
 
 interface HeroProductStageProps {
   className?: string;
@@ -17,7 +17,7 @@ interface HeroProductStageProps {
 export function HeroProductStage({ className }: HeroProductStageProps) {
   const t = useTranslations("home.hero");
   const locale = useLocale();
-  const atlasSrc = resolveModuleScreenshotPath("cbamAtlas", locale) ?? ATLAS_FALLBACK;
+  const dppSrc = resolveModuleScreenshotPath("dpp", locale) ?? DPP_FALLBACK;
 
   return (
     <div
@@ -52,7 +52,7 @@ export function HeroProductStage({ className }: HeroProductStageProps) {
 
         <div className="hero-locomotive-secondary absolute -bottom-2 left-[-4%] hidden w-[52%] overflow-hidden rounded-xl ring-1 ring-white/50 sm:block">
           <SafeImage
-            src={atlasSrc}
+            src={dppSrc}
             alt=""
             width={1200}
             height={750}

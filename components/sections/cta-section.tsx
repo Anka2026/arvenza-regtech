@@ -21,10 +21,10 @@ export function CtaSection() {
               className="pointer-events-none absolute -bottom-24 left-1/2 h-64 w-[120%] -translate-x-1/2 rounded-full bg-white/10 blur-3xl motion-reduce:animate-none animate-[glow-pulse_8s_ease-in-out_infinite]"
               aria-hidden="true"
             />
-            <div className="relative z-10 mx-auto max-w-2xl text-center">
+            <div className="relative z-10 mx-auto max-w-xl text-center sm:max-w-2xl">
               <h2
                 id="cta-heading"
-                className="text-[clamp(1.625rem,2.2vw+0.5rem,2.25rem)] font-bold tracking-[-0.03em] text-white"
+                className="mx-auto max-w-[22ch] text-balance text-[clamp(1.625rem,2.2vw+0.5rem,2.25rem)] font-bold leading-[1.2] tracking-[-0.03em] text-white sm:max-w-[28ch]"
               >
                 {t("title")}
               </h2>
