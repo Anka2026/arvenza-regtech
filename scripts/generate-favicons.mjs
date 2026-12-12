@@ -1,6 +1,6 @@
-/**
+﻿/**
  * Builds favicon / app icons from the Arvenza wave mark (scripts/source-assets/arvenza-wave.png).
- * Output: app/icon.png (512), app/apple-icon.png (180), app/favicon.ico (16/32/48), .captures/favicon-preview.png
+ * Output: public/icon.png (512), public/apple-icon.png (180), public/favicon.ico (16/32/48), .captures/favicon-preview.png
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -84,9 +84,9 @@ const icon512 = await markOnTile(512);
 const apple = await markOnTile(180);
 const icoSizes = await Promise.all([16, 32, 48].map(async (size) => ({ size, buf: await markOnTile(size) })));
 
-fs.writeFileSync(path.join(root, "app/icon.png"), icon512);
-fs.writeFileSync(path.join(root, "app/apple-icon.png"), apple);
-fs.writeFileSync(path.join(root, "app/favicon.ico"), buildIco(icoSizes));
+fs.writeFileSync(path.join(root, "public/icon.png"), icon512);
+fs.writeFileSync(path.join(root, "public/apple-icon.png"), apple);
+fs.writeFileSync(path.join(root, "public/favicon.ico"), buildIco(icoSizes));
 
 // Preview strip: each ico size upscaled (nearest) so it can be eyeballed
 const preview = await sharp({

@@ -1,5 +1,6 @@
 export const runtime = 'edge';
 
+import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider } from "next-intl";
@@ -18,6 +19,17 @@ const inter = Inter({
   variable: "--font-inter",
   display: "swap",
 });
+
+// Icons live in public/: app-dir icon files become non-edge routes that break the Cloudflare Pages build.
+export const metadata: Metadata = {
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/icon.png", type: "image/png", sizes: "512x512" },
+    ],
+    apple: { url: "/apple-icon.png", sizes: "180x180" },
+  },
+};
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
