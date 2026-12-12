@@ -372,7 +372,7 @@
         },
         "lumen": {
           "title": "Lumen",
-          "description": "Koolstof, water, SDG-bewijs en zelfevaluatierapportage voor universiteiten."
+          "description": "Koolstofvoetafdruk, watervoetafdruk, SDG-bewijs en zelfevaluatierapportage voor universiteiten."
         },
         "waterEfficiency": {
           "title": "Aquatrack",
@@ -3500,7 +3500,7 @@
     "lumen": {
       "eyebrow": "Lumen · ISO 14064-1 · ISO 14046",
       "category": "ISO 14064-1 · ISO 14046 · THE Impact",
-      "title": "Koolstof-, water-, SDG- en kwaliteitsrapportage van uw universiteit op één platform",
+      "title": "Koolstofvoetafdruk, watervoetafdruk, SDG- en kwaliteitsrapportage van uw universiteit op één platform",
       "description": "Een duurzaamheids- en kwaliteitsplatform voor universiteiten dat koolstof- en watervoetafdruk, SDG-bewijs, opvolging van het strategisch plan en het zelfevaluatierapport samenbrengt.",
       "screenshotAlt": "Arvenza Lumen-campusdashboard met emissies per categorie, SDG-bewijs en voortgang van de zelfevaluatie",
       "stats": {
@@ -3511,7 +3511,7 @@
         },
         "item2": {
           "value": "Maandelijks",
-          "label": "Koolstof- en waterberekening"
+          "label": "Berekening koolstof- en watervoetafdruk"
         },
         "item3": {
           "value": "2",
@@ -3519,12 +3519,12 @@
         }
       },
       "why": {
-        "title": "Campus koolstof, water, SDG-bewijs en kwaliteitsrapportage samen",
+        "title": "Koolstofvoetafdruk, watervoetafdruk, SDG-bewijs en kwaliteitsrapportage van de campus samen",
         "description": "Arvenza Lumen bundelt duurzaamheids- en kwaliteitswerk van universiteiten in één platform. Maandelijkse koolstofvoetafdruk van campus en studentenhuisvesting volgt ISO 14064-1; watervoetafdruk volgt ISO 14046; afvalwatermetingen worden getoetst aan wettelijke grenswaarden. Activiteiten worden als THE Impact Rankings-bewijs per SDG en target verzameld; strategische planindicatoren worden per periode gevolgd; het Institutionele Interne Evaluatierapport (KİDR) wordt met behoud van vertrouwelijkheid uit eenheidsbijdragen opgebouwd."
       },
       "solves": {
         "items": {
-          "item1": "Koolstof, water, SDG-activiteiten en het kwaliteitsrapport zitten bij verschillende eenheden en in verschillende spreadsheets; ze aan het eind van de periode samenbrengen kost weken.",
+          "item1": "Koolstofvoetafdruk, watervoetafdruk, SDG-activiteiten en het kwaliteitsrapport zitten bij verschillende eenheden en in verschillende spreadsheets; ze aan het eind van de periode samenbrengen kost weken.",
           "item2": "Als het bewijs voor de THE Impact Rankings en het zelfevaluatierapport versnipperd is, blijven inzendingen onvolledig en inconsistent.",
           "item3": "Wanneer bijdragen van eenheden institutionele tekst worden, is niet meer te volgen wie wat schreef of welk bewijs bij welke indicator hoort."
         }
@@ -3559,7 +3559,7 @@
           },
           "item7": {
             "title": "Periodieke rapporten",
-            "description": "Rapporten over koolstof, water en indicatoren worden opgesteld in Excel en PDF."
+            "description": "Rapporten over koolstofvoetafdruk, watervoetafdruk en indicatoren worden opgesteld in Excel en PDF."
           }
         }
       },

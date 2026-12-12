@@ -377,7 +377,7 @@
         },
         "lumen": {
           "title": "Lumen",
-          "description": "Üniversiteler için karbon, su, SDG kanıtı ve KİDR hazırlığı."
+          "description": "Üniversiteler için karbon ayak izi, su ayak izi, SDG kanıtı ve KİDR hazırlığı."
         },
         "waterEfficiency": {
           "title": "Aquatrack",
@@ -3501,7 +3501,7 @@
     "lumen": {
       "eyebrow": "Lumen · ISO 14064-1 · ISO 14046",
       "category": "ISO 14064-1 · ISO 14046 · THE Impact",
-      "title": "Üniversitenizin karbon, su, SDG ve kalite raporlaması tek platformda",
+      "title": "Üniversitenizin karbon ayak izi, su ayak izi, SDG ve kalite raporlaması tek platformda",
       "description": "Üniversiteler için karbon ve su ayak izi, SDG kanıtı, stratejik plan izleme ve KİDR hazırlığını tek platformda birleştiren sürdürülebilirlik ve kalite platformu.",
       "screenshotAlt": "Kategoriye göre emisyon, SDG kanıtları ve KİDR hazırlığını gösteren Arvenza Lumen kampüs paneli",
       "stats": {
@@ -3512,7 +3512,7 @@
         },
         "item2": {
           "value": "Aylık",
-          "label": "Karbon ve Su Hesabı"
+          "label": "Karbon ve Su Ayak İzi Hesabı"
         },
         "item3": {
           "value": "2",
@@ -3520,12 +3520,12 @@
         }
       },
       "why": {
-        "title": "Kampüs karbonu, su, SDG kanıtı ve kalite raporlaması bir arada",
+        "title": "Kampüs karbon ayak izi, su ayak izi, SDG kanıtı ve kalite raporlaması bir arada",
         "description": "Arvenza Lumen, üniversitelerin sürdürülebilirlik ve kalite çalışmalarını tek platformda toplar. Kampüs ve yurtların aylık karbon ayak izi ISO 14064-1’e, su ayak izi ISO 14046’ya göre hesaplanır; atık su ölçümleri düzenleyici sınır değerleriyle karşılaştırılır. Faaliyetler SDG ve alt hedef bazında THE Impact Rankings kanıtı olarak toplanır; stratejik plan göstergeleri dönem dönem izlenir; Kurum İç Değerlendirme Raporu (KİDR) birim katkılarıyla, gizlilik korunarak hazırlanır."
       },
       "solves": {
         "items": {
-          "item1": "Karbon, su, SDG faaliyetleri ve kalite raporu farklı birimlerde, farklı tablolarda tutulur; dönem sonunda bir araya getirmek haftalar sürer.",
+          "item1": "Karbon ayak izi, su ayak izi, SDG faaliyetleri ve kalite raporu farklı birimlerde, farklı tablolarda tutulur; dönem sonunda bir araya getirmek haftalar sürer.",
           "item2": "THE Impact Rankings ve KİDR için gereken kanıt dağınık olduğunda başvurular eksik ve tutarsız kalır.",
           "item3": "Birimlerin katkıları kurumsal metne dönüşürken kim neyi yazdı, hangi kanıt hangi göstergeye ait izlenemez."
         }
@@ -3560,7 +3560,7 @@
           },
           "item7": {
             "title": "Dönem Raporları",
-            "description": "Karbon, su ve gösterge raporları Excel ve PDF olarak hazırlanır."
+            "description": "Karbon ayak izi, su ayak izi ve gösterge raporları Excel ve PDF olarak hazırlanır."
           }
         }
       },

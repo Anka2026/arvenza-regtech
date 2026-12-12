@@ -372,7 +372,7 @@
         },
         "lumen": {
           "title": "Lumen",
-          "description": "Carbon, water, SDG evidence and self-assessment reporting for universities."
+          "description": "Carbon footprint, water footprint, SDG evidence and self-assessment reporting for universities."
         },
         "waterEfficiency": {
           "title": "Aquatrack",
@@ -3487,7 +3487,7 @@
     "lumen": {
       "eyebrow": "Lumen · ISO 14064-1 · ISO 14046",
       "category": "ISO 14064-1 · ISO 14046 · THE Impact",
-      "title": "Your university's carbon, water, SDG and quality reporting on one platform",
+      "title": "Your university's carbon footprint, water footprint, SDG and quality reporting on one platform",
       "description": "A sustainability and quality platform for universities that brings carbon and water footprints, SDG evidence, strategic plan tracking and the self-assessment report together.",
       "screenshotAlt": "Arvenza Lumen campus dashboard showing emissions by category, SDG evidence and self-assessment progress",
       "stats": {
@@ -3498,7 +3498,7 @@
         },
         "item2": {
           "value": "Monthly",
-          "label": "Carbon and Water Accounting"
+          "label": "Carbon and Water Footprint Accounting"
         },
         "item3": {
           "value": "2",
@@ -3506,12 +3506,12 @@
         }
       },
       "why": {
-        "title": "Campus carbon, water, SDG evidence and quality reporting together",
+        "title": "Campus carbon footprint, water footprint, SDG evidence and quality reporting together",
         "description": "Arvenza Lumen consolidates university sustainability and quality work in one platform. Monthly campus and dormitory carbon footprints follow ISO 14064-1; water footprints follow ISO 14046; wastewater measurements are compared with regulatory limit values. Activities are collected as THE Impact Rankings evidence by SDG and target; strategic-plan indicators are tracked by period; and the Institutional Internal Evaluation Report (KİDR) is prepared from unit contributions with confidentiality preserved."
       },
       "solves": {
         "items": {
-          "item1": "Carbon, water, SDG activities and the quality report live in different units and spreadsheets, and pulling them together at period end takes weeks.",
+          "item1": "Carbon footprint, water footprint, SDG activities and the quality report live in different units and spreadsheets, and pulling them together at period end takes weeks.",
           "item2": "When evidence for THE Impact Rankings and the self-assessment report is scattered, submissions end up incomplete and inconsistent.",
           "item3": "As unit contributions become institutional text, nobody can trace who wrote what or which evidence belongs to which indicator."
         }
@@ -3546,7 +3546,7 @@
           },
           "item7": {
             "title": "Period reports",
-            "description": "Carbon, water and indicator reports are prepared in Excel and PDF."
+            "description": "Carbon footprint, water footprint and indicator reports are prepared in Excel and PDF."
           }
         }
       },
