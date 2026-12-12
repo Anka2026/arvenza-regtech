@@ -17,6 +17,9 @@ export const CBAM_PRODUCT_SCREENSHOT =
 const SCREENSHOT_DIMENSIONS: Record<string, { width: number; height: number }> = {
   [CBAM_PRODUCT_SCREENSHOT]: { width: 1672, height: 941 },
   "/assets/screenshots/cbam-console/dashboard.webp": { width: 1578, height: 853 },
+  "/assets/screenshots/cbam-console/dashboard-en.webp": { width: 1578, height: 853 },
+  "/assets/screenshots/cbam-console/dashboard-tr.webp": { width: 1578, height: 853 },
+  "/assets/screenshots/cbam-console/dashboard-nl.webp": { width: 1578, height: 853 },
   "/assets/screenshots/supplier-evidence/dashboard-tr.webp": { width: 1586, height: 992 },
   "/assets/screenshots/supplier-evidence/dashboard-en.webp": { width: 1920, height: 1200 },
   "/assets/screenshots/esg-workspace/dashboard-tr.webp": { width: 1920, height: 1200 },

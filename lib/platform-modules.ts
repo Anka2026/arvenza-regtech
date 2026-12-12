@@ -100,6 +100,7 @@ export const ESG_SCREENSHOT_EN = "/assets/screenshots/esg-workspace/dashboard-en
 export const LOCALIZED_DASHBOARD_DIRS: Partial<Record<PlatformModuleKey, string>> = {
   cbamCalc: "/assets/screenshots/cbam-engine",
   cbamAtlas: "/assets/screenshots/cbam-atlas",
+  cbamComplianceConsole: "/assets/screenshots/cbam-console",
   eudr: "/assets/screenshots/eudr",
   dpp: "/assets/screenshots/dpp",
   ppwr: "/assets/screenshots/ppwr",

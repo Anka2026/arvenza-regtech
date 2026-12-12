@@ -225,7 +225,6 @@ export function TrustPage() {
                     <tr>
                       <th scope="col" className="px-5 py-3 font-semibold">{t("privacy.subprocessors.columns.provider")}</th>
                       <th scope="col" className="px-5 py-3 font-semibold">{t("privacy.subprocessors.columns.purpose")}</th>
-                      <th scope="col" className="px-5 py-3 font-semibold">{t("privacy.subprocessors.columns.location")}</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-[#eef2f7]">
@@ -235,7 +234,6 @@ export function TrustPage() {
                           {t(`privacy.subprocessors.rows.${key}.provider`)}
                         </th>
                         <td className="px-5 py-3.5 text-[#475569]">{t(`privacy.subprocessors.rows.${key}.purpose`)}</td>
-                        <td className="px-5 py-3.5 text-[#475569]">{t(`privacy.subprocessors.rows.${key}.location`)}</td>
                       </tr>
                     ))}
                   </tbody>

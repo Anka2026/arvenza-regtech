@@ -1034,7 +1034,7 @@
       "title": "CBAM verisinin iki tarafındaki ekipler için",
       "description": "AB ithalatçılarından AB dışındaki üreticilere — CBAM verisinin iki tarafı için tek iş akışı.",
       "items": {
-        "item1": "CBAM kapsamındaki malları ithal eden AB ithalatçıları ve yetkili CBAM beyannamecileri",
+        "item1": "CBAM kapsamındaki malları ithal eden AB ithalatçıları ve yetkili CBAM beyan sahipleri",
         "item2": "Müşterileri adına beyan hazırlayan dolaylı gümrük temsilcileri",
         "item3": "CBAM kapsamındaki ürünleri AB'ye ihraç eden üreticiler",
         "item4": "AB'deki alıcılarına emisyon verisi sunması gereken AB dışı tedarikçiler",
@@ -4281,14 +4281,14 @@
       "cta": "Güven Merkezi",
       "items": {
         "edge": "Cloudflare uç ağı",
-        "hosting": "Hetzner altyapısı (Almanya merkezli sağlayıcı)",
+        "hosting": "Hetzner altyapısı",
         "privacy": "GDPR/AVG ve KVKK",
         "entity": "Hollanda tüzel kişiliği"
       }
     },
     "hero": {
       "eyebrow": "Güven Merkezi",
-      "title": "Verileriniz nerede tutulur, kim erişir, nasıl korunur",
+      "title": "Verileriniz nasıl barındırılır, kim erişir, nasıl korunur",
       "description": "Arvenza'nın altyapısı, erişim kontrolleri, denetim izi ve veri koruma yaklaşımı hakkında açık ve doğrulanabilir bilgiler.",
       "factsAriaLabel": "Öne çıkan bilgiler",
       "facts": {
@@ -4309,7 +4309,7 @@
     "infrastructure": {
       "eyebrow": "Altyapı",
       "title": "İki katmanlı barındırma",
-      "description": "Web sitesi ve uç ağ Cloudflare üzerinde çalışır; uygulama ve veriler, Almanya merkezli Hetzner Online GmbH altyapısında barındırılır.",
+      "description": "Web sitesi ve uç ağ Cloudflare üzerinde çalışır; uygulama ve veriler Hetzner Online GmbH altyapısında barındırılır.",
       "certificationNote": "Altyapı sağlayıcılarımız (Cloudflare, Hetzner) ISO/IEC 27001 sertifikalı veri merkezleri işletir. Bu sertifikalar sağlayıcılara aittir; Arvenza'nın kendi sertifikası olarak sunulmaz.",
       "providers": {
         "cloudflare": {
@@ -4325,7 +4325,7 @@
           "role": "Uygulama ve veri barındırma",
           "points": {
             "item1": "Uygulama ve veritabanları Hetzner altyapısında çalışır.",
-            "item2": "Hetzner Online GmbH, Almanya merkezli bir altyapı sağlayıcısıdır."
+            "item2": "Barındırma, sözleşmeli altyapı sağlayıcısı Hetzner Online GmbH tarafından sağlanır."
           }
         }
       }
@@ -4397,19 +4397,16 @@
         "description": "Hizmeti sunmak için kullandığımız altyapı sağlayıcıları.",
         "columns": {
           "provider": "Sağlayıcı",
-          "purpose": "Amaç",
-          "location": "Konum"
+          "purpose": "Amaç"
         },
         "rows": {
           "cloudflare": {
             "provider": "Cloudflare",
-            "purpose": "Web sitesi, uç ağ ve HTTPS/TLS",
-            "location": "Küresel uç ağ"
+            "purpose": "Web sitesi, uç ağ ve HTTPS/TLS"
           },
           "hetzner": {
             "provider": "Hetzner Online GmbH",
-            "purpose": "Uygulama ve veri barındırma",
-            "location": "Almanya merkezli sağlayıcı"
+            "purpose": "Uygulama ve veri barındırma"
           }
         }
       }

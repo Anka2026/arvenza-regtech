@@ -4267,14 +4267,14 @@
       "cta": "Trust Center",
       "items": {
         "edge": "Cloudflare edge network",
-        "hosting": "Hetzner infrastructure (Germany-based provider)",
+        "hosting": "Hetzner infrastructure",
         "privacy": "GDPR/AVG and KVKK",
         "entity": "Dutch legal entity"
       }
     },
     "hero": {
       "eyebrow": "Trust Center",
-      "title": "Where your data lives, who can access it and how it is protected",
+      "title": "How your data is hosted, who can access it and how it is protected",
       "description": "Clear, verifiable information about Arvenza's infrastructure, access controls, audit trail and approach to data protection.",
       "factsAriaLabel": "Key facts",
       "facts": {
@@ -4295,7 +4295,7 @@
     "infrastructure": {
       "eyebrow": "Infrastructure",
       "title": "Two-layer hosting",
-      "description": "The website and edge network run on Cloudflare; the application and data are hosted on infrastructure from Hetzner Online GmbH, a Germany-based provider.",
+      "description": "The website and edge network run on Cloudflare; the application and data are hosted on Hetzner Online GmbH infrastructure.",
       "certificationNote": "Our infrastructure providers (Cloudflare, Hetzner) operate ISO/IEC 27001-certified data centres. These certifications belong to the providers and are not presented as Arvenza's own.",
       "providers": {
         "cloudflare": {
@@ -4311,7 +4311,7 @@
           "role": "Application and data hosting",
           "points": {
             "item1": "The application and its databases run on Hetzner infrastructure.",
-            "item2": "Hetzner Online GmbH is a Germany-based infrastructure provider."
+            "item2": "Hosting is provided by our contracted infrastructure provider, Hetzner Online GmbH."
           }
         }
       }
@@ -4383,19 +4383,16 @@
         "description": "Infrastructure providers we use to deliver the service.",
         "columns": {
           "provider": "Provider",
-          "purpose": "Purpose",
-          "location": "Location"
+          "purpose": "Purpose"
         },
         "rows": {
           "cloudflare": {
             "provider": "Cloudflare",
-            "purpose": "Website, edge network and HTTPS/TLS",
-            "location": "Global edge network"
+            "purpose": "Website, edge network and HTTPS/TLS"
           },
           "hetzner": {
             "provider": "Hetzner Online GmbH",
-            "purpose": "Application and data hosting",
-            "location": "Germany-based provider"
+            "purpose": "Application and data hosting"
           }
         }
       }

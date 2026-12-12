@@ -4220,14 +4220,14 @@
       "cta": "Vertrouwenscentrum",
       "items": {
         "edge": "Cloudflare edge-netwerk",
-        "hosting": "Hetzner-infrastructuur (in Duitsland gevestigde leverancier)",
+        "hosting": "Hetzner-infrastructuur",
         "privacy": "AVG en KVKK",
         "entity": "Nederlandse rechtspersoon"
       }
     },
     "hero": {
       "eyebrow": "Vertrouwenscentrum",
-      "title": "Waar uw data staat, wie er toegang toe heeft en hoe die wordt beschermd",
+      "title": "Hoe uw data wordt gehost, wie er toegang toe heeft en hoe die wordt beschermd",
       "description": "Heldere, verifieerbare informatie over de infrastructuur, toegangscontroles, het auditspoor en de gegevensbescherming van Arvenza.",
       "factsAriaLabel": "Kernfeiten",
       "facts": {
@@ -4248,7 +4248,7 @@
     "infrastructure": {
       "eyebrow": "Infrastructuur",
       "title": "Hosting in twee lagen",
-      "description": "De website en het edge-netwerk draaien op Cloudflare; de applicatie en data worden gehost op infrastructuur van Hetzner Online GmbH, een in Duitsland gevestigde leverancier.",
+      "description": "De website en het edge-netwerk draaien op Cloudflare; de applicatie en data worden gehost op infrastructuur van Hetzner Online GmbH.",
       "certificationNote": "Onze infrastructuurleveranciers (Cloudflare, Hetzner) exploiteren ISO/IEC 27001-gecertificeerde datacenters. Deze certificeringen behoren toe aan de leveranciers en worden niet als eigen certificering van Arvenza gepresenteerd.",
       "providers": {
         "cloudflare": {
@@ -4264,7 +4264,7 @@
           "role": "Hosting van applicatie en data",
           "points": {
             "item1": "De applicatie en de databases draaien op infrastructuur van Hetzner.",
-            "item2": "Hetzner Online GmbH is een in Duitsland gevestigde infrastructuurleverancier."
+            "item2": "Hosting wordt verzorgd door onze gecontracteerde infrastructuurleverancier, Hetzner Online GmbH."
           }
         }
       }
@@ -4336,19 +4336,16 @@
         "description": "Infrastructuurleveranciers die we gebruiken om de dienst te leveren.",
         "columns": {
           "provider": "Leverancier",
-          "purpose": "Doel",
-          "location": "Locatie"
+          "purpose": "Doel"
         },
         "rows": {
           "cloudflare": {
             "provider": "Cloudflare",
-            "purpose": "Website, edge-netwerk en HTTPS/TLS",
-            "location": "Wereldwijd edge-netwerk"
+            "purpose": "Website, edge-netwerk en HTTPS/TLS"
           },
           "hetzner": {
             "provider": "Hetzner Online GmbH",
-            "purpose": "Hosting van applicatie en data",
-            "location": "In Duitsland gevestigde leverancier"
+            "purpose": "Hosting van applicatie en data"
           }
         }
       }

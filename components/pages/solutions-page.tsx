@@ -56,8 +56,7 @@ function CbamFamily() {
   return (
     <ul className="mt-10 grid list-none gap-5 lg:mt-12 lg:grid-cols-3">
       {CBAM_FAMILY.map((key, i) => {
-        const src =
-          key === "cbamComplianceConsole" ? SCREENSHOTS.cbamConsole : resolveModuleScreenshotPath(key, locale);
+        const src = resolveModuleScreenshotPath(key, locale);
         const name = key === "cbamCalc" ? tAreas("cbam") : tNames(`${key}.title`);
         const alt = key === "cbamCalc" ? tHero("screenshotAlt") : tModules(`${key}.screenshotAlt`);
         return (
