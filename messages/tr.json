@@ -1637,11 +1637,18 @@
     },
     "heroChipsAriaLabel": "Çözüm öne çıkanları",
     "heroChips": {
-      "item1": "Kullanım senaryosu iş akışları",
-      "item2": "Hazır CBAM çözümü",
-      "item3": "Şeffaf olgunluk modeli"
+      "item1": "Sekiz mevzuat platformu",
+      "item2": "Madde referanslı iş akışları",
+      "item3": "Excel, Word ve PDF çıktılar"
     },
-    "workflowRailAriaLabel": "Çözüm iş akışı adımları"
+    "workflowRailAriaLabel": "Çözüm iş akışı adımları",
+    "stats": {
+      "ariaLabel": "Bir bakışta portföy",
+      "platforms": "Mevzuat platformu",
+      "regulations": "Kapsanan düzenleme",
+      "workspaces": "Tamamlayıcı çalışma alanı"
+    },
+    "heroVisualAlt": "CBAM, EUDR ve Dijital Ürün Pasaportu için Arvenza ürün panoları"
   },
   "industriesPage": {
     "eyebrow": "Sektörler",

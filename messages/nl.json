@@ -1636,11 +1636,18 @@
     },
     "heroChipsAriaLabel": "Oplossingshoogtepunten",
     "heroChips": {
-      "item1": "Use-case-workflows",
-      "item2": "Gereed CBAM-oplossing",
-      "item3": "Eerlijk maturity-model"
+      "item1": "Acht regelgevingsplatforms",
+      "item2": "Workflows met artikelverwijzingen",
+      "item3": "Excel-, Word- en PDF-output"
     },
-    "workflowRailAriaLabel": "Oplossingsworkflow-stappen"
+    "workflowRailAriaLabel": "Oplossingsworkflow-stappen",
+    "stats": {
+      "ariaLabel": "Portfolio in één oogopslag",
+      "platforms": "Regelgevingsplatforms",
+      "regulations": "Gedekte regelgeving",
+      "workspaces": "Aanvullende werkruimtes"
+    },
+    "heroVisualAlt": "Arvenza-productdashboards voor CBAM, EUDR en het Digitaal Productpaspoort"
   },
   "industriesPage": {
     "eyebrow": "Sectoren",

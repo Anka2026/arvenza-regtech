@@ -1632,11 +1632,18 @@
     },
     "heroChipsAriaLabel": "Solution highlights",
     "heroChips": {
-      "item1": "Use-case workflows",
-      "item2": "Ready CBAM solution",
-      "item3": "Transparent capability map"
+      "item1": "Eight regulation platforms",
+      "item2": "Article-referenced workflows",
+      "item3": "Excel, Word and PDF outputs"
     },
-    "workflowRailAriaLabel": "Solution workflow steps"
+    "workflowRailAriaLabel": "Solution workflow steps",
+    "stats": {
+      "ariaLabel": "Portfolio at a glance",
+      "platforms": "Regulation platforms",
+      "regulations": "Regulations covered",
+      "workspaces": "Supporting workspaces"
+    },
+    "heroVisualAlt": "Arvenza product dashboards for CBAM, EUDR and Digital Product Passport"
   },
   "industriesPage": {
     "eyebrow": "Industries",
