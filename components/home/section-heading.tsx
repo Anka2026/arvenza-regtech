@@ -8,6 +8,8 @@ interface SectionHeadingProps {
   dark?: boolean;
   className?: string;
   compact?: boolean;
+  /** Stretch title/description to the full content width (align with card grids). */
+  wide?: boolean;
 }
 
 export function SectionHeading({
@@ -18,9 +20,10 @@ export function SectionHeading({
   dark = false,
   className,
   compact = false,
+  wide = false,
 }: SectionHeadingProps) {
   return (
-    <div className={cn("max-w-4xl min-w-0", className)}>
+    <div className={cn("min-w-0", wide ? "max-w-none" : "max-w-4xl", className)}>
       {eyebrow && (
         <div className="section-eyebrow-wrap">
           <span className="section-heading-accent" aria-hidden="true" />
@@ -40,7 +43,8 @@ export function SectionHeading({
       {description ? (
         <p
           className={cn(
-            "mt-4 max-w-3xl text-base leading-relaxed lg:mt-5 lg:text-lg",
+            "section-heading-description mt-4 text-base leading-relaxed lg:mt-5 lg:text-lg",
+            wide ? "max-w-none" : "max-w-3xl",
             dark ? "text-slate-300" : "text-[#475569]"
           )}
         >

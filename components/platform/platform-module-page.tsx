@@ -213,6 +213,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
               eyebrow={tShared("whyEyebrow")}
               title={whyTitle}
               description={whyDescription}
+              wide
               className="mb-0"
             />
           </FadeIn>
@@ -242,6 +243,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
               eyebrow={tShared("capabilitiesEyebrow")}
               title={t("capabilities.title")}
               description={t("capabilities.description")}
+              wide
               className="mb-5 lg:mb-6"
             />
           </FadeIn>
@@ -286,6 +288,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
               eyebrow={tShared("workflowEyebrow")}
               title={t("workflow.title")}
               description={t("workflow.description")}
+              wide
               className="mb-5 lg:mb-6"
             />
           </FadeIn>
@@ -326,6 +329,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
               id="module-audience-heading"
               eyebrow={tShared("audienceEyebrow")}
               title={audienceTitle}
+              wide
               className="mb-5 lg:mb-6"
             />
           </FadeIn>
@@ -376,6 +380,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
                 eyebrow={tShared("outputsEyebrow")}
                 title={t("outputs.title")}
                 description={t.has("outputs.description") ? t("outputs.description") : undefined}
+                wide
                 className="mb-5 lg:mb-6"
               />
             </FadeIn>
@@ -408,11 +413,11 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
           <PageContainer className="section-content">
             <FadeIn>
               <div className="platform-architecture-module-panel">
-                <div className="flex items-start gap-3">
+                <div className="platform-architecture-module-head">
                   <div className="icon-accent-wrap shrink-0">
                     <Layers className="h-[19px] w-[19px] text-[#7c3aed]" aria-hidden="true" />
                   </div>
-                  <div className="min-w-0">
+                  <div className="min-w-0 flex-1">
                     <p className="text-xs font-semibold uppercase tracking-[0.08em] text-[#7c3aed]">
                       {tShared("architectureEyebrow")}
                     </p>
@@ -423,13 +428,13 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
                       {t("architecture.title")}
                     </h2>
                     {t.has("architecture.description") && (
-                      <p className="mt-3 max-w-3xl text-sm leading-relaxed text-[#64748b] lg:text-[15px]">
+                      <p className="mt-3 text-sm leading-relaxed text-[#64748b] lg:text-[15px]">
                         {t("architecture.description")}
                       </p>
                     )}
                   </div>
                 </div>
-                <dl className="mt-6 grid gap-3 sm:grid-cols-2">
+                <dl className="platform-architecture-fact-grid mt-6">
                   <div className="platform-architecture-fact card-glass p-4">
                     <dt className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#64748b]">
                       {tShared("architectureLayerLabel")}

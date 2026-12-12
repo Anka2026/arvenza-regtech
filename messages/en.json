@@ -175,9 +175,9 @@
           "title": "Lumen"
         }
       },
-      "architectureLabel": "Platform architecture",
+      "architectureLabel": "Platform structure",
       "architectureLinks": {
-        "platformArchitecture": "Platform architecture",
+        "platformArchitecture": "Platform structure",
         "evidenceModel": "Evidence model",
         "calculationWorkflow": "Calculation workflow"
       },
@@ -275,8 +275,8 @@
           "description": "Structured intake, quality marking and follow-up"
         },
         "declarationReady": {
-          "title": "Declaration-ready outputs",
-          "description": "Calculation outputs packaged for review and submission prep"
+          "title": "Declaration-ready evidence packs",
+          "description": "Calculation results packaged for review and submission prep"
         },
         "workflow": {
           "title": "Disciplined workflow",
@@ -605,7 +605,7 @@
         },
         "report": {
           "title": "Report",
-          "description": "Prepare declaration-ready outputs and structured CBAM reporting documentation."
+          "description": "Prepare declaration-ready evidence packs and structured CBAM reporting documentation."
         },
         "monitor": {
           "title": "Monitor",
@@ -969,8 +969,8 @@
       "secondary": "Explore product"
     },
     "outputs": {
-      "eyebrow": "Outputs",
-      "title": "Declaration-ready outputs from one product flow",
+      "eyebrow": "Deliverables",
+      "title": "Declaration-ready evidence packs from one product flow",
       "description": "Structured outputs teams use across recurring CBAM reporting cycles.",
       "items": {
         "item1": {
@@ -988,7 +988,7 @@
       }
     },
     "architecture": {
-      "title": "How this product fits the Arvenza architecture",
+      "title": "How this product sits in the portfolio",
       "description": "CBAM Calculation Engine spans the calculation and methodology layer, connecting supplier evidence to documentation outputs.",
       "layerKey": "calculationMethodology",
       "dataStructured": "CN scope, supplier inputs, installation records and reporting-period context",
@@ -1360,7 +1360,7 @@
         "documentationReporting": {
           "title": "Documentation & Reporting Layer",
           "shortDescription": "Evidence packs, reporting-cycle preparation and review-ready outputs.",
-          "description": "Documentation traceability, evidence packs, reporting-cycle preparation and review-ready workflow outputs."
+          "description": "Documentation traceability, evidence packs, reporting-cycle preparation and review-ready deliverables."
         }
       }
     },
@@ -1420,7 +1420,7 @@
         "features": {
           "item1": "Supplier data intake",
           "item2": "Methodology traceability",
-          "item3": "Declaration-ready outputs"
+          "item3": "Declaration-ready evidence packs"
         },
         "output": "Audit-ready CBAM evidence pack per reporting cycle",
         "targetTeam": "Export compliance, sustainability and procurement teams preparing quarterly CBAM declarations"
@@ -1852,7 +1852,7 @@
       "role": "Managing Director & Regulatory Implementation Lead",
       "body": {
         "paragraph1": "Arvenza RegTech is shaped by hands-on regulatory implementation experience across CBAM, LCA, EPD, supplier evidence, product documentation and EU sustainability compliance workflows. The product is designed to translate complex regulatory requirements into structured, traceable and operational digital workflows.",
-        "paragraph2": "Instead of treating compliance as a one-off reporting exercise, Arvenza focuses on the recurring work behind it: supplier communication, evidence quality, calculation inputs, methodology traceability and declaration-ready outputs.",
+        "paragraph2": "Instead of treating compliance as a one-off reporting exercise, Arvenza focuses on the recurring work behind it: supplier communication, evidence quality, calculation inputs, methodology traceability and declaration-ready evidence packs.",
         "paragraph3": "This practitioner-led approach helps keep the platform grounded in real implementation needs rather than generic software assumptions."
       },
       "quote": "We are building Arvenza to make regulatory workflows clearer, more structured and more defensible — not just easier to report.",
@@ -1925,7 +1925,7 @@
       },
       "evidence": {
         "title": "Evidence packs and declaration preparation",
-        "body": "CBAM preparation requires organizing supplier responses, calculation outputs, and supporting documentation into declaration-ready evidence packs that compliance teams can review and submit."
+        "body": "CBAM preparation requires organizing supplier responses, calculation results, and supporting documentation into declaration-ready evidence packs that compliance teams can review and submit."
       },
       "support": {
         "title": "How does Arvenza support CBAM preparation?",
@@ -2399,21 +2399,21 @@
       "backToPlatform": "Back to platform",
       "requestDemo": "Request a demo",
       "explorePlatform": "Explore platform",
-      "whyEyebrow": "Why this platform",
+      "whyEyebrow": "Context",
       "audienceEyebrow": "Who it is for",
-      "outputsEyebrow": "Outputs",
-      "architectureEyebrow": "Architecture",
+      "outputsEyebrow": "Deliverables",
+      "architectureEyebrow": "Portfolio position",
       "exploreProduct": "Explore product",
       "viewWorkflow": "View workflow",
-      "architectureLayerLabel": "Architecture layer",
-      "architectureDataLabel": "Data structured",
+      "architectureLayerLabel": "Operating layer",
+      "architectureDataLabel": "Structured data",
       "architectureEvidenceLabel": "Evidence managed",
-      "architectureOutputLabel": "Output supported",
+      "architectureOutputLabel": "Deliverable prepared",
       "architectureLayers": {
-        "supplierEvidence": "Supplier evidence layer",
-        "productData": "Product data layer",
-        "calculationMethodology": "Calculation and methodology layer",
-        "documentationReporting": "Documentation and reporting layer"
+        "supplierEvidence": "Supplier evidence",
+        "productData": "Product data",
+        "calculationMethodology": "Calculation and methodology",
+        "documentationReporting": "Documentation and reporting"
       },
       "previewPlaceholder": {
         "title": "Product preview",
@@ -2432,7 +2432,7 @@
       },
       "screenshotAlt": "CBAM Compliance Console dashboard",
       "positioning": {
-        "title": "From calculation outputs to operational CBAM readiness",
+        "title": "From calculation results to operational CBAM readiness",
         "description": "Once calculation work begins, CBAM teams need a structured view of evidence quality, open follow-ups and reporting-cycle readiness — without falling back to ad-hoc tracking."
       },
       "capabilities": {
@@ -2509,7 +2509,7 @@
       },
       "category": "Operational control",
       "why": {
-        "title": "From calculation outputs to operational CBAM readiness",
+        "title": "From calculation results to operational CBAM readiness",
         "description": "Once calculation work begins, CBAM teams need a structured view of evidence quality, open follow-ups and reporting-cycle readiness — without falling back to ad-hoc tracking."
       },
       "outputs": {
@@ -2531,7 +2531,7 @@
         }
       },
       "architecture": {
-        "title": "How this product fits the Arvenza architecture",
+        "title": "How this product sits in the portfolio",
         "description": "The Compliance Console sits in the documentation and reporting layer, coordinating evidence state produced upstream.",
         "layerKey": "documentationReporting",
         "dataStructured": "Reporting-period scope, supplier lists, task ownership and readiness checkpoints",
@@ -2579,7 +2579,7 @@
         }
       },
       "why": {
-        "title": "Why this platform",
+        "title": "Packaging compliance evidence, built around the configuration",
         "description": "Arvenza PPWR builds the compliance evidence required by Regulation (EU) 2025/40 around the packaging configuration: one Technical File can cover many products that share the same packaging. For each component, recycled content, heavy metals, REACH/SVHC and PFAS testing are collected from the supplier with supporting proof. The platform classifies readiness as Ready, Partial or Incomplete, and prepares the Technical File, EU Declaration of Conformity, labelling and shipment declaration as bilingual Word and PDF outputs with revision control."
       },
       "solves": {
@@ -2693,7 +2693,7 @@
         "title": "See Arvenza PPWR and Packaging Compliance Platform in a demo"
       },
       "architecture": {
-        "title": "How this product fits the Arvenza architecture",
+        "title": "How this product sits in the portfolio",
         "description": "PPWR module structures product and packaging data while managing supplier evidence in the product data layer.",
         "layerKey": "productData",
         "dataStructured": "Packaging BOMs, product-family mapping and material composition records",
@@ -2723,7 +2723,7 @@
         }
       },
       "why": {
-        "title": "Why this platform",
+        "title": "Land-sector inventory from field to portfolio",
         "description": "Arvenza Agri-Climate Platform manages agri-food climate programmes from field to portfolio in one record. Farmer and supplier data are collected; traceability is established through parcel boundaries and land-management units (LMU). The land-sector inventory engine calculates emissions and removals separately; the financing-readiness engine surfaces programme gaps; credit allocation runs with double-counting controls."
       },
       "solves": {
@@ -2823,11 +2823,12 @@
         "title": "See Arvenza Agri-Climate Platform in a demo"
       },
       "architecture": {
-        "title": "How this product fits the Arvenza architecture",
+        "title": "How this product sits in the portfolio",
         "layerKey": "supplierEvidence",
         "dataStructured": "Producer records, farm-level activity data and commodity scope mapping",
         "evidenceManaged": "Geolocation documentation, climate inputs and chain-of-custody records",
-        "outputSupported": "Structured agricultural evidence bundles and verification-ready summaries"
+        "outputSupported": "Structured agricultural evidence bundles and verification-ready summaries",
+        "description": "This product connects to the shared Arvenza evidence model — structuring supplier data, managing proof and preparing the packages your team needs for review and submission."
       }
     },
     "eudr": {
@@ -2852,7 +2853,7 @@
         }
       },
       "why": {
-        "title": "Why this platform",
+        "title": "Traceable due diligence from plot to shipment",
         "description": "Arvenza EUDR builds the traceability required by Regulation (EU) 2023/1115 on the plant’s real material flow: goods receipt, stock, production, lot and shipment are linked through mass balance. Production sites are recorded as point, polygon or multi-polygon geometries; JRC GFC2020 and Whisp screening indicators, the (EU) 2025/1093 country benchmarking and six risk criteria support the assessment team. Final decisions remain with your team; Annex II/III DDS drafts, GeoJSON and the evidence archive are prepared for TRACES transfer."
       },
       "solves": {
@@ -2966,11 +2967,12 @@
         "title": "See Arvenza EUDR Due Diligence and Traceability Platform in a demo"
       },
       "architecture": {
-        "title": "How this product fits the Arvenza architecture",
+        "title": "How this product sits in the portfolio",
         "layerKey": "supplierEvidence",
         "dataStructured": "Supplier networks, commodity scope and geolocation references",
         "evidenceManaged": "Due diligence declarations, plot evidence and risk screening documentation",
-        "outputSupported": "Traceability registers and review-ready due diligence packs"
+        "outputSupported": "Traceability registers and review-ready due diligence packs",
+        "description": "This product connects to the shared Arvenza evidence model — structuring supplier data, managing proof and preparing the packages your team needs for review and submission."
       }
     },
     "dpp": {
@@ -2995,7 +2997,7 @@
         }
       },
       "why": {
-        "title": "Why this platform",
+        "title": "Regulation-ready product passports with controlled publication",
         "description": "Arvenza DPP operates in two domains. The battery domain manages carbon footprint (Article 7), recycled content (Article 8), QR access (Article 13) and the Annex XIII dataset under Regulation (EU) 2023/1542, separating EV and LMT batteries from industrial batteries above 2 kWh through scope control. The DPP domain provides ESPR (EU) 2024/1781 templates for textiles, metals, electronics, construction, cement, furniture, tyres, paints and packaging. Each field is assigned an access class; passports are published with four-eyes approval and every version is retained as a snapshot."
       },
       "solves": {
@@ -3109,11 +3111,12 @@
         "title": "See Arvenza Digital Product Passport Platform in a demo"
       },
       "architecture": {
-        "title": "How this product fits the Arvenza architecture",
+        "title": "How this product sits in the portfolio",
         "layerKey": "productData",
         "dataStructured": "Product identity, material composition and lifecycle indicator records",
         "evidenceManaged": "Sustainability certificates, supplier declarations and compliance documentation",
-        "outputSupported": "Passport-ready data bundles and traceable documentation indexes"
+        "outputSupported": "Passport-ready data bundles and traceable documentation indexes",
+        "description": "This product connects to the shared Arvenza evidence model — structuring supplier data, managing proof and preparing the packages your team needs for review and submission."
       }
     },
     "supplierEvidence": {
@@ -3226,11 +3229,12 @@
         }
       },
       "architecture": {
-        "title": "How this product fits the Arvenza architecture",
+        "title": "How this product sits in the portfolio",
         "layerKey": "supplierEvidence",
         "dataStructured": "Supplier scope, request templates and submission records",
         "evidenceManaged": "Declarations, uploaded documents and quality review status",
-        "outputSupported": "Structured evidence trails and follow-up queues for downstream modules"
+        "outputSupported": "Structured evidence trails and follow-up queues for downstream modules",
+        "description": "This product connects to the shared Arvenza evidence model — structuring supplier data, managing proof and preparing the packages your team needs for review and submission."
       },
       "audience": {
         "title": "Who it is for",
@@ -3344,7 +3348,7 @@
         "description": "ESG disclosure cycles require structured evidence libraries, source documentation and internal review workflows — not fragmented folder management."
       },
       "outputs": {
-        "title": "Outputs",
+        "title": "Deliverables",
         "items": {
           "item1": {
             "title": "Disclosure evidence pack",
@@ -3361,11 +3365,12 @@
         }
       },
       "architecture": {
-        "title": "How this product fits the Arvenza architecture",
+        "title": "How this product sits in the portfolio",
         "layerKey": "documentationReporting",
         "dataStructured": "Disclosure topics, evidence taxonomy and review checkpoints",
         "evidenceManaged": "ESG source documents, calculations and supporting files",
-        "outputSupported": "Disclosure evidence packs and reporting readiness summaries"
+        "outputSupported": "Disclosure evidence packs and reporting readiness summaries",
+        "description": "This product connects to the shared Arvenza evidence model — structuring supplier data, managing proof and preparing the packages your team needs for review and submission."
       },
       "audience": {
         "title": "Who it is for",
@@ -3408,7 +3413,7 @@
         }
       },
       "why": {
-        "title": "Why this platform",
+        "title": "Water-efficiency compliance in one controlled workspace",
         "description": "Aquatrack manages water-efficiency compliance for industrial facilities in Türkiye from a single centre. Obligations are previewed by NACE code when a facility is added; monthly consumption, specific consumption (m³/tonne), source mix and anomalies are tracked through a main and sub-meter hierarchy. The 5-Step System is followed with evidence; readiness scores for Blue, Green and Turquoise certificate levels are calculated per facility. Consulting firms oversee the full client portfolio and upcoming deadlines in one agency portal."
       },
       "solves": {
@@ -3508,7 +3513,7 @@
         "title": "See Aquatrack in a demo"
       },
       "architecture": {
-        "title": "How this module fits the Arvenza architecture",
+        "title": "How this product sits in the portfolio",
         "description": "Water Efficiency Management extends the Arvenza evidence model beyond carbon-focused workflows. It uses the same operating logic: structured data intake, evidence documentation, workflow ownership and reporting-ready outputs.",
         "layerKey": "documentationReporting",
         "dataStructured": "Facility water sources, meter records and consumption data structures",
@@ -3565,7 +3570,7 @@
         }
       },
       "why": {
-        "title": "Why this platform",
+        "title": "Default-value CBAM exposure in seconds",
         "description": "Arvenza CBAM Atlas calculates embedded emissions from the importer’s shipment data using EU default and benchmark values. Each value is resolved by country, CN code, production route and year; the period band is selected automatically and Method A and Method B are applied separately. A single shipment is calculated instantly; multi-thousand-row CSV files are previewed, validated and stored in your organisation’s calculation history. When supplier-specific data becomes available, the same portfolio moves into detailed calculation in Arvenza CBAM Calculation Engine."
       },
       "solves": {
@@ -3695,7 +3700,7 @@
         }
       },
       "why": {
-        "title": "Why this platform",
+        "title": "Campus carbon, water, SDG evidence and quality reporting together",
         "description": "Arvenza Lumen consolidates university sustainability and quality work in one platform. Monthly campus and dormitory carbon footprints follow ISO 14064-1; water footprints follow ISO 14046; wastewater measurements are compared with regulatory limit values. Activities are collected as THE Impact Rankings evidence by SDG and target; strategic-plan indicators are tracked by period; and the Institutional Internal Evaluation Report (KİDR) is prepared from unit contributions with confidentiality preserved."
       },
       "solves": {

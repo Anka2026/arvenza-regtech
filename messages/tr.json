@@ -5,8 +5,8 @@
       "description": "Arvenza RegTech, ihracatçılar için CBAM Calculation Engine sunar. Tedarikçi verisi toplayın, gömülü emisyonları hesaplayın ve beyana hazır, denetime hazır SKDM kanıtları hazırlayın."
     },
     "platform": {
-      "title": "Arvenza RegTech Platform | Modüler AB Sürdürülebilirlik Uyum Mimarisi",
-      "description": "CBAM ve yaklaşan AB sürdürülebilirlik gereklilikleri için tedarikçi kanıtı, ürün verisi, hesaplama girdileri ve dokümantasyon iş akışlarını birbirine bağlayan modüler Arvenza RegTech platform mimarisini inceleyin."
+      "title": "Arvenza RegTech Platform | Modüler AB Sürdürülebilirlik Uyum Yapısı",
+      "description": "CBAM ve yaklaşan AB sürdürülebilirlik gereklilikleri için tedarikçi kanıtı, ürün verisi, hesaplama girdileri ve dokümantasyon iş akışlarını birbirine bağlayan modüler Arvenza RegTech platform yapısını inceleyin."
     },
     "regulations": {
       "title": "AB Sürdürülebilirlik Regülasyonları | CBAM, PPWR, EUDR — Arvenza RegTech",
@@ -180,9 +180,9 @@
           "title": "Lumen"
         }
       },
-      "architectureLabel": "Platform mimarisi",
+      "architectureLabel": "Platform yapısı",
       "architectureLinks": {
-        "platformArchitecture": "Platform mimarisi",
+        "platformArchitecture": "Platform yapısı",
         "evidenceModel": "Kanıt modeli",
         "calculationWorkflow": "Hesaplama iş akışı"
       },
@@ -280,8 +280,8 @@
           "description": "Yapılandırılmış alım, kalite işaretleme ve takip"
         },
         "declarationReady": {
-          "title": "Beyana hazır çıktılar",
-          "description": "İnceleme ve beyan hazırlığı için paketlenmiş hesaplama çıktıları"
+          "title": "Beyana hazır kanıt paketleri",
+          "description": "İnceleme ve beyan hazırlığı için paketlenmiş hesaplama sonuçları"
         },
         "workflow": {
           "title": "Disiplinli iş akışı",
@@ -293,7 +293,7 @@
         "item1": "Tedarikçi veri toplama",
         "item2": "Gömülü emisyon hesabı",
         "item3": "Denetime hazır kanıt",
-        "item4": "Beyana hazır çıktı"
+        "item4": "Beyana hazır kanıt dosyası"
       },
       "screenshotAlt": "CBAM Calculation Engine panosu",
       "floatCards": {
@@ -306,7 +306,7 @@
           "hint": "Metodoloji izlenebilirliği"
         },
         "evidence": {
-          "label": "Beyan çıktısı",
+          "label": "Beyan paketi",
           "hint": "İncelemeye hazır kanıt dosyası"
         }
       }
@@ -426,7 +426,7 @@
         "report": {
           "name": "Raporla",
           "subtitle": "Beyan Hazırlığı",
-          "outcome": "İthalatçı, doğrulayıcı veya iç ekip için beyana hazır CBAM çıktısı hazırlanır.",
+          "outcome": "İthalatçı, doğrulayıcı veya iç ekip için beyana hazır CBAM sonucu hazırlanır.",
           "capability": "Beyan dışa aktarımı, ithalatçıya hazır format, doğrulayıcı bilgilendirme paketi"
         },
         "monitor": {
@@ -572,7 +572,7 @@
         "item1": "Tedarikçi verisi alındı",
         "item2": "Emisyonlar hesaplandı",
         "item3": "Kanıt doğrulandı",
-        "item4": "Beyan çıktısı hazırlandı"
+        "item4": "Beyan paketi hazırlandı"
       },
       "activityItems": {
         "item1": "SKDM gömülü emisyonlar yeniden hesaplandı",
@@ -610,7 +610,7 @@
         },
         "report": {
           "title": "Raporla",
-          "description": "Beyana hazır çıktılar ve yapılandırılmış SKDM raporlama dokümantasyonu hazırlayın."
+          "description": "Beyana hazır kanıt paketleri ve yapılandırılmış SKDM raporlama dokümantasyonu hazırlayın."
         },
         "monitor": {
           "title": "İzle",
@@ -741,7 +741,7 @@
         "report": {
           "name": "Raporla",
           "subtitle": "Beyan hazırlığı",
-          "customer": "İthalatçı, doğrulayıcı veya iç onay için beyana hazır SKDM çıktısı hazırlayın.",
+          "customer": "İthalatçı, doğrulayıcı veya iç onay için beyana hazır SKDM sonucu hazırlayın.",
           "platform": "Beyan dışa aktarımı, ithalatçıya hazır format, doğrulayıcı bilgilendirme paketi"
         },
         "monitor": {
@@ -859,7 +859,7 @@
         "item2": "Sürüm ve kaynak takibiyle destekleyici belgeler",
         "item3": "Veri kalitesi bayrakları ve çözüm iş akışı",
         "item4": "Metodoloji notları ve belgelenmiş varsayımlar",
-        "item5": "İthalatçıya hazır çıktı formatı",
+        "item5": "İthalatçıya hazır teslimat formatı",
         "item6": "Doğrulayıcı bilgilendirme paketi derlemesi"
       },
       "ui": {
@@ -912,7 +912,7 @@
             "hint": "3 kalem açık"
           },
           "item2": {
-            "label": "Çıktı hazırlık",
+            "label": "Teslimat hazırlık",
             "value": "82%",
             "hint": "Q2 dönemi"
           },
@@ -964,7 +964,7 @@
         },
         "item4": {
           "question": "Kanıt dosyası dış paydaşlarla paylaşılabilir mi?",
-          "answer": "Evet. Çıktılar ithalatçı, iç ekip veya doğrulayıcı bilgilendirme için yapılandırılmış kanıt paketleri olarak hazırlanabilir — dağınık belge klasörleri yerine."
+          "answer": "Evet. Teslimatlar ithalatçı, iç ekip veya doğrulayıcı bilgilendirme için yapılandırılmış kanıt paketleri olarak hazırlanabilir — dağınık belge klasörleri yerine."
         }
       }
     },
@@ -974,9 +974,9 @@
       "secondary": "Ürünü inceleyin"
     },
     "outputs": {
-      "eyebrow": "Çıktılar",
-      "title": "Tek ürün akışından beyana hazır çıktılar",
-      "description": "Ekiplerin tekrarlayan CBAM raporlama döngülerinde kullandığı yapılandırılmış çıktılar.",
+      "eyebrow": "Teslimatlar",
+      "title": "Tek ürün akışından beyana hazır kanıt paketleri",
+      "description": "Ekiplerin tekrarlayan CBAM raporlama döngülerinde kullandığı yapılandırılmış teslimatlar.",
       "items": {
         "item1": {
           "title": "Gömülü emisyon sonuçları",
@@ -988,17 +988,17 @@
         },
         "item3": {
           "title": "Beyana hazır dışa aktarımlar",
-          "description": "İthalatçılar, iç onay ve doğrulayıcı brifingi için biçimlendirilmiş çıktılar."
+          "description": "İthalatçılar, iç onay ve doğrulayıcı brifingi için biçimlendirilmiş teslimatlar."
         }
       }
     },
     "architecture": {
-      "title": "Bu ürün Arvenza mimarisinde nereye oturur",
-      "description": "CBAM Calculation Engine, tedarikçi kanıtını dokümantasyon çıktılarına bağlayan hesaplama ve metodoloji katmanını kapsar.",
+      "title": "Bu ürün portföyde nasıl konumlanır",
+      "description": "CBAM Calculation Engine, tedarikçi kanıtını dokümantasyon sonuçlarına bağlayan hesaplama ve metodoloji katmanını kapsar.",
       "layerKey": "calculationMethodology",
       "dataStructured": "CN kapsamı, tedarikçi girdileri, tesis kayıtları ve raporlama dönemi bağlamı",
       "evidenceManaged": "Tedarikçi beyanları, destekleyici dokümanlar, metodoloji notları ve kalite işaretleri",
-      "outputSupported": "Gömülü emisyon sonuçları, kanıt paketleri ve beyana hazır CBAM çıktıları"
+      "outputSupported": "Gömülü emisyon sonuçları, kanıt paketleri ve beyana hazır CBAM sonuçları"
     }
   },
   "regulations": {
@@ -1332,15 +1332,15 @@
   },
   "platformHub": {
     "eyebrow": "Platform",
-    "title": "AB sürdürülebilirlik uyumu için modüler RegTech mimarisi",
-    "description": "Arvenza; CBAM gömülü emisyonlarını, PPWR ambalaj uyumunu, EUDR özen yükümlülüğünü, dijital ürün pasaportlarını, tarımsal iklim programlarını, kampüs sürdürülebilirliğini ve su verimliliğini — mevzuat metnine dayanan kurallar, tedarikçi kanıtı ve kesintisiz denetim iziyle — tek mimaride birleştirir.",
+    "title": "AB sürdürülebilirlik uyumu için modüler RegTech platformu",
+    "description": "Arvenza; CBAM gömülü emisyonlarını, PPWR ambalaj uyumunu, EUDR özen yükümlülüğünü, dijital ürün pasaportlarını, tarımsal iklim programlarını, kampüs sürdürülebilirliğini ve su verimliliğini — mevzuat metnine dayanan kurallar, tedarikçi kanıtı ve kesintisiz denetim iziyle — tek platform modelinde birleştirir.",
     "architecture": {
       "title": "Birden fazla regülasyon iş akışında tek operasyon modeli",
       "body": "Platform; tedarikçi iletişimi, veri toplama, hesaplama girdileri, kanıt kalite kontrolleri, dokümantasyon izlenebilirliği ve raporlama hazırlığı gibi tekrarlayan regülasyon iş akışı kalıpları etrafında yapılandırılır.",
       "supportingBody": "Aynı katman mantığı tüm Arvenza platformlarında geçerlidir — tedarikçi alımı, ürün referansları, hesaplama girdileri ve raporlama dokümantasyonunu izlenebilir bir operasyon modelinde birleştirir.",
-      "diagramKicker": "Platform mimarisi",
-      "diagramAriaLabel": "Platform mimarisi katman diyagramı",
-      "flowAriaLabel": "Mimari katman akışı",
+      "diagramKicker": "Platform yapısı",
+      "diagramAriaLabel": "Platform katman diyagramı",
+      "flowAriaLabel": "Platform katman akışı",
       "layers": {
         "supplierEvidence": {
           "title": "Tedarikçi Kanıt Katmanı",
@@ -1355,12 +1355,12 @@
         "calculationMethodology": {
           "title": "Hesaplama ve Metodoloji Katmanı",
           "shortDescription": "Hesaplama girdileri, metodoloji notları ve izlenebilirlik.",
-          "description": "Hesaplama girdileri, metodoloji notları, varsayılan değer karşılaştırması ve veriyi çıktılara bağlayan izlenebilirlik."
+          "description": "Hesaplama girdileri, metodoloji notları, varsayılan değer karşılaştırması ve veriyi teslimatlara bağlayan izlenebilirlik."
         },
         "documentationReporting": {
           "title": "Dokümantasyon ve Raporlama Katmanı",
-          "shortDescription": "Kanıt dosyaları, raporlama dönemi hazırlığı ve incelemeye hazır çıktılar.",
-          "description": "Dokümantasyon izlenebilirliği, kanıt dosyaları, raporlama dönemi hazırlığı ve incelemeye hazır iş akışı çıktıları."
+          "shortDescription": "Kanıt dosyaları, raporlama dönemi hazırlığı ve incelemeye hazır paketler.",
+          "description": "Dokümantasyon izlenebilirliği, kanıt dosyaları, raporlama dönemi hazırlığı ve incelemeye hazır iş akışı teslimatları."
         }
       }
     },
@@ -1407,7 +1407,7 @@
       "approach": "Yaklaşımımız",
       "capability": "Yetenek",
       "features": "İş akışı odağı",
-      "output": "Çıktı",
+      "output": "Teslimat",
       "targetTeam": "Hedef kitle"
     },
     "solutions": {
@@ -1426,7 +1426,7 @@
         "features": {
           "item1": "Tedarikçi veri girişi",
           "item2": "Metodoloji izlenebilirliği",
-          "item3": "Beyana hazır çıktılar"
+          "item3": "Beyana hazır kanıt paketleri"
         },
         "output": "Raporlama dönemi başına denetime hazır CBAM kanıt dosyası",
         "targetTeam": "Çeyreklik CBAM beyanları hazırlayan ihracat uyumu, sürdürülebilirlik ve tedarik ekipleri"
@@ -1554,7 +1554,7 @@
           "step1": "Raporlama kapsamını tanımlayın",
           "step2": "Kanıt girdilerini toplayın",
           "step3": "Dokümantasyonu yapılandırın",
-          "step4": "İnceleme çıktılarını hazırlayın"
+          "step4": "İnceleme sonuçlarını hazırlayın"
         },
         "features": {
           "item1": "Kanıt koordinasyonu",
@@ -1641,7 +1641,7 @@
     "heroChips": {
       "item1": "Sekiz uzman platform",
       "item2": "Madde düzeyinde iş akışı mantığı",
-      "item3": "Excel, Word ve PDF çıktılar"
+      "item3": "Excel, Word ve PDF teslimatlar"
     },
     "workflowRailAriaLabel": "Çözüm iş akışı adımları",
     "stats": {
@@ -1856,7 +1856,7 @@
       "role": "Yönetici Müdür ve Regülasyon Uygulama Lideri",
       "body": {
         "paragraph1": "Arvenza RegTech; CBAM, LCA, EPD, tedarikçi kanıtı, ürün dokümantasyonu ve AB sürdürülebilirlik uyum iş akışlarındaki uygulama deneyimiyle şekillenir. Ürün, karmaşık regülasyon gerekliliklerini yapılandırılmış, izlenebilir ve operasyonel dijital iş akışlarına dönüştürmek için geliştirilmiştir.",
-        "paragraph2": "Arvenza, uyumu tek seferlik bir raporlama işi olarak ele almak yerine, bu raporlamanın arkasındaki tekrarlayan operasyonel işleri merkezine alır: tedarikçi iletişimi, kanıt kalitesi, hesaplama girdileri, metodoloji izlenebilirliği ve beyana hazır çıktı dosyaları.",
+        "paragraph2": "Arvenza, uyumu tek seferlik bir raporlama işi olarak ele almak yerine, bu raporlamanın arkasındaki tekrarlayan operasyonel işleri merkezine alır: tedarikçi iletişimi, kanıt kalitesi, hesaplama girdileri, metodoloji izlenebilirliği ve beyana hazır kanıt dosyası dosyaları.",
         "paragraph3": "Bu uygulayıcı yaklaşım, platformun genel teknoloji varsayımlarından değil, gerçek uygulama ihtiyaçlarından beslenmesini sağlar."
       },
       "quote": "Arvenza'yı regülasyon iş akışlarını daha net, daha yapılandırılmış ve daha savunulabilir hale getirmek için geliştiriyoruz — yalnızca raporlamayı kolaylaştırmak için değil.",
@@ -1902,7 +1902,7 @@
     },
     "productContext": {
       "ariaLabel": "Ürün ve operatör bağlamı",
-      "kicker": "Ürün mimarisi bağlamı",
+      "kicker": "Ürün konumlandırma bağlamı",
       "layers": {
         "supplierEvidence": {
           "label": "Operasyon modeli",
@@ -1935,11 +1935,11 @@
       },
       "emissions": {
         "title": "Gömülü emisyon hesabı nasıl yapılandırılmalı?",
-        "body": "Hesaplamalar; girdiler, varsayımlar ve çıktıları birbirine bağlayan belgelenmiş bir metodoloji ve denetim izi ile yürütülmelidir. Yapılandırılmış iş akışı, ürünler, tedarikçiler ve raporlama dönemleri arasında tutarlılık sağlar."
+        "body": "Hesaplamalar; girdiler, varsayımlar ve sonuçları birbirine bağlayan belgelenmiş bir metodoloji ve denetim izi ile yürütülmelidir. Yapılandırılmış iş akışı, ürünler, tedarikçiler ve raporlama dönemleri arasında tutarlılık sağlar."
       },
       "evidence": {
         "title": "Kanıt dosyası ve beyan hazırlığı",
-        "body": "CBAM hazırlığı; tedarikçi yanıtlarını, hesaplama çıktılarını ve destekleyici dokümantasyonu uyum ekiplerinin inceleyip sunabileceği beyana hazır kanıt dosyalarına dönüştürmeyi gerektirir."
+        "body": "CBAM hazırlığı; tedarikçi yanıtlarını, hesaplama sonuçlarını ve destekleyici dokümantasyonu uyum ekiplerinin inceleyip sunabileceği beyana hazır kanıt dosyalarına dönüştürmeyi gerektirir."
       },
       "support": {
         "title": "Arvenza CBAM hazırlığını nasıl destekler?",
@@ -2413,21 +2413,21 @@
       "backToPlatform": "Platforma dön",
       "requestDemo": "Demo talep edin",
       "explorePlatform": "Platformu keşfedin",
-      "whyEyebrow": "Bu platform neden gerekli",
+      "whyEyebrow": "Bağlam",
       "audienceEyebrow": "Kimler için",
-      "outputsEyebrow": "Çıktılar",
-      "architectureEyebrow": "Mimari",
+      "outputsEyebrow": "Teslimatlar",
+      "architectureEyebrow": "Portföy konumu",
       "exploreProduct": "Ürünü inceleyin",
       "viewWorkflow": "İş akışını inceleyin",
-      "architectureLayerLabel": "Mimari katman",
+      "architectureLayerLabel": "Operasyon katmanı",
       "architectureDataLabel": "Yapılandırılan veri",
       "architectureEvidenceLabel": "Yönetilen kanıt",
-      "architectureOutputLabel": "Desteklenen çıktı",
+      "architectureOutputLabel": "Hazırlanan teslimat",
       "architectureLayers": {
-        "supplierEvidence": "Tedarikçi kanıtı katmanı",
-        "productData": "Ürün verisi katmanı",
-        "calculationMethodology": "Hesaplama ve metodoloji katmanı",
-        "documentationReporting": "Dokümantasyon ve raporlama katmanı"
+        "supplierEvidence": "Tedarikçi kanıtı",
+        "productData": "Ürün verisi",
+        "calculationMethodology": "Hesaplama ve metodoloji",
+        "documentationReporting": "Dokümantasyon ve raporlama"
       },
       "previewPlaceholder": {
         "title": "Ürün önizlemesi",
@@ -2446,7 +2446,7 @@
       },
       "screenshotAlt": "CBAM Compliance Console pano önizlemesi",
       "positioning": {
-        "title": "Hesaplama çıktılarından operasyonel CBAM hazırlığına",
+        "title": "Hesaplama sonuçlarından operasyonel CBAM hazırlığına",
         "description": "Hesaplama süreci başladığında CBAM ekiplerinin kanıt kalitesi, açık takipler ve raporlama döngüsü hazırlığı için yapılandırılmış bir görünüme ihtiyacı vardır — dağınık manuel takibe geri dönmeden."
       },
       "capabilities": {
@@ -2523,12 +2523,12 @@
       },
       "category": "Operasyonel kontrol",
       "why": {
-        "title": "Hesaplama çıktılarından operasyonel CBAM hazırlığına",
+        "title": "Hesaplama sonuçlarından operasyonel CBAM hazırlığına",
         "description": "Hesaplama süreci başladığında CBAM ekiplerinin kanıt kalitesi, açık takipler ve raporlama döngüsü hazırlığı için yapılandırılmış bir görünüme ihtiyacı vardır — dağınık manuel takibe geri dönmeden."
       },
       "outputs": {
-        "title": "Ekiplerin elde ettiği çıktılar",
-        "description": "Tekrarlayan CBAM döngüleri için yapılandırılmış operasyonel çıktılar.",
+        "title": "Ekiplerin elde ettiği teslimatlar",
+        "description": "Tekrarlayan CBAM döngüleri için yapılandırılmış operasyonel teslimatlar.",
         "items": {
           "item1": {
             "title": "Kanıt tamlığı panosu",
@@ -2545,7 +2545,7 @@
         }
       },
       "architecture": {
-        "title": "Bu ürün Arvenza mimarisinde nereye oturur",
+        "title": "Bu ürün portföyde nasıl konumlanır",
         "description": "Compliance Console, yukarı akışta üretilen kanıt durumunu koordine eden dokümantasyon ve raporlama katmanında yer alır.",
         "layerKey": "documentationReporting",
         "dataStructured": "Raporlama dönemi kapsamı, tedarikçi listeleri, görev sahipliği ve hazırlık kontrol noktaları",
@@ -2593,7 +2593,7 @@
         }
       },
       "why": {
-        "title": "Bu platform neden gerekli",
+        "title": "Ambalaj konfigürasyonu etrafında kurulan uyum kanıtı",
         "description": "Arvenza PPWR, Tüzük (AB) 2025/40’ın gerektirdiği uyum kanıtını ambalaj konfigürasyonu etrafında kurar: bir Teknik Dosya, aynı ambalajı kullanan birçok ürünü kapsayabilir. Her bileşen için geri dönüştürülmüş içerik oranı, ağır metaller, REACH/SVHC ve PFAS testi tedarikçiden kanıtıyla alınır. Platform hazırlığı Hazır, Kısmi veya Eksik olarak sınıflandırır; Teknik Dosya, AB Uygunluk Beyanı, etiket ve sevkiyat beyanını Word ve PDF olarak, iki dilde ve revizyon numarasıyla hazırlar."
       },
       "solves": {
@@ -2707,7 +2707,7 @@
         "title": "Arvenza PPWR Ve Ambalaj Uyum Platformu için demo talep edin"
       },
       "architecture": {
-        "title": "Bu ürün Arvenza mimarisinde nereye oturur",
+        "title": "Bu ürün portföyde nasıl konumlanır",
         "description": "PPWR modülü, ürün verisi katmanında ambalaj verisini yapılandırırken tedarikçi kanıtını yönetir.",
         "layerKey": "productData",
         "dataStructured": "Ambalaj BOM'ları, ürün ailesi eşlemesi ve malzeme bileşimi kayıtları",
@@ -2737,7 +2737,7 @@
         }
       },
       "why": {
-        "title": "Bu platform neden gerekli",
+        "title": "Tarladan portföye arazi sektörü envanteri",
         "description": "Arvenza Agri-Climate Platform, tarım-gıda şirketlerinin ve değer zincirlerinin iklim programlarını sahadan portföye kadar tek kayıtta yönetir. Çiftçi ve tedarikçi verisi toplanır; parsel sınırları ve arazi yönetim birimleri (LMU) üzerinden izlenebilirlik kurulur. Arazi sektörü envanter motoru emisyonları ve uzaklaştırmaları ayrı hesaplar; finansman hazırlığı motoru program eksiklerini gösterir; kredi tahsisi çifte sayım kontrolüyle yapılır."
       },
       "solves": {
@@ -2837,11 +2837,12 @@
         "title": "Arvenza Agri-Climate Platform için demo talep edin"
       },
       "architecture": {
-        "title": "Bu ürün Arvenza mimarisinde nereye oturur",
+        "title": "Bu ürün portföyde nasıl konumlanır",
         "layerKey": "supplierEvidence",
         "dataStructured": "Üretici kayıtları, çiftlik düzeyinde faaliyet verisi ve emtia kapsam eşlemesi",
         "evidenceManaged": "Coğrafi konum dokümantasyonu, iklim girdileri ve zincir of custody kayıtları",
-        "outputSupported": "Yapılandırılmış tarımsal kanıt paketleri ve doğrulamaya hazır özetler"
+        "outputSupported": "Yapılandırılmış tarımsal kanıt paketleri ve doğrulamaya hazır özetler",
+        "description": "Bu ürün, Arvenza’nın ortak kanıt modeline bağlanır: tedarikçi verisini yapılandırır, kanıtı yönetir ve ekibinizin inceleme ile sunum için ihtiyaç duyduğu paketleri hazırlar."
       }
     },
     "eudr": {
@@ -2866,7 +2867,7 @@
         }
       },
       "why": {
-        "title": "Bu platform neden gerekli",
+        "title": "Parselden sevkiyata izlenebilir özen yükümlülüğü",
         "description": "Arvenza EUDR, Tüzük (AB) 2023/1115’in gerektirdiği izlenebilirliği fabrikanın gerçek malzeme akışı üzerine kurar: mal kabul, stok, üretim, lot ve sevkiyat kütle dengesiyle birbirine bağlanır. Üretim yerleri nokta, poligon veya çoklu poligon olarak kaydedilir; JRC GFC2020 ve Whisp tarama göstergeleri, (AB) 2025/1093 ülke kıyaslaması ve altı risk kriteri değerlendirme ekibinize karar desteği sağlar. Nihai karar her zaman ekibinizde kalır; Ek II/III DDS taslakları, GeoJSON ve kanıt arşivi TRACES’e aktarım için hazırlanır."
       },
       "solves": {
@@ -2980,11 +2981,12 @@
         "title": "Arvenza EUDR Özen Yükümlülüğü Ve İzlenebilirlik Platformu için demo talep edin"
       },
       "architecture": {
-        "title": "Bu ürün Arvenza mimarisinde nereye oturur",
+        "title": "Bu ürün portföyde nasıl konumlanır",
         "layerKey": "supplierEvidence",
         "dataStructured": "Tedarikçi ağları, emtia kapsamı ve coğrafi konum referansları",
         "evidenceManaged": "Durum tespiti beyanları, parsel kanıtı ve risk taraması dokümantasyonu",
-        "outputSupported": "İzlenebilirlik kayıtları ve incelemeye hazır durum tespiti paketleri"
+        "outputSupported": "İzlenebilirlik kayıtları ve incelemeye hazır durum tespiti paketleri",
+        "description": "Bu ürün, Arvenza’nın ortak kanıt modeline bağlanır: tedarikçi verisini yapılandırır, kanıtı yönetir ve ekibinizin inceleme ile sunum için ihtiyaç duyduğu paketleri hazırlar."
       }
     },
     "dpp": {
@@ -3009,7 +3011,7 @@
         }
       },
       "why": {
-        "title": "Bu platform neden gerekli",
+        "title": "Kontrollü yayımla mevzuata uygun ürün pasaportları",
         "description": "Arvenza DPP iki alanda çalışır. Batarya alanı, Tüzük (AB) 2023/1542 kapsamında karbon ayak izi (Madde 7), geri dönüştürülmüş içerik (Madde 8), QR erişimi (Madde 13) ve Ek XIII veri setini yönetir; EV ve LMT bataryalarını 2 kWh üzeri endüstriyel bataryalardan kapsam kontrolüyle ayırır. DPP alanı ise ESPR (AB) 2024/1781 için tekstil, metal, elektronik, inşaat, çimento, mobilya, lastik, boya ve ambalaj şablonları sunar. Her alan bir erişim sınıfına atanır; pasaportlar dört göz onayıyla yayımlanır ve her sürüm anlık görüntüyle saklanır."
       },
       "solves": {
@@ -3123,11 +3125,12 @@
         "title": "Arvenza Dijital Ürün Pasaportu Platformu için demo talep edin"
       },
       "architecture": {
-        "title": "Bu ürün Arvenza mimarisinde nereye oturur",
+        "title": "Bu ürün portföyde nasıl konumlanır",
         "layerKey": "productData",
         "dataStructured": "Ürün kimliği, malzeme bileşimi ve yaşam döngüsü gösterge kayıtları",
         "evidenceManaged": "Sürdürülebilirlik sertifikaları, tedarikçi beyanları ve uyum dokümantasyonu",
-        "outputSupported": "Pasaporta hazır veri paketleri ve izlenebilir dokümantasyon dizinleri"
+        "outputSupported": "Pasaporta hazır veri paketleri ve izlenebilir dokümantasyon dizinleri",
+        "description": "Bu ürün, Arvenza’nın ortak kanıt modeline bağlanır: tedarikçi verisini yapılandırır, kanıtı yönetir ve ekibinizin inceleme ile sunum için ihtiyaç duyduğu paketleri hazırlar."
       }
     },
     "supplierEvidence": {
@@ -3223,7 +3226,7 @@
         "description": "Uyum ekipleri; CBAM, ambalaj ve ürün verisi programları genelinde tekrarlanabilir tedarikçi iletişimi, veri talebi, kanıt yükleme ve takip iş akışlarına ihtiyaç duyar."
       },
       "outputs": {
-        "title": "Ekiplerin elde ettiği çıktılar",
+        "title": "Ekiplerin elde ettiği teslimatlar",
         "items": {
           "item1": {
             "title": "Yapılandırılmış kanıt izi",
@@ -3240,11 +3243,12 @@
         }
       },
       "architecture": {
-        "title": "Bu ürün Arvenza mimarisinde nereye oturur",
+        "title": "Bu ürün portföyde nasıl konumlanır",
         "layerKey": "supplierEvidence",
         "dataStructured": "Tedarikçi kapsamı, talep şablonları ve gönderim kayıtları",
         "evidenceManaged": "Beyanlar, yüklenen dokümanlar ve kalite inceleme durumu",
-        "outputSupported": "Aşağı akış modülleri için yapılandırılmış kanıt izleri ve takip kuyrukları"
+        "outputSupported": "Aşağı akış modülleri için yapılandırılmış kanıt izleri ve takip kuyrukları",
+        "description": "Bu ürün, Arvenza’nın ortak kanıt modeline bağlanır: tedarikçi verisini yapılandırır, kanıtı yönetir ve ekibinizin inceleme ile sunum için ihtiyaç duyduğu paketleri hazırlar."
       },
       "audience": {
         "title": "Kimler için",
@@ -3327,7 +3331,7 @@
             "description": "Çerçeve uyumlu raporlama hazırlığı için doğrulanmış veriyi düzenleyin."
           },
           "step4": {
-            "title": "İncele ve çıktıları paketle",
+            "title": "İncele ve sonuçları paketle",
             "description": "Dahili onayı koordine edin ve denetime hazır kanıt paketlemesi yapın."
           }
         }
@@ -3358,7 +3362,7 @@
         "description": "ESG beyan döngüleri; yapılandırılmış kanıt kütüphaneleri, kaynak dokümantasyonu ve iç inceleme iş akışları gerektirir — dağınık klasör yönetimine değil."
       },
       "outputs": {
-        "title": "Çıktılar",
+        "title": "Teslimatlar",
         "items": {
           "item1": {
             "title": "Beyan kanıt paketi",
@@ -3375,11 +3379,12 @@
         }
       },
       "architecture": {
-        "title": "Bu ürün Arvenza mimarisinde nereye oturur",
+        "title": "Bu ürün portföyde nasıl konumlanır",
         "layerKey": "documentationReporting",
         "dataStructured": "Beyan konuları, kanıt taksonomisi ve inceleme kontrol noktaları",
         "evidenceManaged": "ESG kaynak dokümanları, hesaplamalar ve destekleyici dosyalar",
-        "outputSupported": "Beyan kanıt paketleri ve raporlama hazırlığı özetleri"
+        "outputSupported": "Beyan kanıt paketleri ve raporlama hazırlığı özetleri",
+        "description": "Bu ürün, Arvenza’nın ortak kanıt modeline bağlanır: tedarikçi verisini yapılandırır, kanıtı yönetir ve ekibinizin inceleme ile sunum için ihtiyaç duyduğu paketleri hazırlar."
       },
       "audience": {
         "title": "Kimler için",
@@ -3422,7 +3427,7 @@
         }
       },
       "why": {
-        "title": "Bu platform neden gerekli",
+        "title": "Su verimliliği uyumu tek kontrollü çalışma alanında",
         "description": "Aquatrack, Türkiye’deki sanayi tesislerinin su verimliliği uyumunu tek merkezden yönetir. Tesis eklenirken NACE koduna göre yükümlülükler önizlenir; ana ve alt sayaç hiyerarşisiyle aylık tüketim, spesifik tüketim (m³/ton), kaynak dağılımı ve anomaliler izlenir. 5 Adım Sistemi kanıtla takip edilir; Mavi, Yeşil ve Turkuaz belge seviyelerine hazırlık skoru tesis bazında hesaplanır. Danışmanlık firmaları ajans portalıyla tüm müşteri portföyünü ve yaklaşan son tarihleri tek ekranda görür."
       },
       "solves": {
@@ -3522,8 +3527,8 @@
         "title": "Aquatrack için demo talep edin"
       },
       "architecture": {
-        "title": "Bu modül Arvenza mimarisinde nereye oturur",
-        "description": "Su Verimliliği Yönetimi, Arvenza'nın kanıt modelini karbon odaklı iş akışlarının ötesine taşır. Aynı operasyon mantığını kullanır: yapılandırılmış veri girişi, kanıt dokümantasyonu, iş akışı sahipliği ve raporlamaya hazır çıktılar.",
+        "title": "Bu ürün portföyde nasıl konumlanır",
+        "description": "Su Verimliliği Yönetimi, Arvenza'nın kanıt modelini karbon odaklı iş akışlarının ötesine taşır. Aynı operasyon mantığını kullanır: yapılandırılmış veri girişi, kanıt dokümantasyonu, iş akışı sahipliği ve raporlamaya hazır teslimatlar.",
         "layerKey": "documentationReporting",
         "dataStructured": "Tesis su kaynakları, sayaç kayıtları ve tüketim verisi yapıları",
         "evidenceManaged": "Su dengesi girdileri, iyileştirme aksiyonları ve destekleyici dokümantasyon",
@@ -3579,7 +3584,7 @@
         }
       },
       "why": {
-        "title": "Bu platform neden gerekli",
+        "title": "Varsayılan değerlerle saniyeler içinde CBAM maruziyeti",
         "description": "Arvenza CBAM Atlas, ithalatçının elindeki sevkiyat verisinden gömülü emisyonu AB varsayılan değerleri ve kıyas değerleriyle hesaplar. Her değer ülke, CN kodu, üretim rotası ve yıl anahtarıyla çözümlenir; dönem bandı otomatik seçilir, Yöntem A ve Yöntem B ayrı ayrı uygulanır. Tek bir sevkiyat anında hesaplanır; binlerce satırlık CSV dosyası önce önizlenir, doğrulanır ve kuruluşunuzun hesaplama geçmişine kaydedilir. Tedarikçiden gerçek veri geldiğinde aynı portföy Arvenza CBAM Calculation Engine ile ayrıntılı hesaba taşınır."
       },
       "solves": {
@@ -3709,7 +3714,7 @@
         }
       },
       "why": {
-        "title": "Bu platform neden gerekli",
+        "title": "Kampüs karbonu, su, SDG kanıtı ve kalite raporlaması bir arada",
         "description": "Arvenza Lumen, üniversitelerin sürdürülebilirlik ve kalite çalışmalarını tek platformda toplar. Kampüs ve yurtların aylık karbon ayak izi ISO 14064-1’e, su ayak izi ISO 14046’ya göre hesaplanır; atık su ölçümleri düzenleyici sınır değerleriyle karşılaştırılır. Faaliyetler SDG ve alt hedef bazında THE Impact Rankings kanıtı olarak toplanır; stratejik plan göstergeleri dönem dönem izlenir; Kurum İç Değerlendirme Raporu (KİDR) birim katkılarıyla, gizlilik korunarak hazırlanır."
       },
       "solves": {
@@ -3849,7 +3854,7 @@
     },
     "foundations": {
       "eyebrow": "Ortak altyapı",
-      "title": "Her üründe denetime dayanıklı mimari",
+      "title": "Her üründe denetime dayanıklı yapı",
       "description": "Tüm Arvenza ürünleri aynı mühendislik ilkelerine dayanır: veri sessizce düzeltilmez, her karar kayda geçer, her belge sürüm geçmişiyle saklanır.",
       "items": {
         "item1": {
@@ -3862,7 +3867,7 @@
         },
         "item3": {
           "title": "Rol Bazlı Erişim Ve Yalıtım",
-          "description": "Alıcı, tedarikçi, inceleyici ve yönetici rolleri ayrıdır; her kuruluşun verisi çok kiracılı mimaride yalıtılır"
+          "description": "Alıcı, tedarikçi, inceleyici ve yönetici rolleri ayrıdır; her kuruluşun verisi çok kiracılı yapıda yalıtılır"
         },
         "item4": {
           "title": "Excel Ve CSV İçe Aktarma",
