@@ -46,7 +46,7 @@ export function HowItWorksSection() {
           {CBAM_JOURNEY_STEP_KEYS.map((key, i) => {
             const Icon = stepIcons[key];
             return (
-              <FadeIn key={key} delay={i * 0.03}>
+              <FadeIn key={key} delay={i * 0.06} className="h-full">
                 <article className="process-step">
                   <div className="mb-2.5 flex items-center gap-2">
                     <span

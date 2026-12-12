@@ -19,7 +19,7 @@ export function CompanyLeadershipSection() {
   const showLinkedIn = isValidExternalUrl(linkedInUrl);
 
   return (
-    <FadeIn staticReveal>
+    <FadeIn>
       <section
         className="company-leadership-panel"
         aria-labelledby="company-leadership-heading"

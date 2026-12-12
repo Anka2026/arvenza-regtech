@@ -151,7 +151,7 @@ export function IndustrySectorCard({ industryKey, icon: Icon, capabilities }: In
         </div>
       </div>
 
-      <div className="industry-sector-card-cta mt-5 flex flex-col gap-2 border-t border-[#dde5f2]/80 pt-4 sm:flex-row sm:flex-wrap">
+      <div className="industry-sector-card-cta mt-5 flex flex-col gap-2 border-t border-[#dde5f2]/80 pt-4 sm:flex-row sm:flex-wrap lg:flex-col lg:items-start">
         <Link
           href={primaryHref}
           className={cn(buttonVariants({ variant: "default", size: "sm" }), "w-full justify-center sm:w-auto")}

@@ -64,7 +64,7 @@ export function PlatformHubPage() {
               </FadeIn>
             </div>
 
-            <FadeIn immediate direction="none" className="min-w-0 w-full">
+            <FadeIn immediate delay={0.12} direction="none" className="min-w-0 w-full">
               <PlatformArchitectureDiagram />
             </FadeIn>
           </div>
@@ -141,14 +141,14 @@ export function PlatformHubPage() {
               {READY_MODULES.map((module) => (
                 <li
                   key={module.key}
-                  className="flex min-w-0 flex-col overflow-hidden rounded-[1.25rem] border border-[#2563eb]/18 bg-white shadow-card"
+                  className="ax-card group flex min-w-0 flex-col overflow-hidden rounded-[1.25rem] border border-[#2563eb]/18 bg-white shadow-card"
                 >
-                  <div className="border-b border-[#e2e8f0] bg-[#f8fafc] p-4">
+                  <div className="overflow-hidden border-b border-[#e2e8f0] bg-[#f8fafc] p-4">
                     <ProductScreenshot
                       moduleKey={module.key}
                       presentation="thumbnail"
                       alt={tModules(`${module.key}.screenshotAlt`)}
-                      className="w-full max-w-full"
+                      className="w-full max-w-full transition-transform duration-700 ease-out group-hover:scale-[1.02] motion-reduce:transform-none"
                     />
                   </div>
                   <div className="flex flex-1 flex-col p-5 sm:p-6">

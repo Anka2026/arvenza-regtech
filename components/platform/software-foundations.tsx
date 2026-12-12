@@ -46,7 +46,7 @@ export function SoftwareFoundations({ id = "software-foundations", className }: 
       <ul className="grid list-none gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {items.map(({ key, icon: Icon }, i) => (
           <li key={key}>
-            <FadeIn delay={i * 0.04}>
+            <FadeIn delay={i * 0.07} className="h-full">
               <article className="card-glass flex h-full gap-3 p-4 lg:p-5">
                 <span className="icon-accent-wrap shrink-0" aria-hidden="true">
                   <Icon className="h-[18px] w-[18px] text-[#7c3aed]" />

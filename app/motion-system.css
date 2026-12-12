@@ -1,0 +1,670 @@
+/**
+ * Arvenza RegTech — motion layer
+ * Loaded after globals.css: shared easing, reveals, card interaction, nav and CTA motion.
+ */
+
+:root {
+  --ax-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ax-card-shadow-hover:
+    0 1px 2px rgba(7, 18, 37, 0.04),
+    0 10px 24px -12px rgba(7, 18, 37, 0.14),
+    0 28px 56px -30px rgba(124, 58, 237, 0.42);
+  --ax-card-border-hover: rgba(124, 58, 237, 0.3);
+}
+
+@keyframes ax-enter-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes ax-enter-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes ax-panel-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -8px, 0) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes ax-row-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes ax-drawer-in {
+  from {
+    transform: translate3d(100%, 0, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes ax-border-sweep {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: 0% 0;
+  }
+}
+
+@keyframes ax-glow-breathe {
+  0%,
+  100% {
+    opacity: 0.7;
+    scale: 1;
+  }
+  50% {
+    opacity: 1;
+    scale: 1.05;
+  }
+}
+
+@keyframes ax-orb-drift {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: -18px 14px;
+  }
+}
+
+@keyframes ax-float-main {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -4px;
+  }
+}
+
+@keyframes ax-float-secondary {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -10px;
+  }
+}
+
+/* ── Section reveal ── */
+.reveal-pending {
+  opacity: 0;
+}
+
+.reveal-pending.reveal-up {
+  transform: translate3d(0, 22px, 0);
+}
+
+.reveal-shown {
+  transition:
+    opacity 0.7s var(--ax-ease) var(--reveal-delay, 0s),
+    transform 0.85s var(--ax-ease) var(--reveal-delay, 0s);
+}
+
+.reveal-enter.reveal-up {
+  animation: ax-enter-up 0.75s var(--ax-ease) var(--reveal-delay, 0s) backwards;
+}
+
+.reveal-enter.reveal-fade {
+  animation: ax-enter-fade 0.9s ease var(--reveal-delay, 0s) backwards;
+}
+
+/* ── Cards: shared lift, border tint, cursor spotlight ── */
+.card-premium,
+.card-glass,
+.card-module,
+.card-dark,
+.home-lift-card,
+.journey-step-compact,
+.corporate-section-card,
+.demo-coverage-card,
+.hero-signal-card,
+.solution-showcase-card,
+.ax-card {
+  position: relative;
+  transition:
+    transform 0.4s var(--ax-ease),
+    box-shadow 0.4s var(--ax-ease),
+    border-color 0.3s ease,
+    background-color 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.card-premium::after,
+.card-glass::after,
+.card-module::after,
+.card-dark::after,
+.home-lift-card::after,
+.journey-step-compact::after,
+.corporate-section-card::after,
+.demo-coverage-card::after,
+.hero-signal-card::after,
+.solution-showcase-card::after,
+.ax-card::after,
+.nav-featured-card::after,
+.nav-featured-card-compact::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: auto;
+  height: auto;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    380px circle at var(--spot-x, 50%) var(--spot-y, 0%),
+    rgba(124, 58, 237, 0.1),
+    rgba(37, 99, 235, 0.04) 42%,
+    transparent 70%
+  );
+  transition: opacity 0.4s ease;
+}
+
+.card-dark::after {
+  background: radial-gradient(
+    340px circle at var(--spot-x, 50%) var(--spot-y, 0%),
+    rgba(167, 139, 250, 0.2),
+    rgba(34, 211, 238, 0.06) 45%,
+    transparent 72%
+  );
+}
+
+.solution-showcase-card::after {
+  background: radial-gradient(
+    420px circle at var(--spot-x, 50%) var(--spot-y, 0%),
+    color-mix(in srgb, var(--solution-accent, #7c3aed) 12%, transparent),
+    transparent 65%
+  );
+}
+
+@media (hover: hover) {
+  :is(
+      .card-premium,
+      .card-glass,
+      .card-module,
+      .card-dark,
+      .home-lift-card,
+      .journey-step-compact,
+      .corporate-section-card,
+      .demo-coverage-card,
+      .hero-signal-card,
+      .solution-showcase-card,
+      .ax-card,
+      .nav-featured-card,
+      .nav-featured-card-compact
+    ):hover::after {
+    opacity: 1;
+  }
+
+  :is(
+      .card-premium,
+      .card-glass,
+      .card-module,
+      .home-lift-card,
+      .journey-step-compact,
+      .corporate-section-card,
+      .demo-coverage-card,
+      .hero-signal-card,
+      .ax-card
+    ):hover {
+    transform: translate3d(0, -4px, 0);
+    border-color: var(--ax-card-border-hover);
+    box-shadow: var(--ax-card-shadow-hover);
+  }
+
+  .card-risk:hover {
+    border-left-color: rgba(245, 158, 11, 0.6);
+  }
+
+  .card-dark:hover {
+    transform: translate3d(0, -4px, 0);
+  }
+
+  .solution-showcase-card:hover {
+    transform: translate3d(0, -5px, 0);
+  }
+}
+
+/* Icon micro-motion inside cards */
+.icon-accent-wrap,
+.home-portfolio-icon,
+.hero-signal-icon,
+.journey-step-icon,
+.resource-library-card-icon-wrap,
+.industry-sector-icon-badge,
+.industry-sector-card-visual-icon,
+.solution-showcase-icon,
+.platform-capability-card .icon-accent-wrap {
+  transition:
+    transform 0.45s var(--ax-ease),
+    background-color 0.3s ease,
+    box-shadow 0.3s ease,
+    opacity 0.3s ease;
+}
+
+@media (hover: hover) {
+  :is(
+      .card-premium,
+      .card-glass,
+      .card-module,
+      .card-dark,
+      .home-lift-card,
+      .journey-step-compact,
+      .hero-signal-card,
+      .ax-card
+    ):hover
+    :is(
+      .icon-accent-wrap,
+      .home-portfolio-icon,
+      .hero-signal-icon,
+      .journey-step-icon,
+      .resource-library-card-icon-wrap,
+      .industry-sector-icon-badge
+    ) {
+    transform: scale(1.08);
+  }
+
+  .industry-sector-card:hover .industry-sector-card-visual-icon {
+    transform: scale(1.08) rotate(-3deg);
+    opacity: 0.55;
+  }
+
+  .solution-showcase-card:hover .solution-showcase-icon {
+    transform: translate3d(0, -3px, 0) scale(1.05);
+  }
+}
+
+/* ── Top navigation ── */
+.nav-link-label {
+  position: relative;
+}
+
+.nav-link-label::after {
+  content: "";
+  position: absolute;
+  left: 0.875rem;
+  right: 0.25rem;
+  bottom: 0.3rem;
+  height: 2px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #7c3aed, #2563eb 65%, #22d3ee);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.34s var(--ax-ease), opacity 0.2s ease;
+}
+
+@media (min-width: 1024px) {
+  .nav-link-label::after {
+    left: 1rem;
+    bottom: 0.35rem;
+  }
+}
+
+.nav-item:hover .nav-link-label::after,
+.nav-link-label:focus-visible::after,
+.nav-link-label.nav-link-active::after {
+  transform: scaleX(1);
+}
+
+.nav-link-label.nav-link-active::after {
+  opacity: 0.85;
+}
+
+/* Dropdown panel entrance + staggered rows */
+.nav-dropdown-panel {
+  background: linear-gradient(180deg, #ffffff 0%, #fbfcff 100%);
+  transform-origin: top center;
+  animation: ax-panel-in 0.22s var(--ax-ease) backwards;
+}
+
+.nav-dropdown-panel li,
+.nav-dropdown-panel .nav-featured-card,
+.nav-dropdown-panel .nav-featured-card-compact {
+  animation: ax-row-in 0.36s var(--ax-ease) backwards;
+  animation-delay: 0.05s;
+}
+
+.nav-dropdown-panel li:nth-child(2) { animation-delay: 0.08s; }
+.nav-dropdown-panel li:nth-child(3) { animation-delay: 0.11s; }
+.nav-dropdown-panel li:nth-child(4) { animation-delay: 0.14s; }
+.nav-dropdown-panel li:nth-child(5) { animation-delay: 0.17s; }
+.nav-dropdown-panel li:nth-child(6) { animation-delay: 0.2s; }
+.nav-dropdown-panel li:nth-child(7) { animation-delay: 0.23s; }
+.nav-dropdown-panel li:nth-child(8) { animation-delay: 0.26s; }
+.nav-dropdown-panel li:nth-child(n + 9) { animation-delay: 0.29s; }
+
+/* Row hover: background glide, accent bar, label + arrow nudge */
+.nav-dropdown-row,
+.nav-dropdown-row-simple {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background-color: transparent;
+  background-image: linear-gradient(
+    90deg,
+    rgba(124, 58, 237, 0.09),
+    rgba(37, 99, 235, 0.04) 55%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  background-repeat: no-repeat;
+  background-size: 0% 100%;
+  transition:
+    background-size 0.4s var(--ax-ease),
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.nav-dropdown-row::before,
+.nav-dropdown-row-simple::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 24%;
+  bottom: 24%;
+  width: 2px;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #7c3aed, #2563eb);
+  transform: scaleY(0);
+  transition: transform 0.3s var(--ax-ease);
+}
+
+.nav-row-label {
+  min-width: 0;
+  flex: 1;
+  transition: transform 0.3s var(--ax-ease);
+}
+
+.nav-row-arrow {
+  flex-shrink: 0;
+  color: #7c3aed;
+  opacity: 0;
+  transform: translate3d(-6px, 0, 0);
+  transition: opacity 0.25s ease, transform 0.3s var(--ax-ease);
+}
+
+.nav-dropdown-row:hover,
+.nav-dropdown-row-simple:hover,
+.nav-dropdown-row:focus-visible,
+.nav-dropdown-row-simple:focus-visible {
+  background-color: rgba(248, 250, 255, 0.9);
+  background-image: linear-gradient(
+    90deg,
+    rgba(124, 58, 237, 0.09),
+    rgba(37, 99, 235, 0.04) 55%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  background-size: 100% 100%;
+}
+
+:is(.nav-dropdown-row, .nav-dropdown-row-simple):is(:hover, :focus-visible)::before {
+  transform: scaleY(1);
+}
+
+:is(.nav-dropdown-row, .nav-dropdown-row-simple):is(:hover, :focus-visible) .nav-row-label {
+  transform: translate3d(3px, 0, 0);
+}
+
+:is(.nav-dropdown-row, .nav-dropdown-row-simple):is(:hover, :focus-visible) .nav-row-arrow {
+  opacity: 1;
+  transform: none;
+}
+
+.nav-dropdown-row-muted,
+.nav-dropdown-row-muted:hover {
+  background-image: none;
+  background-color: transparent;
+  color: #94a3b8;
+}
+
+.nav-dropdown-row-muted::before {
+  display: none;
+}
+
+/* Featured cards: gradient border sweep on hover */
+.nav-featured-card,
+.nav-featured-card-compact {
+  position: relative;
+  isolation: isolate;
+}
+
+.nav-featured-card::before,
+.nav-featured-card-compact::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  z-index: -1;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    110deg,
+    rgba(124, 58, 237, 0) 15%,
+    rgba(124, 58, 237, 0.85) 38%,
+    rgba(37, 99, 235, 0.8) 52%,
+    rgba(34, 211, 238, 0.7) 64%,
+    rgba(34, 211, 238, 0) 85%
+  );
+  background-size: 260% 100%;
+  background-position: 100% 0;
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.nav-featured-card:hover::before,
+.nav-featured-card-compact:hover::before,
+.nav-featured-card-compact:focus-visible::before {
+  opacity: 1;
+  animation: ax-border-sweep 1.4s var(--ax-ease) forwards;
+}
+
+.nav-featured-card-arrow {
+  transition: transform 0.3s var(--ax-ease);
+}
+
+.nav-featured-card:hover .nav-featured-card-arrow,
+.nav-featured-card-compact:hover .nav-featured-card-arrow,
+a:hover > .nav-featured-card-arrow {
+  transform: translate3d(4px, 0, 0);
+}
+
+/* ── Mobile drawer ── */
+.mobile-nav-backdrop {
+  animation: ax-enter-fade 0.25s ease backwards;
+}
+
+.mobile-nav-drawer {
+  animation: ax-drawer-in 0.36s var(--ax-ease) backwards;
+}
+
+.mobile-nav-section {
+  animation: ax-row-in 0.4s var(--ax-ease) backwards;
+  animation-delay: 0.1s;
+}
+
+.mobile-nav-section:nth-child(2) { animation-delay: 0.135s; }
+.mobile-nav-section:nth-child(3) { animation-delay: 0.17s; }
+.mobile-nav-section:nth-child(4) { animation-delay: 0.205s; }
+.mobile-nav-section:nth-child(5) { animation-delay: 0.24s; }
+.mobile-nav-section:nth-child(n + 6) { animation-delay: 0.275s; }
+
+.mobile-nav-panel .nav-dropdown-panel {
+  animation-duration: 0.28s;
+}
+
+/* ── Primary CTA sheen ── */
+.btn-sheen::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 55%;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.28) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: translate3d(-170%, 0, 0) skewX(-14deg);
+}
+
+.btn-sheen:hover::after {
+  transform: translate3d(290%, 0, 0) skewX(-14deg);
+  transition: transform 0.85s var(--ax-ease);
+}
+
+/* ── Home hero product stage ── */
+.hero-stage-glow {
+  animation: ax-glow-breathe 9s ease-in-out infinite;
+}
+
+.hero-stage-orb {
+  animation: ax-orb-drift 14s ease-in-out infinite;
+}
+
+.hero-product-stage-locomotive .hero-locomotive-main {
+  transform: translate3d(calc(var(--px, 0) * 3px), calc(var(--py, 0) * 3px), 0);
+  transition:
+    transform 0.7s var(--ax-ease),
+    box-shadow 0.45s ease;
+  animation: ax-float-main 11s ease-in-out infinite;
+}
+
+.hero-product-stage-locomotive .hero-locomotive-secondary {
+  transform: rotate(-1.15deg) translate3d(calc(var(--px, 0) * -10px), calc(var(--py, 0) * -8px), 0);
+  transition: transform 0.7s var(--ax-ease);
+  animation: ax-float-secondary 8s ease-in-out infinite;
+}
+
+.hero-product-stage-locomotive:hover .hero-locomotive-secondary {
+  transform: rotate(-0.4deg) translate3d(calc(var(--px, 0) * -10px), calc(var(--py, 0) * -8px - 3px), 0);
+}
+
+/* ── Reduced motion ── */
+@media (prefers-reduced-motion: reduce) {
+  .reveal-pending,
+  .reveal-pending.reveal-up {
+    opacity: 1;
+    transform: none;
+  }
+
+  .reveal-enter,
+  .reveal-shown,
+  .nav-dropdown-panel,
+  .nav-dropdown-panel li,
+  .nav-dropdown-panel .nav-featured-card,
+  .nav-dropdown-panel .nav-featured-card-compact,
+  .mobile-nav-backdrop,
+  .mobile-nav-drawer,
+  .mobile-nav-section,
+  .hero-stage-glow,
+  .hero-stage-orb,
+  .hero-locomotive-main,
+  .hero-locomotive-secondary,
+  .nav-featured-card::before,
+  .nav-featured-card-compact::before {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  :is(
+      .card-premium,
+      .card-glass,
+      .card-module,
+      .card-dark,
+      .home-lift-card,
+      .journey-step-compact,
+      .corporate-section-card,
+      .demo-coverage-card,
+      .hero-signal-card,
+      .solution-showcase-card,
+      .ax-card,
+      .nav-featured-card,
+      .nav-featured-card-compact
+    ),
+  :is(
+      .card-premium,
+      .card-glass,
+      .card-module,
+      .card-dark,
+      .home-lift-card,
+      .journey-step-compact,
+      .corporate-section-card,
+      .demo-coverage-card,
+      .hero-signal-card,
+      .solution-showcase-card,
+      .ax-card,
+      .nav-featured-card,
+      .nav-featured-card-compact
+    ):hover,
+  .icon-accent-wrap,
+  .home-portfolio-icon,
+  .hero-signal-icon,
+  .journey-step-icon,
+  .resource-library-card-icon-wrap,
+  .industry-sector-icon-badge,
+  .industry-sector-card-visual-icon,
+  .solution-showcase-icon,
+  .nav-row-label,
+  .nav-row-arrow,
+  .nav-featured-card-arrow {
+    transform: none !important;
+  }
+
+  .hero-product-stage-locomotive .hero-locomotive-main {
+    transform: none;
+  }
+
+  .hero-product-stage-locomotive .hero-locomotive-secondary,
+  .hero-product-stage-locomotive:hover .hero-locomotive-secondary {
+    transform: rotate(-1.15deg);
+  }
+
+  .btn-sheen::after {
+    display: none;
+  }
+
+  .nav-link-label::after,
+  .nav-dropdown-row,
+  .nav-dropdown-row-simple,
+  .nav-dropdown-row::before,
+  .nav-dropdown-row-simple::before {
+    transition: none;
+  }
+}

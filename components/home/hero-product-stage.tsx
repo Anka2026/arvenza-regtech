@@ -21,6 +21,7 @@ export function HeroProductStage({ className }: HeroProductStageProps) {
 
   return (
     <div
+      data-parallax
       className={cn(
         "hero-product-stage hero-product-stage-home hero-product-stage-locomotive min-w-0",
         className
@@ -28,11 +29,15 @@ export function HeroProductStage({ className }: HeroProductStageProps) {
     >
       <div className="relative min-w-0 pb-10 sm:pb-14">
         <div
-          className="pointer-events-none absolute -inset-6 rounded-[2.5rem] bg-[radial-gradient(closest-side,rgba(34,211,238,0.22),transparent)] blur-2xl"
+          className="hero-stage-glow pointer-events-none absolute -inset-6 rounded-[2.5rem] bg-[radial-gradient(closest-side,rgba(34,211,238,0.22),transparent)] blur-2xl"
           aria-hidden="true"
         />
         <div
-          className="pointer-events-none absolute -right-8 top-8 h-40 w-40 rounded-full bg-[radial-gradient(circle,rgba(99,102,241,0.28),transparent_70%)] blur-2xl"
+          className="hero-stage-orb pointer-events-none absolute -right-8 top-8 h-40 w-40 rounded-full bg-[radial-gradient(circle,rgba(99,102,241,0.28),transparent_70%)] blur-2xl"
+          aria-hidden="true"
+        />
+        <div
+          className="hero-stage-orb pointer-events-none absolute -left-10 bottom-4 h-36 w-36 rounded-full bg-[radial-gradient(circle,rgba(124,58,237,0.2),transparent_70%)] blur-2xl [animation-delay:-7s]"
           aria-hidden="true"
         />
 

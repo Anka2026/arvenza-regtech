@@ -9,7 +9,9 @@ import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { CookieConsentBanner } from "@/components/layout/cookie-consent-banner";
 import { SkipLink } from "@/components/layout/skip-link";
+import { PointerEffects } from "@/components/ui/pointer-effects";
 import "../globals.css";
+import "../motion-system.css";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -48,6 +50,7 @@ export default async function LocaleLayout({
           </main>
           <Footer />
           <CookieConsentBanner />
+          <PointerEffects />
         </NextIntlClientProvider>
       </body>
     </html>

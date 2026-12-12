@@ -34,7 +34,7 @@ export function RegulationsCbamPage() {
         <PageContainer className="section-content min-w-0 max-w-3xl">
           <div className="space-y-10">
             {SECTION_KEYS.map((key, i) => (
-              <FadeIn key={key} delay={i * 0.03}>
+              <FadeIn key={key} delay={i * 0.06} className="h-full">
                 <section>
                   <h2 className="text-lg font-semibold text-[#071225] lg:text-xl">
                     {t(`sections.${key}.title`)}

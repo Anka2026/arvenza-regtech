@@ -43,7 +43,7 @@ export function RegulatoryCoverageSection() {
           {regulationKeys.map((key, i) => {
             const isAvailable = key === "cbam";
             return (
-              <FadeIn key={key} delay={i * 0.03}>
+              <FadeIn key={key} delay={i * 0.06} className="h-full">
                 <Link href="/regulations" className="group block h-full">
                   <article className="reg-tile">
                     <div className="mb-1.5 flex items-center justify-between gap-2">

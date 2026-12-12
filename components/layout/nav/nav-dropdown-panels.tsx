@@ -52,6 +52,10 @@ interface PanelProps {
   className?: string;
 }
 
+function RowArrow() {
+  return <ArrowRight className="nav-row-arrow h-3.5 w-3.5" aria-hidden="true" />;
+}
+
 function ModuleNavList({
   modules,
   onNavigate,
@@ -66,9 +70,10 @@ function ModuleNavList({
       {modules.map((m) => (
         <li key={m.key}>
           <Link href={m.route} onClick={onNavigate} className="nav-dropdown-row group">
-            <span className="min-w-0 flex-1 text-sm font-medium text-[#071225] group-hover:text-[#7c3aed]">
+            <span className="nav-row-label text-sm font-medium text-[#071225] group-hover:text-[#7c3aed]">
               {t(`modules.${m.key}.title`)}
             </span>
+            <RowArrow />
           </Link>
         </li>
       ))}
@@ -90,7 +95,7 @@ export function PlatformDropdownPanel({ onNavigate, className }: PanelProps) {
             <h3 className="text-base font-semibold leading-snug text-[#071225] lg:text-[17px]">
               {t("featuredTitle")}
             </h3>
-            <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-[#64748b]">
+            <p className="mt-2 text-balance text-sm leading-relaxed text-[#64748b]">
               {t("featuredDescription")}
             </p>
             <Link
@@ -99,7 +104,7 @@ export function PlatformDropdownPanel({ onNavigate, className }: PanelProps) {
               className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#7c3aed] transition-colors hover:text-[#6d28d9]"
             >
               {t("featuredCta")}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <ArrowRight className="nav-featured-card-arrow h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -111,7 +116,8 @@ export function PlatformDropdownPanel({ onNavigate, className }: PanelProps) {
             {ARCHITECTURE_LINK_KEYS.map((key) => (
               <li key={key}>
                 <Link href="/platform" onClick={onNavigate} className="nav-dropdown-row-simple">
-                  {t(`architectureLinks.${key}`)}
+                  <span className="nav-row-label">{t(`architectureLinks.${key}`)}</span>
+                  <RowArrow />
                 </Link>
               </li>
             ))}
@@ -128,7 +134,7 @@ export function PlatformDropdownPanel({ onNavigate, className }: PanelProps) {
             className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#7c3aed] hover:text-[#6d28d9]"
           >
             {t("viewSolutionsCta")}
-            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            <ArrowRight className="nav-featured-card-arrow h-3.5 w-3.5" aria-hidden="true" />
           </Link>
         </div>
       </div>
@@ -145,8 +151,13 @@ export function SolutionsDropdownPanel({ onNavigate, className }: PanelProps) {
         <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#64748b]">
           {t("featuredLabel")}
         </p>
-        <Link href="/platform/cbam" onClick={onNavigate} className="nav-featured-card-compact mt-2 block">
+        <Link
+          href="/platform/cbam"
+          onClick={onNavigate}
+          className="nav-featured-card-compact mt-2 flex items-center justify-between gap-3"
+        >
           <span className="text-sm font-semibold text-[#071225]">{t("featuredTitle")}</span>
+          <ArrowRight className="nav-featured-card-arrow h-4 w-4 shrink-0 text-[#7c3aed]" aria-hidden="true" />
         </Link>
         <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.14em] text-[#64748b]">
           {t("areasLabel")}
@@ -155,9 +166,10 @@ export function SolutionsDropdownPanel({ onNavigate, className }: PanelProps) {
           {SOLUTION_KEYS.map(({ key, href }) => (
             <li key={key}>
               <Link href={href} onClick={onNavigate} className="nav-dropdown-row group">
-                <span className="min-w-0 flex-1 text-sm font-medium text-[#071225] group-hover:text-[#7c3aed]">
+                <span className="nav-row-label text-sm font-medium text-[#071225] group-hover:text-[#7c3aed]">
                   {t(`areas.${key}`)}
                 </span>
+                <RowArrow />
               </Link>
             </li>
           ))}
@@ -181,7 +193,8 @@ export function IndustriesDropdownPanel({ onNavigate, className }: PanelProps) {
               onClick={onNavigate}
               className="nav-dropdown-row-simple"
             >
-              {t(`items.${key}`)}
+              <span className="nav-row-label">{t(`items.${key}`)}</span>
+              <RowArrow />
             </Link>
           </li>
         ))}
@@ -199,12 +212,13 @@ export function ResourcesDropdownPanel({ onNavigate, className }: PanelProps) {
         {RESOURCE_KEYS.map(({ key, href }) => (
           <li key={key}>
             <Link href={href} onClick={onNavigate} className="nav-dropdown-row-simple">
-              {t(`items.${key}`)}
+              <span className="nav-row-label">{t(`items.${key}`)}</span>
+              <RowArrow />
             </Link>
           </li>
         ))}
         <li>
-          <span className="nav-dropdown-row-simple cursor-default text-[#94a3b8]">
+          <span className="nav-dropdown-row-simple nav-dropdown-row-muted cursor-default">
             {t("items.moreComingSoon")}
           </span>
         </li>
@@ -222,7 +236,8 @@ export function CompanyDropdownPanel({ onNavigate, className }: PanelProps) {
         {COMPANY_KEYS.map(({ key, href }) => (
           <li key={key}>
             <Link href={href} onClick={onNavigate} className="nav-dropdown-row-simple">
-              {t(`items.${key}`)}
+              <span className="nav-row-label">{t(`items.${key}`)}</span>
+              <RowArrow />
             </Link>
           </li>
         ))}

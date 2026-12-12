@@ -81,7 +81,7 @@ export function CbamFeatureBlock({
             imageFirst && "lg:[&>*:first-child]:order-2 lg:[&>*:last-child]:order-1"
           )}
         >
-          <FadeIn staticReveal>
+          <FadeIn>
             <SectionHeading
               id={`${id}-heading`}
               eyebrow={t("eyebrow")}
@@ -114,7 +114,7 @@ export function CbamFeatureBlock({
             </ul>
           </FadeIn>
 
-          <FadeIn staticReveal className="relative min-w-0 w-full max-w-full">
+          <FadeIn className="relative min-w-0 w-full max-w-full">
             <div className="home-feature-visual-panel">
             {resolvedVisual.type === "screenshot" ? (
               <>

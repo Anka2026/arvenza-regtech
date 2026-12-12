@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { cn } from "@/lib/utils";
 
 interface FadeInProps {
@@ -8,12 +8,18 @@ interface FadeInProps {
   className?: string;
   delay?: number;
   direction?: "up" | "none";
-  /** Above-the-fold content: visible on first paint, no whileInView blank flash */
+  /** Above-the-fold content: CSS entrance on first paint instead of a scroll reveal */
   immediate?: boolean;
-  /** Large sections: skip scroll reveal entirely */
+  /** Render without any motion */
   staticReveal?: boolean;
 }
 
+type RevealState = "idle" | "pending" | "shown";
+
+/**
+ * Server HTML is always visible; only blocks that start below the fold are
+ * hidden after mount and revealed when they enter the viewport.
+ */
 export function FadeIn({
   children,
   className,
@@ -22,46 +28,49 @@ export function FadeIn({
   immediate = false,
   staticReveal = false,
 }: FadeInProps) {
-  const prefersReducedMotion = useReducedMotion();
+  const ref = useRef<HTMLDivElement>(null);
+  const [state, setState] = useState<RevealState>("idle");
 
-  if (prefersReducedMotion || staticReveal) {
+  useEffect(() => {
+    if (immediate || staticReveal) return;
+    const node = ref.current;
+    if (!node || typeof IntersectionObserver === "undefined") return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (node.getBoundingClientRect().top < window.innerHeight * 0.92) return;
+
+    setState("pending");
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setState("shown");
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "0px 0px -8% 0px" }
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [immediate, staticReveal]);
+
+  if (staticReveal) {
     return <div className={cn(className)}>{children}</div>;
   }
 
-  if (immediate) {
-    return (
-      <motion.div
-        initial={{
-          opacity: 1,
-          y: direction === "up" ? 4 : 0,
-        }}
-        animate={{
-          opacity: 1,
-          y: 0,
-        }}
-        transition={{ duration: 0.28, delay: 0, ease: [0.22, 1, 0.36, 1] }}
-        className={cn(className)}
-      >
-        {children}
-      </motion.div>
-    );
-  }
+  const style = delay ? ({ "--reveal-delay": `${delay}s` } as CSSProperties) : undefined;
 
   return (
-    <motion.div
-      initial={{
-        opacity: 1,
-        y: direction === "up" ? 6 : 0,
-      }}
-      whileInView={{
-        opacity: 1,
-        y: 0,
-      }}
-      viewport={{ once: true, margin: "0px 0px 200px 0px", amount: 0 }}
-      transition={{ duration: 0.4, delay, ease: [0.22, 1, 0.36, 1] }}
-      className={cn("fade-in-safe", className)}
+    <div
+      ref={ref}
+      style={style}
+      className={cn(
+        direction === "up" ? "reveal-up" : "reveal-fade",
+        immediate && "reveal-enter",
+        state === "pending" && "reveal-pending",
+        state === "shown" && "reveal-shown",
+        className
+      )}
     >
       {children}
-    </motion.div>
+    </div>
   );
 }

@@ -9,9 +9,9 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default:
-          "rounded-xl bg-gradient-brand text-white shadow-btn-gradient hover:-translate-y-px hover:brightness-110 hover:shadow-btn-gradient-hover active:scale-[0.99] motion-reduce:hover:translate-y-0",
+          "btn-sheen relative isolate overflow-hidden rounded-xl bg-gradient-brand text-white shadow-btn-gradient hover:-translate-y-px hover:brightness-110 hover:shadow-btn-gradient-hover active:scale-[0.99] motion-reduce:hover:translate-y-0",
         accent:
-          "rounded-xl bg-gradient-brand text-white shadow-btn-gradient hover:-translate-y-px hover:brightness-110 hover:shadow-btn-gradient-hover active:scale-[0.99] motion-reduce:hover:translate-y-0",
+          "btn-sheen relative isolate overflow-hidden rounded-xl bg-gradient-brand text-white shadow-btn-gradient hover:-translate-y-px hover:brightness-110 hover:shadow-btn-gradient-hover active:scale-[0.99] motion-reduce:hover:translate-y-0",
         "accent-outline":
           "rounded-xl border border-[rgba(124,58,237,0.32)] bg-white/85 text-[#4338CA] shadow-[0_2px_12px_rgba(124,58,237,0.08)] hover:-translate-y-px hover:border-[rgba(124,58,237,0.48)] hover:bg-white hover:shadow-[0_6px_20px_rgba(124,58,237,0.12)] active:scale-[0.99] motion-reduce:hover:translate-y-0",
         secondary:

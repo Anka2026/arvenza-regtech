@@ -53,7 +53,7 @@ export function PlatformDepthSection() {
       </FadeIn>
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {moduleKeys.map(({ key, icon: Icon }, i) => (
-          <FadeIn key={key} delay={i * 0.04}>
+          <FadeIn key={key} delay={i * 0.07} className="h-full">
             <Link
               href={moduleHref(key)}
               className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border/70 bg-white shadow-soft transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-primary/20 hover:shadow-card-hover"

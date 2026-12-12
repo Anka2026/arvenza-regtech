@@ -116,7 +116,7 @@ export function ResourcesPageContent() {
 
       <FullBleedSection className="section-light resources-section-library section-inner-pad">
         <PageContainer className="section-content min-w-0 page-section-y">
-          <FadeIn staticReveal>
+          <FadeIn>
             <div className="resource-library-head">
               <div className="resource-library-head-icon" aria-hidden="true">
                 <Library className="h-5 w-5 text-[#7c3aed]" />
@@ -133,7 +133,7 @@ export function ResourcesPageContent() {
           </FadeIn>
 
           {showToolSpotlight ? (
-            <FadeIn staticReveal>
+            <FadeIn>
               <div className="resource-tool-spotlight mt-6">
                 <div className="resource-tool-spotlight-glow" aria-hidden="true" />
                 <div className="relative grid min-w-0 gap-6 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center">
@@ -182,7 +182,7 @@ export function ResourcesPageContent() {
 
           <div className="resource-library-grid mt-6">
             {filteredResources.map((resource, i) => (
-              <FadeIn key={resource.key} staticReveal delay={0.02 + i * 0.02}>
+              <FadeIn key={resource.key} delay={(i % 3) * 0.08} className="h-full">
                 <ResourceLibraryCard
                   resourceKey={resource.key}
                   category={resource.category}
@@ -197,7 +197,7 @@ export function ResourcesPageContent() {
           </div>
 
           {expandedDef ? (
-            <FadeIn staticReveal>
+            <FadeIn>
               <ResourceDetailPanel
                 resourceKey={expandedDef.key}
                 category={expandedDef.category}
@@ -207,7 +207,7 @@ export function ResourcesPageContent() {
             </FadeIn>
           ) : null}
 
-          <FadeIn staticReveal delay={0.08}>
+          <FadeIn delay={0.08}>
             <ResourcesSubscribePanel />
           </FadeIn>
         </PageContainer>

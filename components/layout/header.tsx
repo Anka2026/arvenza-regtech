@@ -188,13 +188,13 @@ export function Header() {
             return (
               <div
                 key={key}
-                className="relative flex items-center"
+                className="nav-item relative flex items-center"
                 onMouseEnter={() => openNavDropdown(key)}
               >
                 <Link
                   href={NAV_HREFS[key]}
                   className={cn(
-                    "nav-link rounded-r-none pr-1",
+                    "nav-link nav-link-label rounded-r-none pr-1",
                     (isActive || isOpen) && "nav-link-active"
                   )}
                 >

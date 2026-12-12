@@ -28,11 +28,11 @@ export function HeroSection() {
       <PageContainer className="section-content min-w-0 page-hero-bottom page-hero-top">
         <div className="grid w-full min-w-0 grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-10 xl:gap-12">
           <div className="hero-copy-col min-w-0">
-            <FadeIn staticReveal>
+            <FadeIn immediate>
               <p className="eyebrow-pill">{t("eyebrow")}</p>
               <p className="mt-3 text-sm font-semibold tracking-wide text-[#4338ca]">{t("platformTagline")}</p>
             </FadeIn>
-            <FadeIn staticReveal>
+            <FadeIn immediate delay={0.06}>
               <h1
                 id="hero-heading"
                 className="heading-hero-gradient mt-4 whitespace-pre-line text-balance lg:mt-5"
@@ -40,11 +40,11 @@ export function HeroSection() {
                 {t("title")}
               </h1>
             </FadeIn>
-            <FadeIn staticReveal>
+            <FadeIn immediate delay={0.12}>
               <p className="body-lead-hero mt-4 lg:mt-5">{t("description")}</p>
             </FadeIn>
 
-            <FadeIn staticReveal>
+            <FadeIn immediate delay={0.18}>
               <div className="hero-cta-panel mt-6">
                 <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
                   <Link
@@ -66,7 +66,7 @@ export function HeroSection() {
               </div>
             </FadeIn>
 
-            <FadeIn staticReveal>
+            <FadeIn immediate delay={0.24}>
               <ul className="hero-signal-grid mt-6" aria-label={t("signalsAriaLabel")}>
                 {signalKeys.map((key, i) => {
                   const Icon = signalIcons[i];
@@ -91,7 +91,7 @@ export function HeroSection() {
               </ul>
             </FadeIn>
 
-            <FadeIn staticReveal>
+            <FadeIn immediate delay={0.3}>
               <ul className="mt-5 flex flex-wrap gap-1.5" aria-label={t("trustAriaLabel")}>
                 {trustKeys.map((key) => (
                   <li key={key}>
@@ -105,7 +105,7 @@ export function HeroSection() {
             </FadeIn>
           </div>
 
-          <FadeIn staticReveal direction="none" className="min-w-0 w-full lg:justify-self-end">
+          <FadeIn immediate delay={0.14} direction="none" className="min-w-0 w-full lg:justify-self-end">
             <HeroProductStage />
           </FadeIn>
         </div>

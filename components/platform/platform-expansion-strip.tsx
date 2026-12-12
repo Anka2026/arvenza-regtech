@@ -31,7 +31,7 @@ function ModuleColumn({
                 {tNav(`${m.key}.title`)}
               </span>
               <ArrowRight
-                className="h-3.5 w-3.5 shrink-0 text-[#94a3b8] transition-colors group-hover:text-[#7c3aed]"
+                className="h-3.5 w-3.5 shrink-0 text-[#94a3b8] transition-[color,transform] duration-300 group-hover:translate-x-1 group-hover:text-[#7c3aed] motion-reduce:transform-none"
                 aria-hidden="true"
               />
             </Link>

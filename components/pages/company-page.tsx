@@ -49,7 +49,7 @@ export function CompanyPage() {
               </FadeIn>
             </div>
 
-            <FadeIn immediate direction="none" className="min-w-0 w-full space-y-4">
+            <FadeIn immediate delay={0.12} direction="none" className="min-w-0 w-full space-y-4">
               <CompanyProductContext />
               <div className="company-fact-panel">
                 <p className="company-fact-panel-kicker">{t("factPanel.kicker")}</p>
@@ -91,7 +91,7 @@ export function CompanyPage() {
       <FullBleedSection className="section-light company-section-narrative page-end-cap">
         <OrbitWaveMotif variant="section" orbitAlign="left" />
         <PageContainer className="section-content min-w-0 page-section-y">
-          <FadeIn staticReveal>
+          <FadeIn>
             <article className="company-why-now-panel">
               <div className="company-why-now-panel-glow" aria-hidden="true" />
               <div className="relative">
@@ -115,7 +115,7 @@ export function CompanyPage() {
             </article>
           </FadeIn>
 
-          <FadeIn staticReveal delay={0.04}>
+          <FadeIn delay={0.04}>
             <article className="corporate-section-card corporate-section-card-featured mt-5">
               <div className="corporate-section-icon">
                 <Building2 className="h-[18px] w-[18px] text-[#7c3aed]" aria-hidden="true" />
@@ -141,7 +141,7 @@ export function CompanyPage() {
               const Icon = SECTION_ICONS[i];
               const featured = key === "whatIs";
               return (
-                <FadeIn key={key} staticReveal delay={0.06 + i * 0.03}>
+                <FadeIn key={key} delay={(i % 3) * 0.08} className="h-full">
                   <article
                     className={cn(
                       "corporate-section-card h-full",
@@ -163,7 +163,7 @@ export function CompanyPage() {
             })}
           </div>
 
-          <FadeIn staticReveal delay={0.12}>
+          <FadeIn delay={0.12}>
             <div className="company-trust-strip page-stack-gap" aria-label={t("trust.ariaLabel")}>
               <p className="company-trust-strip-title">{t("trust.title")}</p>
               <ul className="mt-4 flex flex-wrap gap-2">

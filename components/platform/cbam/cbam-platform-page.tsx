@@ -13,7 +13,19 @@ import { ProductFeatureSection } from "@/components/platform/cbam/product-featur
 import { ComplianceControlPanel } from "@/components/platform/cbam/product-ui-compositions";
 import { CBAM_JOURNEY_STEP_KEYS } from "@/lib/assets";
 import { cn } from "@/lib/utils";
-import { Mail, Calculator, FileCheck, Factory, Users, Building2, Truck, ShieldCheck, Check, Layers } from "lucide-react";
+import {
+  ArrowRight,
+  Mail,
+  Calculator,
+  FileCheck,
+  Factory,
+  Users,
+  Building2,
+  Truck,
+  ShieldCheck,
+  Check,
+  Layers,
+} from "lucide-react";
 
 const chipKeys = ["item1", "item2", "item3", "item4"] as const;
 const trustBulletKeys = ["item1", "item2", "item3", "item4"] as const;
@@ -42,15 +54,15 @@ export function CbamPlatformPage() {
               <FadeIn immediate>
                 <p className="eyebrow-pill">{t("hero.eyebrow")}</p>
               </FadeIn>
-              <FadeIn immediate>
+              <FadeIn immediate delay={0.06}>
                 <h1 id="cbam-hero-heading" className="heading-hero-gradient mt-4 text-balance lg:mt-5">
                   {t("hero.title")}
                 </h1>
               </FadeIn>
-              <FadeIn immediate>
+              <FadeIn immediate delay={0.12}>
                 <p className="body-lead-hero mt-4 lg:mt-5">{t("hero.description")}</p>
               </FadeIn>
-              <FadeIn immediate>
+              <FadeIn immediate delay={0.18}>
                 <ul className="mt-5 space-y-2" aria-label={t("hero.trustBulletsAriaLabel")}>
                   {trustBulletKeys.map((key) => (
                     <li key={key} className="flex items-start gap-2.5 text-sm text-[#475569]">
@@ -65,7 +77,7 @@ export function CbamPlatformPage() {
                   ))}
                 </ul>
               </FadeIn>
-              <FadeIn immediate>
+              <FadeIn immediate delay={0.24}>
                 <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
                   <Link
                     href="/demo"
@@ -84,7 +96,7 @@ export function CbamPlatformPage() {
                   </a>
                 </div>
               </FadeIn>
-              <FadeIn immediate>
+              <FadeIn immediate delay={0.3}>
                 <ul className="mt-6 flex flex-wrap gap-1.5" aria-label={t("hero.chipsAriaLabel")}>
                   {chipKeys.map((key) => (
                     <li key={key}>
@@ -98,7 +110,7 @@ export function CbamPlatformPage() {
               </FadeIn>
             </div>
 
-            <FadeIn immediate direction="none" className="relative flex min-w-0 w-full justify-center lg:justify-end">
+            <FadeIn immediate delay={0.12} direction="none" className="relative flex min-w-0 w-full justify-center lg:justify-end">
               <CbamProductShowcase
                 variant="hero"
                 focus="full"
@@ -130,7 +142,7 @@ export function CbamPlatformPage() {
             {challengeKeys.map((key, i) => {
               const Icon = challengeIcons[i];
               return (
-                <FadeIn key={key} delay={i * 0.04}>
+                <FadeIn key={key} delay={i * 0.07} className="h-full">
                   <article className="card-glass card-risk flex h-full flex-col p-4 lg:p-5">
                     <div className="icon-accent-wrap mb-2.5">
                       <Icon className="h-[17px] w-[17px] text-[#7c3aed]" aria-hidden="true" />
@@ -166,7 +178,8 @@ export function CbamPlatformPage() {
           <ol className="cbam-workflow-grid grid list-none gap-2 sm:grid-cols-2 lg:gap-2.5">
             {CBAM_JOURNEY_STEP_KEYS.map((key, index) => (
               <li key={key}>
-                <article className="cbam-workflow-step h-full rounded-lg border border-[#dde5f2]/80 bg-white/90 px-3 py-3 shadow-card ring-1 ring-[#dde5f2]/50">
+                <FadeIn delay={(index % 2) * 0.07} className="h-full">
+                <article className="cbam-workflow-step ax-card h-full rounded-lg border border-[#dde5f2]/80 bg-white/90 px-3 py-3 shadow-card ring-1 ring-[#dde5f2]/50">
                   <div className="flex items-start gap-2.5">
                     <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-gradient-to-br from-[#7c3aed] to-[#2563eb] text-[10px] font-bold tabular-nums text-white">
                       {String(index + 1).padStart(2, "0")}
@@ -191,6 +204,7 @@ export function CbamPlatformPage() {
                     </div>
                   </div>
                 </article>
+                </FadeIn>
               </li>
             ))}
           </ol>
@@ -198,7 +212,7 @@ export function CbamPlatformPage() {
           <FadeIn delay={0.1}>
             <aside
               aria-labelledby="cbam-compliance-tool-heading"
-              className="mt-5 rounded-xl border border-[#7c3aed]/12 bg-gradient-to-br from-white via-white to-[#7c3aed]/[0.03] p-4 shadow-card lg:mt-6"
+              className="ax-card mt-5 rounded-xl border border-[#7c3aed]/12 bg-gradient-to-br from-white via-white to-[#7c3aed]/[0.03] p-4 shadow-card lg:mt-6"
             >
               <div className="grid gap-4 lg:grid-cols-[1fr_220px] lg:items-start">
                 <div>
@@ -234,6 +248,16 @@ export function CbamPlatformPage() {
                       </li>
                     ))}
                   </ul>
+                  <Link
+                    href="/platform/cbam-console"
+                    className="group mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-[#7c3aed] transition-colors hover:text-[#6d28d9] lg:text-[13px]"
+                  >
+                    {t("complianceTool.cta")}
+                    <ArrowRight
+                      className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1 motion-reduce:transform-none"
+                      aria-hidden="true"
+                    />
+                  </Link>
                 </div>
                 <ComplianceControlPanel density="compact" />
               </div>
@@ -292,7 +316,7 @@ export function CbamPlatformPage() {
             {audienceKeys.map((key, i) => {
               const Icon = audienceIcons[i];
               return (
-                <FadeIn key={key} delay={i * 0.04}>
+                <FadeIn key={key} delay={i * 0.07} className="h-full">
                   <article className="card-glass flex h-full items-start gap-3">
                     <div className="icon-accent-wrap shrink-0">
                       <Icon className="h-[19px] w-[19px] text-[#7c3aed]" aria-hidden="true" />
@@ -324,7 +348,7 @@ export function CbamPlatformPage() {
             </FadeIn>
             <div className="grid gap-3 lg:grid-cols-3">
               {outputKeys.map((key, i) => (
-                <FadeIn key={key} delay={i * 0.04}>
+                <FadeIn key={key} delay={i * 0.07} className="h-full">
                   <article className="card-glass flex h-full flex-col p-4 lg:p-5">
                     <h3 className="text-[15px] font-semibold leading-snug text-[#071225]">
                       {t(`outputs.items.${key}.title`)}
@@ -414,7 +438,7 @@ export function CbamPlatformPage() {
           </FadeIn>
           <div className="space-y-2.5">
             {faqKeys.map((key, i) => (
-              <FadeIn key={key} delay={i * 0.03}>
+              <FadeIn key={key} delay={i * 0.06} className="h-full">
                 <article className="card-glass p-4 lg:p-5">
                   <h3 className="text-[15px] font-semibold text-[#071225]">
                     {t(`faq.items.${key}.question`)}

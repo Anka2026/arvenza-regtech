@@ -15,7 +15,7 @@ export function CtaSection() {
     <FullBleedSection ariaLabelledby="cta-heading" className="section-light home-section-compact page-end-cap">
       <OrbitWaveMotif variant="cta" orbitAlign="center" showOrbit={false} />
       <PageContainer className="section-content">
-        <FadeIn staticReveal>
+        <FadeIn>
           <div className="relative overflow-hidden rounded-[1.75rem] premium-cta-band px-6 py-8 sm:px-9 sm:py-9 lg:px-12 lg:py-10">
             <div
               className="pointer-events-none absolute -bottom-24 left-1/2 h-64 w-[120%] -translate-x-1/2 rounded-full bg-white/10 blur-3xl motion-reduce:animate-none animate-[glow-pulse_8s_ease-in-out_infinite]"

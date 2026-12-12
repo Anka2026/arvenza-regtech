@@ -52,11 +52,11 @@ function PortfolioGrid({ modules }: { modules: readonly PlatformModuleDefinition
 
   return (
     <div className="home-portfolio-grid">
-      {modules.map((m) => {
+      {modules.map((m, i) => {
         const Icon = MODULE_ICONS[m.key];
         const twoLineTitle = m.key === "cbamComplianceConsole";
         return (
-          <FadeIn key={m.key} staticReveal className="h-full">
+          <FadeIn key={m.key} delay={(i % 4) * 0.07} className="h-full">
             <Link href={m.route} className="group block h-full">
               <article className="card-dark home-portfolio-card h-full">
                 <div className="mb-2 flex items-start justify-between gap-2">
@@ -96,7 +96,7 @@ export function PlatformRoadmapSection() {
       <OrbitWaveMotif variant="dark" orbitAlign="right" />
       <div className="pointer-events-none absolute inset-0 dark-section-glow" aria-hidden="true" />
       <PageContainer className="section-content">
-        <FadeIn staticReveal>
+        <FadeIn>
           <SectionHeading
             id="roadmap-heading"
             eyebrow={t("eyebrow")}
@@ -108,11 +108,11 @@ export function PlatformRoadmapSection() {
           />
         </FadeIn>
 
-        <FadeIn staticReveal>
+        <FadeIn>
           <RegulationStrip dark className="mb-5 lg:mb-6" />
         </FadeIn>
 
-        <FadeIn staticReveal>
+        <FadeIn>
           <article className="card-dark home-core-product-card mb-6 border-[#7C3AED]/35 lg:mb-8">
             <div className="mb-3 flex flex-wrap items-center gap-2">
               <div className="home-portfolio-icon">

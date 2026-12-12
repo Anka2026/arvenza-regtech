@@ -57,7 +57,7 @@ export function ModuleCardsSection() {
           {MODULE_KEYS.map((key: ModuleKey, i) => {
             const Icon = moduleIcons[key];
             return (
-              <FadeIn key={key} delay={i * 0.02}>
+              <FadeIn key={key} delay={i * 0.05} className="h-full">
                 <Link href={moduleHref(key)} className="group block h-full">
                   <article className="card-module">
                     <div className="mb-2 flex items-start justify-between gap-2">

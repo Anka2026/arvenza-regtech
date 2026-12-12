@@ -32,7 +32,7 @@ export function ModuleShowcase({ namespace = "platform" }: ModuleShowcaseProps) 
       {moduleKeys.map((key, i) => {
         const reversed = i % 2 === 1;
         return (
-          <FadeIn key={key} delay={i * 0.04}>
+          <FadeIn key={key} delay={i * 0.07} className="h-full">
             <article
               className={cn(
                 "grid items-center gap-8 lg:grid-cols-2 lg:gap-12 xl:gap-16",

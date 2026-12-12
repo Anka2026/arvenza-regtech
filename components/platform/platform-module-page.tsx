@@ -109,7 +109,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
 
           <div className="grid min-w-0 grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(0,44%)_minmax(0,56%)] lg:gap-10">
             <div className="min-w-0">
-              <FadeIn immediate>
+              <FadeIn immediate delay={0.06}>
                 <div className="flex flex-wrap items-center gap-2">
                   <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#7c3aed]/10 ring-1 ring-[#7c3aed]/18">
                     <Icon className="h-5 w-5 text-[#7c3aed]" aria-hidden="true" />
@@ -127,7 +127,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
                 <p className="body-lead-hero mt-4 lg:mt-5">{t("description")}</p>
               </FadeIn>
 
-              <FadeIn immediate>
+              <FadeIn immediate delay={0.12}>
                 <div className="hero-cta-panel mt-6">
                   <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
                     <Link
@@ -149,7 +149,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
                 </div>
               </FadeIn>
 
-              <FadeIn immediate>
+              <FadeIn immediate delay={0.18}>
                 {statKeys.length > 0 ? (
                   <dl
                     className="platform-module-stats mt-5 grid grid-cols-3 gap-2"
@@ -180,7 +180,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
               </FadeIn>
             </div>
 
-            <FadeIn immediate direction="none" className="min-w-0 w-full">
+            <FadeIn immediate delay={0.12} direction="none" className="min-w-0 w-full">
               <div className="platform-module-hero-visual hero-product-stage relative">
                 <div
                   className="pointer-events-none absolute -inset-5 rounded-[2rem] bg-[radial-gradient(circle,rgba(124,58,237,0.18),transparent_68%)] blur-2xl"
@@ -221,7 +221,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
             <ul className="mt-6 grid list-none gap-3 lg:grid-cols-3">
               {solvesKeys.map((key, i) => (
                 <li key={key}>
-                  <FadeIn delay={i * 0.04}>
+                  <FadeIn delay={i * 0.07} className="h-full">
                     <div className="platform-module-solves-card card-glass flex h-full gap-3 p-4 lg:p-5">
                       <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-[#7c3aed]" aria-hidden="true" />
                       <p className="text-sm leading-relaxed text-[#475569]">{t(`solves.items.${key}`)}</p>
@@ -251,7 +251,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
             {CAPABILITY_KEYS.map((key, i) => {
               if (!t.has(`capabilities.items.${key}.title`)) return null;
               return (
-                <FadeIn key={key} delay={i * 0.04}>
+                <FadeIn key={key} delay={i * 0.07} className="h-full">
                   <article className="platform-capability-card card-glass flex h-full gap-3 p-4 lg:p-5">
                     <span
                       className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-[#7c3aed]/10 ring-1 ring-[#7c3aed]/18"
@@ -297,7 +297,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
               if (!t.has(`workflow.steps.${key}.title`)) return null;
               return (
                 <li key={key}>
-                  <FadeIn delay={index * 0.04}>
+                  <FadeIn delay={index * 0.07} className="h-full">
                     <article className="platform-workflow-step journey-step-compact">
                       <div className="flex items-start gap-3">
                         <span className="step-badge">{String(index + 1).padStart(2, "0")}</span>
@@ -352,7 +352,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
                   : null;
 
               return (
-                <FadeIn key={key} delay={i * 0.04}>
+                <FadeIn key={key} delay={i * 0.07} className="h-full">
                   <article className="card-premium flex h-full flex-col p-4">
                     <h3 className="text-sm font-semibold leading-snug text-[#071225] lg:text-[15px]">
                       {title}
@@ -388,7 +388,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
               {OUTPUT_KEYS.map((key, i) => {
                 if (!t.has(`outputs.items.${key}.title`)) return null;
                 return (
-                  <FadeIn key={key} delay={i * 0.04}>
+                  <FadeIn key={key} delay={i * 0.07} className="h-full">
                     <article className="card-glass flex h-full flex-col p-4 lg:p-5">
                       <h3 className="text-sm font-semibold leading-snug text-[#071225] lg:text-[15px]">
                         {t(`outputs.items.${key}.title`)}

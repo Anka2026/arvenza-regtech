@@ -102,7 +102,7 @@ export function SolutionsPage() {
                 </ul>
               </FadeIn>
             </div>
-            <FadeIn immediate direction="none" className="min-w-0 w-full">
+            <FadeIn immediate delay={0.12} direction="none" className="min-w-0 w-full">
               <HeroCollage alt={t("heroVisualAlt")} />
             </FadeIn>
           </div>
@@ -143,7 +143,7 @@ export function SolutionsPage() {
           </FadeIn>
           <div className="solution-showcase-grid mt-6">
             {PLATFORM_KEYS.map((key, i) => (
-              <FadeIn key={key} delay={0.04 + (i % 3) * 0.05} className="h-full">
+              <FadeIn key={key} delay={(i % 3) * 0.08} className="h-full">
                 <SolutionShowcaseCard solutionKey={key} />
               </FadeIn>
             ))}

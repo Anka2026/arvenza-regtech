@@ -136,7 +136,7 @@ export function Footer() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-x-5 gap-y-7 min-[400px]:grid-cols-2 lg:col-span-7 lg:grid-cols-4 xl:grid-cols-5 lg:gap-x-4 lg:gap-y-0">
+          <div className="grid grid-cols-1 gap-x-5 gap-y-7 min-[400px]:grid-cols-2 lg:col-span-7 lg:grid-cols-4 xl:grid-cols-6 lg:gap-x-4 lg:gap-y-0">
             {linkGroups.map((group) => (
               <div key={group.title} className="footer-link-column min-w-0">
                 <h3 className="footer-column-title">{group.title}</h3>
@@ -152,9 +152,9 @@ export function Footer() {
               </div>
             ))}
 
-            <div className="footer-link-column min-w-0 min-[400px]:col-span-2 lg:col-span-1 xl:col-span-1">
+            <div className="footer-link-column min-w-0 min-[400px]:col-span-2 lg:col-span-4 lg:mt-7 xl:col-span-2 xl:mt-0">
               <h3 className="footer-column-title">{t("offices.title")}</h3>
-              <ul className="list-none space-y-3">
+              <ul className="list-none space-y-3 lg:grid lg:grid-cols-3 lg:gap-x-4 lg:space-y-0 xl:block xl:space-y-3">
                 {officeKeys.map((office) => (
                   <li key={office} className="footer-office-item">
                     <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#A78BFA]/80" aria-hidden="true" />

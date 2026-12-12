@@ -126,7 +126,7 @@ export function IndustriesPage() {
                 ))}
               </ul>
             </FadeIn>
-            <FadeIn immediate direction="none" className="min-w-0 w-full">
+            <FadeIn immediate delay={0.12} direction="none" className="min-w-0 w-full">
               <IndustryStrategyVisual />
             </FadeIn>
           </div>
@@ -150,7 +150,7 @@ export function IndustriesPage() {
 
           <div className="industry-grid mt-6 grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
             {INDUSTRY_CONFIG.map(({ key, icon, capabilities }, i) => (
-              <FadeIn key={key} delay={0.03 + i * 0.02}>
+              <FadeIn key={key} delay={(i % 3) * 0.08} className="h-full">
                 <IndustrySectorCard industryKey={key} icon={icon} capabilities={capabilities} />
               </FadeIn>
             ))}

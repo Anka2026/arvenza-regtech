@@ -25,7 +25,7 @@ export function PageCtaBand({
   className,
 }: PageCtaBandProps) {
   return (
-    <FadeIn immediate>
+    <FadeIn>
       <div
         className={cn(
           "premium-cta-band relative min-w-0 overflow-hidden rounded-2xl px-5 py-8 sm:rounded-[1.75rem] sm:px-8 sm:py-10 lg:px-12 lg:py-12",

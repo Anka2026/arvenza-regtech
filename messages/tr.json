@@ -78,7 +78,7 @@
         "description": "CBAM Uyum Konsolu — tedarikçi kanıt durumu, hesaplama hazırlığı ve raporlama döngüsü ilerlemesi için operasyonel izleme."
       },
       "ppwr": {
-        "title": "Arvenza PPWR Ve Ambalaj Uyum Platformu | PPWR · (AB) 2025/40",
+        "title": "Arvenza PPWR ve Ambalaj Uyum Platformu | PPWR · (AB) 2025/40",
         "description": "Ambalaj konfigürasyonu bazında tedarikçi beyanlarını, madde kısıtlamalarını, Teknik Dosyayı ve AB Uygunluk Beyanını tek, revizyon kontrollü çalışma alanında yönetir"
       },
       "agriClimate": {
@@ -86,7 +86,7 @@
         "description": "Tarım-gıda şirketleri ve değer zincirleri için tedarikçi verisi, parsel ve LMU izlenebilirliği, arazi sektörü envanteri, finansman hazırlığı ve çifte sayım kontrollü kredi tahsisi"
       },
       "eudr": {
-        "title": "Arvenza EUDR Özen Yükümlülüğü Ve İzlenebilirlik Platformu | EUDR · (AB) 2023/1115",
+        "title": "Arvenza EUDR Özen Yükümlülüğü ve İzlenebilirlik Platformu | EUDR · (AB) 2023/1115",
         "description": "Üretim yeri geolokasyonundan lot ve sevkiyata kadar EUDR özen yükümlülüğünü kütle dengesi, tarama göstergeleri ve hash zincirli denetim iziyle yönetir"
       },
       "dpp": {
@@ -145,7 +145,7 @@
       "featuredLabel": "Öne çıkan ürün",
       "featuredTitle": "CBAM Calculation Engine",
       "featuredBadge": "",
-      "featuredDescription": "Tedarikçi veri toplama, gömülü emisyon hesabı\nve beyana hazır CBAM kanıtı tek iş akışında.",
+      "featuredDescription": "Tedarikçi veri toplama, gömülü emisyon hesabı ve beyana hazır CBAM kanıtı tek iş akışında.",
       "featuredCta": "Ürünü İncele",
       "modulesLabel": "Platform Modülleri",
       "modules": {
@@ -280,7 +280,7 @@
         },
         "supplierEvidence": {
           "title": "Tedarikçi kanıtı",
-          "description": "Yapılandırılmış alım, kalite işaretleme ve takip"
+          "description": "Yapılandırılmış veri toplama, kalite kontrolü ve takip"
         },
         "declarationReady": {
           "title": "Beyana hazır kanıt paketleri",
@@ -756,9 +756,9 @@
       }
     },
     "complianceTool": {
-      "badge": "Destekleyici yetenek",
-      "title": "CBAM Compliance Tool",
-      "description": "Kontrol, inceleme disiplini ve denetim desteği için ana engine'in yanında konumlanan tamamlayıcı operasyonel katman — CBAM Calculation Engine'in yerini almaz.",
+      "badge": "İnceleme ve denetim kontrolü",
+      "title": "CBAM Compliance Console",
+      "description": "İnceleme disiplini, onay akışları ve denetim desteği için kontrol katmanı — CBAM Calculation Engine ile aynı kanıt kaydı üzerinde çalışır.",
       "items": {
         "item1": "Raporlama dönemleri boyunca kontrol noktaları",
         "item2": "Beyan penceresinden önce kanıt hazırlık görünürlüğü",
@@ -794,7 +794,8 @@
             "state": "pending"
           }
         }
-      }
+      },
+      "cta": "CBAM Compliance Console'u keşfedin"
     },
     "supplier": {
       "eyebrow": "Tedarikçi veri girişi",
@@ -1192,7 +1193,7 @@
         },
         "item2": {
           "title": "CBAM Calculation Engine anlatımı",
-          "description": "Merkez ürünün tedarikçi verisinden kanıt dosyasına uzanan iş akışı ürün bağlamında gösterilir."
+          "description": "Tedarikçi verisinden kanıt dosyasına uzanan uçtan uca iş akışı canlı ürün bağlamında gösterilir."
         },
         "item3": {
           "title": "Veri, hesaplama ve kanıt değerlendirmesi",
@@ -1224,19 +1225,19 @@
     },
     "coverage": {
       "title": "Demo hangi ürün alanlarını kapsayabilir",
-      "subtitle": "CBAM Calculation Engine merkezde; destekleyici yetenekler ve genişleyen platform modülleri bağlama göre dahil edilir.",
+      "subtitle": "Merkezde CBAM Calculation Engine ve CBAM Compliance Console; diğer regülasyon platformları kapsamınıza göre eklenir.",
       "items": {
         "engine": {
           "title": "CBAM Calculation Engine",
-          "description": "Tedarikçi verisi, gömülü emisyon hesabı ve beyana hazır kanıt iş akışları — yapılandırılmış merkez ürün katmanı."
+          "description": "Tedarikçi verisi, gömülü emisyon hesabı ve beyana hazır kanıt iş akışları tek bir yapılandırılmış hesaplama katmanında."
         },
         "compliance": {
-          "title": "CBAM Compliance Tool",
-          "description": "Uyum sürecini destekleyen kontrol, izleme ve hazırlık görünümleri — engine ile entegre çalışma düzeni."
+          "title": "CBAM Compliance Console",
+          "description": "İnceleme kuyrukları, onaylar, hazırlık izleme ve denetime hazır kontrol görünümleri — engine ile aynı kanıt kaydı üzerinde."
         },
         "platform": {
-          "title": "Genişleyen platform modülleri",
-          "description": "Tedarikçi kanıtı, PPWR, EUDR ve Digital Product Passport gibi ilgili modüller — ihtiyaca göre."
+          "title": "Regülasyon platformları",
+          "description": "EUDR, Digital Product Passport, PPWR ve uzman platformlar — kapsamınıza göre dahil edilir."
         }
       }
     },
@@ -1394,7 +1395,7 @@
       "item3": "Sürüm kontrollü, denetlenebilir kayıtlar"
     },
     "expansion": {
-      "title": "Her Düzenleme İçin Uzman Bir Platform",
+      "title": "Her düzenleme için uzman bir platform",
       "description": "Her Arvenza ürünü, bir düzenlemenin ya da standardın gerçek iş akışına göre tasarlandı. Hangi verinin kimden ve hangi kanıtla alınacağı, hangi kuralın hangi maddeye dayandığı ve hangi kaydın kimin onayıyla kesinleşeceği her üründe açıkça tanımlanır",
       "viewSolutionsCta": "Tüm çözümleri inceleyin",
       "platformsLabel": "Mevzuat platformları",
@@ -1454,10 +1455,10 @@
         "targetTeam": "Çok tedarikçili hazırlığı koordine eden CBAM program liderleri ve uyum operasyon ekipleri"
       },
       "ppwr": {
-        "title": "Arvenza PPWR Ve Ambalaj Uyum Platformu",
+        "title": "Arvenza PPWR ve Ambalaj Uyum Platformu",
         "problem": "Ambalaj konfigürasyonu bazında tedarikçi beyanlarını, madde kısıtlamalarını, Teknik Dosyayı ve AB Uygunluk Beyanını tek, revizyon kontrollü çalışma alanında yönetir",
         "approach": "Uyum nesnesi tek tek ürün değil, ambalaj konfigürasyonudur; bir Teknik Dosya aynı ambalajı kullanan birçok ürünü kapsar. Bileşen bazında geri dönüştürülmüş içerik, ağır metaller, REACH/SVHC ve PFAS beyanları kanıtıyla toplanır; Madde 5 ve Ek VII Modül A'ya dayalı belge seti iki dilde, revizyon kontrollü olarak Word ve PDF formatında üretilir",
-        "capability": "Arvenza PPWR Ve Ambalaj Uyum Platformu",
+        "capability": "Arvenza PPWR ve Ambalaj Uyum Platformu",
         "workflowSteps": {
           "step1": "Ambalaj Setlerini Tanımlayın",
           "step2": "Tedarikçi Beyanlarını Toplayın",
@@ -1485,26 +1486,26 @@
         },
         "features": {
           "item1": "Tedarikçi Verisi Toplama",
-          "item2": "Parsel Ve LMU İzlenebilirliği",
+          "item2": "Parsel ve LMU İzlenebilirliği",
           "item3": "Arazi Sektörü Envanteri"
         },
         "output": "Parsel ve LMU bazında izlenebilir saha kayıtları",
         "targetTeam": "Tarım-gıda şirketleri ve tedarik zinciri sürdürülebilirlik ekipleri"
       },
       "eudr": {
-        "title": "Arvenza EUDR Özen Yükümlülüğü Ve İzlenebilirlik Platformu",
+        "title": "Arvenza EUDR Özen Yükümlülüğü ve İzlenebilirlik Platformu",
         "problem": "Üretim yeri geolokasyonundan lot ve sevkiyata kadar EUDR özen yükümlülüğünü kütle dengesi, tarama göstergeleri ve hash zincirli denetim iziyle yönetir",
         "approach": "Mal kabulünden stoka, üretimden lot ve sevkiyata kadar fabrika zinciri kütle dengesiyle izlenir. Üretim yerleri nokta, poligon veya çoklu poligon olarak kaydedilir; JRC GFC2020 ve Whisp tarama göstergeleri ile (AB) 2025/1093 ülke kıyaslaması, altı risk kriteri üzerinden ekibinizin değerlendirmesini destekler",
-        "capability": "Arvenza EUDR Özen Yükümlülüğü Ve İzlenebilirlik Platformu",
+        "capability": "Arvenza EUDR Özen Yükümlülüğü ve İzlenebilirlik Platformu",
         "workflowSteps": {
-          "step1": "Kapsamı Ve Tedarikçileri Tanımlayın",
+          "step1": "Kapsamı ve Tedarikçileri Tanımlayın",
           "step2": "Üretim Yerlerini Toplayın",
-          "step3": "Tarayın Ve Değerlendirin",
+          "step3": "Tarayın ve Değerlendirin",
           "step4": "Lotları Bağlayın, Beyanı Hazırlayın"
         },
         "features": {
-          "item1": "Fabrika Zinciri Ve Kütle Dengesi",
-          "item2": "Nokta, Poligon Ve Çoklu Poligon",
+          "item1": "Fabrika Zinciri ve Kütle Dengesi",
+          "item2": "Nokta, Poligon ve Çoklu Poligon",
           "item3": "Tarama Göstergeleri"
         },
         "output": "Parsel düzeyinde doğrulanmış geolokasyon kayıtları",
@@ -1517,9 +1518,9 @@
         "capability": "Arvenza Dijital Ürün Pasaportu Platformu",
         "workflowSteps": {
           "step1": "Ürün Ailelerini Kapsamlayın",
-          "step2": "Veriyi Ve Kanıtı Toplayın",
-          "step3": "Erişimi Ve Onayı Yönetin",
-          "step4": "Yayımlayın Ve Güncel Tutun"
+          "step2": "Veriyi ve Kanıtı Toplayın",
+          "step3": "Erişimi ve Onayı Yönetin",
+          "step4": "Yayımlayın ve Güncel Tutun"
         },
         "features": {
           "item1": "Batarya Alanı",
@@ -1581,7 +1582,7 @@
         "features": {
           "item1": "NACE Bazlı Yükümlülük Önizlemesi",
           "item2": "Sayaç Hiyerarşisi",
-          "item3": "Spesifik Tüketim Ve Anomaliler"
+          "item3": "Spesifik Tüketim ve Anomaliler"
         },
         "output": "Tesis bazında NACE yükümlülük önizlemesi",
         "targetTeam": "Türkiye'de su verimliliği yükümlülüğü bulunan sanayi tesisleri"
@@ -1681,8 +1682,8 @@
           "step2": "Tedarikçi emisyon verisi topla",
           "step3": "Beyana hazır kanıt dosyası hazırla"
         },
-        "cta": "Demo Talep Et",
-        "secondaryCta": "CBAM Calculation Engine'i İncele",
+        "cta": "Demo talep edin",
+        "secondaryCta": "CBAM Calculation Engine'i inceleyin",
         "title": "Çelik ve Alüminyum",
         "regulatoryPressure": "CBAM kapsamındaki metal ihracatında raporlama baskısı",
         "sectorSignal": "Birden fazla CN kodu ve tedarikçide tesis düzeyi emisyon verisi",
@@ -1694,8 +1695,8 @@
           "step2": "CBAM malzeme kanıtı hazırla",
           "step3": "Ürün verisi iş akışlarına genişlet"
         },
-        "cta": "Demo Talep Et",
-        "secondaryCta": "CBAM Calculation Engine'i İncele",
+        "cta": "Demo talep edin",
+        "secondaryCta": "CBAM Calculation Engine'i inceleyin",
         "title": "Otomotiv Tedarik Zincirleri",
         "regulatoryPressure": "CBAM malzeme kanıtı ve genişleyen ürün verisi gereklilikleri",
         "sectorSignal": "Malzeme ve bileşenler genelinde çok katmanlı tedarikçi karmaşıklığı",
@@ -1707,7 +1708,7 @@
           "step2": "Tedarikçi ambalaj kanıtı topla",
           "step3": "PPWR uyumlu dokümantasyon hazırla"
         },
-        "cta": "Demo Talep Et",
+        "cta": "Demo talep edin",
         "secondaryCta": "PPWR modülünü inceleyin",
         "title": "Ambalaj ve FMCG",
         "regulatoryPressure": "PPWR ambalaj verisi ve tedarikçi kanıtı hazırlığı",
@@ -1720,7 +1721,7 @@
           "step2": "Tedarikçi dokümantasyonunu organize et",
           "step3": "Pasaport hazırlık verisini oluştur"
         },
-        "cta": "Demo Talep Et",
+        "cta": "Demo talep edin",
         "secondaryCta": "DPP modülünü inceleyin",
         "title": "Elektronik ve Bataryalar",
         "regulatoryPressure": "Digital Product Passport ve bileşen izlenebilirliği hazırlığı",
@@ -1733,7 +1734,7 @@
           "step2": "Çiftlik düzeyi kanıt topla",
           "step3": "Due diligence dokümantasyonu hazırla"
         },
-        "cta": "Demo Talep Et",
+        "cta": "Demo talep edin",
         "secondaryCta": "Agri-Climate modülünü inceleyin",
         "title": "Tarım ve Gıda",
         "regulatoryPressure": "EUDR ve tarımsal iklim kanıt beklentileri",
@@ -1746,8 +1747,8 @@
           "step2": "Tedarikçi kanıt girişini koordine et",
           "step3": "Raporlama dönemi hazırlığını izle"
         },
-        "cta": "Demo Talep Et",
-        "secondaryCta": "CBAM Calculation Engine'i İncele",
+        "cta": "Demo talep edin",
+        "secondaryCta": "CBAM Calculation Engine'i inceleyin",
         "title": "İthalatçılar ve İhracatçılar",
         "regulatoryPressure": "Ticaret akışları ve CBAM kapsamındaki mallarda beyan hazırlığı",
         "sectorSignal": "CN kodu kapsam eşlemesi ve çok tedarikçili kanıt koordinasyonu",
@@ -1763,7 +1764,7 @@
           "step2": "Ahşap ve bileşen tedarikçi kanıtını topla",
           "step3": "Pasaport ve due diligence paketini hazırla"
         },
-        "cta": "Demo Talep Et",
+        "cta": "Demo talep edin",
         "secondaryCta": "DPP modülünü inceleyin"
       },
       "paperPulp": {
@@ -1776,7 +1777,7 @@
           "step2": "Tedarikçi köken ve içerik kanıtını topla",
           "step3": "PPWR ve due diligence paketini hazırla"
         },
-        "cta": "Demo Talep Et",
+        "cta": "Demo talep edin",
         "secondaryCta": "PPWR modülünü inceleyin"
       },
       "chemicals": {
@@ -1789,8 +1790,8 @@
           "step2": "Öncül ve proses emisyon verisini topla",
           "step3": "Beyana hazır kanıt dosyasını kilitle"
         },
-        "cta": "Demo Talep Et",
-        "secondaryCta": "CBAM Calculation Engine'i İncele"
+        "cta": "Demo talep edin",
+        "secondaryCta": "CBAM Calculation Engine'i inceleyin"
       }
     },
     "evidenceStrip": {
@@ -1951,7 +1952,7 @@
           "value": "Tedarikçi kanıtı ve dokümantasyon izlenebilirliği"
         },
         "readyProduct": {
-          "label": "",
+          "label": "Hesaplama katmanı",
           "value": "CBAM Calculation Engine"
         },
         "roadmap": {
@@ -2614,7 +2615,7 @@
       "name": "CBAM kanıt ve raporlama hazırlığı için operasyonel kontrol"
     },
     "ppwr": {
-      "eyebrow": "Arvenza PPWR Ve Ambalaj Uyum Platformu",
+      "eyebrow": "Arvenza PPWR ve Ambalaj Uyum Platformu",
       "category": "PPWR · (AB) 2025/40",
       "title": "Ambalaj konfigürasyonu bazında Teknik Dosya, AB Uygunluk Beyanı ve kanıt zinciri tek merkezde hazırlanır",
       "description": "Ambalaj konfigürasyonu bazında tedarikçi beyanlarını, madde kısıtlamalarını, Teknik Dosyayı ve AB Uygunluk Beyanını tek, revizyon kontrollü çalışma alanında yönetir",
@@ -2678,7 +2679,7 @@
             "description": "Genişletilmiş üretici sorumluluğu kayıtları ülke bazında Taslak, Gönderildi, Kabul veya Eksik durumuyla izlenir"
           },
           "item8": {
-            "title": "Excel İçe Aktarma Ve Esnek Kurulum",
+            "title": "Excel İçe Aktarma ve Esnek Kurulum",
             "description": "Mevcut ambalaj listeleri Excel'den alınır; platform web, masaüstü veya Docker üzerinde, yerinde ya da bulutta çalışır"
           }
         }
@@ -2746,7 +2747,7 @@
         }
       },
       "cta": {
-        "title": "Arvenza PPWR Ve Ambalaj Uyum Platformu için demo talep edin"
+        "title": "Arvenza PPWR ve Ambalaj Uyum Platformu için demo talep edin"
       },
       "architecture": {
         "title": "Bu ürün portföyde nasıl konumlanır",
@@ -2798,7 +2799,7 @@
             "description": "Çiftçi ve tedarikçilerden yapılandırılmış veri, kanıtıyla birlikte toplanır"
           },
           "item2": {
-            "title": "Parsel Ve LMU İzlenebilirliği",
+            "title": "Parsel ve LMU İzlenebilirliği",
             "description": "Parsel sınırları, coğrafi bilgiler ve arazi yönetim birimleri tek kayıtta eşleşir"
           },
           "item3": {
@@ -2888,7 +2889,7 @@
       }
     },
     "eudr": {
-      "eyebrow": "Arvenza EUDR Özen Yükümlülüğü Ve İzlenebilirlik Platformu",
+      "eyebrow": "Arvenza EUDR Özen Yükümlülüğü ve İzlenebilirlik Platformu",
       "category": "EUDR · (AB) 2023/1115",
       "title": "Parselden sevkiyata kadar izlenebilir ve denetime hazır özen yükümlülüğü yönetilir",
       "description": "Üretim yeri geolokasyonundan lot ve sevkiyata kadar EUDR özen yükümlülüğünü kütle dengesi, tarama göstergeleri ve hash zincirli denetim iziyle yönetir",
@@ -2924,11 +2925,11 @@
         "description": "Mal kabulünden stoka, üretimden lot ve sevkiyata kadar fabrika zinciri kütle dengesiyle izlenir. Üretim yerleri nokta, poligon veya çoklu poligon olarak kaydedilir; JRC GFC2020 ve Whisp tarama göstergeleri ile (AB) 2025/1093 ülke kıyaslaması, altı risk kriteri üzerinden ekibinizin değerlendirmesini destekler",
         "items": {
           "item1": {
-            "title": "Fabrika Zinciri Ve Kütle Dengesi",
+            "title": "Fabrika Zinciri ve Kütle Dengesi",
             "description": "Mal kabul, stok, üretim, lot ve sevkiyat adımları kütle dengesiyle bağlanır; her sevkiyat kaynağına kadar izlenir"
           },
           "item2": {
-            "title": "Nokta, Poligon Ve Çoklu Poligon",
+            "title": "Nokta, Poligon ve Çoklu Poligon",
             "description": "Üretim yerleri 4 hektar kuralına göre nokta veya poligon olarak kaydedilir; geometri hataları işaretlenir"
           },
           "item3": {
@@ -2936,7 +2937,7 @@
             "description": "31 Aralık 2020 kesim tarihine göre JRC GFC2020 v4 ve Whisp göstergeleri inceleme için işaret üretir; otomatik hüküm vermez"
           },
           "item4": {
-            "title": "Ülke Kıyaslaması Ve Risk Kriterleri",
+            "title": "Ülke Kıyaslaması ve Risk Kriterleri",
             "description": "(AB) 2025/1093 ülke sınıflandırması ve altı risk kriteri her değerlendirmede gerekçesiyle kayda geçer"
           },
           "item5": {
@@ -2944,11 +2945,11 @@
             "description": "Tedarikçiler üretim yerlerini harita üzerinde çizer, beyan ve belgelerini doğrudan yükler"
           },
           "item6": {
-            "title": "Sürümlü Ve Taranmış Belgeler",
+            "title": "Sürümlü ve Taranmış Belgeler",
             "description": "Her belge sürümlenir ve virüs taramasından geçer; geçerlilik tarihleri izlenir"
           },
           "item7": {
-            "title": "DDS Taslakları Ve Kanıt Arşivi",
+            "title": "DDS Taslakları ve Kanıt Arşivi",
             "description": "Ek II/III'e göre DDS taslakları, beyan paketi, GeoJSON ve kanıt arşivi hazırlanır"
           },
           "item8": {
@@ -2962,7 +2963,7 @@
         "description": "İlk veri girişinden izlenebilir, incelemeye hazır sonuca kadar.",
         "steps": {
           "step1": {
-            "title": "Kapsamı Ve Tedarikçileri Tanımlayın",
+            "title": "Kapsamı ve Tedarikçileri Tanımlayın",
             "description": "Yedi emtia ve CN 2026 kodlarına göre kapsamı belirleyin, tedarikçilerinizi portala davet edin"
           },
           "step2": {
@@ -2970,7 +2971,7 @@
             "description": "Tedarikçilerden nokta ve poligonları, yasallık ve menşe kanıtlarıyla birlikte alın"
           },
           "step3": {
-            "title": "Tarayın Ve Değerlendirin",
+            "title": "Tarayın ve Değerlendirin",
             "description": "Tarama göstergelerini, ülke kıyaslamasını ve altı risk kriterini değerlendirip gerekçenizi kaydedin"
           },
           "step4": {
@@ -3020,7 +3021,7 @@
         }
       },
       "cta": {
-        "title": "Arvenza EUDR Özen Yükümlülüğü Ve İzlenebilirlik Platformu için demo talep edin"
+        "title": "Arvenza EUDR Özen Yükümlülüğü ve İzlenebilirlik Platformu için demo talep edin"
       },
       "architecture": {
         "title": "Bu ürün portföyde nasıl konumlanır",
@@ -3080,11 +3081,11 @@
             "description": "Her alan Herkese açık, Meşru menfaat, Yetkili makam veya Dahili olarak sınıflandırılır"
           },
           "item4": {
-            "title": "Dört Göz Onayı Ve Yaşam Döngüsü",
+            "title": "Dört Göz Onayı ve Yaşam Döngüsü",
             "description": "Taslak, İncelemede, Onaylandı, Yayında, Yerini aldı ve Geri çekildi durumları onay kuralıyla ilerler"
           },
           "item5": {
-            "title": "Anlık Görüntü Ve Değişiklik Etkisi",
+            "title": "Anlık Görüntü ve Değişiklik Etkisi",
             "description": "Her yayın anlık görüntüyle saklanır; kaynak veri değiştiğinde etkilenen pasaportlar işaretlenir"
           },
           "item6": {
@@ -3092,11 +3093,11 @@
             "description": "Yayımlanan pasaport, erişim sınıfına göre filtrelenmiş herkese açık sayfada QR ile açılır"
           },
           "item7": {
-            "title": "Tedarikçi Portalı Ve Toplu İçe Aktarma",
+            "title": "Tedarikçi Portalı ve Toplu İçe Aktarma",
             "description": "Tedarikçiler veri ve kanıt yükler; CSV ve Excel dosyaları alan eşlemesiyle toplu alınır"
           },
           "item8": {
-            "title": "Açık API Ve Güvenlik",
+            "title": "Açık API ve Güvenlik",
             "description": "API anahtarlarıyla entegrasyon, denetim kaydı, iki faktörlü doğrulama ve çok kiracılı yalıtım"
           }
         }
@@ -3110,15 +3111,15 @@
             "description": "Batarya kapsamını ve ESPR şablonlarını seçin; ürün ailelerinizi ve modellerinizi tanımlayın"
           },
           "step2": {
-            "title": "Veriyi Ve Kanıtı Toplayın",
+            "title": "Veriyi ve Kanıtı Toplayın",
             "description": "Alanları CSV veya Excel ile içe aktarın, eksikleri tedarikçi portalından isteyin"
           },
           "step3": {
-            "title": "Erişimi Ve Onayı Yönetin",
+            "title": "Erişimi ve Onayı Yönetin",
             "description": "Her alanın erişim sınıfını belirleyin; pasaportları dört göz onayından geçirin"
           },
           "step4": {
-            "title": "Yayımlayın Ve Güncel Tutun",
+            "title": "Yayımlayın ve Güncel Tutun",
             "description": "Pasaportu QR ile yayımlayın; değişiklik etkisi işaretleriyle sürümleri güncel tutun"
           }
         }
@@ -3492,7 +3493,7 @@
             "description": "Ana ve alt sayaçlar tanımlanır; tüketim kaynak bazında (şebeke, yeraltı suyu, geri kazanım, yağmur suyu) izlenir"
           },
           "item3": {
-            "title": "Spesifik Tüketim Ve Anomaliler",
+            "title": "Spesifik Tüketim ve Anomaliler",
             "description": "m³/ton göstergesi hedefle karşılaştırılır, tüketim sapmaları uyarı olarak görünür"
           },
           "item4": {
@@ -3657,7 +3658,7 @@
             "description": "Her değer ülke · CN kodu · rota · yıl anahtarıyla bulunur; eşleşmeyen satırlar açıkça işaretlenir"
           },
           "item5": {
-            "title": "Yöntem A Ve Yöntem B",
+            "title": "Yöntem A ve Yöntem B",
             "description": "İki hesaplama yöntemi ayrı uygulanır; her sonuçta hangi yöntemin kullanıldığı kayıtlıdır"
           },
           "item6": {
@@ -3748,7 +3749,7 @@
         },
         "item2": {
           "value": "Aylık",
-          "label": "Karbon Ve Su Hesabı"
+          "label": "Karbon ve Su Hesabı"
         },
         "item3": {
           "value": "Excel + PDF",
@@ -3908,15 +3909,15 @@
           "description": "Her değişiklik kim, ne zaman ve neden bilgisiyle kaydedilir; kritik kayıtlar hash zinciri ve anlık görüntülerle korunur"
         },
         "item3": {
-          "title": "Rol Bazlı Erişim Ve Yalıtım",
+          "title": "Rol Bazlı Erişim ve Yalıtım",
           "description": "Alıcı, tedarikçi, inceleyici ve yönetici rolleri ayrıdır; her kuruluşun verisi çok kiracılı yapıda yalıtılır"
         },
         "item4": {
-          "title": "Excel Ve CSV İçe Aktarma",
+          "title": "Excel ve CSV İçe Aktarma",
           "description": "Mevcut tablolarınız eşleme ve doğrulama adımlarıyla içeri alınır; geçiş için sıfırdan veri girişi gerekmez"
         },
         "item5": {
-          "title": "Word Ve PDF Belgeler",
+          "title": "Word ve PDF Belgeler",
           "description": "Teknik dosya, beyan ve özet belgeler düzenlenebilir Word ve PDF olarak, revizyon numarasıyla hazırlanır"
         },
         "item6": {

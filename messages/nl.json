@@ -140,7 +140,7 @@
       "featuredLabel": "Uitgelicht product",
       "featuredTitle": "CBAM Calculation Engine",
       "featuredBadge": "",
-      "featuredDescription": "Leveranciersdata, berekening van ingebedde emissies\nen aangifteklare CBAM-bewijslast in één workflow.",
+      "featuredDescription": "Leveranciersdata, berekening van ingebedde emissies en aangifteklare CBAM-bewijslast in één workflow.",
       "featuredCta": "Product bekijken",
       "modulesLabel": "Platformmodules",
       "modules": {
@@ -275,7 +275,7 @@
         },
         "supplierEvidence": {
           "title": "Leveranciersbewijs",
-          "description": "Gestructureerde intake, kwaliteitsmarkering en opvolging"
+          "description": "Gestructureerde intake, kwaliteitscontrole en opvolging"
         },
         "declarationReady": {
           "title": "Aangifteklare outputs",
@@ -756,9 +756,9 @@
       }
     },
     "complianceTool": {
-      "badge": "Ondersteunende capability",
-      "title": "CBAM Compliance Tool",
-      "description": "Een complementaire operationele laag voor controle, reviewdiscipline en audit-ondersteuning naast de core engine — het vervangt CBAM Calculation Engine niet.",
+      "badge": "Review- en auditcontrole",
+      "title": "CBAM Compliance Console",
+      "description": "De controlelaag voor reviewdiscipline, goedkeuringen en audit-ondersteuning — naast CBAM Calculation Engine op hetzelfde bewijsdossier.",
       "items": {
         "item1": "Controle checkpoints over rapportageperiodes",
         "item2": "Bewijsgereedheid vóór aangiftetijdvensters",
@@ -794,7 +794,8 @@
             "state": "pending"
           }
         }
-      }
+      },
+      "cta": "Ontdek CBAM Compliance Console"
     },
     "supplier": {
       "eyebrow": "Leveranciersdata-intake",
@@ -1190,7 +1191,7 @@
         },
         "item2": {
           "title": "Rondleiding CBAM Calculation Engine",
-          "description": "De kernproductworkflow van leveranciersdata tot bewijspakketten wordt in productcontext getoond."
+          "description": "De end-to-end workflow van leveranciersdata tot bewijspakketten wordt in live productcontext getoond."
         },
         "item3": {
           "title": "Beoordeling van data, berekening en bewijs",
@@ -1222,19 +1223,19 @@
     },
     "coverage": {
       "title": "Productgebieden die de demo kan behandelen",
-      "subtitle": "CBAM Calculation Engine centraal — met ondersteunende capabilities en uitbreidende platformmodules waar relevant.",
+      "subtitle": "CBAM Calculation Engine en CBAM Compliance Console centraal — aangevuld met regelgevingsplatforms waar relevant.",
       "items": {
         "engine": {
           "title": "CBAM Calculation Engine",
-          "description": "Leveranciersdata, ingebedde emissieberekening en declaratieklare bewijsworkflows — de gestructureerde kernproductlaag."
+          "description": "Leveranciersdata, ingebedde emissieberekening en declaratieklare bewijsworkflows in één gestructureerde berekeningslaag."
         },
         "compliance": {
-          "title": "CBAM Compliance Tool",
-          "description": "Ondersteunende readiness-, monitoring- en controlviews — geïntegreerd met de engine in één werkrhythm."
+          "title": "CBAM Compliance Console",
+          "description": "Reviewwachtrijen, goedkeuringen, gereedheidsmonitoring en auditklare controleweergaven — op hetzelfde bewijsdossier als de engine."
         },
         "platform": {
-          "title": "Uitbreidende platformmodules",
-          "description": "Supplier evidence, PPWR, EUDR en Digital Product Passport — opgenomen waar relevant voor uw scope."
+          "title": "Regelgevingsplatforms",
+          "description": "EUDR, Digital Product Passport, PPWR en specialistische platforms — opgenomen waar relevant voor uw scope."
         }
       }
     },
@@ -1761,7 +1762,7 @@
           "step2": "Hout- en componentenbewijs verzamelen",
           "step3": "Paspoort- en due-diligencepakketten voorbereiden"
         },
-        "cta": "Demo plannen",
+        "cta": "Demo aanvragen",
         "secondaryCta": "DPP-module bekijken"
       },
       "paperPulp": {
@@ -1774,7 +1775,7 @@
           "step2": "Herkomst- en inhoudsbewijs verzamelen",
           "step3": "PPWR- en due-diligencepakketten voorbereiden"
         },
-        "cta": "Demo plannen",
+        "cta": "Demo aanvragen",
         "secondaryCta": "PPWR-module bekijken"
       },
       "chemicals": {
@@ -1787,7 +1788,7 @@
           "step2": "Precursor- en procesemissies verzamelen",
           "step3": "Aangifteklare bewijsdossiers vastzetten"
         },
-        "cta": "Demo plannen",
+        "cta": "Demo aanvragen",
         "secondaryCta": "CBAM Calculation Engine bekijken"
       }
     },
@@ -1949,7 +1950,7 @@
           "value": "Leveranciersbewijs en documentatietraceerbaarheid"
         },
         "readyProduct": {
-          "label": "",
+          "label": "Berekeningslaag",
           "value": "CBAM Calculation Engine"
         },
         "roadmap": {

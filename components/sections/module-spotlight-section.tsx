@@ -32,7 +32,7 @@ export function ModuleSpotlightSection() {
 
       <div className="grid gap-5 md:grid-cols-2">
         {MODULE_KEYS.map((key: ModuleKey, i) => (
-          <FadeIn key={key} delay={i * 0.04}>
+          <FadeIn key={key} delay={i * 0.07} className="h-full">
             <article className="card-structured group overflow-hidden">
               <div className="border-b border-border p-6 pb-5">
                 <div className="flex items-start justify-between gap-4">

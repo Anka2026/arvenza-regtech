@@ -140,7 +140,7 @@
       "featuredLabel": "Featured product",
       "featuredTitle": "CBAM Calculation Engine",
       "featuredBadge": "",
-      "featuredDescription": "Supplier data, embedded emissions calculation\nand declaration-ready CBAM evidence in one flow.",
+      "featuredDescription": "Supplier data, embedded emissions calculation and declaration-ready CBAM evidence in one flow.",
       "featuredCta": "Explore Product",
       "modulesLabel": "Platform Modules",
       "modules": {
@@ -275,7 +275,7 @@
         },
         "supplierEvidence": {
           "title": "Supplier evidence",
-          "description": "Structured intake, quality marking and follow-up"
+          "description": "Structured intake, quality checks and follow-up"
         },
         "declarationReady": {
           "title": "Declaration-ready evidence packs",
@@ -751,9 +751,9 @@
       }
     },
     "complianceTool": {
-      "badge": "Supporting capability",
-      "title": "CBAM Compliance Tool",
-      "description": "A companion operational layer for control, review discipline and audit support alongside the core engine — it does not replace CBAM Calculation Engine.",
+      "badge": "Review & audit control",
+      "title": "CBAM Compliance Console",
+      "description": "The control layer for review discipline, approvals and audit support — running alongside CBAM Calculation Engine on the same evidence record.",
       "items": {
         "item1": "Control checkpoints across reporting periods",
         "item2": "Evidence readiness visibility before declaration windows",
@@ -789,7 +789,8 @@
             "state": "pending"
           }
         }
-      }
+      },
+      "cta": "Explore CBAM Compliance Console"
     },
     "supplier": {
       "eyebrow": "Supplier data intake",
@@ -1186,7 +1187,7 @@
         },
         "item2": {
           "title": "CBAM Calculation Engine demo",
-          "description": "The core product workflow from supplier data to evidence packs is shown in product context."
+          "description": "The end-to-end workflow from supplier data to evidence packs is shown in live product context."
         },
         "item3": {
           "title": "Data, calculation, and evidence review",
@@ -1218,19 +1219,19 @@
     },
     "coverage": {
       "title": "Product areas the demo can cover",
-      "subtitle": "CBAM Calculation Engine at the centre — with supporting capabilities and expanding platform modules added as relevant.",
+      "subtitle": "CBAM Calculation Engine and CBAM Compliance Console at the centre — with further regulation platforms added where relevant.",
       "items": {
         "engine": {
           "title": "CBAM Calculation Engine",
-          "description": "Supplier data, embedded emissions calculation, and declaration-ready evidence workflows — the structured core product layer."
+          "description": "Supplier data, embedded emissions calculation and declaration-ready evidence workflows in one structured calculation layer."
         },
         "compliance": {
-          "title": "CBAM Compliance Tool",
-          "description": "Supporting readiness, monitoring, and control views — integrated with the engine in one operating rhythm."
+          "title": "CBAM Compliance Console",
+          "description": "Review queues, approvals, readiness monitoring and audit-ready control views — on the same evidence record as the engine."
         },
         "platform": {
-          "title": "Expanding platform modules",
-          "description": "Supplier evidence, PPWR, EUDR, and Digital Product Passport — included where relevant to your scope."
+          "title": "Regulation platforms",
+          "description": "EUDR, Digital Product Passport, PPWR and specialist platforms — included where relevant to your scope."
         }
       }
     },
@@ -1675,7 +1676,7 @@
           "step2": "Collect supplier emissions data",
           "step3": "Prepare declaration-ready evidence"
         },
-        "cta": "Book a Demo",
+        "cta": "Request a demo",
         "secondaryCta": "Explore CBAM Calculation Engine",
         "title": "Steel & Aluminium",
         "regulatoryPressure": "CBAM reporting pressure on metal exports in scope",
@@ -1688,7 +1689,7 @@
           "step2": "Prepare CBAM material evidence",
           "step3": "Extend to product-data workflows"
         },
-        "cta": "Book a Demo",
+        "cta": "Request a demo",
         "secondaryCta": "Explore CBAM Calculation Engine",
         "title": "Automotive Supply Chains",
         "regulatoryPressure": "CBAM material evidence plus expanding product-data requirements",
@@ -1701,8 +1702,8 @@
           "step2": "Collect supplier packaging evidence",
           "step3": "Prepare PPWR-aligned documentation"
         },
-        "cta": "Book a Demo",
-        "secondaryCta": "View PPWR module",
+        "cta": "Request a demo",
+        "secondaryCta": "Explore PPWR module",
         "title": "Packaging & FMCG",
         "regulatoryPressure": "PPWR packaging data and supplier evidence preparation",
         "sectorSignal": "Material-level BOM data and recycled-content documentation needs",
@@ -1714,8 +1715,8 @@
           "step2": "Organize supplier documentation",
           "step3": "Prepare passport-readiness data"
         },
-        "cta": "Book a Demo",
-        "secondaryCta": "View DPP module",
+        "cta": "Request a demo",
+        "secondaryCta": "Explore DPP module",
         "title": "Electronics & Batteries",
         "regulatoryPressure": "Digital Product Passport and component traceability preparation",
         "sectorSignal": "Component documentation and supplier evidence across product families",
@@ -1727,8 +1728,8 @@
           "step2": "Collect farm-level evidence",
           "step3": "Prepare diligence documentation"
         },
-        "cta": "Book a Demo",
-        "secondaryCta": "View Agri-Climate module",
+        "cta": "Request a demo",
+        "secondaryCta": "Explore Agri-Climate module",
         "title": "Agriculture & Food",
         "regulatoryPressure": "EUDR and agricultural climate evidence expectations",
         "sectorSignal": "Producer-level records and geolocation evidence across commodity chains",
@@ -1740,7 +1741,7 @@
           "step2": "Coordinate supplier evidence intake",
           "step3": "Monitor reporting-cycle readiness"
         },
-        "cta": "Book a Demo",
+        "cta": "Request a demo",
         "secondaryCta": "Explore CBAM Calculation Engine",
         "title": "Importers & Exporters",
         "regulatoryPressure": "CBAM declaration readiness across trade flows and goods in scope",
@@ -1757,8 +1758,8 @@
           "step2": "Collect timber and component evidence",
           "step3": "Prepare passport and diligence packs"
         },
-        "cta": "Book a Demo",
-        "secondaryCta": "View DPP module"
+        "cta": "Request a demo",
+        "secondaryCta": "Explore DPP module"
       },
       "paperPulp": {
         "title": "Paper & Pulp",
@@ -1770,8 +1771,8 @@
           "step2": "Collect origin and content evidence",
           "step3": "Prepare PPWR and diligence packs"
         },
-        "cta": "Book a Demo",
-        "secondaryCta": "View PPWR module"
+        "cta": "Request a demo",
+        "secondaryCta": "Explore PPWR module"
       },
       "chemicals": {
         "title": "Chemicals",
@@ -1783,7 +1784,7 @@
           "step2": "Collect precursor and process emissions",
           "step3": "Lock declaration-ready evidence packs"
         },
-        "cta": "Book a Demo",
+        "cta": "Request a demo",
         "secondaryCta": "Explore CBAM Calculation Engine"
       }
     },
@@ -1937,7 +1938,7 @@
           "value": "Supplier evidence and documentation traceability"
         },
         "readyProduct": {
-          "label": "Core product",
+          "label": "Calculation layer",
           "value": "CBAM Calculation Engine"
         },
         "roadmap": {

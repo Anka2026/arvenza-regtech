@@ -29,7 +29,7 @@ export function JourneySection() {
     >
       <OrbitWaveMotif variant="muted" orbitAlign="center" showOrbit={false} />
       <PageContainer className="section-content">
-        <FadeIn staticReveal>
+        <FadeIn>
           <SectionHeading
             id="journey-heading"
             eyebrow={t("eyebrow")}
@@ -43,7 +43,9 @@ export function JourneySection() {
         <ol className="journey-compact-list journey-workflow-rail mt-1 list-none">
           {CBAM_JOURNEY_STEP_KEYS.map((key, index) => (
             <li key={key}>
-              <JourneyStep stepKey={key} index={index} />
+              <FadeIn delay={(index % 3) * 0.08} className="h-full">
+                <JourneyStep stepKey={key} index={index} />
+              </FadeIn>
             </li>
           ))}
         </ol>

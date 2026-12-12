@@ -18,7 +18,7 @@ export function TrustBlockSection() {
     <FullBleedSection id="trust" ariaLabelledby="trust-heading" className="section-muted home-section-compact">
       <OrbitWaveMotif variant="muted" orbitAlign="center" showOrbit={false} />
       <PageContainer className="section-content">
-        <FadeIn staticReveal>
+        <FadeIn>
           <SectionHeading
             id="trust-heading"
             eyebrow={t("eyebrow")}
@@ -33,6 +33,7 @@ export function TrustBlockSection() {
             const Icon = credibilityIcons[i];
             return (
               <li key={key}>
+                <FadeIn delay={i * 0.08} className="h-full">
                 <article className="credibility-panel-card card-glass home-lift-card flex h-full flex-col p-4">
                   <div className="icon-accent-wrap mb-3">
                     <Icon className="h-[19px] w-[19px] text-[#7c3aed]" aria-hidden="true" />
@@ -44,6 +45,7 @@ export function TrustBlockSection() {
                     {t(`cards.${key}.description`)}
                   </p>
                 </article>
+                </FadeIn>
               </li>
             );
           })}
