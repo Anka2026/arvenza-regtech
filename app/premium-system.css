@@ -869,45 +869,34 @@
     min-width: 0;
   }
 
-  /* Anka software-hero locomotive stage — CBAM as primary, Atlas as secondary layer */
+  /* Anka software-hero locomotive — clean layered product, no chrome labels */
   .hero-product-stage-locomotive {
     position: relative;
   }
 
-  .hero-locomotive-theater {
-    box-shadow:
-      0 42px 110px -48px rgba(7, 18, 37, 0.72),
-      0 18px 48px -28px rgba(8, 145, 178, 0.35),
-      inset 0 1px 0 rgba(255, 255, 255, 0.08);
-  }
-
-  .hero-locomotive-badge {
-    display: inline-flex;
-    align-items: center;
-    border-radius: 999px;
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    background: rgba(255, 255, 255, 0.06);
-    padding: 0.3rem 0.7rem;
-    font-size: 0.625rem;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: rgba(165, 243, 252, 0.95);
-  }
-
   .hero-locomotive-main {
-    box-shadow: 0 40px 120px -40px rgba(0, 0, 0, 0.78);
+    box-shadow:
+      0 40px 120px -40px rgba(7, 18, 37, 0.55),
+      0 18px 48px -28px rgba(8, 145, 178, 0.22);
   }
 
   .hero-locomotive-secondary {
     z-index: 2;
-    box-shadow: 0 30px 80px -30px rgba(0, 0, 0, 0.82);
-    transform: rotate(-1.25deg);
+    box-shadow:
+      0 30px 80px -30px rgba(7, 18, 37, 0.65),
+      0 12px 28px -18px rgba(8, 145, 178, 0.28);
+    transform: rotate(-1.15deg);
     transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .hero-product-stage-locomotive:hover .hero-locomotive-secondary {
-    transform: rotate(-0.35deg) translateY(-2px);
+    transform: rotate(-0.3deg) translateY(-3px);
+  }
+
+  .hero-product-stage-locomotive:hover .hero-locomotive-main {
+    box-shadow:
+      0 48px 130px -42px rgba(7, 18, 37, 0.58),
+      0 22px 52px -28px rgba(8, 145, 178, 0.28);
   }
 
   @media (prefers-reduced-motion: reduce) {
