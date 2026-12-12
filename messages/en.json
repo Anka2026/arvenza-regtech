@@ -703,7 +703,8 @@
         "item3": "Methodology traceability",
         "item4": "Evidence preparation for CBAM reporting"
       },
-      "screenshotAlt": "CBAM Calculation Engine dashboard"
+      "screenshotAlt": "CBAM Calculation Engine dashboard",
+      "titleAccent": "declaration-ready"
     },
     "challenge": {
       "title": "Why this product exists",
@@ -2627,7 +2628,8 @@
             "deliverable": "EPR status per country at a glance"
           }
         }
-      }
+      },
+      "titleAccent": "Technical File"
     },
     "agriClimate": {
       "eyebrow": "Agri-Climate Platform · Land sector",
@@ -2783,7 +2785,8 @@
             "deliverable": "A funding readiness score against programme criteria"
           }
         }
-      }
+      },
+      "titleAccent": "Traceable"
     },
     "eudr": {
       "eyebrow": "EUDR Due Diligence · (EU) 2023/1115",
@@ -2957,7 +2960,8 @@
             "deliverable": "Mass-balanced lot and shipment traceability"
           }
         }
-      }
+      },
+      "titleAccent": "audit-ready"
     },
     "dpp": {
       "eyebrow": "Digital Product Passport · Battery Regulation and ESPR",
@@ -3131,7 +3135,8 @@
             "deliverable": "A complete audit trail with approval and version history"
           }
         }
-      }
+      },
+      "titleAccent": "Access-controlled"
     },
     "waterEfficiency": {
       "eyebrow": "Aquatrack · Water efficiency, Türkiye",
@@ -3288,7 +3293,8 @@
             "deliverable": "A readiness score and gap list"
           }
         }
-      }
+      },
+      "titleAccent": "Water efficiency"
     },
     "cbamCalc": {
       "regulation": "CBAM · (EU) 2023/956",
@@ -3475,7 +3481,8 @@
             "deliverable": "Full activity record"
           }
         }
-      }
+      },
+      "titleAccent": "in one workspace"
     },
     "lumen": {
       "eyebrow": "Lumen · ISO 14064-1 · ISO 14046",
@@ -3630,7 +3637,8 @@
             "deliverable": "A self-assessment draft built from unit contributions"
           }
         }
-      }
+      },
+      "titleAccent": "on one platform"
     }
   },
   "softwareShared": {

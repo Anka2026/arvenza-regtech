@@ -3,21 +3,18 @@
 import { useLocale, useTranslations } from "next-intl";
 import {
   AlertCircle,
-  ArrowLeft,
   Check,
   FileCheck2,
   Layers,
   Users,
   type LucideIcon,
 } from "lucide-react";
-import { Link } from "@/i18n/routing";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
 import { SectionHeading } from "@/components/home/section-heading";
 import { FadeIn } from "@/components/ui/fade-in";
-import { HeroBackdrop } from "@/components/ui/premium-hero";
+import { ProductStageHero } from "@/components/ui/product-stage-hero";
 import { ProductScreenshot } from "@/components/ui/product-screenshot";
 import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
-import { buttonVariants } from "@/components/ui/button";
 import { balancedGrid } from "@/components/ui/balanced-grid";
 import { ModuleComplianceTable, ModuleDetailPanels } from "@/components/platform/module-detail";
 import { resolveModuleScreenshotPath, type PlatformModuleDefinition } from "@/lib/platform-modules";
@@ -120,106 +117,54 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
     description: t.has(`outputs.items.${key}.description`) ? t(`outputs.items.${key}.description`) : null,
   }));
 
+  const heroFacts =
+    statKeys.length > 0
+      ? statKeys.map((key) => (
+          <span key={key}>
+            <strong>{t(`stats.${key}.value`)}</strong> {t(`stats.${key}.label`)}
+          </span>
+        ))
+      : CHIP_KEYS.filter((key) => t.has(`chips.${key}`)).map((key) => t(`chips.${key}`));
+  const heroFactsLabel =
+    statKeys.length > 0
+      ? t.has("stats.ariaLabel")
+        ? t("stats.ariaLabel")
+        : undefined
+      : t.has("chipsAriaLabel")
+        ? t("chipsAriaLabel")
+        : undefined;
+
   return (
     <div className="platform-module-page">
-      <FullBleedSection
-        ariaLabelledby="module-hero-heading"
-        parallaxScope
-        className="section-hero-light section-hero-home page-hero-top"
-      >
-        <HeroBackdrop />
-        <PageContainer className="section-content min-w-0 page-hero-bottom">
-          <FadeIn immediate>
-            <Link
-              href="/solutions"
-              className="mb-5 inline-flex items-center gap-1.5 text-sm font-medium text-[#64748b] transition-colors hover:text-[#4338ca]"
-            >
-              <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-              {tShared("backToSolutions")}
-            </Link>
-          </FadeIn>
-
-          <div className="grid min-w-0 grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(0,44%)_minmax(0,56%)] lg:gap-10">
-            <div className="min-w-0">
-              <FadeIn immediate delay={0.06}>
-                <p className="eyebrow-pill">{t("eyebrow")}</p>
-                <h1 id="module-hero-heading" className="heading-hero-gradient mt-4 text-balance lg:mt-5">
-                  {t("title")}
-                </h1>
-                <p className="body-lead-hero mt-4 lg:mt-5">{t("description")}</p>
-              </FadeIn>
-
-              <FadeIn immediate delay={0.12}>
-                <div className="hero-cta-panel mt-6">
-                  <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
-                    <Link
-                      href="/demo"
-                      className={cn(buttonVariants({ variant: "default", size: "lg" }), "w-full sm:w-auto")}
-                    >
-                      {tShared("requestDemo")}
-                    </Link>
-                    <Link
-                      href="#module-workflow-heading"
-                      className={cn(
-                        buttonVariants({ variant: "accent-outline", size: "lg" }),
-                        "w-full sm:w-auto"
-                      )}
-                    >
-                      {tShared("viewWorkflow")}
-                    </Link>
-                  </div>
-                </div>
-              </FadeIn>
-
-              <FadeIn immediate delay={0.18}>
-                {statKeys.length > 0 ? (
-                  <dl
-                    className="platform-module-stats mt-5 grid grid-cols-3 gap-2"
-                    aria-label={t.has("stats.ariaLabel") ? t("stats.ariaLabel") : undefined}
-                  >
-                    {statKeys.map((key) => (
-                      <div key={key} className="platform-module-stat">
-                        <dd className="platform-module-stat-value">{t(`stats.${key}.value`)}</dd>
-                        <dt className="platform-module-stat-label">{t(`stats.${key}.label`)}</dt>
-                      </div>
-                    ))}
-                  </dl>
-                ) : (
-                  <ul
-                    className="mt-5 flex flex-wrap gap-1.5"
-                    aria-label={t.has("chipsAriaLabel") ? t("chipsAriaLabel") : undefined}
-                  >
-                    {CHIP_KEYS.filter((key) => t.has(`chips.${key}`)).map((key) => (
-                      <li key={key}>
-                        <span className="chip-dark">
-                          <span className="chip-dot" aria-hidden="true" />
-                          {t(`chips.${key}`)}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </FadeIn>
-            </div>
-
-            <FadeIn immediate delay={0.12} direction="none" className="min-w-0 w-full">
-              <div className="platform-module-hero-visual hero-product-stage relative">
-                <ProductScreenshot
-                  moduleKey={module.key}
-                  presentation="hero"
-                  alt={t("screenshotAlt")}
-                  size="hero"
-                  priority
-                  className="relative w-full max-w-full"
-                />
-                {module.key === "waterEfficiency" && t.has("interfaceLanguageNote") && (
-                  <p className="product-interface-language-note mt-3">{t("interfaceLanguageNote")}</p>
-                )}
-              </div>
-            </FadeIn>
+      <ProductStageHero
+        labelledBy="module-hero-heading"
+        backLink={{ href: "/solutions", label: tShared("backToSolutions") }}
+        eyebrow={t("eyebrow")}
+        title={t("title")}
+        titleAccent={t.has("titleAccent") ? t("titleAccent") : undefined}
+        lead={t("description")}
+        primary={{ href: "/demo", label: tShared("requestDemo") }}
+        secondary={{ href: "#module-workflow-heading", label: tShared("viewWorkflow") }}
+        facts={heroFacts}
+        factsAriaLabel={heroFactsLabel}
+        visual={
+          <div className="platform-module-hero-visual hero-product-stage relative">
+            <ProductScreenshot
+              moduleKey={module.key}
+              presentation="hero"
+              alt={t("screenshotAlt")}
+              size="hero"
+              priority
+              className="relative w-full max-w-full"
+            />
           </div>
-        </PageContainer>
-      </FullBleedSection>
+        }
+        visualFooter={
+          module.key === "waterEfficiency" && t.has("interfaceLanguageNote") ? (
+            <p className="product-interface-language-note mt-3">{t("interfaceLanguageNote")}</p>
+          ) : null
+        }
+      />
 
       <FullBleedSection ariaLabelledby="module-why-heading" className="section-light home-section-compact">
         <PageContainer className="section-content">

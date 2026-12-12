@@ -5,7 +5,7 @@ import { Link } from "@/i18n/routing";
 import { buttonVariants } from "@/components/ui/button";
 import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-motif";
 import { FadeIn } from "@/components/ui/fade-in";
-import { PremiumHero, plainTitle } from "@/components/ui/premium-hero";
+import { ProductStageHero } from "@/components/ui/product-stage-hero";
 import { CbamProductShowcase } from "@/components/platform/cbam/cbam-product-showcase";
 import { CbamKeyFacts } from "@/components/platform/cbam/cbam-key-facts";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
@@ -26,7 +26,6 @@ import {
   Building2,
   Truck,
   Globe2,
-  Check,
   Layers,
   Briefcase,
   RefreshCw,
@@ -52,52 +51,19 @@ export function CbamPlatformPage() {
   const atlasSrc = resolveModuleScreenshotPath("cbamAtlas", locale);
   return (
     <div className="cbam-platform-page">
-      <PremiumHero labelledBy="cbam-hero-heading">
-        <div className="grid w-full min-w-0 grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-10 xl:gap-12">
-          <div className="hero-copy-col min-w-0">
-            <FadeIn immediate>
-              <p className="eyebrow-pill">{t("hero.eyebrow")}</p>
-            </FadeIn>
-            <FadeIn immediate delay={0.06}>
-              <h1 id="cbam-hero-heading" className="heading-hero-gradient mt-4 text-balance lg:mt-5">
-                {plainTitle(t("hero.title"))}
-              </h1>
-            </FadeIn>
-            <FadeIn immediate delay={0.12}>
-              <p className="body-lead-hero mt-4 lg:mt-5">{t("hero.description")}</p>
-            </FadeIn>
-            <FadeIn immediate delay={0.18}>
-              <div className="hero-cta-panel mt-6">
-                <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
-                  <Link href="/demo" className={cn(buttonVariants({ variant: "default", size: "lg" }), "w-full sm:w-auto")}>
-                    {t("hero.ctaPrimary")}
-                  </Link>
-                  <a
-                    href="#workflow"
-                    className={cn(buttonVariants({ variant: "accent-outline", size: "lg" }), "w-full sm:w-auto")}
-                  >
-                    {t("hero.ctaSecondary")}
-                  </a>
-                </div>
-              </div>
-            </FadeIn>
-            <FadeIn immediate delay={0.24}>
-              <ul className="hero-facts hero-facts-2" aria-label={t("hero.trustBulletsAriaLabel")}>
-                {trustBulletKeys.map((key) => (
-                  <li key={key}>
-                    <Check strokeWidth={2.4} aria-hidden="true" />
-                    <span>{t(`hero.trustBullets.${key}`)}</span>
-                  </li>
-                ))}
-              </ul>
-            </FadeIn>
-          </div>
-
-          <FadeIn immediate delay={0.14} direction="none" className="relative flex min-w-0 w-full justify-center lg:justify-end">
-            <CbamProductShowcase variant="hero" focus="full" alt={t("hero.screenshotAlt")} priority className="w-full" />
-          </FadeIn>
-        </div>
-      </PremiumHero>
+      <ProductStageHero
+        labelledBy="cbam-hero-heading"
+        backLink={{ href: "/solutions", label: tShared("backToSolutions") }}
+        eyebrow={t("hero.eyebrow")}
+        title={t("hero.title")}
+        titleAccent={t("hero.titleAccent")}
+        lead={t("hero.description")}
+        primary={{ href: "/demo", label: t("hero.ctaPrimary") }}
+        secondary={{ href: "#workflow", label: t("hero.ctaSecondary") }}
+        facts={trustBulletKeys.map((key) => t(`hero.trustBullets.${key}`))}
+        factsAriaLabel={t("hero.trustBulletsAriaLabel")}
+        visual={<CbamProductShowcase variant="hero" focus="full" alt={t("hero.screenshotAlt")} priority className="w-full" />}
+      />
 
       <CbamKeyFacts />
 
@@ -255,7 +221,7 @@ export function CbamPlatformPage() {
         id="calculation"
         featureKey="calculation"
         visual={{ type: "calculationTrace" }}
-        variant="dark"
+        variant="muted"
         imageFirst
         visualScale="featured"
       />
@@ -271,7 +237,7 @@ export function CbamPlatformPage() {
         id="monitoring"
         featureKey="monitoring"
         visual={{ type: "monitoringKpi" }}
-        variant="dark"
+        variant="muted"
         imageFirst
         visualScale="featured"
       />

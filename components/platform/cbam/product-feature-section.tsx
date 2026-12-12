@@ -17,7 +17,7 @@ import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 type FeatureKey = "supplier" | "calculation" | "evidence" | "monitoring";
-type FeatureBlockVariant = "light" | "dark";
+type FeatureBlockVariant = "light" | "muted" | "dark";
 
 type FeatureVisual =
   | { type: "screenshot"; focus?: CbamScreenshotFocus }
@@ -42,11 +42,13 @@ interface ProductFeatureSectionProps {
 
 const sectionClass: Record<FeatureBlockVariant, string> = {
   light: "section-light cbam-section",
+  muted: "section-muted cbam-section",
   dark: "section-dark-band cbam-section",
 };
 
-const motifVariant: Record<FeatureBlockVariant, "section" | "dark"> = {
+const motifVariant: Record<FeatureBlockVariant, "section" | "muted" | "dark"> = {
   light: "section",
+  muted: "muted",
   dark: "dark",
 };
 

@@ -4,7 +4,7 @@ import { useId } from "react";
 import { cn } from "@/lib/utils";
 
 export interface OrbitWaveMotifProps {
-  variant?: "hero" | "section" | "dark" | "cta" | "footer" | "muted" | "legal";
+  variant?: "hero" | "stage" | "section" | "dark" | "cta" | "footer" | "muted" | "legal";
   orbitAlign?: "left" | "right" | "center";
   className?: string;
   showWaves?: boolean;
@@ -17,12 +17,28 @@ export interface OrbitWaveMotifProps {
 
 const opacityMap = {
   hero: { orbit: 0.8, inner: 0.55, wave: 0.42, dot: 0.35, mesh: 0.55, node: 0.5 },
+  stage: { orbit: 0.15, inner: 0.14, wave: 0, dot: 0, mesh: 0, node: 0 },
   section: { orbit: 0.7, inner: 0.48, wave: 0.35, dot: 0.3, mesh: 0.45, node: 0.38 },
   muted: { orbit: 0.7, inner: 0.48, wave: 0.3, dot: 0.26, mesh: 0.38, node: 0.32 },
   dark: { orbit: 0.75, inner: 0.5, wave: 0.38, dot: 0.32, mesh: 0.5, node: 0.42 },
   cta: { orbit: 0.75, inner: 0.5, wave: 0.32, dot: 0.28, mesh: 0.42, node: 0.36 },
   footer: { orbit: 0.75, inner: 0.5, wave: 0.28, dot: 0.24, mesh: 0.35, node: 0.3 },
   legal: { orbit: 0.55, inner: 0.38, wave: 0.22, dot: 0.2, mesh: 0.3, node: 0.25 },
+};
+
+type OrbitPalette = { stops: [string, string, string]; nodes: [string, string, string]; satellite: string };
+
+const LIGHT_PALETTE: OrbitPalette = {
+  stops: ["#7C3AED", "#2563EB", "#06B6D4"],
+  nodes: ["#7C3AED", "#2563EB", "#06B6D4"],
+  satellite: "#6366F1",
+};
+
+/** Dark product stage: the same rings in cyan/white, kept very faint against navy. */
+const STAGE_PALETTE: OrbitPalette = {
+  stops: ["#FFFFFF", "#A5F3FC", "#22D3EE"],
+  nodes: ["#67E8F9", "#FFFFFF", "#22D3EE"],
+  satellite: "#A5F3FC",
 };
 
 /**
@@ -36,12 +52,14 @@ function OrbitSystem({
   orbitOpacity,
   innerOpacity,
   depth,
+  palette,
 }: {
   gradId: string;
   positionClassName: string;
   orbitOpacity: number;
   innerOpacity: number;
   depth: "near" | "far";
+  palette: OrbitPalette;
 }) {
   return (
     <div className={cn("decorative-motif-orbit", positionClassName)}>
@@ -57,13 +75,13 @@ function OrbitSystem({
               strokeDasharray="4 12"
               opacity={orbitOpacity}
             />
-            <circle cx="200" cy="12" r="4" fill="#7C3AED" opacity={orbitOpacity} />
-            <circle cx="200" cy="12" r="9" fill="#7C3AED" opacity={orbitOpacity * 0.16} />
+            <circle cx="200" cy="12" r="4" fill={palette.nodes[0]} opacity={orbitOpacity} />
+            <circle cx="200" cy="12" r="9" fill={palette.nodes[0]} opacity={orbitOpacity * 0.16} />
             <defs>
               <linearGradient id={gradId} x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
-                <stop stopColor="#7C3AED" />
-                <stop offset="0.58" stopColor="#2563EB" />
-                <stop offset="1" stopColor="#06B6D4" />
+                <stop stopColor={palette.stops[0]} />
+                <stop offset="0.58" stopColor={palette.stops[1]} />
+                <stop offset="1" stopColor={palette.stops[2]} />
               </linearGradient>
             </defs>
           </svg>
@@ -79,7 +97,7 @@ function OrbitSystem({
               strokeDasharray="2 16"
               opacity={innerOpacity}
             />
-            <circle cx="52" cy="200" r="3" fill="#2563EB" opacity={innerOpacity * 1.2} />
+            <circle cx="52" cy="200" r="3" fill={palette.nodes[1]} opacity={innerOpacity * 1.2} />
           </svg>
         </div>
         <div className="orbit-layer orbit-spin-inner max-md:hidden">
@@ -93,7 +111,7 @@ function OrbitSystem({
               strokeDasharray="1 14"
               opacity={innerOpacity * 0.6}
             />
-            <circle cx="276" cy="276" r="2.5" fill="#06B6D4" opacity={innerOpacity * 1.1} />
+            <circle cx="276" cy="276" r="2.5" fill={palette.nodes[2]} opacity={innerOpacity * 1.1} />
           </svg>
         </div>
       </div>
@@ -115,12 +133,18 @@ export function OrbitWaveMotif({
 }: OrbitWaveMotifProps) {
   const gradId = useId();
   const op = opacityMap[variant];
+  const isStage = variant === "stage";
+  const heroLayout = variant === "hero" || isStage;
+  const palette = isStage ? STAGE_PALETTE : LIGHT_PALETTE;
   const subtle = intensity === "subtle" || variant === "legal";
-  const resolvedShowDots = showDots ?? (variant === "hero" || variant === "section");
+  const resolvedShowDots = !isStage && (showDots ?? (variant === "hero" || variant === "section"));
+  const resolvedShowMesh = showMesh && !isStage;
+  const resolvedShowNodes = showNodes && !isStage;
+  const resolvedShowWaves = showWaves && !isStage;
   const scale = subtle ? 0.72 : 1;
 
   const orbitPosition =
-    variant === "hero"
+    heroLayout
       ? "left-[72%] top-[50%] h-[min(640px,112%)] w-[min(640px,112%)] -translate-x-1/2 -translate-y-1/2 max-lg:left-1/2 max-lg:top-[68%] max-md:h-[320px] max-md:w-[320px]"
       : variant === "dark"
         ? "left-1/2 top-1/2 h-[280px] w-[280px] -translate-x-1/2 -translate-y-1/2"
@@ -138,14 +162,14 @@ export function OrbitWaveMotif({
 
   return (
     <div className={cn("decorative-motif", className)} aria-hidden="true">
-      {showMesh && (
+      {resolvedShowMesh && (
         <div
           className="decorative-motif-orbit inset-0 bg-grid-dots max-md:opacity-60"
           style={{ opacity: op.mesh * scale }}
         />
       )}
 
-      {showMesh && (
+      {resolvedShowMesh && (
         <div
           className="decorative-motif-orbit inset-0 max-md:opacity-50"
           style={{
@@ -163,26 +187,27 @@ export function OrbitWaveMotif({
           orbitOpacity={op.orbit * scale}
           innerOpacity={op.inner * scale}
           depth="near"
+          palette={palette}
         />
       )}
 
-      {showOrbit && variant === "hero" && (
+      {showOrbit && heroLayout && (
         <div
           className="decorative-motif-orbit left-[36%] top-[4%] h-[170px] w-[170px] max-lg:hidden"
-          style={{ opacity: op.orbit * 0.55 * scale }}
+          style={{ opacity: isStage ? 0.16 : op.orbit * 0.55 * scale }}
         >
           <div className="orbit-parallax orbit-parallax-far h-full w-full">
             <div className="orbit-layer orbit-spin-satellite">
               <svg viewBox="0 0 120 120" className="h-full w-full" fill="none">
-                <circle cx="60" cy="60" r="54" stroke="#6366F1" strokeWidth="0.8" strokeDasharray="2 9" opacity="0.7" />
-                <circle cx="60" cy="6" r="2" fill="#6366F1" opacity="0.8" />
+                <circle cx="60" cy="60" r="54" stroke={palette.satellite} strokeWidth="0.8" strokeDasharray="2 9" opacity="0.7" />
+                <circle cx="60" cy="6" r="2" fill={palette.satellite} opacity="0.8" />
               </svg>
             </div>
           </div>
         </div>
       )}
 
-      {showOrbit && orbitAlign === "right" && variant !== "legal" && variant !== "hero" && (
+      {showOrbit && orbitAlign === "right" && variant !== "legal" && !heroLayout && (
         <div
           className="decorative-motif-orbit right-[18%] top-[28%] h-[120px] w-[120px] max-md:hidden"
           style={{ opacity: op.orbit * 0.45 * scale }}
@@ -203,7 +228,7 @@ export function OrbitWaveMotif({
         </div>
       )}
 
-      {showNodes && (
+      {resolvedShowNodes && (
         <>
           <span
             className="decorative-motif-orbit left-[10%] top-[22%] h-1 w-1 rounded-full bg-[#7c3aed] float-dot motion-reduce:animate-none max-md:hidden"
@@ -220,7 +245,7 @@ export function OrbitWaveMotif({
         </>
       )}
 
-      {showNodes && variant === "hero" && (
+      {resolvedShowNodes && variant === "hero" && (
         <svg
           className="decorative-motif-orbit inset-0 h-full w-full max-md:hidden"
           viewBox="0 0 100 100"
@@ -234,7 +259,7 @@ export function OrbitWaveMotif({
         </svg>
       )}
 
-      {showWaves && (
+      {resolvedShowWaves && (
         <div
           className={cn(
             "decorative-motif-orbit inset-x-0 bottom-0 bg-wave-lines wave-drift motion-reduce:animate-none",

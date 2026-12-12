@@ -708,7 +708,8 @@
         "item2": "Gömülü emisyon hesabı",
         "item3": "Metodoloji iz kaydı",
         "item4": "CBAM raporlaması için kanıt hazırlığı"
-      }
+      },
+      "titleAccent": "beyana hazır"
     },
     "challenge": {
       "title": "CBAM hazırlığında süreci bir arada tutmak",
@@ -2641,7 +2642,8 @@
             "deliverable": "Ülke bazında EPR durum görünümü"
           }
         }
-      }
+      },
+      "titleAccent": "Teknik Dosya"
     },
     "agriClimate": {
       "eyebrow": "Agri-Climate Platform · Arazi sektörü",
@@ -2797,7 +2799,8 @@
             "deliverable": "Program kriterlerine göre finansman hazırlığı skoru"
           }
         }
-      }
+      },
+      "titleAccent": "izlenebilir"
     },
     "eudr": {
       "eyebrow": "EUDR Due Diligence · (AB) 2023/1115",
@@ -2971,7 +2974,8 @@
             "deliverable": "Kütle dengeli lot ve sevkiyat izlenebilirliği"
           }
         }
-      }
+      },
+      "titleAccent": "denetime hazır"
     },
     "dpp": {
       "eyebrow": "Digital Product Passport · Batarya Tüzüğü ve ESPR",
@@ -3145,7 +3149,8 @@
             "deliverable": "Onay ve sürüm geçmişiyle eksiksiz denetim izi"
           }
         }
-      }
+      },
+      "titleAccent": "erişim kontrollü"
     },
     "waterEfficiency": {
       "eyebrow": "Aquatrack · Su verimliliği, Türkiye",
@@ -3302,7 +3307,8 @@
             "deliverable": "Hazırlık skoru ve eksik kalem listesi"
           }
         }
-      }
+      },
+      "titleAccent": "su verimliliği"
     },
     "cbamCalc": {
       "regulation": "CBAM · (AB) 2023/956",
@@ -3489,7 +3495,8 @@
             "deliverable": "Tam aktivite kaydı"
           }
         }
-      }
+      },
+      "titleAccent": "tek çalışma alanında"
     },
     "lumen": {
       "eyebrow": "Lumen · ISO 14064-1 · ISO 14046",
@@ -3644,7 +3651,8 @@
             "deliverable": "Birim katkılarından hazırlanan KİDR taslağı"
           }
         }
-      }
+      },
+      "titleAccent": "tek platformda"
     }
   },
   "softwareShared": {

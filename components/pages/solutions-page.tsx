@@ -4,11 +4,10 @@ import { useLocale, useTranslations } from "next-intl";
 import { ArrowRight, Check } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { PageContainer } from "@/components/layout/page-container";
-import { buttonVariants } from "@/components/ui/button";
 import { CbamSignatureVisual } from "@/components/ui/cbam-signature-visual";
 import { FadeIn } from "@/components/ui/fade-in";
 import { SafeImage } from "@/components/ui/safe-image";
-import { PremiumHero, plainTitle } from "@/components/ui/premium-hero";
+import { ProductStageHero } from "@/components/ui/product-stage-hero";
 import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
 import { EngineeringPrinciples } from "@/components/platform/engineering-principles";
 import { EuRegulationCards, TurkiyeProgrammes } from "@/components/solutions/regulation-families";
@@ -20,7 +19,6 @@ import {
   type PlatformModuleKey,
 } from "@/lib/platform-modules";
 import { SCREENSHOTS, screenshotSrcSet } from "@/lib/assets";
-import { cn } from "@/lib/utils";
 
 const FACT_KEYS = ["item1", "item2", "item3"] as const;
 const JUMP_LINKS = [
@@ -128,51 +126,17 @@ export function SolutionsPage() {
 
   return (
     <>
-      <PremiumHero labelledBy="solutions-heading">
-        <div className="grid w-full min-w-0 grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-10 xl:gap-12">
-          <div className="hero-copy-col min-w-0">
-            <FadeIn immediate>
-              <p className="eyebrow-pill">{t("hero.eyebrow")}</p>
-            </FadeIn>
-            <FadeIn immediate delay={0.06}>
-              <h1 id="solutions-heading" className="heading-hero-gradient mt-4 text-balance lg:mt-5">
-                {plainTitle(t("hero.title"))}
-              </h1>
-            </FadeIn>
-            <FadeIn immediate delay={0.12}>
-              <p className="body-lead-hero mt-4 lg:mt-5">{t("hero.lead")}</p>
-            </FadeIn>
-            <FadeIn immediate delay={0.18}>
-              <div className="hero-cta-panel mt-6">
-                <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
-                  <Link href="/demo" className={cn(buttonVariants({ variant: "default", size: "lg" }), "w-full sm:w-auto")}>
-                    {t("hero.ctaPrimary")}
-                  </Link>
-                  <a
-                    href="#mapping"
-                    className={cn(buttonVariants({ variant: "accent-outline", size: "lg" }), "w-full sm:w-auto")}
-                  >
-                    {t("hero.ctaSecondary")}
-                  </a>
-                </div>
-              </div>
-            </FadeIn>
-            <FadeIn immediate delay={0.24}>
-              <ul className="hero-facts" aria-label={t("hero.factsAriaLabel")}>
-                {FACT_KEYS.map((key) => (
-                  <li key={key}>
-                    <Check strokeWidth={2.4} aria-hidden="true" />
-                    <span>{tChips(key)}</span>
-                  </li>
-                ))}
-              </ul>
-            </FadeIn>
-          </div>
-          <FadeIn immediate delay={0.14} direction="none" className="min-w-0 w-full lg:justify-self-end">
-            <CbamSignatureVisual alt={t("hero.visualAlt")} priority className="hero-product-stage-home" />
-          </FadeIn>
-        </div>
-      </PremiumHero>
+      <ProductStageHero
+        labelledBy="solutions-heading"
+        eyebrow={t("hero.eyebrow")}
+        title={t("hero.title")}
+        lead={t("hero.lead")}
+        primary={{ href: "/demo", label: t("hero.ctaPrimary") }}
+        secondary={{ href: "#mapping", label: t("hero.ctaSecondary") }}
+        facts={FACT_KEYS.map((key) => tChips(key))}
+        factsAriaLabel={t("hero.factsAriaLabel")}
+        visual={<CbamSignatureVisual alt={t("hero.visualAlt")} priority />}
+      />
 
       <nav className="jump-nav" aria-label={t("jump.ariaLabel")}>
         <PageContainer className="min-w-0">

@@ -708,7 +708,8 @@
         "item2": "Berekening van ingebedde emissies",
         "item3": "Methodologische traceerbaarheid",
         "item4": "Bewijsvoorbereiding voor CBAM-rapportage"
-      }
+      },
+      "titleAccent": "aangifteklare"
     },
     "challenge": {
       "title": "Waarom dit product bestaat",
@@ -2640,7 +2641,8 @@
             "deliverable": "EPR-status per land in één oogopslag"
           }
         }
-      }
+      },
+      "titleAccent": "Technisch dossier"
     },
     "agriClimate": {
       "eyebrow": "Agri-Climate Platform · Landsector",
@@ -2796,7 +2798,8 @@
             "deliverable": "Een score voor financieringsgereedheid tegen de programmacriteria"
           }
         }
-      }
+      },
+      "titleAccent": "Traceerbare"
     },
     "eudr": {
       "eyebrow": "EUDR Due Diligence · (EU) 2023/1115",
@@ -2970,7 +2973,8 @@
             "deliverable": "Traceerbaarheid van lots en zendingen met sluitende massabalans"
           }
         }
-      }
+      },
+      "titleAccent": "controleklare"
     },
     "dpp": {
       "eyebrow": "Digital Product Passport · Batterijverordening en ESPR",
@@ -3144,7 +3148,8 @@
             "deliverable": "Een volledig auditspoor met goedkeurings- en versiegeschiedenis"
           }
         }
-      }
+      },
+      "titleAccent": "toegangsbeheer"
     },
     "waterEfficiency": {
       "eyebrow": "Aquatrack · Waterefficiëntie, Turkije",
@@ -3301,7 +3306,8 @@
             "deliverable": "Een gereedheidsscore en lijst met hiaten"
           }
         }
-      }
+      },
+      "titleAccent": "Waterefficiëntiecompliance"
     },
     "cbamCalc": {
       "regulation": "CBAM · (EU) 2023/956",
@@ -3488,7 +3494,8 @@
             "deliverable": "Volledig activiteitenlogboek"
           }
         }
-      }
+      },
+      "titleAccent": "in één werkruimte"
     },
     "lumen": {
       "eyebrow": "Lumen · ISO 14064-1 · ISO 14046",
@@ -3643,7 +3650,8 @@
             "deliverable": "Een concept-zelfevaluatie opgebouwd uit bijdragen van eenheden"
           }
         }
-      }
+      },
+      "titleAccent": "op één platform"
     }
   },
   "softwareShared": {
