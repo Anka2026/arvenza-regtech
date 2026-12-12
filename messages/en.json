@@ -182,8 +182,8 @@
         "calculationWorkflow": "Calculation workflow"
       },
       "viewSolutionsCta": "View all solutions",
-      "platformsLabel": "Regulation platforms",
-      "workspacesLabel": "Supporting workspaces"
+      "platformsLabel": "Specialist platforms",
+      "workspacesLabel": "Complementary workspaces"
     },
     "solutionsMenu": {
       "featuredLabel": "Featured",
@@ -259,7 +259,7 @@
       "eyebrow": "Arvenza RegTech",
       "platformTagline": "EU Sustainability Compliance Platform",
       "title": "CBAM compliance, from supplier data to declaration-ready calculations",
-      "description": "Arvenza helps exporters collect supplier emission data, calculate embedded emissions and prepare audit-ready CBAM evidence — in one structured workflow.",
+      "description": "Arvenza helps exporters collect supplier emission data, calculate embedded emissions and prepare audit-ready CBAM evidence — within a single structured workflow.",
       "ctaPrimary": "Book a Demo",
       "ctaSecondary": "Explore CBAM Calculation Engine",
       "platformVision": "Arvenza RegTech is built on the EU Sustainability Compliance Platform vision — covering CBAM, PPWR, EUDR, Digital Product Passport and supplier evidence workflows.",
@@ -333,8 +333,8 @@
       "screenshotAlt": "CBAM Calculation Engine dashboard"
     },
     "platformRoadmap": {
-      "eyebrow": "Arvenza software",
-      "title": "Specialist platforms built for regulations and standards",
+      "eyebrow": "Arvenza platforms",
+      "title": "Specialist platforms engineered for regulations and standards",
       "description": "From CBAM embedded emissions to PPWR packaging compliance, from EUDR due diligence to digital product passports, from agricultural climate programmes to campus sustainability and water efficiency—Arvenza brings the data, evidence and approval trail each regulation and standard demands into one workspace",
       "maturityLegendAriaLabel": "Product maturity labels",
       "coreProductLabel": "Core Product",
@@ -385,8 +385,8 @@
         }
       },
       "moduleExploreCta": "Explore module",
-      "platformsLabel": "Regulation platforms",
-      "workspacesLabel": "Supporting workspaces"
+      "platformsLabel": "Specialist platforms",
+      "workspacesLabel": "Complementary workspaces"
     },
     "journey": {
       "eyebrow": "CBAM Customer Journey",
@@ -657,7 +657,7 @@
       }
     },
     "cta": {
-      "title": "See how Arvenza structures CBAM compliance into one workflow",
+      "title": "See how Arvenza structures CBAM compliance into one controlled workflow",
       "primary": "Book a Demo",
       "secondary": "Explore CBAM Calculation Engine"
     }
@@ -1325,8 +1325,8 @@
   },
   "platformHub": {
     "eyebrow": "Platform",
-    "title": "A modular RegTech platform architecture for EU sustainability compliance",
-    "description": "Arvenza runs CBAM embedded emissions, PPWR packaging compliance, EUDR due diligence, digital product passports, agricultural climate programmes, campus sustainability and water efficiency with rules traceable to the legal text, supplier evidence and an unbroken audit trail",
+    "title": "Modular RegTech architecture for EU sustainability compliance",
+    "description": "Arvenza connects CBAM embedded emissions, PPWR packaging compliance, EUDR due diligence, digital product passports, agricultural climate programmes, campus sustainability and water efficiency — with rules traceable to the legal text, supplier evidence and a continuous audit trail.",
     "heroChipsAriaLabel": "Platform highlights",
     "heroChips": {
       "item1": "Rules traceable to regulatory articles",
@@ -1367,7 +1367,7 @@
       "ready": {
         "label": "Featured",
         "title": "Featured platforms",
-        "description": "CBAM Calculation Engine is the core product. The EUDR due diligence and Digital Product Passport platforms run on the same evidence and audit-trail foundation."
+        "description": "CBAM Calculation Engine anchors the portfolio. The EUDR due diligence and Digital Product Passport platforms operate on the same evidence model and audit trail."
       }
     },
     "readyModule": {
@@ -1393,8 +1393,8 @@
   },
   "solutionsPage": {
     "eyebrow": "Solutions",
-    "title": "Solutions for turning EU regulatory pressure into structured workflows",
-    "description": "Arvenza RegTech organizes practical compliance use cases around supplier data, product evidence, calculation inputs and documentation workflows — distinct product modules, connected operating logic",
+    "title": "From regulatory obligation to operational workflow",
+    "description": "Arvenza RegTech structures supplier data, product evidence, calculation inputs and documentation into connected product modules — one operating model across the portfolio.",
     "fields": {
       "problem": "The problem",
       "approach": "Arvenza approach",
@@ -1522,7 +1522,7 @@
       "supplierEvidence": {
         "title": "Supplier Evidence Workflows",
         "problem": "Compliance teams need repeatable supplier outreach, data requests, evidence upload and follow-up workflows shared across CBAM, packaging and product-data programs",
-        "approach": "The Supplier Evidence Workflow unifies supplier communication, evidence quality marking and follow-up logic across Arvenza use cases",
+        "approach": "The Supplier Evidence Workflow unifies supplier communication, evidence quality marking and follow-up logic across Arvenza platforms",
         "capability": "Supplier Evidence Workflow",
         "workflowSteps": {
           "step1": "Define supplier scope",
@@ -1616,12 +1616,12 @@
       }
     },
     "cta": {
-      "title": "Discuss your compliance workflow with our team",
-      "primary": "Book a Demo",
+      "title": "Discuss your compliance programme with our team",
+      "primary": "Request a demo",
       "secondary": "Explore CBAM Calculation Engine"
     },
     "heroWorkflow": {
-      "diagramAriaLabel": "Use-case workflow from regulatory pressure to operational workflow",
+      "diagramAriaLabel": "Workflow from regulatory pressure to operational process",
       "steps": {
         "pressure": "Regulatory pressure",
         "supplierData": "Supplier data",
@@ -1632,23 +1632,23 @@
     },
     "heroChipsAriaLabel": "Solution highlights",
     "heroChips": {
-      "item1": "Eight regulation platforms",
-      "item2": "Article-referenced workflows",
-      "item3": "Excel, Word and PDF outputs"
+      "item1": "Eight specialist platforms",
+      "item2": "Article-level workflow logic",
+      "item3": "Excel, Word and PDF deliverables"
     },
     "workflowRailAriaLabel": "Solution workflow steps",
     "stats": {
-      "ariaLabel": "Portfolio at a glance",
-      "platforms": "Regulation platforms",
-      "regulations": "Regulations covered",
-      "workspaces": "Supporting workspaces"
+      "ariaLabel": "Portfolio overview",
+      "platforms": "Specialist platforms",
+      "regulations": "Regulatory instruments",
+      "workspaces": "Complementary workspaces"
     },
-    "heroVisualAlt": "Arvenza product dashboards for CBAM, EUDR and Digital Product Passport"
+    "heroVisualAlt": "Arvenza product dashboards for CBAM, EUDR and the Digital Product Passport"
   },
   "industriesPage": {
     "eyebrow": "Industries",
-    "title": "RegTech workflows for sectors facing EU sustainability regulation",
-    "description": "Arvenza RegTech helps exporters, manufacturers and supply-chain teams structure supplier evidence, product data and calculation workflows for CBAM and upcoming EU sustainability requirements.",
+    "title": "Sector workflows for EU sustainability regulation",
+    "description": "Arvenza RegTech helps exporters, manufacturers and supply-chain teams structure supplier evidence, product data and calculation workflows for CBAM and broader EU sustainability requirements.",
     "fields": {
       "operationalChallenge": "Operational challenge",
       "arvenzaWorkflow": "Arvenza workflow",
@@ -1674,7 +1674,7 @@
         "cta": "Book a Demo",
         "secondaryCta": "Explore CBAM Calculation Engine",
         "title": "Steel & Aluminium",
-        "regulatoryPressure": "CBAM reporting pressure on covered metal exports",
+        "regulatoryPressure": "CBAM reporting pressure on metal exports in scope",
         "sectorSignal": "Installation-level emissions data across multiple CN codes and suppliers",
         "operationalChallenge": "Coordinating supplier emissions inputs, installation references and evidence quality before each quarterly reporting cycle"
       },
@@ -1739,7 +1739,7 @@
         "cta": "Book a Demo",
         "secondaryCta": "Explore CBAM Calculation Engine",
         "title": "Importers & Exporters",
-        "regulatoryPressure": "CBAM declaration readiness across trade flows and covered goods",
+        "regulatoryPressure": "CBAM declaration readiness across trade flows and goods in scope",
         "sectorSignal": "CN-code scope mapping and multi-supplier evidence coordination",
         "operationalChallenge": "Monitoring reporting-cycle readiness across suppliers before declaration windows"
       }
@@ -1757,7 +1757,7 @@
     "heroChips": {
       "item1": "Sector-specific workflows",
       "item2": "Regulatory pressure mapping",
-      "item3": "Capability-matched sector workflows"
+      "item3": "Capability-aligned sector design"
     },
     "strategyVisual": {
       "ariaLabel": "Vertical strategy from regulatory pressure to structured workflow",
@@ -1782,8 +1782,8 @@
   },
   "companyPage": {
     "eyebrow": "Corporate",
-    "title": "A RegTech product brand built for EU sustainability compliance workflows",
-    "description": "Arvenza RegTech is operated by Anka Sustainability B.V., the Netherlands, and is designed to turn supplier evidence, product data and regulatory calculation requirements into structured digital workflows. The portfolio is anchored by CBAM Calculation Engine and extends to EUDR, Digital Product Passport, PPWR and specialist platforms built on the same evidence model.",
+    "title": "A RegTech brand for EU sustainability compliance",
+    "description": "Arvenza RegTech is operated by Anka Sustainability B.V. in the Netherlands. We convert supplier evidence, product data and regulatory calculation requirements into structured digital workflows. The portfolio is anchored by CBAM Calculation Engine and extends to EUDR, Digital Product Passport, PPWR and specialist platforms on the same evidence model.",
     "cards": {
       "productBrand": {
         "label": "Product brand",
@@ -1879,7 +1879,7 @@
     "heroChips": {
       "item1": "Product brand",
       "item2": "CBAM Calculation Engine",
-      "item3": "Netherlands operator"
+      "item3": "Netherlands-based operator"
     },
     "factPanel": {
       "kicker": "At a glance",
@@ -2394,7 +2394,7 @@
     "shared": {
       "capabilitiesEyebrow": "Core capabilities",
       "workflowEyebrow": "Product workflow",
-      "useCasesEyebrow": "Use cases",
+      "useCasesEyebrow": "Who it is for",
       "backToPlatform": "Back to Platform",
       "requestDemo": "Request a demo",
       "explorePlatform": "Explore Platform",
@@ -3801,7 +3801,7 @@
   },
   "softwareShared": {
     "regulations": {
-      "label": "Regulations covered",
+      "label": "Regulatory framework",
       "items": {
         "item1": {
           "code": "CBAM",
@@ -3832,7 +3832,7 @@
     "foundations": {
       "eyebrow": "Shared foundations",
       "title": "Audit-ready architecture in every product",
-      "description": "Every Arvenza product rests on the same engineering principles: data is never silently corrected, every decision is tracked, every document is kept with its version",
+      "description": "Every Arvenza product rests on the same engineering principles: data is never silently corrected, every decision is recorded, and every document is retained with its version history.",
       "items": {
         "item1": {
           "title": "Fail-closed validation",
@@ -3861,16 +3861,16 @@
       }
     },
     "platforms": {
-      "eyebrow": "Software",
-      "title": "A specialist platform for every regulation",
-      "description": "Every Arvenza product is designed around the actual workflow of a single regulation or standard. It defines which data is collected from whom and with what evidence, which rule rests on which article, and whose approval finalises each record",
-      "label": "Regulation platforms"
+      "eyebrow": "Platforms",
+      "title": "A dedicated platform for every regulation",
+      "description": "Each Arvenza product is engineered around the operating reality of one regulation or standard — who supplies which data, which evidence is required, which article underpins each rule, and whose approval closes the record.",
+      "label": "Specialist platforms"
     },
     "workspaces": {
-      "eyebrow": "Supporting modules",
-      "title": "Workspaces that complete your programme",
-      "description": "Modules that share the same data discipline as the core platforms: for import portfolio visibility, supplier data and ESG evidence",
-      "label": "Supporting workspaces"
+      "eyebrow": "Complementary modules",
+      "title": "Workspaces that extend your compliance programme",
+      "description": "Modules that apply the same data discipline as the core platforms — for import portfolio visibility, supplier evidence and ESG reporting.",
+      "label": "Complementary workspaces"
     }
   }
 }

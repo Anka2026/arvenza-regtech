@@ -49,15 +49,24 @@ const COPY = {
     audienceTitle: "Who it is for",
     ctaTitle: (name) => `See ${name} in a demo`,
     previewPlaceholder: "Product preview — shows the current capability scope.",
-    platformsLabel: "Regulation platforms",
-    workspacesLabel: "Supporting workspaces",
+    platformsLabel: "Specialist platforms",
+    workspacesLabel: "Complementary workspaces",
+    regulationsLabel: "Regulatory framework",
+    platformsEyebrow: "Platforms",
+    platformsTitle: "A dedicated platform for every regulation",
+    platformsDescription:
+      "Each Arvenza product is engineered around the operating reality of one regulation or standard — who supplies which data, which evidence is required, which article underpins each rule, and whose approval closes the record.",
+    workspacesEyebrow: "Complementary modules",
+    workspacesTitle: "Workspaces that extend your compliance programme",
+    workspacesDescription:
+      "Modules that apply the same data discipline as the core platforms — for import portfolio visibility, supplier evidence and ESG reporting.",
     featuredSectionLabel: "Featured",
     featuredSectionTitle: "Featured platforms",
     featuredSectionDescription:
-      "CBAM Calculation Engine is the core product. The EUDR due diligence and Digital Product Passport platforms run on the same evidence and audit-trail foundation.",
+      "CBAM Calculation Engine anchors the portfolio. The EUDR due diligence and Digital Product Passport platforms operate on the same evidence model and audit trail.",
     hubCtaTitle: "Explore CBAM Calculation Engine and the full Arvenza portfolio",
     homeModulesLabel: "Arvenza portfolio",
-    homeEyebrow: "Arvenza software",
+    homeEyebrow: "Arvenza platforms",
     interestWater: "Aquatrack (water efficiency)",
   },
   tr: {
@@ -68,15 +77,24 @@ const COPY = {
     audienceTitle: "Kimler için",
     ctaTitle: (name) => `${name} için demo talep edin`,
     previewPlaceholder: "Ürün önizlemesi — mevcut yetenek kapsamını gösterir.",
-    platformsLabel: "Mevzuat platformları",
+    platformsLabel: "Uzman platformlar",
     workspacesLabel: "Tamamlayıcı çalışma alanları",
+    regulationsLabel: "Düzenleyici çerçeve",
+    platformsEyebrow: "Platformlar",
+    platformsTitle: "Her düzenleme için uzman bir platform",
+    platformsDescription:
+      "Her Arvenza ürünü, bir düzenlemenin ya da standardın operasyonel gerçekliğine göre tasarlandı: hangi verinin kimden ve hangi kanıtla alınacağı, her kuralın hangi maddeye dayandığı ve hangi kaydın kimin onayıyla kapanacağı açıkça tanımlanır.",
+    workspacesEyebrow: "Tamamlayıcı modüller",
+    workspacesTitle: "Uyum programınızı genişleten çalışma alanları",
+    workspacesDescription:
+      "Ana platformlarla aynı veri disiplinini paylaşan modüller — ithalat portföyü görünürlüğü, tedarikçi kanıtı ve ESG raporlaması için.",
     featuredSectionLabel: "Öne çıkan",
     featuredSectionTitle: "Öne çıkan platformlar",
     featuredSectionDescription:
-      "CBAM Calculation Engine merkez üründür. EUDR özen yükümlülüğü ve Dijital Ürün Pasaportu platformları aynı kanıt ve denetim izi altyapısı üzerinde çalışır.",
-    hubCtaTitle: "CBAM Calculation Engine'i ve tüm Arvenza portföyünü keşfedin",
+      "Portföyün merkezinde CBAM Calculation Engine yer alır. EUDR özen yükümlülüğü ve Dijital Ürün Pasaportu platformları aynı kanıt modeli ve denetim izi üzerinde çalışır.",
+    hubCtaTitle: "CBAM Calculation Engine’i ve tüm Arvenza portföyünü keşfedin",
     homeModulesLabel: "Arvenza portföyü",
-    homeEyebrow: "Arvenza yazılımları",
+    homeEyebrow: "Arvenza platformları",
     interestWater: "Aquatrack (su verimliliği)",
   },
   nl: {
@@ -87,15 +105,24 @@ const COPY = {
     audienceTitle: "Voor wie",
     ctaTitle: (name) => `Bekijk ${name} in een demo`,
     previewPlaceholder: "Productvoorbeeld — toont de huidige functionele scope.",
-    platformsLabel: "Regelgevingsplatforms",
+    platformsLabel: "Specialistische platforms",
     workspacesLabel: "Aanvullende werkruimtes",
+    regulationsLabel: "Regelgevingskader",
+    platformsEyebrow: "Platforms",
+    platformsTitle: "Een dedicated platform voor elke verordening",
+    platformsDescription:
+      "Elk Arvenza-product is ontworpen rond de operationele realiteit van één verordening of norm: welke data van wie en met welk bewijs wordt verzameld, op welk artikel elke regel rust, en wiens goedkeuring een dossier definitief maakt.",
+    workspacesEyebrow: "Aanvullende modules",
+    workspacesTitle: "Werkruimtes die uw complianceprogramma verbreden",
+    workspacesDescription:
+      "Modules met dezelfde datadiscipline als de kernplatforms — voor inzicht in importportefeuilles, leveranciersbewijs en ESG-rapportage.",
     featuredSectionLabel: "Uitgelicht",
     featuredSectionTitle: "Uitgelichte platforms",
     featuredSectionDescription:
-      "CBAM Calculation Engine is het kernproduct. De platforms voor EUDR-zorgvuldigheid en het Digitaal Productpaspoort draaien op hetzelfde fundament van bewijs en audittrail.",
+      "CBAM Calculation Engine verankert het portfolio. De platforms voor EUDR-zorgvuldigheid en het Digitaal Productpaspoort draaien op hetzelfde bewijsmodel en dezelfde audittrail.",
     hubCtaTitle: "Ontdek CBAM Calculation Engine en het volledige Arvenza-portfolio",
     homeModulesLabel: "Arvenza-portfolio",
-    homeEyebrow: "Arvenza-software",
+    homeEyebrow: "Arvenza-platforms",
     interestWater: "Aquatrack (water-efficiëntie)",
   },
 };
@@ -237,7 +264,7 @@ function syncLocale(locale, messages, anka) {
   const foundations = anka.showcase.foundations;
   messages.softwareShared = {
     regulations: {
-      label: regs.label,
+      label: c.regulationsLabel,
       items: toItems(regs.items, (r) => ({ code: r.code, name: r.name })),
     },
     foundations: {
@@ -247,15 +274,15 @@ function syncLocale(locale, messages, anka) {
       items: toItems(foundations.items, (f) => ({ title: f.title, description: f.description })),
     },
     platforms: {
-      eyebrow: anka.showcase.flagship.eyebrow,
-      title: anka.showcase.flagship.title,
-      description: anka.expansion.flagship.description ?? anka.showcase.flagship.description,
+      eyebrow: c.platformsEyebrow,
+      title: c.platformsTitle,
+      description: c.platformsDescription,
       label: c.platformsLabel,
     },
     workspaces: {
-      eyebrow: anka.showcase.moreModules.eyebrow,
-      title: anka.showcase.moreModules.title,
-      description: anka.expansion.moreModules.description ?? anka.showcase.moreModules.description,
+      eyebrow: c.workspacesEyebrow,
+      title: c.workspacesTitle,
+      description: c.workspacesDescription,
       label: c.workspacesLabel,
     },
   };

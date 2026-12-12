@@ -182,7 +182,7 @@
         "calculationWorkflow": "Berekeningsworkflow"
       },
       "viewSolutionsCta": "Alle oplossingen bekijken",
-      "platformsLabel": "Regelgevingsplatforms",
+      "platformsLabel": "Specialistische platforms",
       "workspacesLabel": "Aanvullende werkruimtes"
     },
     "solutionsMenu": {
@@ -259,7 +259,7 @@
       "eyebrow": "Arvenza RegTech",
       "platformTagline": "EU-platform voor duurzaamheidscompliance",
       "title": "CBAM-compliance, van leveranciersdata tot aangifteklare berekeningen",
-      "description": "Arvenza helpt exporteurs leveranciersgegevens te verzamelen, embedded emissions te berekenen en auditklare CBAM-bewijsstukken voor te bereiden — in één gestructureerde workflow.",
+      "description": "Arvenza helpt exporteurs leveranciersemissiedata te verzamelen, embedded emissions te berekenen en auditklare CBAM-bewijsstukken voor te bereiden — in één gestructureerde workflow.",
       "ctaPrimary": "Demo plannen",
       "ctaSecondary": "CBAM Calculation Engine bekijken",
       "platformVision": "Arvenza RegTech is gebouwd op de EU-platform voor duurzaamheidscompliance-visie — met CBAM, PPWR, EUDR, Digital Product Passport en supplier evidence workflows.",
@@ -333,8 +333,8 @@
       "screenshotAlt": "CBAM Calculation Engine dashboard"
     },
     "platformRoadmap": {
-      "eyebrow": "Arvenza-software",
-      "title": "Gespecialiseerde platforms, gebouwd voor regelgeving en normen",
+      "eyebrow": "Arvenza-platforms",
+      "title": "Specialistische platforms, ontworpen voor regelgeving en normen",
       "description": "Van CBAM-ingebedde emissies tot PPWR-verpakkingscompliance, van EUDR-zorgvuldigheid tot digitale productpaspoorten, van agrarische klimaatprogramma's tot campusduurzaamheid en waterefficiëntie—Arvenza brengt de data, het bewijs en het goedkeuringsspoor die elke verordening en norm vraagt samen in één werkomgeving",
       "maturityLegendAriaLabel": "Productrijpheidlabels",
       "coreProductLabel": "Kernproduct",
@@ -385,7 +385,7 @@
         }
       },
       "moduleExploreCta": "Module verkennen",
-      "platformsLabel": "Regelgevingsplatforms",
+      "platformsLabel": "Specialistische platforms",
       "workspacesLabel": "Aanvullende werkruimtes"
     },
     "journey": {
@@ -657,7 +657,7 @@
       }
     },
     "cta": {
-      "title": "Zie hoe Arvenza CBAM-compliance structureert in één workflow",
+      "title": "Zie hoe Arvenza CBAM-compliance structureert in één gecontroleerde workflow",
       "primary": "Demo plannen",
       "secondary": "CBAM Calculation Engine bekijken"
     },
@@ -940,7 +940,7 @@
       "title": "Voor teams die operationele CBAM-druk dragen",
       "description": "Van exporteurs tot supplier operations — gestructureerde workflows voor teams die declaratieklare voorbereiding nodig hebben.",
       "items": {
-        "item1": "Fabrikanten die CBAM-gedekte goederen naar de EU exporteren",
+        "item1": "Fabrikanten die CBAM-goederen binnen toepassingsgebied naar de EU exporteren",
         "item2": "Teams verantwoordelijk voor leveranciersemissiedata",
         "item3": "Organisaties die terugkerende CBAM-rapportagecycli voorbereiden",
         "item4": "Leveranciers die data aan EU-importeurs moeten aanleveren"
@@ -1329,8 +1329,8 @@
   },
   "platformHub": {
     "eyebrow": "Platform",
-    "title": "Een modulaire RegTech-platformarchitectuur voor EU-duurzaamheidscompliance",
-    "description": "Arvenza beheert CBAM-ingebedde emissies, PPWR-verpakkingscompliance, EUDR-zorgvuldigheid, digitale productpaspoorten, agrarische klimaatprogramma's, campusduurzaamheid en waterefficiëntie met regels die herleidbaar zijn tot de wettekst, leveranciersbewijs en een ononderbroken audittrail",
+    "title": "Modulaire RegTech-architectuur voor EU-duurzaamheidscompliance",
+    "description": "Arvenza verbindt CBAM-ingebedde emissies, PPWR-verpakkingscompliance, EUDR-zorgvuldigheid, digitale productpaspoorten, agrarische klimaatprogramma's, campusduurzaamheid en waterefficiëntie — met regels die herleidbaar zijn tot de wettekst, leveranciersbewijs en een ononderbroken audittrail.",
     "architecture": {
       "title": "Eén operationeel model voor meerdere regelgevingsworkflows",
       "body": "Het platform is opgebouwd rond terugkerende regelgevingspatronen: leverancierscommunicatie, dataverzameling, berekeningsinput, kwaliteitscontrole van bewijs, documentatietraceerbaarheid en rapportagevoorbereiding.",
@@ -1365,7 +1365,7 @@
       "ready": {
         "label": "Uitgelicht",
         "title": "Uitgelichte platforms",
-        "description": "CBAM Calculation Engine is het kernproduct. De platforms voor EUDR-zorgvuldigheid en het Digitaal Productpaspoort draaien op hetzelfde fundament van bewijs en audittrail."
+        "description": "CBAM Calculation Engine verankert het portfolio. De platforms voor EUDR-zorgvuldigheid en het Digitaal Productpaspoort draaien op hetzelfde bewijsmodel en dezelfde audittrail."
       }
     },
     "readyModule": {
@@ -1397,8 +1397,8 @@
   },
   "solutionsPage": {
     "eyebrow": "Oplossingen",
-    "title": "Oplossingen die EU-regeldruk omzetten in gestructureerde workflows",
-    "description": "Arvenza RegTech organiseert praktische compliance use cases rond leveranciersdata, productbewijs, berekeningsinput en documentatieworkflows — aparte productmodules, gedeelde operatielogica",
+    "title": "Van regelgevingsverplichting naar operationele workflow",
+    "description": "Arvenza RegTech structureert leveranciersdata, productbewijs, berekeningsinput en documentatie in verbonden productmodules — één operatiemodel over het hele portfolio.",
     "fields": {
       "problem": "Het probleem",
       "approach": "Arvenza-aanpak",
@@ -1526,7 +1526,7 @@
       "supplierEvidence": {
         "title": "Leveranciersbewijsworkflows",
         "problem": "Compliance-teams hebben herhaalbare leverancierscommunicatie, dataverzoeken, bewijsupload en opvolgworkflows nodig in CBAM-, verpakking- en productdataprogramma's",
-        "approach": "De Leveranciersbewijsworkflow verenigt leverancierscommunicatie, bewijskwaliteitsmarkering en opvolglogica in Arvenza-use cases",
+        "approach": "De Leveranciersbewijsworkflow verenigt leverancierscommunicatie, bewijskwaliteitsmarkering en opvolglogica over Arvenza-platforms",
         "capability": "Leveranciersbewijsworkflow",
         "workflowSteps": {
           "step1": "Leveranciersscope definiëren",
@@ -1620,12 +1620,12 @@
       }
     },
     "cta": {
-      "title": "Bespreek uw compliance-workflow met ons team",
+      "title": "Bespreek uw complianceprogramma met ons team",
       "primary": "Demo aanvragen",
       "secondary": "CBAM Calculation Engine bekijken"
     },
     "heroWorkflow": {
-      "diagramAriaLabel": "Use-case-workflow van regeldruk naar operationele workflow",
+      "diagramAriaLabel": "Workflow van regeldruk naar operationeel proces",
       "steps": {
         "pressure": "Regeldruk",
         "supplierData": "Leveranciersdata",
@@ -1636,23 +1636,23 @@
     },
     "heroChipsAriaLabel": "Oplossingshoogtepunten",
     "heroChips": {
-      "item1": "Acht regelgevingsplatforms",
-      "item2": "Workflows met artikelverwijzingen",
-      "item3": "Excel-, Word- en PDF-output"
+      "item1": "Acht specialistische platforms",
+      "item2": "Workflowlogica op artikelniveau",
+      "item3": "Excel-, Word- en PDF-deliverables"
     },
     "workflowRailAriaLabel": "Oplossingsworkflow-stappen",
     "stats": {
-      "ariaLabel": "Portfolio in één oogopslag",
-      "platforms": "Regelgevingsplatforms",
-      "regulations": "Gedekte regelgeving",
+      "ariaLabel": "Portfolio-overzicht",
+      "platforms": "Specialistische platforms",
+      "regulations": "Regelgevingsinstrumenten",
       "workspaces": "Aanvullende werkruimtes"
     },
     "heroVisualAlt": "Arvenza-productdashboards voor CBAM, EUDR en het Digitaal Productpaspoort"
   },
   "industriesPage": {
     "eyebrow": "Sectoren",
-    "title": "RegTech-workflows voor sectoren die te maken hebben met EU-duurzaamheidsregelgeving",
-    "description": "Arvenza RegTech helpt exporteurs, producenten en supply-chain teams bij het structureren van leveranciersbewijs, productdata en berekeningsworkflows voor CBAM en aankomende EU-duurzaamheidsvereisten.",
+    "title": "Sectorworkflows voor EU-duurzaamheidsregelgeving",
+    "description": "Arvenza RegTech helpt exporteurs, producenten en supply-chainteams bij het structureren van leveranciersbewijs, productdata en berekeningsworkflows voor CBAM en bredere EU-duurzaamheidsvereisten.",
     "fields": {
       "operationalChallenge": "Operationele uitdaging",
       "arvenzaWorkflow": "Arvenza-workflow",
@@ -1678,7 +1678,7 @@
         "cta": "Demo aanvragen",
         "secondaryCta": "CBAM Calculation Engine bekijken",
         "title": "Staal en aluminium",
-        "regulatoryPressure": "CBAM-rapportagedruk op gedekte metaalexport",
+        "regulatoryPressure": "CBAM-rapportagedruk op metaalexport binnen toepassingsgebied",
         "sectorSignal": "Emissiedata op installatieniveau over meerdere CN-codes en leveranciers",
         "operationalChallenge": "Leveranciersemissie-inputs, installatiereferenties en bewijskwaliteit coördineren vóór elke kwartaalrapportagecyclus"
       },
@@ -1743,7 +1743,7 @@
         "cta": "Demo aanvragen",
         "secondaryCta": "CBAM Calculation Engine bekijken",
         "title": "Importeurs en exporteurs",
-        "regulatoryPressure": "CBAM-aangiftegereedheid over handelsstromen en gedekte goederen",
+        "regulatoryPressure": "CBAM-aangiftegereedheid over handelsstromen en goederen binnen toepassingsgebied",
         "sectorSignal": "CN-code-scope mapping en multi-leveranciersbewijscoördinatie",
         "operationalChallenge": "Rapportagecyclusgereedheid over leveranciers monitoren vóór aangiftetijdvensters"
       }
@@ -1760,8 +1760,8 @@
     "heroChipsAriaLabel": "Sectorhoogtepunten",
     "heroChips": {
       "item1": "Sectorspecifieke workflows",
-      "item2": "Regeldruk-mapping",
-      "item3": "Eerlijke capability-afstemming"
+      "item2": "Regeldrukmapping",
+      "item3": "Op kerncapaciteiten afgestemd sectorontwerp"
     },
     "strategyVisual": {
       "ariaLabel": "Verticale strategie van regeldruk naar gestructureerde workflow",
@@ -1782,12 +1782,20 @@
       "title": "Zes sectoren, één bewijsoperatiemodel",
       "description": "Gestructureerde regelgevingsworkflows voor verschillende sectoren met dezelfde bewijslogica"
     },
-    "viewSectorWorkflow": "Sectorworkflow bekijken"
+    "viewSectorWorkflow": "Sectorworkflow bekijken",
+    "cases": {
+      "steel": {
+        "regulatoryPressure": "CBAM-rapportagedruk op metaalexport binnen toepassingsgebied"
+      },
+      "trade": {
+        "regulatoryPressure": "CBAM-aangiftegereedheid over handelsstromen en goederen binnen toepassingsgebied"
+      }
+    }
   },
   "companyPage": {
     "eyebrow": "Bedrijf",
-    "title": "Een RegTech-productmerk voor EU-duurzaamheid",
-    "description": "Arvenza RegTech wordt beheerd door Anka Sustainability B.V., Nederland, en is ontworpen om leveranciersbewijs, productdata en regelgevingsgerichte berekeningsvereisten om te zetten in gestructureerde digitale workflows. Het portfolio is verankerd in CBAM Calculation Engine en omvat EUDR, het Digitaal Productpaspoort, PPWR en specialistische platforms op hetzelfde bewijsmodel.",
+    "title": "Een RegTech-merk voor EU-duurzaamheidscompliance",
+    "description": "Arvenza RegTech wordt beheerd door Anka Sustainability B.V. in Nederland. Wij zetten leveranciersbewijs, productdata en regelgevingsgerichte berekeningsvereisten om in gestructureerde digitale workflows. Het portfolio is verankerd in CBAM Calculation Engine en omvat EUDR, het Digitaal Productpaspoort, PPWR en specialistische platforms op hetzelfde bewijsmodel.",
     "cards": {
       "productBrand": {
         "label": "Productmerk",
@@ -1916,7 +1924,7 @@
     "sections": {
       "requirements": {
         "title": "Wat vereist CBAM?",
-        "body": "CBAM vereist rapportage van ingebedde emissies voor gedekte goederen, ondersteund door leveranciersgegevens, berekeningsmethodologie en auditeerbare bewijsvoering."
+        "body": "CBAM vereist rapportage van ingebedde emissies voor goederen binnen toepassingsgebied, ondersteund door leveranciersgegevens, berekeningsmethodologie en auditeerbare bewijsvoering."
       },
       "supplierData": {
         "title": "Waarom zijn leveranciersgegevens kritisch?",
@@ -2398,7 +2406,7 @@
     "shared": {
       "capabilitiesEyebrow": "Kernmogelijkheden",
       "workflowEyebrow": "Productworkflow",
-      "useCasesEyebrow": "Toepassingsgebieden",
+      "useCasesEyebrow": "Voor wie",
       "backToPlatform": "Terug naar Platform",
       "requestDemo": "Demo aanvragen",
       "explorePlatform": "Platform verkennen",
@@ -3743,7 +3751,7 @@
   },
   "softwareShared": {
     "regulations": {
-      "label": "Gedekte regelgeving",
+      "label": "Regelgevingskader",
       "items": {
         "item1": {
           "code": "CBAM",
@@ -3774,7 +3782,7 @@
     "foundations": {
       "eyebrow": "Gedeelde basis",
       "title": "Auditbestendige architectuur in elk product",
-      "description": "Alle Arvenza-producten rusten op dezelfde technische principes: data wordt nooit stilzwijgend gecorrigeerd, elke beslissing wordt gevolgd, elk document wordt met zijn versie bewaard",
+      "description": "Alle Arvenza-producten rusten op dezelfde technische principes: data wordt nooit stilzwijgend gecorrigeerd, elke beslissing wordt vastgelegd en elk document wordt met zijn versiegeschiedenis bewaard.",
       "items": {
         "item1": {
           "title": "Fail-closed validatie",
@@ -3803,15 +3811,15 @@
       }
     },
     "platforms": {
-      "eyebrow": "Software",
-      "title": "Een gespecialiseerd platform voor elke verordening",
-      "description": "Elk Arvenza-product is ontworpen rond de werkelijke workflow van één verordening of norm. Het bepaalt welke data van wie en met welk bewijs wordt verzameld, op welk artikel elke regel rust en wiens goedkeuring een dossier definitief maakt",
-      "label": "Regelgevingsplatforms"
+      "eyebrow": "Platforms",
+      "title": "Een dedicated platform voor elke verordening",
+      "description": "Elk Arvenza-product is ontworpen rond de operationele realiteit van één verordening of norm: welke data van wie en met welk bewijs wordt verzameld, op welk artikel elke regel rust, en wiens goedkeuring een dossier definitief maakt.",
+      "label": "Specialistische platforms"
     },
     "workspaces": {
       "eyebrow": "Aanvullende modules",
-      "title": "Werkomgevingen die uw programma compleet maken",
-      "description": "Modules met dezelfde datadiscipline als de kernplatforms: voor inzicht in importportefeuilles, leveranciersdata en ESG-bewijs",
+      "title": "Werkruimtes die uw complianceprogramma verbreden",
+      "description": "Modules met dezelfde datadiscipline als de kernplatforms — voor inzicht in importportefeuilles, leveranciersbewijs en ESG-rapportage.",
       "label": "Aanvullende werkruimtes"
     }
   }
