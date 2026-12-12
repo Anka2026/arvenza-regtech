@@ -231,7 +231,7 @@
       "items": {
         "about": "Company",
         "legal": "Legal Notice",
-        "contact": "Request a Demo"
+        "contact": "Book a Demo"
       }
     },
     "regulations": "Regulations"
@@ -670,7 +670,7 @@
       "eyebrow": "CBAM Calculation Engine",
       "title": "From supplier data to declaration-ready CBAM evidence",
       "description": "CBAM Calculation Engine unites supplier data intake, embedded emissions calculation, methodology audit trails and evidence file preparation in one disciplined product flow.",
-      "ctaPrimary": "Request a demo",
+      "ctaPrimary": "Book a Demo",
       "ctaSecondary": "View workflow",
       "chipsAriaLabel": "Platform capabilities",
       "chips": {
@@ -969,7 +969,7 @@
     },
     "cta": {
       "title": "See how to manage CBAM preparation in one product flow",
-      "primary": "Request a demo",
+      "primary": "Book a Demo",
       "secondary": "Explore product"
     },
     "outputs": {
@@ -1082,7 +1082,7 @@
   },
   "demo": {
     "hero": {
-      "eyebrow": "Request a Demo",
+      "eyebrow": "Book a Demo",
       "title": "See CBAM Calculation Engine in the context of your workflow",
       "description": "Our team walks you through the full path — from supplier data intake to declaration-ready evidence — shaped around your organisation, operating model and regulatory priorities.",
       "bullets": {
@@ -1098,7 +1098,7 @@
         "item2": "CBAM Calculation Engine focus",
         "item3": "Expert workflow guidance"
       },
-      "ctaPrimary": "Request a demo"
+      "ctaPrimary": "Book a Demo"
     },
     "preview": {
       "coreProductBadge": "",
@@ -1279,7 +1279,7 @@
     "companyLinks": {
       "about": "Company",
       "resources": "Resources",
-      "demo": "Request a Demo",
+      "demo": "Book a Demo",
       "imprint": "Legal Notice"
     },
     "legalLinks": {
@@ -1380,7 +1380,7 @@
       "title": "CBAM Calculation Engine",
       "description": "Supplier data collection, embedded emissions calculation, methodology traceability and declaration-ready CBAM evidence in one controlled workflow.",
       "exploreCta": "Explore CBAM Calculation Engine",
-      "demoCta": "Request a Demo",
+      "demoCta": "Book a Demo",
       "screenshotAlt": "CBAM Calculation Engine dashboard"
     },
     "cta": {
@@ -1622,7 +1622,7 @@
     },
     "cta": {
       "title": "Discuss your compliance programme with our team",
-      "primary": "Request a demo",
+      "primary": "Book a Demo",
       "secondary": "Explore CBAM Calculation Engine"
     },
     "heroWorkflow": {
@@ -1676,7 +1676,7 @@
           "step2": "Collect supplier emissions data",
           "step3": "Prepare declaration-ready evidence"
         },
-        "cta": "Request a demo",
+        "cta": "Book a Demo",
         "secondaryCta": "Explore CBAM Calculation Engine",
         "title": "Steel & Aluminium",
         "regulatoryPressure": "CBAM reporting pressure on metal exports in scope",
@@ -1689,7 +1689,7 @@
           "step2": "Prepare CBAM material evidence",
           "step3": "Extend to product-data workflows"
         },
-        "cta": "Request a demo",
+        "cta": "Book a Demo",
         "secondaryCta": "Explore CBAM Calculation Engine",
         "title": "Automotive Supply Chains",
         "regulatoryPressure": "CBAM material evidence plus expanding product-data requirements",
@@ -1702,7 +1702,7 @@
           "step2": "Collect supplier packaging evidence",
           "step3": "Prepare PPWR-aligned documentation"
         },
-        "cta": "Request a demo",
+        "cta": "Book a Demo",
         "secondaryCta": "Explore PPWR module",
         "title": "Packaging & FMCG",
         "regulatoryPressure": "PPWR packaging data and supplier evidence preparation",
@@ -1715,7 +1715,7 @@
           "step2": "Organize supplier documentation",
           "step3": "Prepare passport-readiness data"
         },
-        "cta": "Request a demo",
+        "cta": "Book a Demo",
         "secondaryCta": "Explore DPP module",
         "title": "Electronics & Batteries",
         "regulatoryPressure": "Digital Product Passport and component traceability preparation",
@@ -1728,7 +1728,7 @@
           "step2": "Collect farm-level evidence",
           "step3": "Prepare diligence documentation"
         },
-        "cta": "Request a demo",
+        "cta": "Book a Demo",
         "secondaryCta": "Explore Agri-Climate module",
         "title": "Agriculture & Food",
         "regulatoryPressure": "EUDR and agricultural climate evidence expectations",
@@ -1741,7 +1741,7 @@
           "step2": "Coordinate supplier evidence intake",
           "step3": "Monitor reporting-cycle readiness"
         },
-        "cta": "Request a demo",
+        "cta": "Book a Demo",
         "secondaryCta": "Explore CBAM Calculation Engine",
         "title": "Importers & Exporters",
         "regulatoryPressure": "CBAM declaration readiness across trade flows and goods in scope",
@@ -1758,7 +1758,7 @@
           "step2": "Collect timber and component evidence",
           "step3": "Prepare passport and diligence packs"
         },
-        "cta": "Request a demo",
+        "cta": "Book a Demo",
         "secondaryCta": "Explore DPP module"
       },
       "paperPulp": {
@@ -1771,7 +1771,7 @@
           "step2": "Collect origin and content evidence",
           "step3": "Prepare PPWR and diligence packs"
         },
-        "cta": "Request a demo",
+        "cta": "Book a Demo",
         "secondaryCta": "Explore PPWR module"
       },
       "chemicals": {
@@ -1784,7 +1784,7 @@
           "step2": "Collect precursor and process emissions",
           "step3": "Lock declaration-ready evidence packs"
         },
-        "cta": "Request a demo",
+        "cta": "Book a Demo",
         "secondaryCta": "Explore CBAM Calculation Engine"
       }
     },
@@ -1917,7 +1917,7 @@
       "title": "See CBAM Calculation Engine and the full Arvenza portfolio",
       "body": "Explore CBAM Calculation Engine or request a demo to discuss how Arvenza can structure supplier evidence and regulatory workflows for your organisation.",
       "primary": "Explore CBAM Calculation Engine",
-      "secondary": "Request a Demo"
+      "secondary": "Book a Demo"
     },
     "heroChipsAriaLabel": "Company highlights",
     "heroChips": {
@@ -2440,7 +2440,7 @@
       "workflowEyebrow": "Workflow",
       "useCasesEyebrow": "Who it is for",
       "backToPlatform": "Back to platform",
-      "requestDemo": "Request a demo",
+      "requestDemo": "Book a Demo",
       "explorePlatform": "Explore platform",
       "whyEyebrow": "Context",
       "audienceEyebrow": "Who it is for",

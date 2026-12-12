@@ -231,7 +231,7 @@
       "items": {
         "about": "Bedrijf",
         "legal": "Juridische kennisgeving",
-        "contact": "Demo aanvragen"
+        "contact": "Demo plannen"
       }
     },
     "regulations": "Regelgeving"
@@ -242,7 +242,7 @@
     "getStarted": "Aan de slag",
     "contactUs": "Neem contact op",
     "explorePlatform": "Platform verkennen",
-    "requestDemo": "Demo aanvragen",
+    "requestDemo": "Demo plannen",
     "viewAll": "Alles bekijken",
     "submit": "Verzenden",
     "submitting": "Verzenden...",
@@ -675,7 +675,7 @@
       "eyebrow": "CBAM Calculation Engine",
       "title": "Van leveranciersdata tot declaratieklare CBAM-bewijslast",
       "description": "CBAM Calculation Engine brengt leveranciersdata-intake, embedded emissions berekening, methodologie audit trails en bewijsdossiervoorbereiding samen in één gedisciplineerde productflow.",
-      "ctaPrimary": "Demo aanvragen",
+      "ctaPrimary": "Demo plannen",
       "ctaSecondary": "Workflow bekijken",
       "chipsAriaLabel": "Platformcapaciteiten",
       "chips": {
@@ -974,7 +974,7 @@
     },
     "cta": {
       "title": "Ontdek hoe u CBAM-voorbereiding in één productflow beheert",
-      "primary": "Demo aanvragen",
+      "primary": "Demo plannen",
       "secondary": "Product bekijken"
     },
     "outputs": {
@@ -1086,7 +1086,7 @@
   },
   "demo": {
     "hero": {
-      "eyebrow": "Demo aanvragen",
+      "eyebrow": "Demo plannen",
       "title": "Bekijk CBAM Calculation Engine in de context van uw workflow",
       "description": "Ons team neemt u mee langs het volledige traject — van leveranciersdata tot declaratieklare bewijslast — afgestemd op uw organisatie, werkwijze en regelgevingsprioriteiten.",
       "bullets": {
@@ -1102,7 +1102,7 @@
         "item2": "Focus op CBAM Calculation Engine",
         "item3": "Expertbegeleiding bij workflows"
       },
-      "ctaPrimary": "Demo aanvragen"
+      "ctaPrimary": "Demo plannen"
     },
     "preview": {
       "coreProductBadge": "",
@@ -1153,7 +1153,7 @@
       "interestPlaceholder": "Selecteer uw primaire focus",
       "message": "Bericht",
       "messagePlaceholder": "Deel kort uw CBAM-voorbereiding, leveranciersstructuur of wat u in de demo wilt zien...",
-      "submit": "Demo aanvragen",
+      "submit": "Demo plannen",
       "successTitle": "Bedankt",
       "successMessage": "Uw demo-aanvraag is ontvangen. Ons team neemt binnenkort contact met u op.",
       "countries": {
@@ -1282,7 +1282,7 @@
     "companyLinks": {
       "about": "Bedrijf",
       "resources": "Resources",
-      "demo": "Demo aanvragen",
+      "demo": "Demo plannen",
       "imprint": "Juridische kennisgeving"
     },
     "legalLinks": {
@@ -1378,7 +1378,7 @@
       "title": "CBAM Calculation Engine",
       "description": "Leveranciersdata, berekening van ingebedde emissies, methodologische traceerbaarheid en aangifteklare CBAM-bewijsdossiers in één gecontroleerde workflow.",
       "exploreCta": "CBAM Calculation Engine bekijken",
-      "demoCta": "Demo aanvragen",
+      "demoCta": "Demo plannen",
       "screenshotAlt": "CBAM Calculation Engine dashboard"
     },
     "cta": {
@@ -1626,7 +1626,7 @@
     },
     "cta": {
       "title": "Bespreek uw complianceprogramma met ons team",
-      "primary": "Demo aanvragen",
+      "primary": "Demo plannen",
       "secondary": "CBAM Calculation Engine bekijken"
     },
     "heroWorkflow": {
@@ -1680,7 +1680,7 @@
           "step2": "Leveranciersemissiedata verzamelen",
           "step3": "Declaratieklare bewijslast voorbereiden"
         },
-        "cta": "Demo aanvragen",
+        "cta": "Demo plannen",
         "secondaryCta": "CBAM Calculation Engine bekijken",
         "title": "Staal en aluminium",
         "regulatoryPressure": "CBAM-rapportagedruk op metaalexport binnen toepassingsgebied",
@@ -1693,7 +1693,7 @@
           "step2": "CBAM-materiaalbewijs voorbereiden",
           "step3": "Uitbreiden naar productdata-workflows"
         },
-        "cta": "Demo aanvragen",
+        "cta": "Demo plannen",
         "secondaryCta": "CBAM Calculation Engine bekijken",
         "title": "Automotive toeleveringsketens",
         "regulatoryPressure": "CBAM-materiaalbewijs plus uitbreidende productdatavereisten",
@@ -1706,7 +1706,7 @@
           "step2": "Leveranciersverpakkingsbewijs verzamelen",
           "step3": "PPWR-conforme documentatie voorbereiden"
         },
-        "cta": "Demo aanvragen",
+        "cta": "Demo plannen",
         "secondaryCta": "PPWR-module bekijken",
         "title": "Verpakkingen en FMCG",
         "regulatoryPressure": "PPWR-verpakkingsdata en leveranciersbewijsvoorbereiding",
@@ -1719,7 +1719,7 @@
           "step2": "Leveranciersdocumentatie organiseren",
           "step3": "Paspoort-readiness-data voorbereiden"
         },
-        "cta": "Demo aanvragen",
+        "cta": "Demo plannen",
         "secondaryCta": "DPP-module bekijken",
         "title": "Elektronica en batterijen",
         "regulatoryPressure": "Digital Product Passport- en componenttraceerbaarheidsvoorbereiding",
@@ -1732,7 +1732,7 @@
           "step2": "Bewijs op bedrijfsniveau verzamelen",
           "step3": "Diligencedocumentatie voorbereiden"
         },
-        "cta": "Demo aanvragen",
+        "cta": "Demo plannen",
         "secondaryCta": "Agri-Climate-module bekijken",
         "title": "Landbouw en voeding",
         "regulatoryPressure": "EUDR- en agrarisch klimaatbewijsverwachtingen",
@@ -1745,7 +1745,7 @@
           "step2": "Leveranciersbewijs-intake coördineren",
           "step3": "Rapportagecyclusgereedheid monitoren"
         },
-        "cta": "Demo aanvragen",
+        "cta": "Demo plannen",
         "secondaryCta": "CBAM Calculation Engine bekijken",
         "title": "Importeurs en exporteurs",
         "regulatoryPressure": "CBAM-aangiftegereedheid over handelsstromen en goederen binnen toepassingsgebied",
@@ -1762,7 +1762,7 @@
           "step2": "Hout- en componentenbewijs verzamelen",
           "step3": "Paspoort- en due-diligencepakketten voorbereiden"
         },
-        "cta": "Demo aanvragen",
+        "cta": "Demo plannen",
         "secondaryCta": "DPP-module bekijken"
       },
       "paperPulp": {
@@ -1775,7 +1775,7 @@
           "step2": "Herkomst- en inhoudsbewijs verzamelen",
           "step3": "PPWR- en due-diligencepakketten voorbereiden"
         },
-        "cta": "Demo aanvragen",
+        "cta": "Demo plannen",
         "secondaryCta": "PPWR-module bekijken"
       },
       "chemicals": {
@@ -1788,7 +1788,7 @@
           "step2": "Precursor- en procesemissies verzamelen",
           "step3": "Aangifteklare bewijsdossiers vastzetten"
         },
-        "cta": "Demo aanvragen",
+        "cta": "Demo plannen",
         "secondaryCta": "CBAM Calculation Engine bekijken"
       }
     },
@@ -1798,7 +1798,7 @@
     },
     "cta": {
       "title": "Ontdek hoe Arvenza past bij uw sectorworkflow",
-      "primary": "Demo aanvragen",
+      "primary": "Demo plannen",
       "secondary": "CBAM Calculation Engine bekijken"
     },
     "heroChipsAriaLabel": "Sectorhoogtepunten",
@@ -1919,7 +1919,7 @@
       "title": "Bekijk CBAM Calculation Engine en het volledige Arvenza-portfolio",
       "body": "Bekijk CBAM Calculation Engine of vraag een demo aan om te bespreken hoe Arvenza leveranciersbewijs en regelgevingsworkflows voor uw organisatie kan structureren.",
       "primary": "CBAM Calculation Engine bekijken",
-      "secondary": "Demo aanvragen"
+      "secondary": "Demo plannen"
     },
     "whyArvenzaNow": {
       "title": "Waarom Arvenza, waarom nu",
@@ -2452,7 +2452,7 @@
       "workflowEyebrow": "Workflow",
       "useCasesEyebrow": "Voor wie",
       "backToPlatform": "Terug naar platform",
-      "requestDemo": "Demo aanvragen",
+      "requestDemo": "Demo plannen",
       "explorePlatform": "Platform verkennen",
       "whyEyebrow": "Context",
       "audienceEyebrow": "Voor wie",

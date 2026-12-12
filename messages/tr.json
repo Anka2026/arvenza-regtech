@@ -236,7 +236,7 @@
       "items": {
         "about": "Kurumsal",
         "legal": "Yasal Bildirim",
-        "contact": "Demo Talep Et"
+        "contact": "Demo Planla"
       }
     },
     "regulations": "Regülasyonlar"
@@ -247,7 +247,7 @@
     "getStarted": "Platformu İnceleyin",
     "contactUs": "Bize Ulaşın",
     "explorePlatform": "Platformu Keşfedin",
-    "requestDemo": "Demo Talep Et",
+    "requestDemo": "Demo Planla",
     "viewAll": "Tümünü gör",
     "submit": "Gönder",
     "submitting": "Gönderiliyor...",
@@ -675,7 +675,7 @@
       "eyebrow": "CBAM Calculation Engine",
       "title": "Tedarikçi verisinden beyana hazır SKDM kanıtına",
       "description": "CBAM Calculation Engine; tedarikçi veri girişi, gömülü emisyon hesabı, metodoloji iz kaydı ve kanıt dosyası hazırlığını tek disiplinli ürün akışında birleştirir.",
-      "ctaPrimary": "Demo planlayın",
+      "ctaPrimary": "Demo Planla",
       "ctaSecondary": "İş akışını inceleyin",
       "chipsAriaLabel": "Platform yetenekleri",
       "chips": {
@@ -974,7 +974,7 @@
     },
     "cta": {
       "title": "CBAM hazırlığını tek ürün akışında nasıl yöneteceğinizi görün",
-      "primary": "Demo planlayın",
+      "primary": "Demo Planla",
       "secondary": "Ürünü inceleyin"
     },
     "outputs": {
@@ -1087,7 +1087,7 @@
   },
   "demo": {
     "hero": {
-      "eyebrow": "Demo Talep Et",
+      "eyebrow": "Demo Planla",
       "title": "CBAM Calculation Engine’i kendi iş akışınız bağlamında görün",
       "description": "Ekibimiz, tedarikçi verisinden beyana hazır kanıta uzanan dijital yolu kurumunuza, çalışma modelinize ve regülasyon önceliklerinize göre şekillendirilmiş bir demo üzerinden sunar.",
       "bullets": {
@@ -1103,7 +1103,7 @@
         "item2": "CBAM Calculation Engine odağı",
         "item3": "Uzman iş akışı rehberliği"
       },
-      "ctaPrimary": "Demo talep edin"
+      "ctaPrimary": "Demo Planla"
     },
     "preview": {
       "coreProductBadge": "",
@@ -1155,7 +1155,7 @@
       "interestPlaceholder": "Öncelikli konuyu seçin",
       "message": "Mesaj",
       "messagePlaceholder": "Mevcut CBAM hazırlığınız, tedarikçi yapınız veya demo beklentinizi kısaca paylaşın...",
-      "submit": "Demo Talep Et",
+      "submit": "Demo Planla",
       "successTitle": "Teşekkürler",
       "successMessage": "Demo talebiniz alındı. Ekibimiz kısa süre içinde sizinle iletişime geçecek.",
       "countries": {
@@ -1253,7 +1253,7 @@
     "cta": {
       "title": "CBAM hazırlığını ürün odaklı bir iş akışında nasıl yöneteceğinizi görün",
       "description": "Demo ile iş akışınızı Arvenza üzerinde birlikte kurgulayın — tedarikçi verisinden beyana hazır kanıta.",
-      "primary": "Demo Talep Et"
+      "primary": "Demo Planla"
     },
     "contactPanel": {
       "title": "Dogrudan iletisim",
@@ -1284,7 +1284,7 @@
     "companyLinks": {
       "about": "Kurumsal",
       "resources": "Kaynaklar",
-      "demo": "Demo Talep Et",
+      "demo": "Demo Planla",
       "imprint": "Yasal Bildirim"
     },
     "legalLinks": {
@@ -1312,9 +1312,9 @@
     "contactNote": "Arvenza iletişimleri şu anda Anka Sustainability B.V. üzerinden yürütülmektedir.",
     "legalNote": "Arvenza RegTech, Hollanda merkezli Anka Sustainability B.V. tarafından işletilen bir ürün markasıdır. KvK: 99787784.",
     "copyright": "© {year} Anka Sustainability B.V. Tüm hakları saklıdır.",
-    "getStarted": "Demo Planlayın",
+    "getStarted": "Demo Planla",
     "ctaBand": {
-      "kicker": "Demo Planlayın",
+      "kicker": "Demo Planla",
       "title": "CBAM Calculation Engine iş akışınızı bağlamında görün"
     },
     "operatorLine": "Anka Sustainability B.V. tarafından işletilir"
@@ -1380,7 +1380,7 @@
       "title": "CBAM Calculation Engine",
       "description": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt dosyası tek kontrollü iş akışında.",
       "exploreCta": "CBAM Calculation Engine'i İncele",
-      "demoCta": "Demo Talep Et",
+      "demoCta": "Demo Planla",
       "screenshotAlt": "CBAM Calculation Engine panosu"
     },
     "cta": {
@@ -1628,7 +1628,7 @@
     },
     "cta": {
       "title": "Uyum programınızı ekibimizle görüşün",
-      "primary": "Demo talep edin",
+      "primary": "Demo Planla",
       "secondary": "CBAM Calculation Engine’i inceleyin"
     },
     "heroWorkflow": {
@@ -1682,7 +1682,7 @@
           "step2": "Tedarikçi emisyon verisi topla",
           "step3": "Beyana hazır kanıt dosyası hazırla"
         },
-        "cta": "Demo talep edin",
+        "cta": "Demo Planla",
         "secondaryCta": "CBAM Calculation Engine'i inceleyin",
         "title": "Çelik ve Alüminyum",
         "regulatoryPressure": "CBAM kapsamındaki metal ihracatında raporlama baskısı",
@@ -1695,7 +1695,7 @@
           "step2": "CBAM malzeme kanıtı hazırla",
           "step3": "Ürün verisi iş akışlarına genişlet"
         },
-        "cta": "Demo talep edin",
+        "cta": "Demo Planla",
         "secondaryCta": "CBAM Calculation Engine'i inceleyin",
         "title": "Otomotiv Tedarik Zincirleri",
         "regulatoryPressure": "CBAM malzeme kanıtı ve genişleyen ürün verisi gereklilikleri",
@@ -1708,7 +1708,7 @@
           "step2": "Tedarikçi ambalaj kanıtı topla",
           "step3": "PPWR uyumlu dokümantasyon hazırla"
         },
-        "cta": "Demo talep edin",
+        "cta": "Demo Planla",
         "secondaryCta": "PPWR modülünü inceleyin",
         "title": "Ambalaj ve FMCG",
         "regulatoryPressure": "PPWR ambalaj verisi ve tedarikçi kanıtı hazırlığı",
@@ -1721,7 +1721,7 @@
           "step2": "Tedarikçi dokümantasyonunu organize et",
           "step3": "Pasaport hazırlık verisini oluştur"
         },
-        "cta": "Demo talep edin",
+        "cta": "Demo Planla",
         "secondaryCta": "DPP modülünü inceleyin",
         "title": "Elektronik ve Bataryalar",
         "regulatoryPressure": "Digital Product Passport ve bileşen izlenebilirliği hazırlığı",
@@ -1734,7 +1734,7 @@
           "step2": "Çiftlik düzeyi kanıt topla",
           "step3": "Due diligence dokümantasyonu hazırla"
         },
-        "cta": "Demo talep edin",
+        "cta": "Demo Planla",
         "secondaryCta": "Agri-Climate modülünü inceleyin",
         "title": "Tarım ve Gıda",
         "regulatoryPressure": "EUDR ve tarımsal iklim kanıt beklentileri",
@@ -1747,7 +1747,7 @@
           "step2": "Tedarikçi kanıt girişini koordine et",
           "step3": "Raporlama dönemi hazırlığını izle"
         },
-        "cta": "Demo talep edin",
+        "cta": "Demo Planla",
         "secondaryCta": "CBAM Calculation Engine'i inceleyin",
         "title": "İthalatçılar ve İhracatçılar",
         "regulatoryPressure": "Ticaret akışları ve CBAM kapsamındaki mallarda beyan hazırlığı",
@@ -1764,7 +1764,7 @@
           "step2": "Ahşap ve bileşen tedarikçi kanıtını topla",
           "step3": "Pasaport ve due diligence paketini hazırla"
         },
-        "cta": "Demo talep edin",
+        "cta": "Demo Planla",
         "secondaryCta": "DPP modülünü inceleyin"
       },
       "paperPulp": {
@@ -1777,7 +1777,7 @@
           "step2": "Tedarikçi köken ve içerik kanıtını topla",
           "step3": "PPWR ve due diligence paketini hazırla"
         },
-        "cta": "Demo talep edin",
+        "cta": "Demo Planla",
         "secondaryCta": "PPWR modülünü inceleyin"
       },
       "chemicals": {
@@ -1790,7 +1790,7 @@
           "step2": "Öncül ve proses emisyon verisini topla",
           "step3": "Beyana hazır kanıt dosyasını kilitle"
         },
-        "cta": "Demo talep edin",
+        "cta": "Demo Planla",
         "secondaryCta": "CBAM Calculation Engine'i inceleyin"
       }
     },
@@ -1800,7 +1800,7 @@
     },
     "cta": {
       "title": "Arvenza'nın sektörünüze nasıl uyduğunu görün",
-      "primary": "Demo Talep Et",
+      "primary": "Demo Planla",
       "secondary": "CBAM Calculation Engine'i İncele"
     },
     "heroChipsAriaLabel": "Sektör öne çıkanları",
@@ -1921,7 +1921,7 @@
       "title": "CBAM Calculation Engine'i ve tüm Arvenza portföyünü görün",
       "body": "CBAM Calculation Engine'i inceleyin veya Arvenza'nın tedarikçi kanıtı ve regülasyon iş akışlarını kurumunuzun ihtiyaçlarına göre nasıl yapılandırabileceğini görüşmek için demo talep edin.",
       "primary": "CBAM Calculation Engine'i İncele",
-      "secondary": "Demo Talep Et"
+      "secondary": "Demo Planla"
     },
     "whyArvenzaNow": {
       "title": "Neden Arvenza, neden şimdi",
@@ -2454,7 +2454,7 @@
       "workflowEyebrow": "İş akışı",
       "useCasesEyebrow": "Kimler için",
       "backToPlatform": "Platforma dön",
-      "requestDemo": "Demo talep edin",
+      "requestDemo": "Demo Planla",
       "explorePlatform": "Platformu keşfedin",
       "whyEyebrow": "Bağlam",
       "audienceEyebrow": "Kimler için",
