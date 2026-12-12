@@ -2,7 +2,7 @@
   "metadata": {
     "home": {
       "title": "Arvenza RegTech | CBAM Calculation Engine and EU Sustainability Compliance Platform",
-      "description": "Arvenza RegTech delivers CBAM Calculation Engine for exporters. Collect supplier data, calculate embedded emissions, and prepare declaration-ready, audit-ready CBAM evidence in one structured workflow."
+      "description": "Arvenza RegTech helps EU importers, authorised CBAM declarants and their non-EU suppliers collect emissions data, calculate embedded emissions and prepare audit-ready CBAM evidence in one structured workflow."
     },
     "platform": {
       "title": "Arvenza RegTech Platform | Modular EU Sustainability Compliance Architecture",
@@ -43,19 +43,19 @@
       },
       "ppwr": {
         "title": "Arvenza PPWR and Packaging Compliance Platform | PPWR · (EU) 2025/40",
-        "description": "Manages supplier declarations, substance restrictions, the Technical File and the EU Declaration of Conformity per packaging configuration in one revision-controlled workspace"
+        "description": "Manages supplier declarations, substance restrictions, the Technical File and the EU Declaration of Conformity per packaging configuration in one revision-controlled workspace."
       },
       "agriClimate": {
         "title": "Arvenza Agri-Climate Platform | Land Sector · Agri-Climate",
-        "description": "Supplier data, parcel and LMU traceability, land-sector inventory, funding readiness and double-counting-guarded credit allocation for agrifood companies and value chains"
+        "description": "Supplier data, parcel and LMU traceability, land-sector inventory, funding readiness and double-counting-guarded credit allocation for agrifood companies and value chains."
       },
       "eudr": {
         "title": "Arvenza EUDR Due Diligence and Traceability Platform | EUDR · (EU) 2023/1115",
-        "description": "Manages EUDR due diligence—from geolocation of places of production to lots and shipments—with mass balance, screening indicators and a hash-chained audit trail"
+        "description": "Manages EUDR due diligence—from geolocation of places of production to lots and shipments—with mass balance, screening indicators and a hash-chained audit trail."
       },
       "dpp": {
         "title": "Arvenza Digital Product Passport Platform | Battery Regulation · ESPR",
-        "description": "Prepares digital product passports for the Battery Regulation and ESPR with access classes, four-eyes approval and version snapshots, and publishes them via QR"
+        "description": "Prepares digital product passports for the Battery Regulation and ESPR with access classes, four-eyes approval and version snapshots, and publishes them via QR."
       },
       "supplierEvidence": {
         "title": "Supplier Evidence Workflow | Arvenza",
@@ -66,16 +66,16 @@
         "description": "ESG evidence coordination, reporting inputs and documentation traceability workspace."
       },
       "waterEfficiency": {
-        "title": "Aquatrack | Water Efficiency",
-        "description": "A water efficiency compliance centre for industrial facilities in Türkiye: NACE-based obligations, meter hierarchy, the 5-step system and a certificate readiness score"
+        "title": "Arvenza Aquatrack | Water Efficiency Compliance",
+        "description": "A water efficiency compliance centre for industrial facilities in Türkiye: NACE-based obligations, meter hierarchy, the 5-step system and a certificate readiness score."
       },
       "cbamAtlas": {
         "title": "Arvenza CBAM Atlas | CBAM · Default Values",
-        "description": "Single and bulk CBAM embedded emissions calculation for importers using EU default values: 570+ CN codes, Methods A and B, 2026–2030 period bands"
+        "description": "Single and bulk CBAM embedded emissions calculation for importers using EU default values: 570+ CN codes, Methods A and B, 2026–2030 period bands."
       },
       "lumen": {
         "title": "Arvenza Lumen | ISO 14064-1 · ISO 14046 · THE Impact",
-        "description": "A sustainability and quality platform for universities that brings carbon and water footprints, SDG evidence, strategic plan tracking and the self-assessment report together"
+        "description": "A sustainability and quality platform for universities that brings carbon and water footprints, SDG evidence, strategic plan tracking and the self-assessment report together."
       }
     },
     "solutions": {
@@ -91,7 +91,7 @@
       "description": "Learn how Arvenza RegTech, operated by Anka Sustainability B.V. in the Netherlands, structures supplier evidence, CBAM calculation and EU sustainability compliance workflows."
     },
     "regulationsCbam": {
-      "title": "CBAM / SKDM Guide | Supplier Data and Embedded Emissions Calculation",
+      "title": "CBAM Guide | Supplier Data and Embedded Emissions Calculation",
       "description": "How CBAM preparation requires supplier data, traceable embedded emissions calculation, and declaration-ready evidence."
     },
     "legalPrivacy": {
@@ -113,6 +113,10 @@
     "legalAccessibility": {
       "title": "Accessibility Statement | Arvenza RegTech",
       "description": "Accessibility statement for the Arvenza RegTech website."
+    },
+    "trust": {
+      "title": "Trust Center | Arvenza RegTech",
+      "description": "Arvenza's infrastructure, access controls, audit trail, data protection approach and legal identity."
     }
   },
   "nav": {
@@ -148,7 +152,7 @@
           "title": "CBAM Compliance Console"
         },
         "ppwr": {
-          "title": "PPWR / Packaging Compliance"
+          "title": "PPWR Packaging Compliance"
         },
         "agriClimate": {
           "title": "Agri-Climate Platform"
@@ -193,10 +197,10 @@
       "areas": {
         "cbam": "CBAM Calculation Engine",
         "cbamComplianceConsole": "CBAM Compliance Console",
-        "ppwr": "PPWR / Packaging Compliance",
+        "ppwr": "PPWR Packaging Compliance",
         "agriClimate": "Agri-Climate Platform",
-        "eudr": "EUDR Due Diligence & Traceability",
-        "dpp": "Digital Product Passport Platform",
+        "eudr": "EUDR Due Diligence",
+        "dpp": "Digital Product Passport",
         "supplierEvidence": "Supplier Data Collection & Evidence Workflow",
         "esgReporting": "ESG Evidence & Reporting Workspace",
         "waterEfficiency": "Aquatrack",
@@ -223,15 +227,15 @@
         "guides": "Guides",
         "cbamChecklist": "CBAM Checklist",
         "cbamCnScopeChecker": "CN Scope Checker",
-        "moreComingSoon": "More resources coming soon",
         "updates": "Updates"
       }
     },
     "companyMenu": {
       "items": {
-        "about": "Company",
+        "about": "About us",
         "legal": "Legal Notice",
-        "contact": "Book a Demo"
+        "contact": "Book a Demo",
+        "trust": "Trust Center"
       }
     },
     "regulations": "Regulations"
@@ -242,7 +246,7 @@
     "getStarted": "Get started",
     "contactUs": "Contact Us",
     "explorePlatform": "Explore Platform",
-    "requestDemo": "Request Demo",
+    "requestDemo": "Book a Demo",
     "viewAll": "View all",
     "submit": "Submit",
     "submitting": "Submitting...",
@@ -262,7 +266,7 @@
       "eyebrow": "Arvenza RegTech",
       "platformTagline": "EU Sustainability Compliance Platform",
       "title": "From supplier data to\ndeclaration-ready CBAM calculations",
-      "description": "Arvenza helps exporters collect supplier emission data, calculate embedded emissions and prepare audit-ready CBAM evidence — within a single structured workflow.",
+      "description": "Arvenza helps EU importers, authorised CBAM declarants and their non-EU suppliers collect emissions data, calculate embedded emissions and prepare audit-ready CBAM evidence — in one structured workflow.",
       "ctaPrimary": "Book a Demo",
       "ctaSecondary": "Explore CBAM Calculation Engine",
       "platformVision": "Arvenza RegTech is built on the EU Sustainability Compliance Platform vision — covering CBAM, PPWR, EUDR, Digital Product Passport and supplier evidence workflows.",
@@ -286,13 +290,6 @@
           "description": "Repeatable quarterly preparation without ad-hoc drift"
         }
       },
-      "trustAriaLabel": "Platform capabilities",
-      "trust": {
-        "item1": "Supplier data collection",
-        "item2": "Embedded emissions calculation",
-        "item3": "Audit-ready evidence",
-        "item4": "Declaration-ready output"
-      },
       "screenshotAlt": "CBAM Calculation Engine dashboard",
       "floatCards": {
         "supplier": {
@@ -311,20 +308,20 @@
     },
     "problem": {
       "eyebrow": "Operational challenge",
-      "title": "CBAM preparation should not fall apart before the declaration",
-      "description": "When supplier data, calculation methodology and evidence files live in different places, the same operational crisis restarts every quarter.",
+      "title": "CBAM data should not get lost between importer and supplier",
+      "description": "The EU importer needs actual emissions data, but that data originates with the producer outside the EU. Without a structured flow between the two, the same problems return every period.",
       "items": {
         "item1": {
-          "title": "Supplier data stays trapped in email and Excel",
-          "description": "Collecting data takes weeks; formats are inconsistent and gaps are spotted too late."
+          "title": "The importer asks for data, the supplier sends a spreadsheet",
+          "description": "Every customer asks for a different template, so suppliers prepare the same data again and again in different formats."
         },
         "item2": {
-          "title": "CBAM calculations require methodology and traceability",
-          "description": "Direct/indirect split, electricity footprint, assumptions and default value comparisons increase error risk when tracked manually."
+          "title": "Without actual data, default values apply",
+          "description": "If supplier-specific data does not arrive in time, EU default values are used — which can increase CBAM costs."
         },
         "item3": {
-          "title": "When declaration time arrives, the evidence crisis begins",
-          "description": "Supporting documents, supplier declarations and calculation notes are not ready in one file — so the process compresses into the final days."
+          "title": "The verifier asks where every figure comes from",
+          "description": "If you cannot show which data, assumption and approval a result rests on, the process is squeezed into the final days."
         }
       }
     },
@@ -338,7 +335,7 @@
     "platformRoadmap": {
       "eyebrow": "Arvenza platforms",
       "title": "Specialist platforms engineered for regulations and standards",
-      "description": "From CBAM embedded emissions to PPWR packaging compliance, from EUDR due diligence to digital product passports, from agricultural climate programmes to campus sustainability and water efficiency—Arvenza brings the data, evidence and approval trail each regulation and standard demands into one workspace",
+      "description": "From CBAM embedded emissions to PPWR packaging compliance, from EUDR due diligence to digital product passports, from agricultural climate programmes to campus sustainability and water efficiency—Arvenza brings the data, evidence and approval trail each regulation and standard demands into one workspace.",
       "maturityLegendAriaLabel": "",
       "coreProductLabel": "",
       "coreProductTitle": "CBAM Calculation Engine",
@@ -348,23 +345,23 @@
       "items": {
         "cbamComplianceConsole": {
           "title": "CBAM Compliance Console",
-          "description": "Evidence status, supplier follow-up and reporting-period readiness in one control layer."
+          "description": "Evidence status, supplier follow-up and period readiness on one screen."
         },
         "ppwr": {
-          "title": "PPWR / Packaging Compliance",
-          "description": "Manages supplier declarations, substance restrictions, the Technical File and the EU Declaration of Conformity per packaging configuration in one revision-controlled workspace"
+          "title": "PPWR Packaging Compliance",
+          "description": "Technical File and EU Declaration of Conformity per packaging configuration."
         },
         "agriClimate": {
           "title": "Agri-Climate Platform",
-          "description": "Supplier data, parcel and LMU traceability, land-sector inventory, funding readiness and double-counting-guarded credit allocation for agrifood companies and value chains"
+          "description": "Parcel and LMU traceability, land-sector inventory and funding readiness."
         },
         "eudr": {
           "title": "EUDR Due Diligence",
-          "description": "Manages EUDR due diligence—from geolocation of places of production to lots and shipments—with mass balance, screening indicators and a hash-chained audit trail"
+          "description": "Mass-balanced traceability from plot to shipment, with DDS drafts."
         },
         "dpp": {
           "title": "Digital Product Passport",
-          "description": "Prepares digital product passports for the Battery Regulation and ESPR with access classes, four-eyes approval and version snapshots, and publishes them via QR"
+          "description": "Battery and ESPR passports with access classes and four-eyes approval."
         },
         "esgReporting": {
           "title": "ESG Evidence & Reporting Workspace",
@@ -372,15 +369,15 @@
         },
         "cbamAtlas": {
           "title": "CBAM Atlas",
-          "description": "Single and bulk CBAM embedded emissions calculation for importers using EU default values: 570+ CN codes, Methods A and B, 2026–2030 period bands"
+          "description": "Single and bulk embedded emissions calculation with EU default values."
         },
         "lumen": {
           "title": "Lumen",
-          "description": "A sustainability and quality platform for universities that brings carbon and water footprints, SDG evidence, strategic plan tracking and the self-assessment report together"
+          "description": "Carbon, water, SDG evidence and self-assessment reporting for universities."
         },
         "waterEfficiency": {
           "title": "Aquatrack",
-          "description": "A water efficiency compliance centre for industrial facilities in Türkiye: NACE-based obligations, meter hierarchy, the 5-step system and a certificate readiness score"
+          "description": "Water efficiency compliance from meter to certificate for facilities in Türkiye."
         },
         "supplierEvidence": {
           "title": "Supplier Evidence Workflow",
@@ -392,9 +389,9 @@
       "workspacesLabel": "Operational modules"
     },
     "journey": {
-      "eyebrow": "CBAM Customer Journey",
-      "title": "Assess → Collect → Calculate → Evidence → Report → Monitor",
-      "description": "CBAM Calculation Engine turns CBAM preparation into one structured customer journey.",
+      "eyebrow": "CBAM workflow",
+      "title": "CBAM readiness in six steps",
+      "description": "CBAM Calculation Engine breaks preparation into six clear steps, from scope to continuous tracking.",
       "capabilityLabel": "Platform capability",
       "steps": {
         "assess": {
@@ -433,7 +430,8 @@
           "outcome": "Track missing suppliers, low-quality data, upcoming periods and action lists.",
           "capability": "Compliance dashboard, gap tracker, deadline alerts, supplier status overview"
         }
-      }
+      },
+      "detailCta": "See each step in detail"
     },
     "supplierPortal": {
       "eyebrow": "Supplier Data Collection",
@@ -537,7 +535,6 @@
       "eyebrow": "Trust & Expertise",
       "title": "Built on regulatory implementation expertise",
       "description": "Arvenza RegTech is developed around practical implementation patterns observed in CBAM, LCA, EPD, supplier evidence and EU sustainability advisory workflows. The product focuses on turning repeated regulatory tasks into structured, traceable digital workflows.",
-      "legalNote": "Arvenza RegTech is a product brand operated by Anka Sustainability B.V. KvK: 99787784.",
       "cards": {
         "cbamLogic": {
           "title": "CBAM implementation logic",
@@ -669,16 +666,9 @@
     "hero": {
       "eyebrow": "CBAM Calculation Engine",
       "title": "From supplier data to declaration-ready CBAM evidence",
-      "description": "CBAM Calculation Engine unites supplier data intake, embedded emissions calculation, methodology audit trails and evidence file preparation in one disciplined product flow.",
+      "description": "CBAM Calculation Engine brings supplier data intake, embedded emissions calculation, methodology traceability and evidence preparation into one flow — for EU importers, authorised CBAM declarants and their non-EU suppliers.",
       "ctaPrimary": "Book a Demo",
       "ctaSecondary": "View workflow",
-      "chipsAriaLabel": "Platform capabilities",
-      "chips": {
-        "item1": "Supplier data collection",
-        "item2": "Embedded emissions calculation",
-        "item3": "Methodology traceability",
-        "item4": "Declaration-ready evidence"
-      },
       "trustBulletsAriaLabel": "Capabilities",
       "trustBullets": {
         "item1": "Supplier data collection",
@@ -708,7 +698,7 @@
     },
     "workflow": {
       "eyebrow": "CBAM workflow",
-      "title": "A six-step CBAM workflow under control",
+      "title": "CBAM readiness in six steps",
       "description": "From scope assessment to continuous tracking, the full preparation path is structured around how teams actually work.",
       "platformLabel": "Product capability",
       "steps": {
@@ -846,6 +836,43 @@
         "item3": "Electricity footprint and emission factor management",
         "item4": "Default value comparison with assumption documentation",
         "item5": "Methodology audit trail for every calculation step"
+      },
+      "ui": {
+        "title": "Calculation trace",
+        "badge": "Methodology record",
+        "footer": "Every result traces back to its inputs and methodology note.",
+        "rows": {
+          "item1": {
+            "label": "Direct emissions",
+            "status": "Verified",
+            "source": "Source: installation activity data",
+            "state": "done"
+          },
+          "item2": {
+            "label": "Indirect emissions (electricity)",
+            "status": "Verified",
+            "source": "Source: electricity consumption and emission factor",
+            "state": "done"
+          },
+          "item3": {
+            "label": "Precursor materials",
+            "status": "In review",
+            "source": "Source: precursor supplier declarations",
+            "state": "pending"
+          },
+          "item4": {
+            "label": "Default value comparison",
+            "status": "Documented",
+            "source": "Source: EU default values and assumption note",
+            "state": "done"
+          },
+          "item5": {
+            "label": "Snapshot",
+            "status": "Locked",
+            "source": "Period result stored as a version",
+            "state": "done"
+          }
+        }
       }
     },
     "evidence": {
@@ -936,13 +963,15 @@
     },
     "audience": {
       "eyebrow": "Who it is for",
-      "title": "For teams carrying operational CBAM load",
-      "description": "From exporters to supplier operations — structured workflows for teams that need declaration-ready preparation.",
+      "title": "For teams on both sides of CBAM data",
+      "description": "From EU importers to producers outside the EU — one workflow for both sides of CBAM data.",
       "items": {
-        "item1": "Manufacturers exporting CBAM-covered goods to the EU",
-        "item2": "Teams responsible for supplier emission data collection",
-        "item3": "Organizations preparing recurring CBAM reporting cycles",
-        "item4": "Suppliers required to submit data to EU importers"
+        "item1": "EU importers and authorised CBAM declarants importing CBAM goods",
+        "item2": "Indirect customs representatives preparing declarations for their clients",
+        "item3": "Manufacturers exporting CBAM-covered goods to the EU",
+        "item4": "Non-EU suppliers that must provide emissions data to their EU buyers",
+        "item5": "Teams responsible for collecting supplier emissions data",
+        "item6": "Organisations preparing recurring CBAM reporting cycles"
       }
     },
     "faq": {
@@ -992,8 +1021,8 @@
       }
     },
     "architecture": {
-      "title": "How this product sits in the portfolio",
-      "description": "CBAM Calculation Engine spans the calculation and methodology layer, connecting supplier evidence to documentation outputs.",
+      "title": "How it works with other modules",
+      "description": "CBAM Calculation Engine connects supplier data and evidence to the calculation. A portfolio that starts with default values in CBAM Atlas moves into detailed calculation in the Engine once supplier-specific data arrives, while CBAM Compliance Console coordinates the Engine's supplier and evidence status for period preparation.",
       "layerKey": "calculationMethodology",
       "dataStructured": "CN scope, supplier inputs, installation records and reporting-period context",
       "evidenceManaged": "Supplier declarations, supporting documents, methodology notes and quality flags",
@@ -1149,7 +1178,7 @@
       "interestPlaceholder": "Select your primary focus",
       "message": "Message",
       "messagePlaceholder": "Briefly share your CBAM readiness, supplier setup, or what you want to see in the demo...",
-      "submit": "Request Demo",
+      "submit": "Book a Demo",
       "successTitle": "Thank you",
       "successMessage": "Your demo request has been received. Our team will be in touch shortly.",
       "countries": {
@@ -1165,7 +1194,7 @@
         "other": "Other"
       },
       "interests": {
-        "cbam": "CBAM / SKDM",
+        "cbam": "CBAM",
         "ppwr": "PPWR",
         "eudr": "EUDR",
         "dpp": "Digital Product Passport",
@@ -1256,7 +1285,6 @@
   },
   "footer": {
     "tagline": "EU Sustainability Compliance Platform",
-    "getStarted": "Get started",
     "brandDescription": "Structure the path from supplier data to declaration-ready CBAM evidence with CBAM Calculation Engine — in one disciplined digital workflow.",
     "columns": {
       "platform": "Platform",
@@ -1271,16 +1299,17 @@
       "industries": "Industries"
     },
     "regulationLinks": {
-      "cbam": "CBAM / SKDM",
+      "cbam": "CBAM",
       "ppwr": "PPWR",
       "eudr": "EUDR",
       "dpp": "DPP / ESPR"
     },
     "companyLinks": {
-      "about": "Company",
+      "about": "About us",
       "resources": "Resources",
       "demo": "Book a Demo",
-      "imprint": "Legal Notice"
+      "imprint": "Legal Notice",
+      "trust": "Trust Center"
     },
     "legalLinks": {
       "privacy": "Privacy Policy",
@@ -1292,26 +1321,17 @@
     "offices": {
       "title": "Offices",
       "netherlands": {
-        "label": "Netherlands Office",
+        "label": "Utrecht · Headquarters",
         "address": "Newtonlaan 115, 3584 BH Utrecht, Netherlands"
       },
       "turkey": {
-        "label": "Türkiye Office",
+        "label": "Istanbul Office",
         "address": "Atakent Mah. / Mithatpaşa Cad.\nÇağla Plaza No: 116 İç Kapı No: 18\nÜmraniye / İstanbul / Türkiye"
-      },
-      "digital": {
-        "label": "Digital Solution Center",
-        "address": "Üniversite Mah. / Sarıgül Sk. No: 35/1\nAvcılar / İstanbul / Türkiye"
       }
     },
-    "contactNote": "Arvenza communications are currently handled by Anka Sustainability B.V.",
-    "legalNote": "Arvenza RegTech is a product brand operated by Anka Sustainability B.V., the Netherlands. KvK: 99787784.",
-    "copyright": "© {year} Anka Sustainability B.V. All rights reserved.",
-    "ctaBand": {
-      "kicker": "Get started",
-      "title": "See CBAM Calculation Engine in your workflow context"
-    },
-    "operatorLine": "Operated by Anka Sustainability B.V."
+    "contactNote": "Arvenza communications are handled by Anka Sustainability B.V.",
+    "legalNote": "Arvenza RegTech is a product of Anka Sustainability B.V. (KvK 99787784, Utrecht).",
+    "copyright": "© {year} Anka Sustainability B.V. All rights reserved."
   },
   "language": {
     "en": "English",
@@ -1410,10 +1430,10 @@
     },
     "solutions": {
       "cbamWorkflows": {
-        "title": "CBAM Compliance Workflows",
+        "title": "CBAM Calculation Engine",
         "poweredBy": "Powered by CBAM Calculation Engine",
-        "problem": "Quarterly CBAM preparation requires supplier-level embedded emissions data, installation information, methodology traceability and evidence quality checks that many teams still manage through fragmented spreadsheets and email threads",
-        "approach": "CBAM Calculation Engine structures supplier data collection, embedded emissions calculation, methodology notes and declaration-ready evidence into one controlled workflow",
+        "problem": "Quarterly CBAM preparation requires supplier-level embedded emissions data, installation information, methodology traceability and evidence quality checks that many teams still manage through fragmented spreadsheets and email threads.",
+        "approach": "CBAM Calculation Engine structures supplier data collection, embedded emissions calculation, methodology notes and declaration-ready evidence into one controlled workflow.",
         "capability": "CBAM Calculation Engine",
         "workflowSteps": {
           "step1": "Scope products",
@@ -1431,8 +1451,8 @@
       },
       "cbamConsole": {
         "title": "CBAM Compliance Console",
-        "problem": "Once supplier data collection begins, teams need a clear operational view of evidence status, follow-up actions, calculation readiness and reporting-cycle progress",
-        "approach": "CBAM Compliance Console is positioned as a monitoring and coordination layer for supplier evidence, calculation readiness and reporting preparation across CBAM cycles",
+        "problem": "Once supplier data collection begins, teams need a clear operational view of evidence status, follow-up actions, calculation readiness and reporting-cycle progress.",
+        "approach": "CBAM Compliance Console is positioned as a monitoring and coordination layer for supplier evidence, calculation readiness and reporting preparation across CBAM cycles.",
         "capability": "CBAM Compliance Console",
         "workflowSteps": {
           "step1": "Monitor intake",
@@ -1449,10 +1469,10 @@
         "targetTeam": "CBAM program leads and compliance operations coordinating multi-supplier preparation"
       },
       "ppwr": {
-        "title": "Arvenza PPWR and Packaging Compliance Platform",
-        "problem": "Manages supplier declarations, substance restrictions, the Technical File and the EU Declaration of Conformity per packaging configuration in one revision-controlled workspace",
-        "approach": "The compliance object is the packaging configuration, not the individual product: a single Technical File covers every product that uses the same packaging. Recycled content, heavy metals, REACH/SVHC and PFAS declarations are collected per component with supporting evidence, and the document set based on Article 5 and Annex VII Module A is generated in Word and PDF, bilingual and under revision control",
-        "capability": "Arvenza PPWR and Packaging Compliance Platform",
+        "title": "PPWR Packaging Compliance",
+        "problem": "Manages supplier declarations, substance restrictions, the Technical File and the EU Declaration of Conformity per packaging configuration in one revision-controlled workspace.",
+        "approach": "The compliance object is the packaging configuration, not the individual product: a single Technical File covers every product that uses the same packaging. Recycled content, heavy metals, REACH/SVHC and PFAS declarations are collected per component with supporting evidence, and the document set based on Article 5 and Annex VII Module A is generated in Word and PDF, bilingual and under revision control.",
+        "capability": "PPWR Packaging Compliance",
         "workflowSteps": {
           "step1": "Define packaging sets",
           "step2": "Collect supplier declarations",
@@ -1462,15 +1482,15 @@
         "features": {
           "item1": "Configuration-based compliance model",
           "item2": "Supplier declarations per component",
-          "item3": "Article 5 substance checks"
+          "item3": "Restricted-substance checks under Article 5"
         },
         "output": "An up-to-date Technical File per packaging set",
         "targetTeam": "Manufacturers and exporters placing packaged products on the EU market"
       },
       "agriClimate": {
-        "title": "Arvenza Agri-Climate Platform",
-        "problem": "Supplier data, parcel and LMU traceability, land-sector inventory, funding readiness and double-counting-guarded credit allocation for agrifood companies and value chains",
-        "approach": "Agri-Climate Platform brings supplier data, parcel boundaries and land management units (LMUs) of agrifood companies and value chains into one record. The land-sector inventory engine calculates emissions and removals separately, the funding readiness engine shows what a programme still lacks, and credit allocation is carried out with a double-counting guard",
+        "title": "Agri-Climate Platform",
+        "problem": "Supplier data, parcel and LMU traceability, land-sector inventory, funding readiness and double-counting-guarded credit allocation for agrifood companies and value chains.",
+        "approach": "Agri-Climate Platform brings supplier data, parcel boundaries and land management units (LMUs) of agrifood companies and value chains into one record. The land-sector inventory engine calculates emissions and removals separately, the funding readiness engine shows what a programme still lacks, and credit allocation is carried out with a double-counting guard.",
         "capability": "Arvenza Agri-Climate Platform",
         "workflowSteps": {
           "step1": "Add suppliers",
@@ -1487,10 +1507,10 @@
         "targetTeam": "Agrifood companies and supply chain sustainability teams"
       },
       "eudr": {
-        "title": "Arvenza EUDR Due Diligence and Traceability Platform",
-        "problem": "Manages EUDR due diligence—from geolocation of places of production to lots and shipments—with mass balance, screening indicators and a hash-chained audit trail",
-        "approach": "The factory chain, from goods receipt and stock to production, lots and shipments, is tracked through mass balance. Places of production are recorded as points, polygons or multipolygons; JRC GFC2020 and Whisp screening indicators, (EU) 2025/1093 country benchmarking and six risk criteria support your assessment team's decision",
-        "capability": "Arvenza EUDR Due Diligence and Traceability Platform",
+        "title": "EUDR Due Diligence",
+        "problem": "Manages EUDR due diligence—from geolocation of places of production to lots and shipments—with mass balance, screening indicators and a hash-chained audit trail.",
+        "approach": "The factory chain, from goods receipt and stock to production, lots and shipments, is tracked through mass balance. Places of production are recorded as points, polygons or multipolygons; JRC GFC2020 and Whisp screening indicators, (EU) 2025/1093 country benchmarking and six risk criteria support your assessment team's decision.",
+        "capability": "EUDR Due Diligence",
         "workflowSteps": {
           "step1": "Define scope and suppliers",
           "step2": "Collect places of production",
@@ -1506,10 +1526,10 @@
         "targetTeam": "Companies placing cocoa, coffee, oil palm, rubber, soya, wood or cattle products on the EU market"
       },
       "dpp": {
-        "title": "Arvenza Digital Product Passport Platform",
-        "problem": "Prepares digital product passports for the Battery Regulation and ESPR with access classes, four-eyes approval and version snapshots, and publishes them via QR",
-        "approach": "The battery area manages carbon footprint (Article 7), recycled content (Article 8), QR access (Article 13) and the Annex XIII data set, while the DPP area runs ESPR sector templates from textiles to cement. Each field is assigned an access class, passports are published through four-eyes approval and every version is preserved as a snapshot",
-        "capability": "Arvenza Digital Product Passport Platform",
+        "title": "Digital Product Passport",
+        "problem": "Prepares digital product passports for the Battery Regulation and ESPR with access classes, four-eyes approval and version snapshots, and publishes them via QR.",
+        "approach": "The battery area manages carbon footprint (Article 7), recycled content (Article 8), QR access (Article 13) and the Annex XIII data set, while the DPP area runs ESPR sector templates from textiles to cement. Each field is assigned an access class, passports are published through four-eyes approval and every version is preserved as a snapshot.",
+        "capability": "Digital Product Passport",
         "workflowSteps": {
           "step1": "Scope your product families",
           "step2": "Collect data and evidence",
@@ -1526,8 +1546,8 @@
       },
       "supplierEvidence": {
         "title": "Supplier Evidence Workflows",
-        "problem": "Compliance teams need repeatable supplier outreach, data requests, evidence upload and follow-up workflows shared across CBAM, packaging and product-data programs",
-        "approach": "The Supplier Evidence Workflow unifies supplier communication, evidence quality marking and follow-up logic across Arvenza platforms",
+        "problem": "Compliance teams need repeatable supplier outreach, data requests, evidence upload and follow-up workflows shared across CBAM, packaging and product-data programs.",
+        "approach": "The Supplier Evidence Workflow unifies supplier communication, evidence quality marking and follow-up logic across Arvenza platforms.",
         "capability": "Supplier Evidence Workflow",
         "workflowSteps": {
           "step1": "Define supplier scope",
@@ -1545,8 +1565,8 @@
       },
       "esgReporting": {
         "title": "ESG Evidence & Reporting Workspace",
-        "problem": "ESG and reporting teams need to coordinate evidence inputs, reporting-cycle documentation and traceability across multiple sustainability workflows",
-        "approach": "The ESG Evidence & Reporting Workspace brings together evidence coordination, reporting inputs and documentation traceability",
+        "problem": "ESG and reporting teams need to coordinate evidence inputs, reporting-cycle documentation and traceability across multiple sustainability workflows.",
+        "approach": "The ESG Evidence & Reporting Workspace brings together evidence coordination, reporting inputs and documentation traceability.",
         "capability": "ESG Evidence & Reporting Workspace",
         "workflowSteps": {
           "step1": "Define reporting scope",
@@ -1564,8 +1584,8 @@
       },
       "waterEfficiency": {
         "title": "Aquatrack",
-        "problem": "A water efficiency compliance centre for industrial facilities in Türkiye: NACE-based obligations, meter hierarchy, the 5-step system and a certificate readiness score",
-        "approach": "Aquatrack is the water efficiency compliance centre for industrial facilities in Türkiye. Obligations are previewed from the NACE code; a main and sub-meter hierarchy tracks monthly consumption, specific consumption (m³/t) and anomalies. The 5-step system is tracked with evidence, and a readiness score for the Blue, Green and Turquoise certificate levels is calculated per facility. An agency portal gives consultancies their entire client portfolio on one screen",
+        "problem": "A water efficiency compliance centre for industrial facilities in Türkiye: NACE-based obligations, meter hierarchy, the 5-step system and a certificate readiness score.",
+        "approach": "Aquatrack is the water efficiency compliance centre for industrial facilities in Türkiye. Obligations are previewed from the NACE code; a main and sub-meter hierarchy tracks monthly consumption, specific consumption (m³/t) and anomalies. The 5-step system is tracked with evidence, and a readiness score for the Blue, Green and Turquoise certificate levels is calculated per facility. An agency portal gives consultancies their entire client portfolio on one screen.",
         "capability": "Aquatrack",
         "workflowSteps": {
           "step1": "Add the facility",
@@ -1582,9 +1602,9 @@
         "targetTeam": "Industrial facilities in Türkiye with water efficiency obligations"
       },
       "cbamAtlas": {
-        "title": "Arvenza CBAM Atlas",
-        "problem": "Single and bulk CBAM embedded emissions calculation for importers using EU default values: 570+ CN codes, Methods A and B, 2026–2030 period bands",
-        "approach": "CBAM Atlas matches importer shipment data with EU default values and benchmarks. Each value is looked up by country, CN code, production route and year; Method A and Method B are applied separately, and the 2026–2027 and 2028–2030 period bands are selected automatically. Single calculations return results instantly, while bulk CSV uploads are previewed and validated before they are saved",
+        "title": "CBAM Atlas",
+        "problem": "Single and bulk CBAM embedded emissions calculation for importers using EU default values: 570+ CN codes, Methods A and B, 2026–2030 period bands.",
+        "approach": "CBAM Atlas matches importer shipment data with EU default values and benchmarks. Each value is looked up by country, CN code, production route and year; Method A and Method B are applied separately, and the 2026–2027 and 2028–2030 period bands are selected automatically. Single calculations return results instantly, while bulk CSV uploads are previewed and validated before they are saved.",
         "capability": "Arvenza CBAM Atlas",
         "workflowSteps": {
           "step1": "Enter the data",
@@ -1601,9 +1621,9 @@
         "targetTeam": "EU importers of CBAM goods"
       },
       "lumen": {
-        "title": "Arvenza Lumen",
-        "problem": "A sustainability and quality platform for universities that brings carbon and water footprints, SDG evidence, strategic plan tracking and the self-assessment report together",
-        "approach": "Lumen is a sustainability and quality platform designed for universities. Monthly carbon footprints for campuses and residences are calculated under ISO 14064-1 and water footprints under ISO 14046; wastewater parameters are checked against legal discharge limits. Activities are collected as THE Impact Rankings evidence by SDG and target, strategic plan indicators are tracked, and the institutional self-assessment report (KİDR) is prepared from unit contributions",
+        "title": "Lumen",
+        "problem": "A sustainability and quality platform for universities that brings carbon and water footprints, SDG evidence, strategic plan tracking and the self-assessment report together.",
+        "approach": "Lumen is a sustainability and quality platform designed for universities. Monthly carbon footprints for campuses and residences are calculated under ISO 14064-1 and water footprints under ISO 14046; wastewater parameters are checked against legal discharge limits. Activities are collected as THE Impact Rankings evidence by SDG and target, strategic plan indicators are tracked, and the institutional self-assessment report (KİDR) is prepared from unit contributions.",
         "capability": "Arvenza Lumen",
         "workflowSteps": {
           "step1": "Set up units",
@@ -1664,7 +1684,7 @@
     "products": {
       "cbamEngine": "CBAM Calculation Engine",
       "cbamConsole": "CBAM Compliance Console",
-      "ppwr": "PPWR / Packaging Compliance",
+      "ppwr": "PPWR Packaging Compliance",
       "dpp": "Digital Product Passport",
       "agriClimate": "Agri-Climate Platform",
       "eudr": "EUDR Due Diligence"
@@ -2209,7 +2229,7 @@
       "interests": {
         "cbam": "CBAM Calculation Engine",
         "supplier": "Supplier evidence workflows",
-        "ppwr": "PPWR / Packaging Compliance",
+        "ppwr": "PPWR Packaging Compliance",
         "eudr": "EUDR Due Diligence",
         "dpp": "Digital Product Passport",
         "general": "General product demo"
@@ -2445,7 +2465,7 @@
       "whyEyebrow": "Context",
       "audienceEyebrow": "Who it is for",
       "outputsEyebrow": "Deliverables",
-      "architectureEyebrow": "Portfolio position",
+      "architectureEyebrow": "Integration",
       "exploreProduct": "Explore product",
       "viewWorkflow": "View workflow",
       "architectureLayerLabel": "Operating layer",
@@ -2479,8 +2499,8 @@
         "description": "Once calculation work begins, CBAM teams need a structured view of evidence quality, open follow-ups and reporting-cycle readiness — without falling back to ad-hoc tracking."
       },
       "capabilities": {
-        "title": "Capabilities",
-        "description": "Operational visibility across CBAM preparation — complementing CBAM Calculation Engine.",
+        "title": "Run CBAM operations from one control layer",
+        "description": "Once calculation is under way, supplier follow-up, evidence status and deadlines sit in one view.",
         "items": {
           "item1": {
             "title": "Evidence status overview",
@@ -2509,11 +2529,11 @@
         }
       },
       "workflow": {
-        "title": "How teams use the console in CBAM cycles",
-        "description": "Structured coordination across recurring quarterly preparation — connected to the Calculation Engine workflow.",
+        "title": "How a CBAM period runs in the console",
+        "description": "Four steps connected to the Calculation Engine workflow, from defining the period to handing over declaration preparation.",
         "steps": {
           "step1": {
-            "title": "Scope reporting cycle",
+            "title": "Define the reporting period",
             "description": "Define product scope, supplier list and evidence requirements for the active CBAM period."
           },
           "step2": {
@@ -2525,13 +2545,13 @@
             "description": "Identify which records are ready for embedded emissions calculation and methodology review."
           },
           "step4": {
-            "title": "Prepare declaration handoff",
+            "title": "Hand over declaration preparation",
             "description": "Coordinate final evidence packaging and internal sign-off before submission preparation."
           }
         }
       },
       "useCases": {
-        "title": "Who it is for",
+        "title": "For teams running a CBAM programme",
         "items": {
           "item1": {
             "title": "CBAM program leads",
@@ -2539,7 +2559,7 @@
           },
           "item2": {
             "title": "Compliance operations",
-            "description": "Functions needing visibility into evidence status without manual manual consolidation."
+            "description": "Compliance teams that want to see evidence status without consolidating it by hand."
           },
           "item3": {
             "title": "Export compliance teams",
@@ -2574,15 +2594,15 @@
         }
       },
       "architecture": {
-        "title": "How this product sits in the portfolio",
-        "description": "The Compliance Console sits in the documentation and reporting layer, coordinating evidence state produced upstream.",
+        "title": "How it works with other modules",
+        "description": "The Compliance Console is connected to the CBAM Calculation Engine workflow: it coordinates the supplier and evidence status produced in the Engine together with period readiness, deadlines and approvals in one view.",
         "layerKey": "documentationReporting",
         "dataStructured": "Reporting-period scope, supplier lists, task ownership and readiness checkpoints",
         "evidenceManaged": "Evidence completeness status, follow-up records and review queues across CBAM cycles",
         "outputSupported": "Operational readiness views and coordinated handoff to declaration preparation"
       },
       "audience": {
-        "title": "Who it is for",
+        "title": "For teams running a CBAM programme",
         "items": {
           "item1": {
             "title": "CBAM program leads",
@@ -2590,7 +2610,7 @@
           },
           "item2": {
             "title": "Compliance operations",
-            "description": "Functions needing visibility into evidence status without manual manual consolidation."
+            "description": "Compliance teams that want to see evidence status without consolidating it by hand."
           },
           "item3": {
             "title": "Export compliance teams",
@@ -2601,10 +2621,10 @@
       "name": "Operational control for CBAM evidence and reporting readiness"
     },
     "ppwr": {
-      "eyebrow": "Arvenza PPWR and Packaging Compliance Platform",
+      "eyebrow": "PPWR Packaging Compliance · (EU) 2025/40",
       "category": "PPWR · (EU) 2025/40",
-      "title": "Prepare the Technical File, EU Declaration of Conformity and evidence chain for each packaging configuration in one place",
-      "description": "Manages supplier declarations, substance restrictions, the Technical File and the EU Declaration of Conformity per packaging configuration in one revision-controlled workspace",
+      "title": "A Technical File and Declaration of Conformity for every packaging configuration",
+      "description": "Manages supplier declarations, substance restrictions, the Technical File and the EU Declaration of Conformity per packaging configuration in one revision-controlled workspace.",
       "screenshotAlt": "Arvenza PPWR and Packaging Compliance Platform dashboard showing packaging set readiness, the document set and EPR records",
       "stats": {
         "ariaLabel": "Key figures",
@@ -2627,73 +2647,73 @@
       },
       "solves": {
         "items": {
-          "item1": "When packaging compliance is tracked across hundreds of SKUs, the same evidence is collected again and again for the same packaging",
-          "item2": "When heavy metal, PFAS and SVHC declarations from component suppliers stay scattered, Article 5 compliance cannot be demonstrated",
-          "item3": "When the Technical File and EU Declaration of Conformity are prepared by hand, consistency is lost between revisions and customer requests"
+          "item1": "When packaging compliance is tracked across hundreds of SKUs, the same evidence is collected again and again for the same packaging.",
+          "item2": "When heavy metal, PFAS and SVHC declarations from component suppliers stay scattered, Article 5 compliance cannot be demonstrated.",
+          "item3": "When the Technical File and EU Declaration of Conformity are prepared by hand, consistency is lost between revisions and customer requests."
         }
       },
       "capabilities": {
-        "title": "Capabilities",
-        "description": "The compliance object is the packaging configuration, not the individual product: a single Technical File covers every product that uses the same packaging. Recycled content, heavy metals, REACH/SVHC and PFAS declarations are collected per component with supporting evidence, and the document set based on Article 5 and Annex VII Module A is generated in Word and PDF, bilingual and under revision control",
+        "title": "Every step of packaging compliance in one workspace",
+        "description": "The compliance object is the packaging configuration, not the individual product; component declarations are collected with evidence and the document set is prepared under revision control.",
         "items": {
           "item1": {
             "title": "Configuration-based compliance model",
-            "description": "The packaging set (BOM) is the compliance object; one Technical File covers every product that uses that set"
+            "description": "The packaging set (BOM) is the compliance object; one Technical File covers every product that uses that set."
           },
           "item2": {
             "title": "Supplier declarations per component",
-            "description": "Recycled content percentage, heavy metals, REACH/SVHC and PFAS test results are collected with evidence files"
+            "description": "Recycled content percentage, heavy metals, REACH/SVHC and PFAS test results are collected with evidence files."
           },
           "item3": {
-            "title": "Article 5 substance checks",
-            "description": "Heavy metal limits, PFAS and substances of concern are tracked at component level"
+            "title": "Restricted-substance checks under Article 5",
+            "description": "Heavy metal limits, PFAS and substances of concern are tracked at component level."
           },
           "item4": {
             "title": "Documents per Annex VII Module A",
-            "description": "Technical File, EU Declaration of Conformity, label and shipment statement are prepared in Word and PDF, in two languages"
+            "description": "Technical File, EU Declaration of Conformity, label and shipment statement are prepared in Word and PDF, in two languages."
           },
           "item5": {
             "title": "Revision control",
-            "description": "R00, R01 and later revisions are kept with the reason for change; previous versions always stay accessible"
+            "description": "R00, R01 and later revisions are kept with the reason for change; previous versions always stay accessible."
           },
           "item6": {
             "title": "Readiness classification",
-            "description": "17 validation rules classify every set as Ready, Partial or Gap and show exactly which evidence is missing"
+            "description": "17 validation rules classify every set as Ready, Partial or Gap and show exactly which evidence is missing."
           },
           "item7": {
             "title": "EPR records per country",
-            "description": "Extended producer responsibility records are tracked per country with Draft, Submitted, Accepted or Gap status"
+            "description": "Extended producer responsibility records are tracked per country with Draft, Submitted, Accepted or Gap status."
           },
           "item8": {
             "title": "Excel import and flexible deployment",
-            "description": "Existing packaging lists come in from Excel; the platform runs on web, desktop or Docker, on-premise or in the cloud"
+            "description": "Existing packaging lists come in from Excel; the platform runs in the cloud or on your own infrastructure."
           }
         }
       },
       "workflow": {
-        "title": "How it works",
-        "description": "From first data entry to a traceable, review-ready result.",
+        "title": "From packaging set to Declaration of Conformity",
+        "description": "Define sets, collect declarations, run the rules and prepare a revision-numbered document set.",
         "steps": {
           "step1": {
             "title": "Define packaging sets",
-            "description": "Import components, materials and the products using each set from Excel, or create them directly"
+            "description": "Import components, materials and the products using each set from Excel, or create them directly."
           },
           "step2": {
             "title": "Collect supplier declarations",
-            "description": "Request content and substance declarations with evidence for every component and match them"
+            "description": "Request content and substance declarations with evidence for every component and match them."
           },
           "step3": {
             "title": "Run the rules",
-            "description": "Classify every set with 17 validation rules and assign open gaps to their owners"
+            "description": "Classify every set with 17 validation rules and assign open gaps to their owners."
           },
           "step4": {
             "title": "Prepare the document set",
-            "description": "Prepare the Technical File, EU Declaration of Conformity, label and shipment statement with a revision number"
+            "description": "Prepare the Technical File, EU Declaration of Conformity, label and shipment statement with a revision number."
           }
         }
       },
       "audience": {
-        "title": "Who it is for",
+        "title": "For teams placing packaged products on the EU market",
         "items": {
           "item1": {
             "title": "Manufacturers and exporters placing packaged products on the EU market"
@@ -2733,11 +2753,11 @@
         }
       },
       "cta": {
-        "title": "See Arvenza PPWR and Packaging Compliance Platform in a demo"
+        "title": "See PPWR Packaging Compliance in a demo"
       },
       "architecture": {
-        "title": "How this product sits in the portfolio",
-        "description": "PPWR module structures product and packaging data while managing supplier evidence in the product data layer.",
+        "title": "How it works with other modules",
+        "description": "The PPWR module applies Arvenza's shared supplier evidence model to packaging components and shares the same product-data discipline as Digital Product Passport.",
         "layerKey": "productData",
         "dataStructured": "Packaging BOMs, product-family mapping and material composition records",
         "evidenceManaged": "Recycled-content attestations, supplier packaging declarations and supporting documents",
@@ -2745,24 +2765,24 @@
       }
     },
     "agriClimate": {
-      "eyebrow": "Arvenza Agri-Climate Platform",
+      "eyebrow": "Agri-Climate Platform · Land sector",
       "category": "Land Sector · Agri-Climate",
-      "title": "A traceable land-sector inventory and funding readiness are managed in one record, from field to portfolio",
-      "description": "Supplier data, parcel and LMU traceability, land-sector inventory, funding readiness and double-counting-guarded credit allocation for agrifood companies and value chains",
+      "title": "Traceable land-sector inventory and funding readiness, from field to portfolio",
+      "description": "Supplier data, parcel and LMU traceability, land-sector inventory, funding readiness and double-counting-guarded credit allocation for agrifood companies and value chains.",
       "screenshotAlt": "Arvenza Agri-Climate Platform dashboard showing emissions and removals, parcel verification and funding readiness criteria",
       "stats": {
         "ariaLabel": "Key figures",
         "item1": {
-          "value": "LMU",
-          "label": "Per Land Management Unit"
+          "value": "Parcel · LMU",
+          "label": "Field-level traceability"
         },
         "item2": {
-          "value": "tCO₂e",
-          "label": "Emissions and Removals Kept Apart"
+          "value": "Separate",
+          "label": "Emissions and removals accounting"
         },
         "item3": {
-          "value": "0",
-          "label": "Credits Counted Twice"
+          "value": "One record",
+          "label": "From field to portfolio"
         }
       },
       "why": {
@@ -2771,65 +2791,65 @@
       },
       "solves": {
         "items": {
-          "item1": "Field data arrives from thousands of farmers in different formats, and it becomes unclear which value belongs to which parcel and season",
-          "item2": "Without defined parcel boundaries and land management units, emission and removal calculations cannot be defended",
-          "item3": "When the same removal is allocated to more than one programme or buyer, double counting becomes a real risk"
+          "item1": "Field data arrives from thousands of farmers in different formats, and it becomes unclear which value belongs to which parcel and season.",
+          "item2": "Without defined parcel boundaries and land management units, emission and removal calculations cannot be defended.",
+          "item3": "When the same removal is allocated to more than one programme or buyer, double counting becomes a real risk."
         }
       },
       "capabilities": {
-        "title": "Capabilities",
-        "description": "Agri-Climate Platform brings supplier data, parcel boundaries and land management units (LMUs) of agrifood companies and value chains into one record. The land-sector inventory engine calculates emissions and removals separately, the funding readiness engine shows what a programme still lacks, and credit allocation is carried out with a double-counting guard",
+        "title": "One record from field data to credits",
+        "description": "Supplier data, parcel boundaries and LMUs in one record; emissions and removals are calculated separately and credit allocation passes a double-counting check.",
         "items": {
           "item1": {
             "title": "Supplier data collection",
-            "description": "Structured data is collected from farmers and suppliers together with its evidence"
+            "description": "Structured data is collected from farmers and suppliers together with its evidence."
           },
           "item2": {
             "title": "Parcel and LMU traceability",
-            "description": "Parcel boundaries, geography and land management units are matched in one record"
+            "description": "Parcel boundaries, geography and land management units are matched in one record."
           },
           "item3": {
             "title": "Land-sector inventory",
-            "description": "Emissions and removals are calculated separately and tracked by season and parcel"
+            "description": "Emissions and removals are calculated separately and tracked by season and parcel."
           },
           "item4": {
             "title": "Funding readiness",
-            "description": "Missing data and evidence are visible against programme criteria, and a readiness score is calculated"
+            "description": "Missing data and evidence are visible against programme criteria, and a readiness score is calculated."
           },
           "item5": {
             "title": "Credit allocation",
-            "description": "Removals are allocated to programmes and buyers in a traceable way"
+            "description": "Removals are allocated to programmes and buyers in a traceable way."
           },
           "item6": {
             "title": "Double-counting guard",
-            "description": "The system blocks any attempt to allocate the same removal twice"
+            "description": "The system blocks any attempt to allocate the same removal twice."
           }
         }
       },
       "workflow": {
-        "title": "How it works",
-        "description": "From first data entry to a traceable, review-ready result.",
+        "title": "From field data to funding readiness",
+        "description": "Add suppliers, map parcels, calculate the inventory and allocate credits with a double-counting check.",
         "steps": {
           "step1": {
             "title": "Add suppliers",
-            "description": "Create farmer and supplier records and send data requests"
+            "description": "Create farmer and supplier records and send data requests."
           },
           "step2": {
             "title": "Map parcels",
-            "description": "Define parcel boundaries and land management units"
+            "description": "Define parcel boundaries and land management units."
           },
           "step3": {
             "title": "Calculate the inventory",
-            "description": "Calculate emissions and removals by season and parcel"
+            "description": "Calculate emissions and removals by season and parcel."
           },
           "step4": {
             "title": "Allocate",
-            "description": "Assess funding readiness and allocate credits with the double-counting guard"
+            "description": "Assess funding readiness and allocate credits with the double-counting guard."
           }
         }
       },
       "audience": {
-        "title": "Who it is for",
+        "title": "For teams across the agrifood value chain",
         "items": {
           "item1": {
             "title": "Agrifood companies and supply chain sustainability teams"
@@ -2866,19 +2886,19 @@
         "title": "See Arvenza Agri-Climate Platform in a demo"
       },
       "architecture": {
-        "title": "How this product sits in the portfolio",
+        "title": "How it works with other modules",
         "layerKey": "supplierEvidence",
         "dataStructured": "Producer records, farm-level activity data and commodity scope mapping",
         "evidenceManaged": "Geolocation documentation, climate inputs and chain-of-custody records",
         "outputSupported": "Structured agricultural evidence bundles and verification-ready summaries",
-        "description": "This product connects to the shared Arvenza evidence model — structuring supplier data, managing proof and preparing the packages your team needs for review and submission."
+        "description": "Agri-Climate Platform uses the same evidence model and parcel/geolocation discipline as EUDR Due Diligence; supplier and parcel data are structured with the same logic in both modules."
       }
     },
     "eudr": {
-      "eyebrow": "Arvenza EUDR Due Diligence and Traceability Platform",
+      "eyebrow": "EUDR Due Diligence · (EU) 2023/1115",
       "category": "EUDR · (EU) 2023/1115",
-      "title": "Manage traceable, audit-ready due diligence from plot of land to shipment",
-      "description": "Manages EUDR due diligence—from geolocation of places of production to lots and shipments—with mass balance, screening indicators and a hash-chained audit trail",
+      "title": "Traceable, audit-ready due diligence from plot to shipment",
+      "description": "Manages EUDR due diligence—from geolocation of places of production to lots and shipments—with mass balance, screening indicators and a hash-chained audit trail.",
       "screenshotAlt": "Arvenza EUDR platform dashboard showing a map of places of production, risk criteria and mass balance",
       "stats": {
         "ariaLabel": "Key figures",
@@ -2901,73 +2921,73 @@
       },
       "solves": {
         "items": {
-          "item1": "Geolocation data arrives from suppliers in different formats; missing or invalid polygons are only noticed at declaration time",
-          "item2": "When lots are not tracked with mass balance from goods receipt to shipment, you cannot prove which shipment rests on which plot",
-          "item3": "When risk assessments and evidence files stay scattered, requests from competent authorities cannot be answered quickly and consistently"
+          "item1": "Geolocation data arrives from suppliers in different formats; missing or invalid polygons are only noticed at declaration time.",
+          "item2": "When lots are not tracked with mass balance from goods receipt to shipment, you cannot prove which shipment rests on which plot.",
+          "item3": "When risk assessments and evidence files stay scattered, requests from competent authorities cannot be answered quickly and consistently."
         }
       },
       "capabilities": {
-        "title": "Capabilities",
-        "description": "The factory chain, from goods receipt and stock to production, lots and shipments, is tracked through mass balance. Places of production are recorded as points, polygons or multipolygons; JRC GFC2020 and Whisp screening indicators, (EU) 2025/1093 country benchmarking and six risk criteria support your assessment team's decision",
+        "title": "Every link of due diligence in one chain",
+        "description": "The factory chain from goods receipt to shipment is tracked through mass balance; geolocation of places of production and screening indicators support your risk assessment.",
         "items": {
           "item1": {
             "title": "Factory chain and mass balance",
-            "description": "Goods receipt, stock, production, lot and shipment are linked by mass balance; every shipment is traceable to its source"
+            "description": "Goods receipt, stock, production, lot and shipment are linked by mass balance; every shipment is traceable to its source."
           },
           "item2": {
             "title": "Points, polygons and multipolygons",
-            "description": "Places of production are recorded as points or polygons according to the 4-hectare rule, and geometry errors are flagged"
+            "description": "Places of production are recorded as points or polygons according to the 4-hectare rule, and geometry errors are flagged."
           },
           "item3": {
             "title": "Screening indicators",
-            "description": "JRC GFC2020 v4 and Whisp indicators against the 31 December 2020 cut-off raise flags for review—never an automatic verdict"
+            "description": "JRC GFC2020 v4 and Whisp indicators against the 31 December 2020 cut-off raise flags for review—never an automatic verdict."
           },
           "item4": {
             "title": "Country benchmarking and risk criteria",
-            "description": "(EU) 2025/1093 country classification and six risk criteria are recorded with a rationale in every assessment"
+            "description": "(EU) 2025/1093 country classification and six risk criteria are recorded with a rationale in every assessment."
           },
           "item5": {
             "title": "Supplier portal",
-            "description": "Suppliers draw their places of production on a map and upload declarations and documents directly"
+            "description": "Suppliers draw their places of production on a map and upload declarations and documents directly."
           },
           "item6": {
             "title": "Versioned, scanned documents",
-            "description": "Every document is versioned and virus-scanned, and validity dates are tracked"
+            "description": "Every document is versioned and virus-scanned, and validity dates are tracked."
           },
           "item7": {
             "title": "DDS drafts and evidence archive",
-            "description": "DDS drafts per Annex II/III, a statement pack, GeoJSON and an evidence archive are prepared"
+            "description": "DDS drafts per Annex II/III, a statement pack, GeoJSON and an evidence archive are prepared."
           },
           "item8": {
             "title": "Hash-chained audit trail",
-            "description": "Every action is stored in a tamper-evident chain; ten defined roles keep permissions separated"
+            "description": "Every action is stored in a tamper-evident chain; ten defined roles keep permissions separated."
           }
         }
       },
       "workflow": {
-        "title": "How it works",
-        "description": "From first data entry to a traceable, review-ready result.",
+        "title": "From place of production to DDS draft",
+        "description": "Define scope and suppliers, collect places of production, screen and assess, then link lots and prepare the DDS draft.",
         "steps": {
           "step1": {
             "title": "Define scope and suppliers",
-            "description": "Set scope by the seven commodities and their CN 2026 codes, then invite your suppliers to the portal"
+            "description": "Set scope by the seven commodities and their CN 2026 codes, then invite your suppliers to the portal."
           },
           "step2": {
             "title": "Collect places of production",
-            "description": "Receive points and polygons from suppliers together with legality and origin evidence"
+            "description": "Receive points and polygons from suppliers together with legality and origin evidence."
           },
           "step3": {
             "title": "Screen and assess",
-            "description": "Assess screening indicators, country benchmarking and the six risk criteria, and record your rationale"
+            "description": "Assess screening indicators, country benchmarking and the six risk criteria, and record your rationale."
           },
           "step4": {
             "title": "Link lots, prepare the statement",
-            "description": "Link lots to shipments through mass balance and prepare the DDS draft and evidence archive"
+            "description": "Link lots to shipments through mass balance and prepare the DDS draft and evidence archive."
           }
         }
       },
       "audience": {
-        "title": "Who it is for",
+        "title": "For companies handling EUDR commodities",
         "items": {
           "item1": {
             "title": "Companies placing cocoa, coffee, oil palm, rubber, soya, wood or cattle products on the EU market"
@@ -3007,36 +3027,36 @@
         }
       },
       "cta": {
-        "title": "See Arvenza EUDR Due Diligence and Traceability Platform in a demo"
+        "title": "See EUDR Due Diligence in a demo"
       },
       "architecture": {
-        "title": "How this product sits in the portfolio",
+        "title": "How it works with other modules",
         "layerKey": "supplierEvidence",
         "dataStructured": "Supplier networks, commodity scope and geolocation references",
         "evidenceManaged": "Due diligence declarations, plot evidence and risk screening documentation",
         "outputSupported": "Traceability registers and review-ready due diligence packs",
-        "description": "This product connects to the shared Arvenza evidence model — structuring supplier data, managing proof and preparing the packages your team needs for review and submission."
+        "description": "EUDR Due Diligence shares the evidence model and parcel/geolocation discipline of Agri-Climate Platform; supplier declarations and documents are collected in the same structure."
       }
     },
     "dpp": {
-      "eyebrow": "Arvenza Digital Product Passport Platform",
+      "eyebrow": "Digital Product Passport · Battery Regulation and ESPR",
       "category": "Battery Regulation · ESPR",
-      "title": "Publish access-controlled product passports that meet the requirements of the Battery Regulation and ESPR",
-      "description": "Prepares digital product passports for the Battery Regulation and ESPR with access classes, four-eyes approval and version snapshots, and publishes them via QR",
+      "title": "Access-controlled product passports for the Battery Regulation and ESPR",
+      "description": "Prepares digital product passports for the Battery Regulation and ESPR with access classes, four-eyes approval and version snapshots, and publishes them via QR.",
       "screenshotAlt": "Arvenza Digital Product Passport dashboard showing a battery passport with QR code, the lifecycle and sector templates",
       "stats": {
         "ariaLabel": "Key figures",
         "item1": {
-          "value": "9",
-          "label": "ESPR Sector Templates"
+          "value": "2",
+          "label": "Regulatory areas (Battery, ESPR)"
         },
         "item2": {
-          "value": "4",
-          "label": "Access Classes"
+          "value": "9",
+          "label": "ESPR sector templates"
         },
         "item3": {
-          "value": "2FA",
-          "label": "Multi-Tenant Isolation"
+          "value": "4",
+          "label": "Access classes"
         }
       },
       "why": {
@@ -3045,73 +3065,73 @@
       },
       "solves": {
         "items": {
-          "item1": "Passport data is scattered across PLM, ERP, supplier files and spreadsheets; who may see which field remains undefined",
-          "item2": "When fields such as carbon footprint and recycled content are not linked to supplier evidence, published information cannot be defended",
-          "item3": "When a product changes, nobody knows which passport needs updating; published versions and internal records drift apart"
+          "item1": "Passport data is scattered across PLM, ERP, supplier files and spreadsheets; who may see which field remains undefined.",
+          "item2": "When fields such as carbon footprint and recycled content are not linked to supplier evidence, published information cannot be defended.",
+          "item3": "When a product changes, nobody knows which passport needs updating; published versions and internal records drift apart."
         }
       },
       "capabilities": {
-        "title": "Capabilities",
-        "description": "The battery area manages carbon footprint (Article 7), recycled content (Article 8), QR access (Article 13) and the Annex XIII data set, while the DPP area runs ESPR sector templates from textiles to cement. Each field is assigned an access class, passports are published through four-eyes approval and every version is preserved as a snapshot",
+        "title": "Publish passport data under control",
+        "description": "Each field is assigned an access class, passports are published through four-eyes approval and every version is preserved as a snapshot.",
         "items": {
           "item1": {
             "title": "Battery area",
-            "description": "Article 7 carbon footprint, Article 8 recycled content, Article 13 QR and Annex XIII fields in one data model"
+            "description": "Article 7 carbon footprint, Article 8 recycled content, Article 13 QR and Annex XIII fields in one data model."
           },
           "item2": {
             "title": "ESPR sector templates",
-            "description": "Ready field sets for textiles, metals, electronics, construction, cement, furniture, tyres, paints and packaging"
+            "description": "Ready field sets for textiles, metals, electronics, construction, cement, furniture, tyres, paints and packaging."
           },
           "item3": {
             "title": "Access classes per field",
-            "description": "Every field is classified as Public, Legitimate interest, Authority or Internal"
+            "description": "Every field is classified as Public, Legitimate interest, Authority or Internal."
           },
           "item4": {
             "title": "Four-eyes approval and lifecycle",
-            "description": "Draft, In review, Approved, Published, Superseded and Withdrawn states move forward under approval rules"
+            "description": "Draft, In review, Approved, Published, Superseded and Withdrawn states move forward under approval rules."
           },
           "item5": {
             "title": "Snapshots and change impact",
-            "description": "Every publication is kept as a snapshot; when source data changes, affected passports are flagged"
+            "description": "Every publication is kept as a snapshot; when source data changes, affected passports are flagged."
           },
           "item6": {
             "title": "Public page with QR",
-            "description": "A published passport opens via QR on a public page filtered by access class"
+            "description": "A published passport opens via QR on a public page filtered by access class."
           },
           "item7": {
             "title": "Supplier portal and bulk import",
-            "description": "Suppliers upload data and evidence; CSV and Excel files are bulk-imported with field mapping"
+            "description": "Suppliers upload data and evidence; CSV and Excel files are bulk-imported with field mapping."
           },
           "item8": {
             "title": "Public API and security",
-            "description": "Integration with API keys, an audit log, two-factor authentication and multi-tenant isolation"
+            "description": "Integration with API keys, an audit log, two-factor authentication and multi-tenant isolation."
           }
         }
       },
       "workflow": {
-        "title": "How it works",
-        "description": "From first data entry to a traceable, review-ready result.",
+        "title": "From product data to a published passport",
+        "description": "Set the scope, collect data and evidence, manage access and approval, then publish and keep the passport current.",
         "steps": {
           "step1": {
             "title": "Scope your product families",
-            "description": "Choose battery scope and ESPR templates, then define your product families and models"
+            "description": "Choose battery scope and ESPR templates, then define your product families and models."
           },
           "step2": {
             "title": "Collect data and evidence",
-            "description": "Import fields via CSV or Excel and request missing items through the supplier portal"
+            "description": "Import fields via CSV or Excel and request missing items through the supplier portal."
           },
           "step3": {
             "title": "Manage access and approval",
-            "description": "Set the access class for each field and route passports through four-eyes approval"
+            "description": "Set the access class for each field and route passports through four-eyes approval."
           },
           "step4": {
             "title": "Publish and keep current",
-            "description": "Publish the passport via QR and keep versions current with change-impact flags"
+            "description": "Publish the passport via QR and keep versions current with change-impact flags."
           }
         }
       },
       "audience": {
-        "title": "Who it is for",
+        "title": "For manufacturers with passport obligations and their teams",
         "items": {
           "item1": {
             "title": "Manufacturers and importers of EV, LMT and industrial batteries"
@@ -3151,15 +3171,15 @@
         }
       },
       "cta": {
-        "title": "See Arvenza Digital Product Passport Platform in a demo"
+        "title": "See Digital Product Passport in a demo"
       },
       "architecture": {
-        "title": "How this product sits in the portfolio",
+        "title": "How it works with other modules",
         "layerKey": "productData",
         "dataStructured": "Product identity, material composition and lifecycle indicator records",
         "evidenceManaged": "Sustainability certificates, supplier declarations and compliance documentation",
         "outputSupported": "Passport-ready data bundles and traceable documentation indexes",
-        "description": "This product connects to the shared Arvenza evidence model — structuring supplier data, managing proof and preparing the packages your team needs for review and submission."
+        "description": "Digital Product Passport uses the same product-data and evidence discipline as the PPWR module; access classes and four-eyes approval keep every published passport under control."
       }
     },
     "supplierEvidence": {
@@ -3272,7 +3292,7 @@
         }
       },
       "architecture": {
-        "title": "How this product sits in the portfolio",
+        "title": "How it works with other modules",
         "layerKey": "supplierEvidence",
         "dataStructured": "Supplier scope, request templates and submission records",
         "evidenceManaged": "Declarations, uploaded documents and quality review status",
@@ -3408,7 +3428,7 @@
         }
       },
       "architecture": {
-        "title": "How this product sits in the portfolio",
+        "title": "How it works with other modules",
         "layerKey": "documentationReporting",
         "dataStructured": "Disclosure topics, evidence taxonomy and review checkpoints",
         "evidenceManaged": "ESG source documents, calculations and supporting files",
@@ -3435,10 +3455,10 @@
       "name": "ESG evidence coordination and reporting readiness"
     },
     "waterEfficiency": {
-      "eyebrow": "Aquatrack",
+      "eyebrow": "Aquatrack · Water efficiency, Türkiye",
       "category": "Water Efficiency · Türkiye Only",
-      "title": "Water efficiency compliance for your facilities is managed from meter to certificate in a single centre",
-      "description": "A water efficiency compliance centre for industrial facilities in Türkiye: NACE-based obligations, meter hierarchy, the 5-step system and a certificate readiness score",
+      "title": "Water efficiency compliance for your facilities, from meter to certificate",
+      "description": "A water efficiency compliance centre for industrial facilities in Türkiye: NACE-based obligations, meter hierarchy, the 5-step system and a certificate readiness score.",
       "screenshotAlt": "Aquatrack dashboard showing monthly water consumption, facility certificate status and 5-step system progress",
       "stats": {
         "ariaLabel": "Key figures",
@@ -3447,8 +3467,8 @@
           "label": "Step Compliance System"
         },
         "item2": {
-          "value": "3",
-          "label": "Certificate Levels"
+          "value": "NACE",
+          "label": "Code-based obligation preview"
         },
         "item3": {
           "value": "m³/t",
@@ -3461,65 +3481,65 @@
       },
       "solves": {
         "items": {
-          "item1": "Water efficiency obligations vary by sector, so it is unclear which facility is obliged to do what",
-          "item2": "When meter data is scattered across spreadsheets, specific consumption and anomalies are not spotted in time",
-          "item3": "When the evidence needed for certification is not tracked, deadlines are missed"
+          "item1": "Water efficiency obligations vary by sector, so it is unclear which facility is obliged to do what.",
+          "item2": "When meter data is scattered across spreadsheets, specific consumption and anomalies are not spotted in time.",
+          "item3": "When the evidence needed for certification is not tracked, deadlines are missed."
         }
       },
       "capabilities": {
-        "title": "Capabilities",
-        "description": "Aquatrack is the water efficiency compliance centre for industrial facilities in Türkiye. Obligations are previewed from the NACE code; a main and sub-meter hierarchy tracks monthly consumption, specific consumption (m³/t) and anomalies. The 5-step system is tracked with evidence, and a readiness score for the Blue, Green and Turquoise certificate levels is calculated per facility. An agency portal gives consultancies their entire client portfolio on one screen",
+        "title": "Manage water efficiency compliance from meter to certificate",
+        "description": "Obligations are previewed from the NACE code; the meter hierarchy, the 5-step system and certificate readiness are tracked per facility.",
         "items": {
           "item1": {
             "title": "NACE-based obligation preview",
-            "description": "When a facility is added, water audit, efficiency plan and reporting frequency are previewed"
+            "description": "When a facility is added, water audit, efficiency plan and reporting frequency are previewed."
           },
           "item2": {
             "title": "Meter hierarchy",
-            "description": "Main and sub-meters are defined, and consumption is tracked by source: mains, groundwater, recovered and rainwater"
+            "description": "Main and sub-meters are defined, and consumption is tracked by source: mains, groundwater, recovered and rainwater."
           },
           "item3": {
             "title": "Specific consumption and anomalies",
-            "description": "The m³/t indicator is compared with the target, and consumption deviations appear as alerts"
+            "description": "The m³/t indicator is compared with the target, and consumption deviations appear as alerts."
           },
           "item4": {
             "title": "5-step system",
-            "description": "Every step, from team assignment to training and materials, is tracked with evidence"
+            "description": "Every step, from team assignment to training and materials, is tracked with evidence."
           },
           "item5": {
             "title": "Certificate readiness score",
-            "description": "Missing items and readiness for the Blue, Green and Turquoise levels are calculated per facility"
+            "description": "Missing items and readiness for the Blue, Green and Turquoise levels are calculated per facility."
           },
           "item6": {
             "title": "Agency portal",
-            "description": "Consultancies follow all their clients' facilities, scores and deadlines on one screen"
+            "description": "Consultancies follow all their clients' facilities, scores and deadlines on one screen."
           }
         }
       },
       "workflow": {
-        "title": "How it works",
-        "description": "From first data entry to a traceable, review-ready result.",
+        "title": "From facility record to certification readiness",
+        "description": "Add the facility, connect the meters, complete the 5-step system with evidence and prepare for the certificate level.",
         "steps": {
           "step1": {
             "title": "Add the facility",
-            "description": "Enter the facility details and NACE code, and see the obligation preview"
+            "description": "Enter the facility details and NACE code, and see the obligation preview."
           },
           "step2": {
             "title": "Connect the meters",
-            "description": "Define the main and sub-meter structure and enter monthly consumption"
+            "description": "Define the main and sub-meter structure and enter monthly consumption."
           },
           "step3": {
             "title": "Complete the steps",
-            "description": "Move through the 5-step system by uploading evidence"
+            "description": "Move through the 5-step system by uploading evidence."
           },
           "step4": {
             "title": "Prepare for certification",
-            "description": "Follow the readiness score, close the gaps and move towards the target certificate level"
+            "description": "Follow the readiness score, close the gaps and move towards the target certificate level."
           }
         }
       },
       "audience": {
-        "title": "Who it is for",
+        "title": "For industrial facilities in Türkiye and their consultants",
         "items": {
           "item1": {
             "title": "Industrial facilities in Türkiye with water efficiency obligations"
@@ -3556,14 +3576,14 @@
         "title": "See Aquatrack in a demo"
       },
       "architecture": {
-        "title": "How this product sits in the portfolio",
-        "description": "Water Efficiency Management extends the Arvenza evidence model beyond carbon-focused workflows. It uses the same operating logic: structured data intake, evidence documentation, workflow ownership and reporting-ready outputs.",
+        "title": "How it works with other modules",
+        "description": "Aquatrack extends Arvenza's evidence model to water: structured data intake, evidence documentation, workflow ownership and certification-ready deliverables follow the same logic.",
         "layerKey": "documentationReporting",
         "dataStructured": "Facility water sources, meter records and consumption data structures",
         "evidenceManaged": "Water balance inputs, improvement actions and supporting documentation",
         "outputSupported": "Review-ready reporting packages and facility water overview files"
       },
-      "interfaceLanguageNote": "Interface currently available in Turkish for Türkiye water efficiency regulation workflows."
+      "interfaceLanguageNote": "The interface is available in Turkish; the module is built for Türkiye's water efficiency regulation workflows."
     },
     "cbamCalc": {
       "regulation": "CBAM · (EU) 2023/956",
@@ -3592,10 +3612,10 @@
       }
     },
     "cbamAtlas": {
-      "eyebrow": "Arvenza CBAM Atlas",
+      "eyebrow": "CBAM Atlas · Default values",
       "category": "CBAM · Default Values",
-      "title": "Embedded emissions across your import portfolio are calculated in seconds, from a single shipment to thousands of lines",
-      "description": "Single and bulk CBAM embedded emissions calculation for importers using EU default values: 570+ CN codes, Methods A and B, 2026–2030 period bands",
+      "title": "Calculate embedded emissions across your import portfolio in seconds",
+      "description": "Single and bulk CBAM embedded emissions calculation for importers using EU default values: 570+ CN codes, Methods A and B, 2026–2030 period bands.",
       "screenshotAlt": "Arvenza CBAM Atlas dashboard showing bulk calculation jobs, embedded emissions by sector and the value lookup key",
       "stats": {
         "ariaLabel": "Key figures",
@@ -3618,73 +3638,73 @@
       },
       "solves": {
         "items": {
-          "item1": "Importers need to see the CBAM cost of their portfolio before actual supplier data arrives, but default value tables are scattered and change by period",
-          "item2": "Matching country, CN code and route by hand across hundreds of shipment lines inevitably creates errors and inconsistencies",
-          "item3": "When nobody records which value table, method and period a calculation used, the results cannot be defended later"
+          "item1": "Importers need to see the CBAM cost of their portfolio before actual supplier data arrives, but default value tables are scattered and change by period.",
+          "item2": "Matching country, CN code and route by hand across hundreds of shipment lines inevitably creates errors and inconsistencies.",
+          "item3": "When nobody records which value table, method and period a calculation used, the results cannot be defended later."
         }
       },
       "capabilities": {
-        "title": "Capabilities",
-        "description": "CBAM Atlas matches importer shipment data with EU default values and benchmarks. Each value is looked up by country, CN code, production route and year; Method A and Method B are applied separately, and the 2026–2027 and 2028–2030 period bands are selected automatically. Single calculations return results instantly, while bulk CSV uploads are previewed and validated before they are saved",
+        "title": "Fast, recorded calculation with default values",
+        "description": "Each value is looked up by country, CN code, production route and year; Methods A and B are applied separately and the period band is selected automatically.",
         "items": {
           "item1": {
             "title": "Single calculation",
-            "description": "Enter country, CN code, route and quantity; the embedded emissions and the default value used appear instantly"
+            "description": "Enter country, CN code, route and quantity; the embedded emissions and the default value used appear instantly."
           },
           "item2": {
             "title": "Bulk CSV calculation",
-            "description": "Upload a shipment list; rows are previewed and validated, and clean rows are saved in a single job"
+            "description": "Upload a shipment list; rows are previewed and validated, and clean rows are saved in a single job."
           },
           "item3": {
             "title": "570+ CN codes",
-            "description": "Default value tables for iron and steel, aluminium, cement, fertilisers, hydrogen and electricity in one place"
+            "description": "Default value tables for iron and steel, aluminium, cement, fertilisers, hydrogen and electricity in one place."
           },
           "item4": {
             "title": "Keyed value lookup",
-            "description": "Every value is found by country · CN code · route · year; unmatched rows are clearly flagged"
+            "description": "Every value is found by country · CN code · route · year; unmatched rows are clearly flagged."
           },
           "item5": {
             "title": "Method A and Method B",
-            "description": "Both calculation methods are applied separately, and every result records which method was used"
+            "description": "Both calculation methods are applied separately, and every result records which method was used."
           },
           "item6": {
             "title": "Period bands",
-            "description": "Values for the 2026–2027 and 2028–2030 periods are selected automatically from the calculation year"
+            "description": "Values for the 2026–2027 and 2028–2030 periods are selected automatically from the calculation year."
           },
           "item7": {
             "title": "Calculation history",
-            "description": "Every calculation is stored for your organisation, so who calculated what, when and with which data stays traceable"
+            "description": "Every calculation is stored for your organisation, so who calculated what, when and with which data stays traceable."
           },
           "item8": {
             "title": "Reference data management",
-            "description": "Default value and benchmark tables are imported from the source workbook in an auditable way"
+            "description": "Default value and benchmark tables are imported from the source workbook in an auditable way."
           }
         }
       },
       "workflow": {
-        "title": "How it works",
-        "description": "From first data entry to a traceable, review-ready result.",
+        "title": "From shipment list to recorded result",
+        "description": "Enter data or upload a CSV; after preview and validation, results are saved with their method and period.",
         "steps": {
           "step1": {
             "title": "Enter the data",
-            "description": "Enter a single shipment in the form or upload the whole list as CSV"
+            "description": "Enter a single shipment in the form or upload the whole list as CSV."
           },
           "step2": {
             "title": "Preview",
-            "description": "Rows are matched to the value table; a missing CN code or route shows up immediately"
+            "description": "Rows are matched to the value table; a missing CN code or route shows up immediately."
           },
           "step3": {
             "title": "Calculate",
-            "description": "Embedded emissions are calculated per row with the correct period band and method"
+            "description": "Embedded emissions are calculated per row with the correct period band and method."
           },
           "step4": {
             "title": "Save",
-            "description": "Results are written to the calculation history and portfolio totals appear on the dashboard"
+            "description": "Results are written to the calculation history and portfolio totals appear on the dashboard."
           }
         }
       },
       "audience": {
-        "title": "Who it is for",
+        "title": "For teams managing an import portfolio",
         "items": {
           "item1": {
             "title": "EU importers of CBAM goods"
@@ -3722,10 +3742,10 @@
       }
     },
     "lumen": {
-      "eyebrow": "Arvenza Lumen",
+      "eyebrow": "Lumen · ISO 14064-1 · ISO 14046",
       "category": "ISO 14064-1 · ISO 14046 · THE Impact",
-      "title": "A university's carbon, water, SDG evidence and quality reporting are managed on one platform",
-      "description": "A sustainability and quality platform for universities that brings carbon and water footprints, SDG evidence, strategic plan tracking and the self-assessment report together",
+      "title": "Your university's carbon, water, SDG and quality reporting on one platform",
+      "description": "A sustainability and quality platform for universities that brings carbon and water footprints, SDG evidence, strategic plan tracking and the self-assessment report together.",
       "screenshotAlt": "Arvenza Lumen campus dashboard showing emissions by category, SDG evidence and self-assessment progress",
       "stats": {
         "ariaLabel": "Key figures",
@@ -3738,8 +3758,8 @@
           "label": "Carbon and Water Accounting"
         },
         "item3": {
-          "value": "Excel + PDF",
-          "label": "Period Reports"
+          "value": "2",
+          "label": "ISO standards (14064-1, 14046)"
         }
       },
       "why": {
@@ -3748,69 +3768,69 @@
       },
       "solves": {
         "items": {
-          "item1": "Carbon, water, SDG activities and the quality report live in different units and spreadsheets, and pulling them together at period end takes weeks",
-          "item2": "When evidence for THE Impact Rankings and the self-assessment report is scattered, submissions end up incomplete and inconsistent",
-          "item3": "As unit contributions become institutional text, nobody can trace who wrote what or which evidence belongs to which indicator"
+          "item1": "Carbon, water, SDG activities and the quality report live in different units and spreadsheets, and pulling them together at period end takes weeks.",
+          "item2": "When evidence for THE Impact Rankings and the self-assessment report is scattered, submissions end up incomplete and inconsistent.",
+          "item3": "As unit contributions become institutional text, nobody can trace who wrote what or which evidence belongs to which indicator."
         }
       },
       "capabilities": {
-        "title": "Capabilities",
-        "description": "Lumen is a sustainability and quality platform designed for universities. Monthly carbon footprints for campuses and residences are calculated under ISO 14064-1 and water footprints under ISO 14046; wastewater parameters are checked against legal discharge limits. Activities are collected as THE Impact Rankings evidence by SDG and target, strategic plan indicators are tracked, and the institutional self-assessment report (KİDR) is prepared from unit contributions",
+        "title": "Campus sustainability and quality reporting together",
+        "description": "Carbon footprints are calculated under ISO 14064-1 and water footprints under ISO 14046; SDG evidence and the self-assessment report (KİDR) are prepared from unit contributions.",
         "items": {
           "item1": {
             "title": "Carbon footprint",
-            "description": "Monthly ISO 14064-1 accounting for campuses and residences, covering electricity, fuel, refrigerants and transport"
+            "description": "Monthly ISO 14064-1 accounting for campuses and residences, covering electricity, fuel, refrigerants and transport."
           },
           "item2": {
             "title": "Water footprint",
-            "description": "Water footprint under ISO 14046; wastewater COD, BOD and TSS are compared with legal discharge limits"
+            "description": "Water footprint under ISO 14046; wastewater COD, BOD and TSS are compared with legal discharge limits."
           },
           "item3": {
             "title": "SDG evidence pool",
-            "description": "Institutional activities are recorded per SDG and target and prepared as THE Impact Rankings evidence"
+            "description": "Institutional activities are recorded per SDG and target and prepared as THE Impact Rankings evidence."
           },
           "item4": {
             "title": "Strategic plan tracking",
-            "description": "Plan indicators are entered per period, stored with their evidence and tracked for achievement"
+            "description": "Plan indicators are entered per period, stored with their evidence and tracked for achievement."
           },
           "item5": {
             "title": "Self-assessment report",
-            "description": "Units submit their contributions and the quality commission writes the institutional text; unit contributions stay confidential"
+            "description": "Units submit their contributions and the quality commission writes the institutional text; unit contributions stay confidential."
           },
           "item6": {
             "title": "Role-based access",
-            "description": "Each user sees and edits only the data within their own unit and permissions"
+            "description": "Each user sees and edits only the data within their own unit and permissions."
           },
           "item7": {
             "title": "Period reports",
-            "description": "Carbon, water and indicator reports are prepared in Excel and PDF"
+            "description": "Carbon, water and indicator reports are prepared in Excel and PDF."
           }
         }
       },
       "workflow": {
-        "title": "How it works",
-        "description": "From first data entry to a traceable, review-ready result.",
+        "title": "From unit data to institutional report",
+        "description": "Set up units, enter monthly data, link the evidence and prepare period reports.",
         "steps": {
           "step1": {
             "title": "Set up units",
-            "description": "Create campuses, residences, units and user permissions"
+            "description": "Create campuses, residences, units and user permissions."
           },
           "step2": {
             "title": "Enter the data",
-            "description": "Record monthly energy, water and fuel data, activities and indicator values"
+            "description": "Record monthly energy, water and fuel data, activities and indicator values."
           },
           "step3": {
             "title": "Link the evidence",
-            "description": "Link every activity to an SDG target and every indicator to its evidence file"
+            "description": "Link every activity to an SDG target and every indicator to its evidence file."
           },
           "step4": {
             "title": "Report",
-            "description": "Prepare period reports, THE Impact evidence and the self-assessment draft"
+            "description": "Prepare period reports, THE Impact evidence and the self-assessment draft."
           }
         }
       },
       "audience": {
-        "title": "Who it is for",
+        "title": "For university sustainability and quality teams",
         "items": {
           "item1": {
             "title": "Sustainability offices and green campus coordinators"
@@ -3923,6 +3943,166 @@
       "title": "Workspaces that strengthen your compliance programme",
       "description": "Modules that apply the same data discipline as the core platforms — for import portfolio visibility, supplier evidence and ESG reporting.",
       "label": "Operational modules"
+    }
+  },
+  "trustCenter": {
+    "strip": {
+      "ariaLabel": "Trust facts",
+      "cta": "Trust Center",
+      "items": {
+        "edge": "Cloudflare edge network",
+        "hosting": "Hetzner infrastructure (Germany-based provider)",
+        "privacy": "GDPR/AVG and KVKK",
+        "entity": "Dutch legal entity"
+      }
+    },
+    "hero": {
+      "eyebrow": "Trust Center",
+      "title": "Where your data lives, who can access it and how it is protected",
+      "description": "Clear, verifiable information about Arvenza's infrastructure, access controls, audit trail and approach to data protection.",
+      "factsAriaLabel": "Key facts",
+      "facts": {
+        "item1": {
+          "title": "Cloudflare + Hetzner",
+          "description": "Website and edge on Cloudflare; application and data on Hetzner infrastructure."
+        },
+        "item2": {
+          "title": "GDPR and KVKK",
+          "description": "Processing under EU and Turkish data protection law."
+        },
+        "item3": {
+          "title": "Dutch legal entity",
+          "description": "Anka Sustainability B.V., KvK 99787784, Utrecht."
+        }
+      }
+    },
+    "infrastructure": {
+      "eyebrow": "Infrastructure",
+      "title": "Two-layer hosting",
+      "description": "The website and edge network run on Cloudflare; the application and data are hosted on infrastructure from Hetzner Online GmbH, a Germany-based provider.",
+      "certificationNote": "Our infrastructure providers (Cloudflare, Hetzner) operate ISO/IEC 27001-certified data centres. These certifications belong to the providers and are not presented as Arvenza's own.",
+      "providers": {
+        "cloudflare": {
+          "name": "Cloudflare",
+          "role": "Website and edge network",
+          "points": {
+            "item1": "Website traffic is served through Cloudflare's global edge network.",
+            "item2": "All connections are encrypted with HTTPS/TLS."
+          }
+        },
+        "hetzner": {
+          "name": "Hetzner",
+          "role": "Application and data hosting",
+          "points": {
+            "item1": "The application and its databases run on Hetzner infrastructure.",
+            "item2": "Hetzner Online GmbH is a Germany-based infrastructure provider."
+          }
+        }
+      }
+    },
+    "access": {
+      "eyebrow": "Access and isolation",
+      "title": "Every user sees only the data they are authorised to see",
+      "description": "Platform controls keep data separate between organisations and roles.",
+      "scopeNote": "The scope of controls can differ by module; we show the details for the relevant module during a demo.",
+      "items": {
+        "roles": {
+          "title": "Role-based access",
+          "description": "Permissions are defined per role, so each role can only perform the actions it needs."
+        },
+        "tenant": {
+          "title": "Tenant isolation",
+          "description": "Each organisation's data is logically separated from every other organisation's data."
+        },
+        "twoFactor": {
+          "title": "Two-factor authentication",
+          "description": "Sign-ins can be protected with two-factor authentication."
+        },
+        "fourEyes": {
+          "title": "Four-eyes approval",
+          "description": "Critical records are approved by a second authorised user before they are published or locked."
+        }
+      }
+    },
+    "audit": {
+      "eyebrow": "Audit trail",
+      "title": "Every change is traceable",
+      "description": "Calculations, evidence and approvals can be reviewed after the fact.",
+      "items": {
+        "logged": {
+          "title": "Recorded changes",
+          "description": "Data entries, edits and approvals are recorded with user and timestamp."
+        },
+        "snapshots": {
+          "title": "Versioned snapshots",
+          "description": "Locked periods and published records are stored as versions that can be reviewed later."
+        },
+        "review": {
+          "title": "Retrospective review",
+          "description": "Verifiers and internal audit can follow from the record which data and approvals a result is based on."
+        }
+      }
+    },
+    "privacy": {
+      "eyebrow": "Data protection",
+      "title": "Data processing under GDPR/AVG and KVKK",
+      "description": "Personal data is processed under the EU General Data Protection Regulation (AVG in the Netherlands) and Türkiye's Law No. 6698 on the Protection of Personal Data (KVKK).",
+      "policyLink": "Read the privacy policy",
+      "items": {
+        "gdpr": {
+          "title": "GDPR / AVG",
+          "description": "As a company established in the Netherlands, Anka Sustainability B.V. is subject to the EU General Data Protection Regulation."
+        },
+        "kvkk": {
+          "title": "KVKK",
+          "description": "Personal data of users and customers in Türkiye is processed with regard to Law No. 6698."
+        },
+        "dpa": {
+          "title": "Data processing agreement (DPA)",
+          "description": "A data processing agreement is available to customers on request."
+        }
+      },
+      "subprocessors": {
+        "title": "Sub-processors",
+        "description": "Infrastructure providers we use to deliver the service.",
+        "columns": {
+          "provider": "Provider",
+          "purpose": "Purpose",
+          "location": "Location"
+        },
+        "rows": {
+          "cloudflare": {
+            "provider": "Cloudflare",
+            "purpose": "Website, edge network and HTTPS/TLS",
+            "location": "Global edge network"
+          },
+          "hetzner": {
+            "provider": "Hetzner Online GmbH",
+            "purpose": "Application and data hosting",
+            "location": "Germany-based provider"
+          }
+        }
+      }
+    },
+    "entity": {
+      "eyebrow": "Legal identity",
+      "title": "The company behind Arvenza",
+      "description": "Arvenza RegTech is a product of Anka Sustainability B.V. (KvK 99787784, Utrecht).",
+      "companyLabel": "Company",
+      "headquartersLabel": "Headquarters",
+      "headquarters": "Newtonlaan 115, 3584 BH Utrecht, Netherlands",
+      "officeLabel": "Istanbul office",
+      "office": "Atakent Mah. Mithatpaşa Cad. Çağla Plaza No: 116/18, Ümraniye / İstanbul"
+    },
+    "disclosure": {
+      "eyebrow": "Responsible disclosure",
+      "title": "Security reports and contact",
+      "description": "If you have found a security vulnerability, or have a question about data protection, the DPA or our sub-processors, write to us. We treat security reports confidentially; please give us reasonable time to resolve an issue before disclosing it publicly."
+    },
+    "cta": {
+      "title": "Let us answer your security and data protection questions in a demo",
+      "primary": "Book a Demo",
+      "secondary": "Explore the platform"
     }
   }
 }
