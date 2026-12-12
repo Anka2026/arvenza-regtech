@@ -15,6 +15,7 @@ import {
   type PlatformModuleKey,
 } from "@/lib/platform-modules";
 import { solutionKeysForModules } from "@/lib/solution-modules";
+import { CBAM_PRODUCT_SCREENSHOT } from "@/lib/assets";
 
 const HERO_CHIP_KEYS = ["item1", "item2", "item3"] as const;
 const PLATFORM_KEYS = solutionKeysForModules(PLATFORM_FLAGSHIP_MODULES);
@@ -23,7 +24,8 @@ const REGULATION_COUNT = 6;
 
 function HeroCollage({ alt }: { alt: string }) {
   const locale = useLocale();
-  const [main, ...rest] = HERO_COLLAGE.map((key) => resolveModuleScreenshotPath(key, locale));
+  const [, ...rest] = HERO_COLLAGE.map((key) => resolveModuleScreenshotPath(key, locale));
+  const main = CBAM_PRODUCT_SCREENSHOT;
 
   return (
     <div className="solutions-hero-collage" role="img" aria-label={alt}>

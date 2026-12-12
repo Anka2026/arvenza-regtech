@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { SafeImage } from "@/components/ui/safe-image";
+import { CbamSignatureVisual } from "@/components/ui/cbam-signature-visual";
 import { buttonVariants } from "@/components/ui/button";
 import type { SolutionWorkflowKey } from "@/components/solutions/solution-workflow-rail";
 import { PLATFORM_MODULES, resolveModuleScreenshotPath } from "@/lib/platform-modules";
@@ -73,9 +74,16 @@ export function SolutionShowcaseCard({ solutionKey, featured = false }: Solution
 
   return (
     <article className={cn("solution-showcase-card group", featured && "solution-showcase-card-featured")} style={style}>
-      <Link href={platformModule.route} className="solution-showcase-visual" tabIndex={-1} aria-hidden="true">
+      <Link
+        href={platformModule.route}
+        className={cn("solution-showcase-visual", moduleKey === "cbamCalc" && "solution-showcase-visual-signature")}
+        tabIndex={-1}
+        aria-hidden="true"
+      >
         <span className="solution-showcase-glow" />
-        {screenshot ? (
+        {moduleKey === "cbamCalc" ? (
+          <CbamSignatureVisual alt={screenshotAlt} priority={featured} className="w-full" />
+        ) : screenshot ? (
           <span className="solution-showcase-frame">
             <SafeImage src={screenshot} alt={screenshotAlt} fill objectFit="object-top" priority={featured} />
           </span>

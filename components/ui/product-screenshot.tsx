@@ -11,6 +11,7 @@ import {
   type ProductScreenshotPresentation,
 } from "@/lib/platform-modules";
 import { BrowserMockup, type BrowserMockupProps } from "@/components/ui/browser-mockup";
+import { CbamSignatureVisual } from "@/components/ui/cbam-signature-visual";
 import { ProductPreviewPlaceholder } from "@/components/ui/product-preview-placeholder";
 import { useLocale } from "next-intl";
 import { Droplets } from "lucide-react";
@@ -35,6 +36,9 @@ export function ProductScreenshot({
   ...props
 }: ProductScreenshotProps) {
   const locale = useLocale();
+  if (moduleKey === "cbamCalc" && !src) {
+    return <CbamSignatureVisual alt={alt} priority={props.priority} className={props.className} />;
+  }
   const resolvedSrc =
     src ?? (moduleKey ? resolveModuleScreenshotPath(moduleKey, locale) : undefined);
   const resolvedFocus = moduleKey

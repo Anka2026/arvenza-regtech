@@ -3927,6 +3927,20 @@
     transform: scale(1.03);
   }
 
+  .solution-showcase-visual-signature {
+    display: flex;
+    align-items: center;
+    padding: 2rem 2rem 0.5rem 2.75rem;
+    background:
+      radial-gradient(900px 520px at 18% 0%, rgba(8, 145, 178, 0.32), transparent 62%),
+      radial-gradient(760px 480px at 92% 22%, rgba(99, 102, 241, 0.26), transparent 60%),
+      linear-gradient(180deg, #0b1b30 0%, #0d223b 55%, #091522 100%);
+  }
+
+  .solution-showcase-visual-signature .solution-showcase-glow {
+    display: none;
+  }
+
   .solution-showcase-body {
     position: relative;
     display: flex;
