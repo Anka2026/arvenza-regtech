@@ -13,6 +13,7 @@ import { ProductFeatureSection } from "@/components/platform/cbam/product-featur
 import { ComplianceControlPanel } from "@/components/platform/cbam/product-ui-compositions";
 import { CBAM_JOURNEY_STEP_KEYS } from "@/lib/assets";
 import { cn } from "@/lib/utils";
+import { balancedGrid } from "@/components/ui/balanced-grid";
 import {
   ArrowRight,
   Mail,
@@ -25,16 +26,19 @@ import {
   ShieldCheck,
   Check,
   Layers,
+  Briefcase,
+  RefreshCw,
 } from "lucide-react";
 
-const chipKeys = ["item1", "item2", "item3", "item4"] as const;
 const trustBulletKeys = ["item1", "item2", "item3", "item4"] as const;
 const challengeKeys = ["item1", "item2", "item3"] as const;
 const challengeIcons = [Mail, Calculator, FileCheck];
 const complianceToolKeys = ["item1", "item2", "item3", "item4"] as const;
-const audienceKeys = ["item1", "item2", "item3", "item4"] as const;
-const audienceIcons = [Factory, Users, Building2, Truck];
-const faqKeys = ["item1", "item2", "item3", "item4"] as const;
+const audienceKeys = ["item1", "item2", "item3", "item4", "item5", "item6"] as const;
+const audienceIcons = [Building2, Briefcase, Factory, Truck, Users, RefreshCw];
+const audienceGrid = balancedGrid(audienceKeys.length);
+/** The legal-limits answer ("does not guarantee…") closes the list rather than opening it. */
+const faqKeys = ["item2", "item3", "item4", "item1"] as const;
 const outputKeys = ["item1", "item2", "item3"] as const;
 
 export function CbamPlatformPage() {
@@ -95,18 +99,6 @@ export function CbamPlatformPage() {
                     {t("hero.ctaSecondary")}
                   </a>
                 </div>
-              </FadeIn>
-              <FadeIn immediate delay={0.3}>
-                <ul className="mt-6 flex flex-wrap gap-1.5" aria-label={t("hero.chipsAriaLabel")}>
-                  {chipKeys.map((key) => (
-                    <li key={key}>
-                      <span className="chip-dark">
-                        <span className="chip-dot" aria-hidden="true" />
-                        {t(`hero.chips.${key}`)}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
               </FadeIn>
             </div>
 
@@ -191,7 +183,7 @@ export function CbamPlatformPage() {
                           — {t(`workflow.steps.${key}.subtitle`)}
                         </span>
                       </h3>
-                      <p className="mt-1 text-xs leading-snug text-[#475569] line-clamp-2">
+                      <p className="mt-1 text-xs leading-snug text-[#475569]">
                         {t(`workflow.steps.${key}.customer`)}
                       </p>
                       <p className="mt-1.5 text-[10px] leading-snug text-[#64748b]">
@@ -277,7 +269,7 @@ export function CbamPlatformPage() {
       <ProductFeatureSection
         id="calculation"
         featureKey="calculation"
-        visual={{ type: "screenshot", focus: "full" }}
+        visual={{ type: "calculationTrace" }}
         variant="dark"
         imageFirst
         visualScale="featured"
@@ -296,7 +288,7 @@ export function CbamPlatformPage() {
         visual={{ type: "monitoringKpi" }}
         variant="dark"
         imageFirst
-        visualScale="compact"
+        visualScale="featured"
       />
 
       <FullBleedSection id="audience" ariaLabelledby="cbam-audience-heading" className="section-light cbam-section">
@@ -312,16 +304,16 @@ export function CbamPlatformPage() {
               className="mb-4 lg:mb-5"
             />
           </FadeIn>
-          <div className="grid gap-3 sm:grid-cols-2">
+          <div className={audienceGrid.grid}>
             {audienceKeys.map((key, i) => {
               const Icon = audienceIcons[i];
               return (
-                <FadeIn key={key} delay={i * 0.07} className="h-full">
-                  <article className="card-glass flex h-full items-start gap-3">
+                <FadeIn key={key} delay={(i % 3) * 0.07} className={cn("h-full", audienceGrid.item(i))}>
+                  <article className="card-glass flex h-full items-start gap-3 p-4 lg:p-5">
                     <div className="icon-accent-wrap shrink-0">
                       <Icon className="h-[19px] w-[19px] text-[#7c3aed]" aria-hidden="true" />
                     </div>
-                    <p className="text-[15px] font-semibold leading-snug text-[#071225] lg:text-base">
+                    <p className="text-[15px] font-semibold leading-snug text-[#071225]">
                       {t(`audience.items.${key}`)}
                     </p>
                   </article>

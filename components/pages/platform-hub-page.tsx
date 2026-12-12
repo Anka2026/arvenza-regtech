@@ -10,7 +10,6 @@ import { FadeIn } from "@/components/ui/fade-in";
 import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
 import { PlatformArchitectureDiagram } from "@/components/platform/platform-architecture-diagram";
 import { PlatformExpansionStrip } from "@/components/platform/platform-expansion-strip";
-import { RegulationStrip } from "@/components/platform/regulation-strip";
 import { SoftwareFoundations } from "@/components/platform/software-foundations";
 import { CbamProductScreenshot } from "@/components/ui/cbam-product-screenshot";
 import { ProductScreenshot } from "@/components/ui/product-screenshot";
@@ -45,6 +44,7 @@ export function PlatformHubPage() {
             <div className="min-w-0">
               <FadeIn immediate>
                 <SectionHeading
+                  as="h1"
                   id="platform-heading"
                   eyebrow={t("eyebrow")}
                   title={t("title")}
@@ -75,14 +75,7 @@ export function PlatformHubPage() {
       <FullBleedSection className="section-light home-section-compact">
         <OrbitWaveMotif variant="section" orbitAlign="left" />
         <PageContainer className="section-content min-w-0">
-          <div
-            id="platform-architecture"
-            className="platform-architecture-support scroll-mt-28 rounded-[1.25rem] border border-[#7c3aed]/14 bg-gradient-to-br from-[#7c3aed]/[0.04] via-white to-[#2563eb]/[0.03] p-5 sm:rounded-[1.5rem] sm:p-6"
-          >
-            <RegulationStrip />
-          </div>
-
-          <div className="platform-segment-header mt-8 lg:mt-10">
+          <div className="platform-segment-header">
             <span className="platform-segment-label">{t("sections.ready.label")}</span>
             <h2 className="mt-2 text-[clamp(1.25rem,1.75vw+0.5rem,1.75rem)] font-bold tracking-[-0.02em] text-[#071225]">
               {t("sections.ready.title")}

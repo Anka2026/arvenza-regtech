@@ -1,14 +1,16 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/routing";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
 import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-motif";
 import { sectionHeadSpacing } from "@/components/home/home-section-shell";
 import { SectionHeading } from "@/components/home/section-heading";
 import { FadeIn } from "@/components/ui/fade-in";
-import { CBAM_JOURNEY_STEP_KEYS, type CbamJourneyStepKey } from "@/lib/assets";
+import { CBAM_JOURNEY_STEP_KEYS } from "@/lib/assets";
 import {
   Activity,
+  ArrowRight,
   Calculator,
   ClipboardCheck,
   FileStack,
@@ -18,6 +20,7 @@ import {
 
 const stepIcons = [ClipboardCheck, Users, Calculator, FileStack, Send, Activity] as const;
 
+/** Short six-step strip on home; the full step detail lives on the CBAM product page. */
 export function JourneySection() {
   const t = useTranslations("home.journey");
 
@@ -40,51 +43,42 @@ export function JourneySection() {
           />
         </FadeIn>
 
-        <ol className="journey-compact-list journey-workflow-rail mt-1 list-none">
-          {CBAM_JOURNEY_STEP_KEYS.map((key, index) => (
-            <li key={key}>
-              <FadeIn delay={(index % 3) * 0.08} className="h-full">
-                <JourneyStep stepKey={key} index={index} />
-              </FadeIn>
-            </li>
-          ))}
+        <ol className="journey-step-rail mt-1 grid list-none gap-3 sm:grid-cols-3 lg:grid-cols-6">
+          {CBAM_JOURNEY_STEP_KEYS.map((key, index) => {
+            const Icon = stepIcons[index];
+            return (
+              <li key={key} className="journey-step-rail-item">
+                <FadeIn delay={(index % 6) * 0.06} className="h-full">
+                  <article className="flex h-full flex-col rounded-xl border border-[#e2e8f0] bg-white/90 p-4 shadow-card">
+                    <div className="flex items-center gap-2.5">
+                      <span className="step-badge">{String(index + 1).padStart(2, "0")}</span>
+                      <Icon className="h-4 w-4 text-[#7c3aed]" aria-hidden="true" />
+                    </div>
+                    <h3 className="mt-3 text-[15px] font-semibold leading-snug text-[#071225]">
+                      {t(`steps.${key}.name`)}
+                    </h3>
+                    <p className="mt-1 text-[13px] leading-snug text-[#64748b]">{t(`steps.${key}.subtitle`)}</p>
+                  </article>
+                </FadeIn>
+              </li>
+            );
+          })}
         </ol>
+
+        <FadeIn delay={0.1}>
+          <Link
+            href="/platform/cbam#workflow"
+            className="group mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#4f46e5] transition-colors hover:text-[#4338ca]"
+          >
+            {t("detailCta")}
+            <ArrowRight
+              className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transform-none"
+              aria-hidden="true"
+            />
+          </Link>
+        </FadeIn>
       </PageContainer>
       <SectionWaveEdge />
     </FullBleedSection>
-  );
-}
-
-function JourneyStep({ stepKey, index }: { stepKey: CbamJourneyStepKey; index: number }) {
-  const t = useTranslations("home.journey");
-  const stepNum = String(index + 1).padStart(2, "0");
-  const Icon = stepIcons[index];
-
-  return (
-    <article className="journey-step-compact home-lift-card">
-      <div className="flex items-start gap-3">
-        <div className="flex shrink-0 flex-col items-center gap-1.5">
-          <span className="step-badge">{stepNum}</span>
-          <div className="journey-step-icon hidden md:flex" aria-hidden="true">
-            <Icon className="h-4 w-4 text-[#7c3aed]" />
-          </div>
-        </div>
-        <div className="min-w-0 flex-1">
-          <h3 className="text-base font-semibold leading-snug text-[#071225] lg:text-[17px]">
-            {t(`steps.${stepKey}.name`)}
-            <span className="ml-1.5 font-medium text-gradient">{t(`steps.${stepKey}.subtitle`)}</span>
-          </h3>
-          <p className="mt-1.5 text-sm leading-relaxed text-[#475569]">
-            {t(`steps.${stepKey}.outcome`)}
-          </p>
-          <p className="mt-2 text-[11px] font-semibold uppercase tracking-[0.1em] text-[#7c3aed]">
-            {t("capabilityLabel")}
-          </p>
-          <p className="mt-1 text-sm leading-snug text-[#64748b]">
-            {t(`steps.${stepKey}.capability`)}
-          </p>
-        </div>
-      </div>
-    </article>
   );
 }

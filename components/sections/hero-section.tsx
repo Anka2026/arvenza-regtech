@@ -10,7 +10,6 @@ import { FadeIn } from "@/components/ui/fade-in";
 import { PageContainer } from "@/components/layout/page-container";
 import { cn } from "@/lib/utils";
 
-const trustKeys = ["item1", "item2", "item3", "item4"] as const;
 const signalKeys = ["regulatory", "supplierEvidence", "declarationReady", "workflow"] as const;
 const signalIcons = [Scale, Users, FileCheck, GitBranch] as const;
 
@@ -88,19 +87,6 @@ export function HeroSection() {
                     </li>
                   );
                 })}
-              </ul>
-            </FadeIn>
-
-            <FadeIn immediate delay={0.3}>
-              <ul className="mt-5 flex flex-wrap gap-1.5" aria-label={t("trustAriaLabel")}>
-                {trustKeys.map((key) => (
-                  <li key={key}>
-                    <span className="chip-dark">
-                      <span className="chip-dot" aria-hidden="true" />
-                      {t(`trust.${key}`)}
-                    </span>
-                  </li>
-                ))}
               </ul>
             </FadeIn>
           </div>

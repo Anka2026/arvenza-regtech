@@ -965,17 +965,17 @@
   }
 
   .card-risk {
-    border-left: 3px solid rgba(245, 158, 11, 0.42);
+    border-left: 3px solid rgba(99, 102, 241, 0.38);
     background: linear-gradient(
       165deg,
-      rgba(255, 253, 248, 0.97) 0%,
+      rgba(248, 250, 252, 0.97) 0%,
       rgba(255, 255, 255, 0.94) 100%
     );
   }
 
   .card-risk:hover {
-    border-left-color: rgba(245, 158, 11, 0.58);
-    border-color: rgba(245, 158, 11, 0.18);
+    border-left-color: rgba(124, 58, 237, 0.55);
+    border-color: rgba(124, 58, 237, 0.16);
   }
 
   .card-premium {

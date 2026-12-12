@@ -7,7 +7,6 @@ import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-mo
 import { sectionHeadSpacing } from "@/components/home/home-section-shell";
 import { SectionHeading } from "@/components/home/section-heading";
 import { FadeIn } from "@/components/ui/fade-in";
-import { RegulationStrip } from "@/components/platform/regulation-strip";
 import {
   PLATFORM_FLAGSHIP_MODULES,
   PLATFORM_READY_MODULE,
@@ -72,7 +71,7 @@ function PortfolioGrid({ modules }: { modules: readonly PlatformModuleDefinition
                 >
                   {t(`items.${m.key}.title`)}
                 </h3>
-                <p className="mt-1 line-clamp-2 text-[13px] leading-snug text-[#94A3B8]">
+                <p className="mt-1 text-[13px] leading-snug text-[#94A3B8]">
                   {t(`items.${m.key}.description`)}
                 </p>
                 <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#C4B5FD] transition-colors group-hover:text-white">
@@ -106,10 +105,6 @@ export function PlatformRoadmapSection() {
             wide
             className={sectionHeadSpacing}
           />
-        </FadeIn>
-
-        <FadeIn>
-          <RegulationStrip dark className="mb-5 lg:mb-6" />
         </FadeIn>
 
         <FadeIn>

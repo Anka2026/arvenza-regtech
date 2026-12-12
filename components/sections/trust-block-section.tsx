@@ -50,9 +50,6 @@ export function TrustBlockSection() {
             );
           })}
         </ul>
-        <p className="mx-auto mt-5 max-w-3xl text-center text-sm leading-relaxed text-[#64748b]">
-          {t("legalNote")}
-        </p>
       </PageContainer>
       <SectionWaveEdge />
     </FullBleedSection>

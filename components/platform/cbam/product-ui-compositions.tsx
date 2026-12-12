@@ -211,6 +211,69 @@ export function EvidencePackPanel({
   );
 }
 
+const traceKeys = ["item1", "item2", "item3", "item4", "item5"] as const;
+
+interface CalculationTracePanelProps {
+  variant?: PanelVariant;
+}
+
+/** Calculation lineage: each emission component with its data source and status — no figures. */
+export function CalculationTracePanel({ variant = "dark" }: CalculationTracePanelProps) {
+  const t = useTranslations("cbamPlatform.calculation");
+
+  return (
+    <div className={cn(panelShell(variant, false), "p-5 lg:p-6")} aria-hidden="true">
+      <div className="flex items-center justify-between gap-3">
+        <p className={cn("text-[11px] font-semibold uppercase tracking-[0.14em]", textMuted(variant))}>
+          {t("ui.title")}
+        </p>
+        <span className="rounded-full bg-[#7c3aed]/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#c4b5fd]">
+          {t("ui.badge")}
+        </span>
+      </div>
+      <ol className="relative mt-5 space-y-3 before:absolute before:bottom-3 before:left-[0.6875rem] before:top-3 before:w-px before:bg-white/10">
+        {traceKeys.map((key) => {
+          const state = t(`ui.rows.${key}.state`) as keyof typeof stateIcon;
+          const Icon = stateIcon[state] ?? Circle;
+          return (
+            <li key={key} className="relative flex items-start gap-3">
+              <span
+                className={cn(
+                  "relative z-10 flex h-[1.375rem] w-[1.375rem] shrink-0 items-center justify-center rounded-full",
+                  variant === "dark" ? "bg-[#0f1a32]" : "bg-white"
+                )}
+              >
+                <Icon className={cn("h-4 w-4", stateColor[state], state === "active" && "animate-none")} />
+              </span>
+              <div
+                className={cn(
+                  "min-w-0 flex-1 rounded-xl px-3.5 py-2.5",
+                  variant === "dark" ? "bg-white/[0.04] ring-1 ring-white/[0.06]" : "bg-[#f8fafc] ring-1 ring-[#eef2f7]"
+                )}
+              >
+                <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
+                  <p className={cn("text-sm font-medium", textPrimary(variant))}>{t(`ui.rows.${key}.label`)}</p>
+                  <p className={cn("text-[11px] font-medium", textMuted(variant))}>{t(`ui.rows.${key}.status`)}</p>
+                </div>
+                <p className={cn("mt-0.5 text-xs", textMuted(variant))}>{t(`ui.rows.${key}.source`)}</p>
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+      <div
+        className={cn(
+          "mt-4 flex items-center gap-2 rounded-xl px-3.5 py-2.5",
+          variant === "dark" ? "bg-[#7c3aed]/15" : "bg-gradient-to-r from-[#7c3aed]/8 to-[#2563eb]/8"
+        )}
+      >
+        <ShieldCheck className={cn("h-4 w-4 shrink-0", variant === "dark" ? "text-[#c4b5fd]" : "text-[#7c3aed]")} />
+        <p className={cn("text-xs font-medium", textPrimary(variant))}>{t("ui.footer")}</p>
+      </div>
+    </div>
+  );
+}
+
 interface MonitoringKpiPanelProps {
   variant?: PanelVariant;
   density?: PanelDensity;
@@ -235,11 +298,12 @@ export function MonitoringKpiPanel({ variant = "dark", density = "default" }: Mo
         {t("ui.title")}
       </p>
       <div className={cn("grid grid-cols-2", compact ? "mt-2.5 gap-1.5" : "mt-4 gap-2.5")}>
-        {metricKeys.map((key) => (
+        {metricKeys.map((key, index) => (
           <div
             key={key}
             className={cn(
               "rounded-lg border",
+              metricKeys.length % 2 === 1 && index === metricKeys.length - 1 && "col-span-2",
               compact ? "px-2.5 py-2" : "rounded-xl px-3.5 py-3",
               variant === "dark"
                 ? "border-white/10 bg-white/[0.04]"

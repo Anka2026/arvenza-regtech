@@ -43,6 +43,7 @@ const RESOURCE_KEYS = [
 
 const COMPANY_KEYS = [
   { key: "about", href: "/company" as const },
+  { key: "trust", href: "/trust" as const },
   { key: "legal", href: "/legal/legal-notice" as const },
   { key: "contact", href: "/demo" as const },
 ] as const;
@@ -217,11 +218,6 @@ export function ResourcesDropdownPanel({ onNavigate, className }: PanelProps) {
             </Link>
           </li>
         ))}
-        <li>
-          <span className="nav-dropdown-row-simple nav-dropdown-row-muted cursor-default">
-            {t("items.moreComingSoon")}
-          </span>
-        </li>
       </ul>
     </div>
   );

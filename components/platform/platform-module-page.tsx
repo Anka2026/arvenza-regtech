@@ -4,18 +4,11 @@ import { useTranslations } from "next-intl";
 import {
   AlertCircle,
   ArrowLeft,
-  BarChart3,
   Check,
-  Fingerprint,
-  Globe2,
-  GraduationCap,
+  FileCheck2,
   Layers,
-  LayoutDashboard,
-  Package,
-  Sprout,
-  TreePine,
   Users,
-  Droplets,
+  type LucideIcon,
 } from "lucide-react";
 import { Link } from "@/i18n/routing";
 import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
@@ -25,21 +18,59 @@ import { FadeIn } from "@/components/ui/fade-in";
 import { ProductScreenshot } from "@/components/ui/product-screenshot";
 import { PageCtaBand } from "@/components/pages/shared/page-cta-band";
 import { buttonVariants } from "@/components/ui/button";
+import { balancedGrid } from "@/components/ui/balanced-grid";
 import type { PlatformModuleDefinition } from "@/lib/platform-modules";
 import { cn } from "@/lib/utils";
 
-const MODULE_ICONS = {
-  cbamAtlas: Globe2,
-  cbamComplianceConsole: LayoutDashboard,
-  ppwr: Package,
-  agriClimate: Sprout,
-  eudr: TreePine,
-  dpp: Fingerprint,
-  lumen: GraduationCap,
-  supplierEvidence: Users,
-  esgReporting: BarChart3,
-  waterEfficiency: Droplets,
-} as const;
+type ModuleItem = { key: string; title: string; description: string | null };
+
+/** Cards with an icon when items carry a description; a clean two-column list when they are title-only. */
+function ModuleItemList({ items, icon: Icon }: { items: ModuleItem[]; icon: LucideIcon }) {
+  const hasDescriptions = items.some((item) => item.description);
+
+  if (!hasDescriptions) {
+    return (
+      <ul className="grid list-none gap-x-8 gap-y-0 sm:grid-cols-2">
+        {items.map((item, i) => (
+          <li key={item.key}>
+            <FadeIn delay={(i % 2) * 0.06}>
+              <div className="flex items-start gap-3 border-b border-[#e2e8f0] py-3.5">
+                <span
+                  className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-[#7c3aed]/10 ring-1 ring-[#7c3aed]/18"
+                  aria-hidden="true"
+                >
+                  <Check className="h-3 w-3 text-[#7c3aed]" />
+                </span>
+                <span className="text-sm font-medium leading-snug text-[#071225] lg:text-[15px]">{item.title}</span>
+              </div>
+            </FadeIn>
+          </li>
+        ))}
+      </ul>
+    );
+  }
+
+  const grid = balancedGrid(items.length);
+  return (
+    <div className={grid.grid}>
+      {items.map((item, i) => (
+        <FadeIn key={item.key} delay={(i % 3) * 0.07} className={cn("h-full", grid.item(i))}>
+          <article className="card-glass flex h-full gap-3 p-4 lg:p-5">
+            <span className="icon-accent-wrap shrink-0 scale-90" aria-hidden="true">
+              <Icon className="h-[17px] w-[17px] text-[#7c3aed]" />
+            </span>
+            <div className="min-w-0">
+              <h3 className="text-sm font-semibold leading-snug text-[#071225] lg:text-[15px]">{item.title}</h3>
+              {item.description && (
+                <p className="mt-1.5 text-xs leading-relaxed text-[#64748b] lg:text-sm">{item.description}</p>
+              )}
+            </div>
+          </article>
+        </FadeIn>
+      ))}
+    </div>
+  );
+}
 
 const CAPABILITY_KEYS = ["item1", "item2", "item3", "item4", "item5", "item6", "item7", "item8"] as const;
 const STAT_KEYS = ["item1", "item2", "item3"] as const;
@@ -56,7 +87,6 @@ interface PlatformModulePageProps {
 export function PlatformModulePage({ module }: PlatformModulePageProps) {
   const t = useTranslations(`platformModules.${module.i18nKey}`);
   const tShared = useTranslations("platformModules.shared");
-  const Icon = MODULE_ICONS[module.i18nKey as keyof typeof MODULE_ICONS] ?? LayoutDashboard;
 
   const whyTitle = t.has("why.title")
     ? t("why.title")
@@ -85,6 +115,26 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
   const showArchitectureSection = module.showArchitectureSection !== false;
   const statKeys = STAT_KEYS.filter((key) => t.has(`stats.${key}.value`) && t.has(`stats.${key}.label`));
   const solvesKeys = SOLVES_KEYS.filter((key) => t.has(`solves.items.${key}`));
+  const capabilityKeys = CAPABILITY_KEYS.filter((key) => t.has(`capabilities.items.${key}.title`));
+  const capabilityGrid = balancedGrid(capabilityKeys.length);
+
+  const audienceItems: ModuleItem[] = AUDIENCE_KEYS.flatMap((key) => {
+    const base = t.has(`audience.items.${key}.title`) ? "audience" : t.has(`useCases.items.${key}.title`) ? "useCases" : null;
+    if (!base) return [];
+    return [
+      {
+        key,
+        title: t(`${base}.items.${key}.title`),
+        description: t.has(`${base}.items.${key}.description`) ? t(`${base}.items.${key}.description`) : null,
+      },
+    ];
+  });
+
+  const outputItems: ModuleItem[] = OUTPUT_KEYS.filter((key) => t.has(`outputs.items.${key}.title`)).map((key) => ({
+    key,
+    title: t(`outputs.items.${key}.title`),
+    description: t.has(`outputs.items.${key}.description`) ? t(`outputs.items.${key}.description`) : null,
+  }));
 
   return (
     <div className="platform-module-page">
@@ -110,18 +160,8 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
           <div className="grid min-w-0 grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(0,44%)_minmax(0,56%)] lg:gap-10">
             <div className="min-w-0">
               <FadeIn immediate delay={0.06}>
-                <div className="flex flex-wrap items-center gap-2">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#7c3aed]/10 ring-1 ring-[#7c3aed]/18">
-                    <Icon className="h-5 w-5 text-[#7c3aed]" aria-hidden="true" />
-                  </div>
-                </div>
-                <p className="eyebrow-pill mt-4">{t("eyebrow")}</p>
-                {t.has("category") && (
-                  <p className="mt-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#64748b]">
-                    {t("category")}
-                  </p>
-                )}
-                <h1 id="module-hero-heading" className="heading-hero-gradient mt-3 text-balance lg:mt-4">
+                <p className="eyebrow-pill">{t("eyebrow")}</p>
+                <h1 id="module-hero-heading" className="heading-hero-gradient mt-4 text-balance lg:mt-5">
                   {t("title")}
                 </h1>
                 <p className="body-lead-hero mt-4 lg:mt-5">{t("description")}</p>
@@ -183,7 +223,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
             <FadeIn immediate delay={0.12} direction="none" className="min-w-0 w-full">
               <div className="platform-module-hero-visual hero-product-stage relative">
                 <div
-                  className="pointer-events-none absolute -inset-5 rounded-[2rem] bg-[radial-gradient(circle,rgba(124,58,237,0.18),transparent_68%)] blur-2xl"
+                  className="pointer-events-none absolute -inset-5 rounded-[2rem] bg-[radial-gradient(circle,rgba(124,58,237,0.14),transparent_68%)] blur-2xl"
                   aria-hidden="true"
                 />
                 <ProductScreenshot
@@ -191,9 +231,8 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
                   presentation="hero"
                   alt={t("screenshotAlt")}
                   size="hero"
-                  elevated
                   priority
-                  className="relative w-full max-w-full shadow-dashboard-glow"
+                  className="relative w-full max-w-full"
                 />
                 {module.key === "waterEfficiency" && t.has("interfaceLanguageNote") && (
                   <p className="product-interface-language-note mt-3">{t("interfaceLanguageNote")}</p>
@@ -247,11 +286,10 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
               className="mb-5 lg:mb-6"
             />
           </FadeIn>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {CAPABILITY_KEYS.map((key, i) => {
-              if (!t.has(`capabilities.items.${key}.title`)) return null;
+          <div className={capabilityGrid.grid}>
+            {capabilityKeys.map((key, i) => {
               return (
-                <FadeIn key={key} delay={i * 0.07} className="h-full">
+                <FadeIn key={key} delay={(i % 4) * 0.07} className={cn("h-full", capabilityGrid.item(i))}>
                   <article className="platform-capability-card card-glass flex h-full gap-3 p-4 lg:p-5">
                     <span
                       className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-[#7c3aed]/10 ring-1 ring-[#7c3aed]/18"
@@ -333,40 +371,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
               className="mb-5 lg:mb-6"
             />
           </FadeIn>
-          <div className="grid gap-3 lg:grid-cols-3">
-            {AUDIENCE_KEYS.map((key, i) => {
-              const audienceTitleKey = `audience.items.${key}.title`;
-              const useCaseTitleKey = `useCases.items.${key}.title`;
-              const hasTitle = t.has(audienceTitleKey) || t.has(useCaseTitleKey);
-              if (!hasTitle) return null;
-
-              const title = t.has(audienceTitleKey)
-                ? t(audienceTitleKey)
-                : t(useCaseTitleKey);
-              const audienceDescKey = `audience.items.${key}.description`;
-              const useCaseDescKey = `useCases.items.${key}.description`;
-              const description = t.has(audienceDescKey)
-                ? t(audienceDescKey)
-                : t.has(useCaseDescKey)
-                  ? t(useCaseDescKey)
-                  : null;
-
-              return (
-                <FadeIn key={key} delay={i * 0.07} className="h-full">
-                  <article className="card-premium flex h-full flex-col p-4">
-                    <h3 className="text-sm font-semibold leading-snug text-[#071225] lg:text-[15px]">
-                      {title}
-                    </h3>
-                    {description && (
-                      <p className="mt-2 text-xs leading-relaxed text-[#64748b] lg:text-sm">
-                        {description}
-                      </p>
-                    )}
-                  </article>
-                </FadeIn>
-              );
-            })}
-          </div>
+          <ModuleItemList items={audienceItems} icon={Users} />
         </PageContainer>
         <SectionWaveEdge />
       </FullBleedSection>
@@ -384,25 +389,7 @@ export function PlatformModulePage({ module }: PlatformModulePageProps) {
                 className="mb-5 lg:mb-6"
               />
             </FadeIn>
-            <div className="grid gap-3 lg:grid-cols-3">
-              {OUTPUT_KEYS.map((key, i) => {
-                if (!t.has(`outputs.items.${key}.title`)) return null;
-                return (
-                  <FadeIn key={key} delay={i * 0.07} className="h-full">
-                    <article className="card-glass flex h-full flex-col p-4 lg:p-5">
-                      <h3 className="text-sm font-semibold leading-snug text-[#071225] lg:text-[15px]">
-                        {t(`outputs.items.${key}.title`)}
-                      </h3>
-                      {t.has(`outputs.items.${key}.description`) && (
-                        <p className="mt-2 text-xs leading-relaxed text-[#64748b] lg:text-sm">
-                          {t(`outputs.items.${key}.description`)}
-                        </p>
-                      )}
-                    </article>
-                  </FadeIn>
-                );
-              })}
-            </div>
+            <ModuleItemList items={outputItems} icon={FileCheck2} />
           </PageContainer>
           <SectionWaveEdge />
         </FullBleedSection>

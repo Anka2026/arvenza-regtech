@@ -7,6 +7,7 @@ import { SectionHeading } from "@/components/home/section-heading";
 import { FadeIn } from "@/components/ui/fade-in";
 import { CbamProductShowcase } from "@/components/platform/cbam/cbam-product-showcase";
 import {
+  CalculationTracePanel,
   EvidencePackPanel,
   MonitoringKpiPanel,
   SupplierWorkflowPanel,
@@ -22,6 +23,7 @@ type FeatureVisual =
   | { type: "screenshot"; focus?: CbamScreenshotFocus }
   | { type: "supplierWorkflow" }
   | { type: "evidencePack" }
+  | { type: "calculationTrace" }
   | { type: "monitoringKpi" };
 
 type VisualScale = "compact" | "featured";
@@ -89,6 +91,13 @@ function FeatureVisualColumn({
     return (
       <div className={cn("w-full", compact && "max-w-sm lg:ml-auto")}>
         <EvidencePackPanel namespace="cbamPlatform.evidence" variant={dark ? "dark" : "light"} density={density} />
+      </div>
+    );
+  }
+  if (visual.type === "calculationTrace") {
+    return (
+      <div className={cn("w-full", compact && "max-w-sm")}>
+        <CalculationTracePanel variant={dark ? "dark" : "light"} />
       </div>
     );
   }
