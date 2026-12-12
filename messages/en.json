@@ -2168,7 +2168,7 @@
       "note": "Being in scope is only half the test: obligations apply once your cumulative imports exceed 50 tonnes in a calendar year (hydrogen and electricity excepted).",
       "cta": "Open the scope checker",
       "previewLabel": "Example search",
-      "previewQuery": "25231000 — Portland cement",
+      "previewQuery": "25231000 — Cement clinker",
       "previewResult": "Appears in listed CBAM scope · Cement"
     },
     "library": {

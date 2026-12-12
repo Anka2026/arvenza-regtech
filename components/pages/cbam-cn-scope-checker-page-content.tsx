@@ -6,7 +6,7 @@ import { FullBleedSection, PageContainer } from "@/components/layout/page-contai
 import { SectionWaveEdge } from "@/components/home/orbit-wave-motif";
 import { HeroBackdrop } from "@/components/ui/premium-hero";
 import { SectionHeading } from "@/components/home/section-heading";
-import { CbamCnScopeCheckerLazy } from "@/components/tools/cbam-cn-scope-checker-lazy";
+import { CbamCnScopeChecker } from "@/components/tools/cbam-cn-scope-checker";
 import { Link } from "@/i18n/routing";
 
 export function CbamCnScopeCheckerPageContent() {
@@ -46,7 +46,7 @@ export function CbamCnScopeCheckerPageContent() {
             <h2 id="cn-scope-checker-tool-heading" className="sr-only">
               {t("cnScopeChecker.searchLabel")}
             </h2>
-            <CbamCnScopeCheckerLazy />
+            <CbamCnScopeChecker />
           </section>
         </PageContainer>
         <SectionWaveEdge />
