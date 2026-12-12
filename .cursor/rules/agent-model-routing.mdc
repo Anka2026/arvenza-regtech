@@ -1,0 +1,14 @@
+---
+description: When to use Auto vs Claude for subagents — protect Claude quota
+alwaysApply: true
+---
+
+# Agent model routing
+
+Owner rule (preserve Claude quota):
+
+- **Default / bulk work → Auto** (do not pin Claude): TR/EN/NL copy polish, translation smell fixes, wording consistency, mechanical refactors, wiring assets, committing/pushing, deploy polling, routine status checks.
+- **Pin Claude only for hard, specific jobs**: premium visual/UX redesign, customer-eye design audits, regulatory research that must cite official sources, complex multi-page architecture changes, Pixel-faithful product screenshot replicas, high-stakes content that invents or verifies legal claims.
+- When spawning a subagent for default work, omit a Claude model pin so Auto can pick. When the job is hard/specific, pin `claude-opus-5-5-high` (or the owner's requested Claude variant).
+- Prefer one well-scoped Claude agent over several overlapping Claude agents.
+- Never invent facts, dates, numbers or certifications for Arvenza. Prefer verifying official sources over guessing.

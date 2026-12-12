@@ -1,0 +1,30 @@
+---
+description: Premium native TR/EN/NL marketing copy — no translation smell
+alwaysApply: true
+---
+
+# Premium native copy (TR / EN / NL)
+
+Owner hates awkward, machine-translated or half-finished Turkish. Every public string must read as if a senior RegTech marketer wrote it natively in that language.
+
+## Hard rules
+
+- Prefer **one clear noun**: never "karbon" / "su" alone when you mean **karbon ayak izi** / **su ayak izi** (EN: carbon footprint / water footprint; NL: koolstofvoetafdruk / watervoetafdruk).
+- Ban: **çıktı**, **Mimari**, **tamamlayıcı**, **Merkez Ürün**, **Çekirdek Ürün**, filler like "mükemmel", "devrim", "uçtan uca çözüm".
+- TR: "CBAM (SKDM)" on first mention; authorised declarant = **CBAM beyan sahibi** (never beyannameci). Demo CTA = **Demo Planla** / **Book a Demo** / **Demo plannen**.
+- No translation calques, English word order in Turkish, stacked passives ("… kapsamında … sağlanır"), or spreadsheet-style noun piles.
+- Do not invent numbers, dates, certifications or customer claims. Fix wording, not facts.
+- Same meaning across TR/EN/NL; product names stay brand-English: CBAM Calculation Engine, CBAM Atlas, EUDR Due Diligence, Digital Product Passport, PPWR, Agri-Climate Platform, Lumen, Aquatrack.
+
+## When asked to "temizle / çeviri kokusu / abuk subuk anlatım"
+
+1. Read all user-facing strings in `messages/{tr,en,nl}.json` (or that project's i18n files).
+2. Write a before→after table (key, locale, reason).
+3. Apply via a `.mjs` script; validate JSON; keep facts unchanged.
+4. Spot-check hero, module pages, nav, footer, CTAs.
+
+## Reusable owner prompt (paste as-is on Anka or Arvenza)
+
+```
+Tüm public metinleri (TR/EN/NL) müşteri gözüyle satır satır oku. Çeviri kokan, eksik, belirsiz veya oturtulmamış her anlatımı düzelt. "karbon / su" deme — karbon ayak izi / su ayak izi de. çıktı, Mimari, tamamlayıcı, Merkez/Çekirdek Ürün yasak. TR'de CBAM (SKDM) ilk geçişte; CBAM beyan sahibi; Demo Planla. Rakam/tarih/iddiaya dokunma, uydurma. Önce before→after tablosu çıkar, sonra .mjs ile uygula, JSON doğrula, commit+push.
+```
