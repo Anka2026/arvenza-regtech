@@ -123,8 +123,6 @@ export function TurkiyeProgrammes({ headingLevel = "h3", id }: { headingLevel?: 
   const tNames = useTranslations("nav.platformMenu.modules");
   const tShort = useTranslations("home.platformRoadmap.items");
   const tModules = useTranslations("platformModules");
-  const locale = useLocale();
-  const showShots = locale === "tr";
   const Heading = headingLevel;
   const CardHeading = headingLevel === "h2" ? "h3" : "h4";
 
@@ -142,11 +140,9 @@ export function TurkiyeProgrammes({ headingLevel = "h3", id }: { headingLevel?: 
           <li key={key}>
             <FadeIn delay={i * 0.06} className="h-full">
               <Link href={PLATFORM_MODULE_ROUTES[key]} className="tr-card group">
-                {showShots ? (
-                  <div className="family-shot">
-                    <ModuleShot moduleKey={key} alt={tModules(`${key}.screenshotAlt`)} sizes="(min-width: 768px) 30vw, 92vw" />
-                  </div>
-                ) : null}
+                <div className="family-shot">
+                  <ModuleShot moduleKey={key} alt={tModules(`${key}.screenshotAlt`)} sizes="(min-width: 768px) 30vw, 92vw" />
+                </div>
                 <div className="flex flex-1 flex-col p-5">
                   <CardHeading className="text-base font-semibold text-[#071225]">{tNames(`${key}.title`)}</CardHeading>
                   <p className="mt-1.5 flex-1 text-sm leading-relaxed text-[#64748b]">{tShort(`${key}.description`)}</p>

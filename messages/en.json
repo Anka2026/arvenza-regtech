@@ -3262,7 +3262,7 @@
         "evidenceManaged": "Water balance inputs, improvement actions and supporting documentation",
         "outputSupported": "Review-ready reporting packages and facility water overview files"
       },
-      "interfaceLanguageNote": "The interface is available in Turkish; the module is built for Türkiye's water efficiency regulation workflows.",
+      "interfaceLanguageNote": "The interface is in Turkish; the screen shown here is translated for reference. The module is built for Türkiye's water efficiency regulation workflows.",
       "compliance": {
         "title": "How it meets each requirement",
         "articleLabel": "Requirement",

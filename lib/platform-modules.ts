@@ -90,6 +90,7 @@ export const LOCALIZED_DASHBOARD_DIRS: Partial<Record<PlatformModuleKey, string>
   ppwr: "/assets/screenshots/ppwr",
   agriClimate: "/assets/screenshots/agri-climate",
   lumen: "/assets/screenshots/lumen",
+  waterEfficiency: "/assets/screenshots/water-efficiency",
 };
 
 const LOCALIZED_DASHBOARD_LOCALES = new Set(["en", "tr", "nl"]);

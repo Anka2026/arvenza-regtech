@@ -3265,7 +3265,7 @@
         "evidenceManaged": "Waterbalansinvoer, verbeteracties en ondersteunende documentatie",
         "outputSupported": "Reviewgereed rapportagepakket en overzichtsbestanden per locatie"
       },
-      "interfaceLanguageNote": "De interface is beschikbaar in het Turks; de module is ontwikkeld voor workflows rond de Turkse regelgeving voor waterefficiëntie.",
+      "interfaceLanguageNote": "De interface is in het Turks; het getoonde scherm is ter illustratie vertaald. De module is gebouwd voor de werkprocessen van de Turkse regelgeving voor waterefficiëntie.",
       "compliance": {
         "title": "Hoe elke vereiste wordt ingevuld",
         "articleLabel": "Vereiste",
