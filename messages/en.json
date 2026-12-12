@@ -79,8 +79,8 @@
       }
     },
     "solutions": {
-      "title": "Arvenza RegTech Solutions | CBAM, PPWR, EUDR and Product Data Workflows",
-      "description": "Explore Arvenza solutions for CBAM workflows, supplier evidence, PPWR packaging data, EUDR due diligence and Digital Product Passport readiness."
+      "title": "Arvenza RegTech Solutions | CBAM, EUDR, DPP and PPWR",
+      "description": "From regulatory article to audit-ready evidence: CBAM Calculation Engine, CBAM Atlas, CBAM Compliance Console, EUDR, Digital Product Passport and PPWR platforms."
     },
     "industries": {
       "title": "Arvenza RegTech Industries | Sector Workflows for EU Regulations",
@@ -206,7 +206,13 @@
         "waterEfficiency": "Aquatrack",
         "cbamAtlas": "CBAM Atlas",
         "lumen": "Lumen"
-      }
+      },
+      "groups": {
+        "cbam": "CBAM",
+        "eu": "EU regulations",
+        "turkiye": "Türkiye"
+      },
+      "allCta": "All solutions"
     },
     "industriesMenu": {
       "items": {
@@ -263,9 +269,9 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Arvenza RegTech",
+      "eyebrow": "CBAM · (EU) 2023/956",
       "platformTagline": "EU Sustainability Compliance Platform",
-      "title": "From supplier data to\ndeclaration-ready CBAM calculations",
+      "title": "Every figure behind your CBAM declaration, |defensible|.",
       "description": "Arvenza helps EU importers, authorised CBAM declarants and their non-EU suppliers collect emissions data, calculate embedded emissions and prepare audit-ready CBAM evidence — in one structured workflow.",
       "ctaPrimary": "Book a Demo",
       "ctaSecondary": "Explore CBAM Calculation Engine",
@@ -304,6 +310,13 @@
           "label": "Declaration output",
           "hint": "Review-ready evidence pack"
         }
+      },
+      "lead": "For EU importers and their non-EU suppliers: collect supplier emissions data, calculate embedded emissions and prepare audit-ready CBAM evidence — in one workflow.",
+      "factsAriaLabel": "Key facts",
+      "facts": {
+        "item1": "570+ CN codes covered",
+        "item2": "Annual declaration preparation across sections A–I",
+        "item3": "Reference data snapshot and hash stored with every result"
       }
     },
     "problem": {
@@ -322,6 +335,24 @@
         "item3": {
           "title": "The verifier asks where every figure comes from",
           "description": "If you cannot show which data, assumption and approval a result rests on, the process is squeezed into the final days."
+        }
+      },
+      "before": {
+        "label": "Today",
+        "items": {
+          "item1": "Every customer asks for a different template, so suppliers prepare the same data again and again",
+          "item2": "If supplier-specific data does not arrive in time, EU default values apply",
+          "item3": "The verifier asks where every figure comes from — and the answer sits in scattered files",
+          "item4": "Preparation is squeezed into the final days of every period"
+        }
+      },
+      "after": {
+        "label": "With Arvenza",
+        "items": {
+          "item1": "Supplier declarations move through Draft → Review → Approved → Finalised",
+          "item2": "Missing data is never silently replaced by a default; a coded message routes it to the owner",
+          "item3": "A reference data snapshot and hash are stored with every result",
+          "item4": "Annual declaration preparation across sections A–I in one workflow"
         }
       }
     },
@@ -659,7 +690,39 @@
     "cta": {
       "title": "See CBAM compliance\nin one controlled workflow",
       "primary": "Book a Demo",
-      "secondary": "Explore CBAM Calculation Engine"
+      "secondary": "Explore CBAM Calculation Engine",
+      "checker": "Check your CN code"
+    },
+    "tour": {
+      "eyebrow": "Product tour",
+      "title": "Collect, calculate, evidence, declare",
+      "description": "From the moment supplier data comes in to declaration preparation, every step is recorded with who changed what, and when.",
+      "cta": "Explore CBAM Calculation Engine",
+      "steps": {
+        "collect": {
+          "title": "Collect",
+          "description": "Suppliers prepare their declarations in the portal; each one moves through Draft → Review → Approved → Finalised, and missing data stops with a coded message."
+        },
+        "calculate": {
+          "title": "Calculate",
+          "description": "Direct, indirect and total SEE per installation and process; actual, electricity-only and Annex IV methods for precursors.",
+          "alt": "CBAM Calculation Engine dashboard"
+        },
+        "evidence": {
+          "title": "Evidence",
+          "description": "A reference data snapshot and hash are stored with every result; critical records are protected by hash chains and snapshots."
+        },
+        "declare": {
+          "title": "Declare",
+          "description": "Annual declaration preparation across sections A–I; evidence status, supplier follow-up and the period calendar in one view in CBAM Compliance Console.",
+          "alt": "CBAM Compliance Console dashboard"
+        }
+      }
+    },
+    "regulations": {
+      "eyebrow": "Other regulations",
+      "title": "The same evidence discipline across other EU regulations",
+      "description": "Dedicated platforms for EUDR, Digital Product Passport and PPWR — every Arvenza product rests on the same engineering principles."
     }
   },
   "cbamPlatform": {
@@ -1238,7 +1301,7 @@
       "meta": {
         "duration": {
           "label": "Duration",
-          "value": "45–60 min"
+          "value": "30 min"
         },
         "format": {
           "label": "Format",
@@ -1281,19 +1344,41 @@
     "contactPanel": {
       "title": "Direct contact",
       "operatorNote": "Demo requests are handled by Anka Sustainability B.V., the operating company behind Arvenza RegTech."
+    },
+    "brief": {
+      "eyebrow": "Demo",
+      "title": "How the session runs",
+      "duration": {
+        "label": "Duration"
+      },
+      "agenda": {
+        "label": "Agenda"
+      },
+      "attendees": {
+        "label": "Who should attend",
+        "items": {
+          "item1": "The compliance team preparing CBAM reporting",
+          "item2": "Operations or procurement colleagues collecting supplier data",
+          "item3": "Your sustainability or compliance lead"
+        }
+      },
+      "data": {
+        "label": "How your data is protected",
+        "cta": "Visit the Trust Center"
+      }
     }
   },
   "footer": {
     "tagline": "EU Sustainability Compliance Platform",
     "brandDescription": "Structure the path from supplier data to declaration-ready CBAM evidence with CBAM Calculation Engine — in one disciplined digital workflow.",
     "columns": {
-      "platform": "Platform",
+      "platform": "Solutions",
       "regulations": "Regulations",
       "company": "Corporate",
       "legal": "Legal"
     },
     "platformLinks": {
-      "overview": "Overview",
+      "overview": "All solutions",
       "cbam": "CBAM Calculation Engine",
       "solutions": "Solutions",
       "industries": "Industries"
@@ -2481,6 +2566,16 @@
       "previewPlaceholder": {
         "title": "Product preview",
         "description": "Product preview — current capability scope."
+      },
+      "backToSolutions": "Back to solutions",
+      "allSolutions": "All solutions",
+      "audienceOutputsEyebrow": "Users and deliverables",
+      "audienceOutputsTitle": "Who uses it and what they get",
+      "compliance": {
+        "eyebrow": "Regulatory mapping",
+        "article": "Article",
+        "behaviour": "Platform behaviour",
+        "deliverable": "Deliverable"
       }
     },
     "cbamComplianceConsole": {
@@ -2618,7 +2713,33 @@
           }
         }
       },
-      "name": "Operational control for CBAM evidence and reporting readiness"
+      "name": "Operational control for CBAM evidence and reporting readiness",
+      "compliance": {
+        "title": "How it meets each requirement",
+        "articleLabel": "Requirement",
+        "rows": {
+          "item1": {
+            "article": "Supplier data follow-up",
+            "behaviour": "Supplier outreach, data gaps and internal review tasks are organised in one operational view.",
+            "deliverable": "Follow-up action queue"
+          },
+          "item2": {
+            "article": "Evidence completeness",
+            "behaviour": "Supplier submissions, quality marking and missing evidence are tracked across reporting cycles.",
+            "deliverable": "Evidence completeness dashboard"
+          },
+          "item3": {
+            "article": "Reporting-cycle calendar",
+            "behaviour": "Preparation milestones are monitored from data intake through declaration-ready evidence packaging.",
+            "deliverable": "Period-level readiness view"
+          },
+          "item4": {
+            "article": "Missing data",
+            "behaviour": "Gaps are highlighted before they block calculation review or declaration preparation.",
+            "deliverable": "Handoff-ready readiness summary before calculation review"
+          }
+        }
+      }
     },
     "ppwr": {
       "eyebrow": "PPWR Packaging Compliance · (EU) 2025/40",
@@ -2762,6 +2883,36 @@
         "dataStructured": "Packaging BOMs, product-family mapping and material composition records",
         "evidenceManaged": "Recycled-content attestations, supplier packaging declarations and supporting documents",
         "outputSupported": "Review-ready packaging data bundles and documentation traceability"
+      },
+      "compliance": {
+        "title": "How it meets each article",
+        "rows": {
+          "item1": {
+            "article": "Article 5 — restricted substances",
+            "behaviour": "Heavy metal limits, PFAS and substances of concern are tracked at component level.",
+            "deliverable": "Component declarations linked to evidence"
+          },
+          "item2": {
+            "article": "Recycled content and substance declarations",
+            "behaviour": "Recycled content percentage, REACH/SVHC and PFAS test results are collected per component with evidence files.",
+            "deliverable": "Supplier declarations with evidence files"
+          },
+          "item3": {
+            "article": "Annex VII Module A — conformity assessment",
+            "behaviour": "Technical File, EU Declaration of Conformity, label and shipment statement are prepared in two languages.",
+            "deliverable": "Bilingual Technical File and EU Declaration of Conformity, Word and PDF"
+          },
+          "item4": {
+            "article": "Readiness validation",
+            "behaviour": "17 validation rules classify every set as Ready, Partial or Gap; R00 and R01 revisions are kept with the reason for change.",
+            "deliverable": "Readiness classification showing missing evidence"
+          },
+          "item5": {
+            "article": "Extended producer responsibility (EPR)",
+            "behaviour": "Records are tracked per country with Draft, Submitted, Accepted or Gap status.",
+            "deliverable": "EPR status per country at a glance"
+          }
+        }
       }
     },
     "agriClimate": {
@@ -2892,6 +3043,32 @@
         "evidenceManaged": "Geolocation documentation, climate inputs and chain-of-custody records",
         "outputSupported": "Structured agricultural evidence bundles and verification-ready summaries",
         "description": "Agri-Climate Platform uses the same evidence model and parcel/geolocation discipline as EUDR Due Diligence; supplier and parcel data are structured with the same logic in both modules."
+      },
+      "compliance": {
+        "title": "How it meets each requirement",
+        "articleLabel": "Requirement",
+        "rows": {
+          "item1": {
+            "article": "Field-level traceability",
+            "behaviour": "Parcel boundaries, geography and land management units (LMUs) are matched in one record.",
+            "deliverable": "Traceable field records per parcel and LMU"
+          },
+          "item2": {
+            "article": "Emissions kept apart from removals",
+            "behaviour": "Emissions and removals are calculated separately and tracked by season and parcel.",
+            "deliverable": "A land-sector inventory that keeps emissions and removals apart"
+          },
+          "item3": {
+            "article": "No double counting",
+            "behaviour": "The system blocks any attempt to allocate the same removal twice.",
+            "deliverable": "Credit allocation records checked by the double-counting guard"
+          },
+          "item4": {
+            "article": "Programme criteria",
+            "behaviour": "Missing data and evidence are visible against programme criteria, and a readiness score is calculated.",
+            "deliverable": "A funding readiness score against programme criteria"
+          }
+        }
       }
     },
     "eudr": {
@@ -3036,6 +3213,36 @@
         "evidenceManaged": "Due diligence declarations, plot evidence and risk screening documentation",
         "outputSupported": "Traceability registers and review-ready due diligence packs",
         "description": "EUDR Due Diligence shares the evidence model and parcel/geolocation discipline of Agri-Climate Platform; supplier declarations and documents are collected in the same structure."
+      },
+      "compliance": {
+        "title": "How it meets each article",
+        "rows": {
+          "item1": {
+            "article": "Geolocation — 4-hectare rule",
+            "behaviour": "Places of production are recorded as points, polygons or multipolygons, and geometry errors are flagged.",
+            "deliverable": "Verified geolocation records at plot level"
+          },
+          "item2": {
+            "article": "31 December 2020 cut-off",
+            "behaviour": "JRC GFC2020 v4 and Whisp indicators raise flags for review — never an automatic verdict.",
+            "deliverable": "Plots flagged for review"
+          },
+          "item3": {
+            "article": "Country benchmarking — (EU) 2025/1093",
+            "behaviour": "Country classification and six risk criteria are recorded with a rationale in every assessment.",
+            "deliverable": "Risk assessment records with documented rationale"
+          },
+          "item4": {
+            "article": "Annex II / Annex III — due diligence statement",
+            "behaviour": "A statement pack, GeoJSON and evidence archive are prepared per Annex II/III.",
+            "deliverable": "DDS drafts and an evidence archive ready for competent authority requests"
+          },
+          "item5": {
+            "article": "Supply chain traceability",
+            "behaviour": "Goods receipt, stock, production, lot and shipment are linked by mass balance.",
+            "deliverable": "Mass-balanced lot and shipment traceability"
+          }
+        }
       }
     },
     "dpp": {
@@ -3180,6 +3387,36 @@
         "evidenceManaged": "Sustainability certificates, supplier declarations and compliance documentation",
         "outputSupported": "Passport-ready data bundles and traceable documentation indexes",
         "description": "Digital Product Passport uses the same product-data and evidence discipline as the PPWR module; access classes and four-eyes approval keep every published passport under control."
+      },
+      "compliance": {
+        "title": "How it meets each article",
+        "rows": {
+          "item1": {
+            "article": "Battery Articles 7 and 8",
+            "behaviour": "Carbon footprint and recycled content fields are held in one data model.",
+            "deliverable": "Battery passport fields in one data model"
+          },
+          "item2": {
+            "article": "Battery Article 13 — QR",
+            "behaviour": "A published passport opens via QR on a public page filtered by access class.",
+            "deliverable": "Publish-ready digital product passports accessible via QR"
+          },
+          "item3": {
+            "article": "Battery Annex XIII — access",
+            "behaviour": "Every field is classified as Public, Legitimate interest, Authority or Internal.",
+            "deliverable": "A data set with access control per field"
+          },
+          "item4": {
+            "article": "ESPR (EU) 2024/1781",
+            "behaviour": "Ready field sets for textiles, metals, electronics, construction, cement, furniture, tyres, paints and packaging.",
+            "deliverable": "Passport data structured by sector"
+          },
+          "item5": {
+            "article": "Publication and version control",
+            "behaviour": "Four-eyes approval; every publication is kept as a snapshot, and affected passports are flagged when source data changes.",
+            "deliverable": "A complete audit trail with approval and version history"
+          }
+        }
       }
     },
     "supplierEvidence": {
@@ -3583,7 +3820,33 @@
         "evidenceManaged": "Water balance inputs, improvement actions and supporting documentation",
         "outputSupported": "Review-ready reporting packages and facility water overview files"
       },
-      "interfaceLanguageNote": "The interface is available in Turkish; the module is built for Türkiye's water efficiency regulation workflows."
+      "interfaceLanguageNote": "The interface is available in Turkish; the module is built for Türkiye's water efficiency regulation workflows.",
+      "compliance": {
+        "title": "How it meets each requirement",
+        "articleLabel": "Requirement",
+        "rows": {
+          "item1": {
+            "article": "Obligations by NACE code",
+            "behaviour": "When a facility is added, water audit, efficiency plan and reporting frequency are previewed.",
+            "deliverable": "A NACE obligation preview per facility"
+          },
+          "item2": {
+            "article": "Consumption monitoring",
+            "behaviour": "Main and sub-meters track consumption by source; the m³/t indicator is compared with the target.",
+            "deliverable": "Monthly water consumption records by meter and source"
+          },
+          "item3": {
+            "article": "5-step system",
+            "behaviour": "Every step, from team assignment to training and materials, is tracked with evidence.",
+            "deliverable": "A 5-step system completed with evidence"
+          },
+          "item4": {
+            "article": "Blue, Green and Turquoise certificates",
+            "behaviour": "Missing items and readiness for each certificate level are calculated per facility.",
+            "deliverable": "A readiness score and gap list"
+          }
+        }
+      }
     },
     "cbamCalc": {
       "regulation": "CBAM · (EU) 2023/956",
@@ -3739,6 +4002,32 @@
       },
       "cta": {
         "title": "See CBAM Atlas in a demo"
+      },
+      "compliance": {
+        "title": "How it meets each requirement",
+        "articleLabel": "Requirement",
+        "rows": {
+          "item1": {
+            "article": "EU default values",
+            "behaviour": "Every value is found by country · CN code · route · year; unmatched rows are clearly flagged.",
+            "deliverable": "Results recorded with the default value used"
+          },
+          "item2": {
+            "article": "Calculation method",
+            "behaviour": "Method A and Method B are applied separately, and every result records which method was used.",
+            "deliverable": "Embedded emissions per row, with method and period recorded"
+          },
+          "item3": {
+            "article": "Period bands",
+            "behaviour": "Values for 2026–2027 and 2028–2030 are selected automatically from the calculation year.",
+            "deliverable": "Portfolio totals by sector and CN code"
+          },
+          "item4": {
+            "article": "Traceability",
+            "behaviour": "Every calculation is stored for your organisation; reference tables are imported from the source workbook in an auditable way.",
+            "deliverable": "A traceable calculation history per organisation"
+          }
+        }
       }
     },
     "lumen": {
@@ -3868,6 +4157,32 @@
       },
       "cta": {
         "title": "See Lumen in a demo"
+      },
+      "compliance": {
+        "title": "How it meets each requirement",
+        "articleLabel": "Standard",
+        "rows": {
+          "item1": {
+            "article": "ISO 14064-1",
+            "behaviour": "Monthly carbon accounting for campuses and residences, covering electricity, fuel, refrigerants and transport.",
+            "deliverable": "Monthly carbon footprint records"
+          },
+          "item2": {
+            "article": "ISO 14046",
+            "behaviour": "Water footprint accounting; wastewater COD, BOD and TSS are compared with legal discharge limits.",
+            "deliverable": "Water footprint records"
+          },
+          "item3": {
+            "article": "THE Impact Rankings",
+            "behaviour": "Institutional activities are recorded per SDG and target.",
+            "deliverable": "An evidence pool organised by SDG and target"
+          },
+          "item4": {
+            "article": "Self-assessment report (KİDR)",
+            "behaviour": "Units submit their contributions and the quality commission writes the institutional text; unit contributions stay confidential.",
+            "deliverable": "A self-assessment draft built from unit contributions"
+          }
+        }
       }
     }
   },
@@ -3930,7 +4245,8 @@
           "title": "Multilingual interface",
           "description": "Interface and documents work in English and Turkish, so your teams and suppliers can work in their own language"
         }
-      }
+      },
+      "quote": "Data is never silently corrected."
     },
     "platforms": {
       "eyebrow": "Platforms",
@@ -4102,7 +4418,160 @@
     "cta": {
       "title": "Let us answer your security and data protection questions in a demo",
       "primary": "Book a Demo",
-      "secondary": "Explore the platform"
+      "secondary": "Explore solutions"
+    }
+  },
+  "solutionsHub": {
+    "hero": {
+      "eyebrow": "Solutions",
+      "title": "From regulatory article to |audit-ready evidence|",
+      "lead": "Dedicated platforms for CBAM, EUDR, Digital Product Passport and PPWR, all built on one principle: data is never silently corrected, every decision is recorded, and every document keeps its version history.",
+      "ctaPrimary": "Book a Demo",
+      "ctaSecondary": "See the mapping table",
+      "factsAriaLabel": "Platform principles",
+      "visualAlt": "CBAM Calculation Engine and Digital Product Passport screens"
+    },
+    "jump": {
+      "ariaLabel": "Page sections",
+      "cbam": "CBAM",
+      "euRegulations": "EU regulations",
+      "turkiye": "Türkiye",
+      "principles": "Principles",
+      "mapping": "Mapping"
+    },
+    "cbam": {
+      "eyebrow": "CBAM · (EU) 2023/956",
+      "title": "Calculate, anticipate, manage",
+      "description": "Three products for the three jobs in the CBAM cycle: calculation with supplier data, anticipation with EU default values, and running the reporting period.",
+      "cta": "Explore the product",
+      "items": {
+        "cbamCalc": {
+          "verb": "Calculate",
+          "description": "From supplier declarations to SEE per installation and process, and annual declaration preparation across sections A–I — with a reference data snapshot and hash on every result."
+        },
+        "cbamAtlas": {
+          "verb": "Anticipate",
+          "description": "Single and bulk embedded emissions calculation with EU default values; Methods A and B, 2026–2030 period bands."
+        },
+        "cbamComplianceConsole": {
+          "verb": "Manage",
+          "description": "Evidence status, supplier follow-up and period readiness in one view."
+        }
+      }
+    },
+    "regulations": {
+      "eyebrow": "EU regulations",
+      "title": "Dedicated platforms for EUDR, DPP and PPWR",
+      "description": "Each platform is built around its own regulatory articles; audit trail, versioning and approval discipline are the same across every product.",
+      "cta": "Explore the platform",
+      "cards": {
+        "eudr": {
+          "code": "EUDR",
+          "ref": "(EU) 2023/1115"
+        },
+        "dpp": {
+          "code": "DPP",
+          "ref": "Battery (EU) 2023/1542 · ESPR (EU) 2024/1781"
+        },
+        "ppwr": {
+          "code": "PPWR",
+          "ref": "(EU) 2025/40"
+        }
+      }
+    },
+    "turkiye": {
+      "eyebrow": "Türkiye",
+      "title": "Programmes for Türkiye",
+      "description": "Specialist platforms for agricultural climate programmes, universities and industrial facilities in Türkiye.",
+      "cta": "Explore"
+    },
+    "mapping": {
+      "eyebrow": "Mapping table",
+      "title": "Regulatory article, platform behaviour, deliverable",
+      "description": "Every row rests on capabilities published on the corresponding product page.",
+      "caption": "Mapping of regulation, article, platform behaviour, deliverable and product",
+      "columns": {
+        "regulation": "Regulation",
+        "article": "Article",
+        "behaviour": "Platform behaviour",
+        "deliverable": "Deliverable",
+        "product": "Product"
+      },
+      "groups": {
+        "cbam": {
+          "name": "CBAM",
+          "ref": "(EU) 2023/956"
+        },
+        "eudr": {
+          "name": "EUDR",
+          "ref": "(EU) 2023/1115"
+        },
+        "battery": {
+          "name": "Battery",
+          "ref": "(EU) 2023/1542"
+        },
+        "espr": {
+          "name": "ESPR",
+          "ref": "(EU) 2024/1781"
+        },
+        "ppwr": {
+          "name": "PPWR",
+          "ref": "(EU) 2025/40"
+        }
+      },
+      "rows": {
+        "row1": {
+          "article": "Annex IV — embedded emissions methods",
+          "behaviour": "Actual, electricity-only and Annex IV methods for precursors; direct, indirect and total SEE per installation and process.",
+          "deliverable": "SEE results per installation and process"
+        },
+        "row2": {
+          "article": "Annual CBAM declaration",
+          "behaviour": "Declaration preparation across sections A–I; a reference data snapshot and hash with every result.",
+          "deliverable": "Declaration-ready, traceable CBAM evidence"
+        },
+        "row3": {
+          "article": "EU default values",
+          "behaviour": "Keyed lookup by country · CN code · route · year; Methods A and B applied separately; 2026–2027 and 2028–2030 period bands.",
+          "deliverable": "Embedded emissions with method and period recorded"
+        },
+        "row4": {
+          "article": "Geolocation and the 31.12.2020 cut-off",
+          "behaviour": "Points or polygons under the 4-hectare rule; JRC GFC2020 v4 and Whisp indicators raise flags for review — never an automatic verdict.",
+          "deliverable": "Verified geolocation records at plot level"
+        },
+        "row5": {
+          "article": "Annex II / Annex III — due diligence statement",
+          "behaviour": "(EU) 2025/1093 country classification and six risk criteria recorded with a rationale in every assessment.",
+          "deliverable": "DDS drafts, GeoJSON and evidence archive"
+        },
+        "row6": {
+          "article": "Articles 7, 8, 13 · Annex XIII",
+          "behaviour": "Carbon footprint, recycled content, QR and Annex XIII fields in one data model; four access classes per field.",
+          "deliverable": "Publish-ready battery passport accessible via QR"
+        },
+        "row7": {
+          "article": "Sector-specific passport data",
+          "behaviour": "Ready field sets for textiles, metals, electronics, construction, cement, furniture, tyres, paints and packaging; four-eyes approval.",
+          "deliverable": "Digital product passport with approval and version history"
+        },
+        "row8": {
+          "article": "Article 5 — restricted substances",
+          "behaviour": "Heavy metal limits, PFAS and substances of concern tracked at component level with evidence files.",
+          "deliverable": "Component declarations linked to evidence"
+        },
+        "row9": {
+          "article": "Annex VII Module A — conformity assessment",
+          "behaviour": "17 validation rules classify every set as Ready, Partial or Gap; R00 → R01 revision control.",
+          "deliverable": "Bilingual Technical File and EU Declaration of Conformity, Word and PDF"
+        }
+      }
+    },
+    "cta": {
+      "title": "Discuss your compliance programme with our team",
+      "description": "In a 30-minute session we walk through your scope, your current data and the products that apply.",
+      "primary": "Book a Demo",
+      "secondary": "Check your CN code"
     }
   }
 }

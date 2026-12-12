@@ -37,8 +37,8 @@
       "description": "CBAM Calculation Engine — leveranciersgegevens, ingebedde emissieberekening en aangifteklare bewijsvoering in één gestructureerde workflow."
     },
     "solutions": {
-      "title": "Arvenza RegTech Oplossingen | CBAM, PPWR, EUDR en productdata-workflows",
-      "description": "Ontdek Arvenza-oplossingen voor CBAM-workflows, leveranciersbewijs, PPWR-verpakkingsdata, EUDR due diligence en Digital Product Passport-voorbereiding."
+      "title": "Arvenza RegTech-oplossingen | CBAM, EUDR, DPP en PPWR",
+      "description": "Van wetsartikel tot auditklaar bewijs: CBAM Calculation Engine, CBAM Atlas, CBAM Compliance Console, EUDR, Digital Product Passport en PPWR-platforms."
     },
     "industries": {
       "title": "Arvenza RegTech Sectoren | Sectorworkflows voor EU-regelgeving",
@@ -206,7 +206,13 @@
         "waterEfficiency": "Aquatrack",
         "cbamAtlas": "CBAM Atlas",
         "lumen": "Lumen"
-      }
+      },
+      "groups": {
+        "cbam": "CBAM",
+        "eu": "EU-regelgeving",
+        "turkiye": "Turkije"
+      },
+      "allCta": "Alle oplossingen"
     },
     "industriesMenu": {
       "items": {
@@ -263,9 +269,9 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Arvenza RegTech",
+      "eyebrow": "CBAM · (EU) 2023/956",
       "platformTagline": "EU-platform voor duurzaamheidscompliance",
-      "title": "Van leveranciersdata naar\naangifteklare CBAM-berekeningen",
+      "title": "Elk cijfer achter uw CBAM-aangifte, |verdedigbaar|.",
       "description": "Arvenza helpt EU-importeurs, toegelaten CBAM-aangevers en hun leveranciers buiten de EU om emissiedata te verzamelen, ingebedde emissies te berekenen en auditklare CBAM-bewijsdossiers op te stellen — in één gestructureerde workflow.",
       "ctaPrimary": "Demo plannen",
       "ctaSecondary": "CBAM Calculation Engine bekijken",
@@ -304,6 +310,13 @@
           "label": "Declaratie-output",
           "hint": "Reviewklare bewijsdossier"
         }
+      },
+      "lead": "Voor EU-importeurs en hun leveranciers buiten de EU: verzamel emissiedata van leveranciers, bereken ingebedde emissies en stel auditklaar CBAM-bewijs op — in één workflow.",
+      "factsAriaLabel": "Kernfeiten",
+      "facts": {
+        "item1": "570+ GN-codes gedekt",
+        "item2": "Voorbereiding van de jaarlijkse aangifte in secties A–I",
+        "item3": "Momentopname en hash van referentiedata bij elk resultaat"
       }
     },
     "problem": {
@@ -322,6 +335,24 @@
         "item3": {
           "title": "De verificateur vraagt naar de herkomst van elk cijfer",
           "description": "Als niet aantoonbaar is op welke data, aanname en goedkeuring een resultaat berust, wordt het proces in de laatste dagen samengeperst."
+        }
+      },
+      "before": {
+        "label": "Vandaag",
+        "items": {
+          "item1": "Elke klant vraagt een ander sjabloon, dus leveranciers stellen dezelfde data steeds opnieuw op",
+          "item2": "Komt leveranciersspecifieke data niet op tijd binnen, dan gelden EU-standaardwaarden",
+          "item3": "De verificateur vraagt naar de herkomst van elk cijfer — en het antwoord zit in verspreide bestanden",
+          "item4": "De voorbereiding wordt elke periode in de laatste dagen samengeperst"
+        }
+      },
+      "after": {
+        "label": "Met Arvenza",
+        "items": {
+          "item1": "Leveranciersverklaringen doorlopen Concept → Review → Goedgekeurd → Definitief",
+          "item2": "Ontbrekende data wordt nooit stilzwijgend vervangen door een standaardwaarde; een gecodeerde melding gaat naar de eigenaar",
+          "item3": "Bij elk resultaat worden een momentopname en hash van referentiedata bewaard",
+          "item4": "Voorbereiding van de jaarlijkse aangifte in secties A–I in één workflow"
         }
       }
     },
@@ -659,12 +690,44 @@
     "cta": {
       "title": "Zie CBAM-compliance\nin één gecontroleerde workflow",
       "primary": "Demo plannen",
-      "secondary": "CBAM Calculation Engine bekijken"
+      "secondary": "CBAM Calculation Engine bekijken",
+      "checker": "Controleer uw GN-code"
     },
     "companyPage": {
       "heroChips": {
         "item3": "Gereed CBAM-product, bredere roadmap"
       }
+    },
+    "tour": {
+      "eyebrow": "Producttour",
+      "title": "Verzamelen, berekenen, onderbouwen, aangeven",
+      "description": "Vanaf het moment dat leveranciersdata binnenkomt tot de voorbereiding van de aangifte wordt elke stap vastgelegd: wie wat wijzigde, en wanneer.",
+      "cta": "CBAM Calculation Engine bekijken",
+      "steps": {
+        "collect": {
+          "title": "Verzamelen",
+          "description": "Leveranciers stellen hun verklaringen op in het portaal; elke verklaring doorloopt Concept → Review → Goedgekeurd → Definitief, en ontbrekende data stopt met een gecodeerde melding."
+        },
+        "calculate": {
+          "title": "Berekenen",
+          "description": "Directe, indirecte en totale SEE per installatie en proces; werkelijke data, alleen elektriciteit en Bijlage IV voor precursoren.",
+          "alt": "CBAM Calculation Engine dashboard"
+        },
+        "evidence": {
+          "title": "Onderbouwen",
+          "description": "Bij elk resultaat worden een momentopname en hash van referentiedata bewaard; kritieke dossiers worden beschermd met hashketens en momentopnames."
+        },
+        "declare": {
+          "title": "Aangeven",
+          "description": "Voorbereiding van de jaarlijkse aangifte in secties A–I; bewijsstatus, leveranciersopvolging en periodekalender in één overzicht in CBAM Compliance Console.",
+          "alt": "CBAM Compliance Console dashboard"
+        }
+      }
+    },
+    "regulations": {
+      "eyebrow": "Andere regelgeving",
+      "title": "Dezelfde bewijsdiscipline voor andere EU-regelgeving",
+      "description": "Aparte platforms voor EUDR, Digital Product Passport en PPWR — alle Arvenza-producten rusten op dezelfde technische principes."
     }
   },
   "cbamPlatform": {
@@ -1242,7 +1305,7 @@
       "meta": {
         "duration": {
           "label": "Duur",
-          "value": "45–60 min"
+          "value": "30 min"
         },
         "format": {
           "label": "Formaat",
@@ -1285,19 +1348,41 @@
     "contactPanel": {
       "title": "Rechtstreeks contact",
       "operatorNote": "Demoaanvragen worden behandeld door Anka Sustainability B.V., de exploitant achter Arvenza RegTech."
+    },
+    "brief": {
+      "eyebrow": "Demo",
+      "title": "Zo verloopt de sessie",
+      "duration": {
+        "label": "Duur"
+      },
+      "agenda": {
+        "label": "Agenda"
+      },
+      "attendees": {
+        "label": "Wie neemt deel",
+        "items": {
+          "item1": "Het complianceteam dat de CBAM-rapportage voorbereidt",
+          "item2": "Collega's van operations of inkoop die leveranciersdata verzamelen",
+          "item3": "Uw sustainability- of compliance-lead"
+        }
+      },
+      "data": {
+        "label": "Hoe uw data wordt beschermd",
+        "cta": "Naar het Vertrouwenscentrum"
+      }
     }
   },
   "footer": {
     "tagline": "EU-platform voor duurzaamheidscompliance",
     "brandDescription": "Structureer het traject van leveranciersdata tot aangifteklare CBAM-bewijslast met CBAM Calculation Engine — in één gedisciplineerde digitale workflow.",
     "columns": {
-      "platform": "Platform",
+      "platform": "Oplossingen",
       "regulations": "Regelgeving",
       "company": "Bedrijf",
       "legal": "Juridisch"
     },
     "platformLinks": {
-      "overview": "Overzicht",
+      "overview": "Alle oplossingen",
       "cbam": "CBAM Calculation Engine",
       "solutions": "Oplossingen",
       "industries": "Sectoren"
@@ -2493,6 +2578,16 @@
       "previewPlaceholder": {
         "title": "Productvoorbeeld",
         "description": "Productvoorbeeld — huidige functionele scope."
+      },
+      "backToSolutions": "Terug naar oplossingen",
+      "allSolutions": "Alle oplossingen",
+      "audienceOutputsEyebrow": "Gebruikers en resultaten",
+      "audienceOutputsTitle": "Wie het gebruikt en wat het oplevert",
+      "compliance": {
+        "eyebrow": "Wettelijke koppeling",
+        "article": "Artikel",
+        "behaviour": "Platformgedrag",
+        "deliverable": "Resultaat"
       }
     },
     "cbamComplianceConsole": {
@@ -2630,7 +2725,33 @@
           }
         }
       },
-      "name": "Operationele controle voor CBAM-bewijs en aangiftegereedheid"
+      "name": "Operationele controle voor CBAM-bewijs en aangiftegereedheid",
+      "compliance": {
+        "title": "Hoe elke vereiste wordt ingevuld",
+        "articleLabel": "Vereiste",
+        "rows": {
+          "item1": {
+            "article": "Opvolging van leveranciersdata",
+            "behaviour": "Leverancierscommunicatie, datagaten en interne reviewtaken staan in één operationeel overzicht.",
+            "deliverable": "Opvolgactiewachtrij"
+          },
+          "item2": {
+            "article": "Volledigheid van bewijs",
+            "behaviour": "Leveranciersinzendingen, kwaliteitsmarkering en ontbrekend bewijs worden per rapportagecyclus gevolgd.",
+            "deliverable": "Bewijsvolledigheidsdashboard"
+          },
+          "item3": {
+            "article": "Kalender van de rapportagecyclus",
+            "behaviour": "Voorbereidingsmijlpalen worden gevolgd van data-intake tot aangifteklare bewijspakketten.",
+            "deliverable": "Gereedheidsoverzicht per periode"
+          },
+          "item4": {
+            "article": "Ontbrekende data",
+            "behaviour": "Hiaten worden gemarkeerd voordat ze berekeningsreview of aangiftevoorbereiding blokkeren.",
+            "deliverable": "Overdraagbare gereedheidssamenvatting vóór berekeningsreview"
+          }
+        }
+      }
     },
     "ppwr": {
       "eyebrow": "PPWR Packaging Compliance · (EU) 2025/40",
@@ -2774,6 +2895,36 @@
         "evidenceManaged": "Gerecycled-contentattesten, leveranciersverklaringen en ondersteunende documenten",
         "outputSupported": "Reviewklare verpakkingsdatabundels en documentatie-traceerbaarheid",
         "description": "De PPWR-module past het gedeelde leveranciersbewijsmodel van Arvenza toe op verpakkingscomponenten en deelt dezelfde productdatadiscipline als Digital Product Passport."
+      },
+      "compliance": {
+        "title": "Hoe elk artikel wordt ingevuld",
+        "rows": {
+          "item1": {
+            "article": "Artikel 5 — beperkte stoffen",
+            "behaviour": "Grenswaarden voor zware metalen, PFAS en zorgwekkende stoffen worden op componentniveau gevolgd.",
+            "deliverable": "Componentverklaringen gekoppeld aan bewijs"
+          },
+          "item2": {
+            "article": "Verklaringen over gerecycled gehalte en stoffen",
+            "behaviour": "Percentage gerecycled gehalte, REACH/SVHC en PFAS-testresultaten worden per component met bewijsbestanden verzameld.",
+            "deliverable": "Leveranciersverklaringen met bewijsbestanden"
+          },
+          "item3": {
+            "article": "Bijlage VII Module A — conformiteitsbeoordeling",
+            "behaviour": "Technisch dossier, EU-conformiteitsverklaring, etiket en zendingsverklaring worden in twee talen opgesteld.",
+            "deliverable": "Tweetalig technisch dossier en EU-conformiteitsverklaring, Word en PDF"
+          },
+          "item4": {
+            "article": "Validatie van gereedheid",
+            "behaviour": "17 validatieregels classificeren elke set als Gereed, Gedeeltelijk of Hiaat; revisies R00 en R01 worden met de reden van wijziging bewaard.",
+            "deliverable": "Gereedheidsclassificatie die ontbrekend bewijs toont"
+          },
+          "item5": {
+            "article": "Uitgebreide producentenverantwoordelijkheid (EPR)",
+            "behaviour": "Registraties worden per land gevolgd met de status Concept, Ingediend, Aanvaard of Hiaat.",
+            "deliverable": "EPR-status per land in één oogopslag"
+          }
+        }
       }
     },
     "agriClimate": {
@@ -2901,6 +3052,32 @@
         "title": "Hoe het samenwerkt met andere modules",
         "layerKey": "supplierEvidence",
         "description": "Agri-Climate Platform gebruikt hetzelfde bewijsmodel en dezelfde perceel-/geolocatiediscipline als EUDR Due Diligence; leveranciers- en perceeldata worden in beide modules volgens dezelfde logica gestructureerd."
+      },
+      "compliance": {
+        "title": "Hoe elke vereiste wordt ingevuld",
+        "articleLabel": "Vereiste",
+        "rows": {
+          "item1": {
+            "article": "Traceerbaarheid op veldniveau",
+            "behaviour": "Perceelgrenzen, geografie en landbeheereenheden (LMU's) worden in één dossier gekoppeld.",
+            "deliverable": "Traceerbare velddossiers per perceel en LMU"
+          },
+          "item2": {
+            "article": "Emissies gescheiden van verwijderingen",
+            "behaviour": "Emissies en verwijderingen worden apart berekend en per seizoen en perceel gevolgd.",
+            "deliverable": "Een landsectorinventaris die emissies en verwijderingen gescheiden houdt"
+          },
+          "item3": {
+            "article": "Geen dubbeltelling",
+            "behaviour": "Het systeem blokkeert elke poging om dezelfde verwijdering twee keer toe te wijzen.",
+            "deliverable": "Toewijzingen van credits die de controle op dubbeltelling hebben doorstaan"
+          },
+          "item4": {
+            "article": "Programmacriteria",
+            "behaviour": "Ontbrekende data en bewijs worden zichtbaar tegen de programmacriteria, en er wordt een gereedheidsscore berekend.",
+            "deliverable": "Een score voor financieringsgereedheid tegen de programmacriteria"
+          }
+        }
       }
     },
     "eudr": {
@@ -3042,6 +3219,36 @@
         "title": "Hoe het samenwerkt met andere modules",
         "layerKey": "supplierEvidence",
         "description": "EUDR Due Diligence deelt het bewijsmodel en de perceel-/geolocatiediscipline van Agri-Climate Platform; leveranciersverklaringen en documenten worden in dezelfde structuur verzameld."
+      },
+      "compliance": {
+        "title": "Hoe elk artikel wordt ingevuld",
+        "rows": {
+          "item1": {
+            "article": "Geolocatie — 4-hectareregel",
+            "behaviour": "Productielocaties worden als punt, polygoon of multipolygoon vastgelegd en geometriefouten worden gemarkeerd.",
+            "deliverable": "Geverifieerde geolocatiedossiers op perceelniveau"
+          },
+          "item2": {
+            "article": "Peildatum 31 december 2020",
+            "behaviour": "JRC GFC2020 v4- en Whisp-indicatoren geven signalen voor review — nooit een automatisch oordeel.",
+            "deliverable": "Percelen gemarkeerd voor review"
+          },
+          "item3": {
+            "article": "Landenbenchmarking — (EU) 2025/1093",
+            "behaviour": "Landenclassificatie en zes risicocriteria worden bij elke beoordeling met onderbouwing vastgelegd.",
+            "deliverable": "Risicobeoordelingen met vastgelegde onderbouwing"
+          },
+          "item4": {
+            "article": "Bijlage II / Bijlage III — zorgvuldigheidsverklaring",
+            "behaviour": "Een verklaringspakket, GeoJSON en bewijsarchief worden volgens Bijlage II/III voorbereid.",
+            "deliverable": "DDS-concepten en een bewijsarchief klaar voor verzoeken van bevoegde autoriteiten"
+          },
+          "item5": {
+            "article": "Traceerbaarheid in de keten",
+            "behaviour": "Goederenontvangst, voorraad, productie, lot en zending zijn via massabalans verbonden.",
+            "deliverable": "Traceerbaarheid van lots en zendingen met sluitende massabalans"
+          }
+        }
       }
     },
     "dpp": {
@@ -3183,6 +3390,36 @@
         "title": "Hoe het samenwerkt met andere modules",
         "layerKey": "productData",
         "description": "Digital Product Passport gebruikt dezelfde productdata- en bewijsdiscipline als de PPWR-module; toegangsklassen en vier-ogengoedkeuring houden elk gepubliceerd paspoort onder controle."
+      },
+      "compliance": {
+        "title": "Hoe elk artikel wordt ingevuld",
+        "rows": {
+          "item1": {
+            "article": "Batterij artikel 7 en 8",
+            "behaviour": "Velden voor koolstofvoetafdruk en gerecycled gehalte staan in één datamodel.",
+            "deliverable": "Batterijpaspoortvelden in één datamodel"
+          },
+          "item2": {
+            "article": "Batterij artikel 13 — QR",
+            "behaviour": "Een gepubliceerd paspoort opent via QR op een openbare pagina, gefilterd op toegangsklasse.",
+            "deliverable": "Publicatieklare digitale productpaspoorten, toegankelijk via QR"
+          },
+          "item3": {
+            "article": "Batterij Bijlage XIII — toegang",
+            "behaviour": "Elk veld wordt geclassificeerd als Openbaar, Rechtmatig belang, Autoriteit of Intern.",
+            "deliverable": "Een dataset met toegangsbeheer per veld"
+          },
+          "item4": {
+            "article": "ESPR (EU) 2024/1781",
+            "behaviour": "Kant-en-klare veldsets voor textiel, metalen, elektronica, bouw, cement, meubels, banden, verf en verpakkingen.",
+            "deliverable": "Paspoortdata gestructureerd per sector"
+          },
+          "item5": {
+            "article": "Publicatie en versiebeheer",
+            "behaviour": "Vier-ogengoedkeuring; elke publicatie wordt als momentopname bewaard en geraakte paspoorten worden gemarkeerd wanneer brondata verandert.",
+            "deliverable": "Een volledig auditspoor met goedkeurings- en versiegeschiedenis"
+          }
+        }
       }
     },
     "supplierEvidence": {
@@ -3536,7 +3773,33 @@
         "evidenceManaged": "Waterbalansinvoer, verbeteracties en ondersteunende documentatie",
         "outputSupported": "Reviewgereed rapportagepakket en overzichtsbestanden per locatie"
       },
-      "interfaceLanguageNote": "De interface is beschikbaar in het Turks; de module is ontwikkeld voor workflows rond de Turkse regelgeving voor waterefficiëntie."
+      "interfaceLanguageNote": "De interface is beschikbaar in het Turks; de module is ontwikkeld voor workflows rond de Turkse regelgeving voor waterefficiëntie.",
+      "compliance": {
+        "title": "Hoe elke vereiste wordt ingevuld",
+        "articleLabel": "Vereiste",
+        "rows": {
+          "item1": {
+            "article": "Verplichtingen op NACE-code",
+            "behaviour": "Bij het toevoegen van een vestiging worden wateraudit, efficiëntieplan en rapportagefrequentie voorvertoond.",
+            "deliverable": "Een voorvertoning van NACE-verplichtingen per vestiging"
+          },
+          "item2": {
+            "article": "Verbruiksmonitoring",
+            "behaviour": "Hoofd- en submeters volgen het verbruik per bron; de indicator m³/t wordt vergeleken met het doel.",
+            "deliverable": "Maandelijkse dossiers van waterverbruik per meter en bron"
+          },
+          "item3": {
+            "article": "5-stappensysteem",
+            "behaviour": "Elke stap, van teamtoewijzing tot training en materiaal, wordt met bewijs gevolgd.",
+            "deliverable": "Een 5-stappensysteem afgerond met bewijs"
+          },
+          "item4": {
+            "article": "Certificaten Blauw, Groen en Turkoois",
+            "behaviour": "Ontbrekende onderdelen en gereedheid per certificaatniveau worden per vestiging berekend.",
+            "deliverable": "Een gereedheidsscore en lijst met hiaten"
+          }
+        }
+      }
     },
     "cbamCalc": {
       "regulation": "CBAM · (EU) 2023/956",
@@ -3692,6 +3955,32 @@
       },
       "cta": {
         "title": "Bekijk CBAM Atlas in een demo"
+      },
+      "compliance": {
+        "title": "Hoe elke vereiste wordt ingevuld",
+        "articleLabel": "Vereiste",
+        "rows": {
+          "item1": {
+            "article": "EU-standaardwaarden",
+            "behaviour": "Elke waarde wordt gevonden op land · GN-code · route · jaar; regels zonder match worden duidelijk gemarkeerd.",
+            "deliverable": "Resultaten vastgelegd met de gebruikte standaardwaarde"
+          },
+          "item2": {
+            "article": "Berekeningsmethode",
+            "behaviour": "Methode A en Methode B worden apart toegepast en elk resultaat legt vast welke methode is gebruikt.",
+            "deliverable": "Ingebedde emissies per regel, met vastgelegde methode en periode"
+          },
+          "item3": {
+            "article": "Periodebanden",
+            "behaviour": "Waarden voor 2026–2027 en 2028–2030 worden automatisch gekozen op basis van het berekeningsjaar.",
+            "deliverable": "Portefeuilletotalen per sector en GN-code"
+          },
+          "item4": {
+            "article": "Traceerbaarheid",
+            "behaviour": "Elke berekening wordt voor uw organisatie bewaard; referentietabellen worden controleerbaar geïmporteerd uit het bronwerkboek.",
+            "deliverable": "Een traceerbare berekeningshistorie per organisatie"
+          }
+        }
       }
     },
     "lumen": {
@@ -3821,6 +4110,32 @@
       },
       "cta": {
         "title": "Bekijk Lumen in een demo"
+      },
+      "compliance": {
+        "title": "Hoe elke vereiste wordt ingevuld",
+        "articleLabel": "Norm",
+        "rows": {
+          "item1": {
+            "article": "ISO 14064-1",
+            "behaviour": "Maandelijkse koolstofberekening voor campussen en huisvesting, met elektriciteit, brandstof, koudemiddelen en vervoer.",
+            "deliverable": "Maandelijkse dossiers van de koolstofvoetafdruk"
+          },
+          "item2": {
+            "article": "ISO 14046",
+            "behaviour": "Berekening van de watervoetafdruk; CZV, BZV en zwevende stof in afvalwater worden vergeleken met wettelijke lozingsgrenzen.",
+            "deliverable": "Dossiers van de watervoetafdruk"
+          },
+          "item3": {
+            "article": "THE Impact Rankings",
+            "behaviour": "Institutionele activiteiten worden per SDG en subdoel vastgelegd.",
+            "deliverable": "Een bewijspool geordend per SDG en subdoel"
+          },
+          "item4": {
+            "article": "Zelfevaluatierapport (KİDR)",
+            "behaviour": "Eenheden dienen hun bijdragen in en de kwaliteitscommissie schrijft de institutionele tekst; bijdragen van eenheden blijven vertrouwelijk.",
+            "deliverable": "Een concept-zelfevaluatie opgebouwd uit bijdragen van eenheden"
+          }
+        }
       }
     }
   },
@@ -3883,7 +4198,8 @@
           "title": "Meertalige interface",
           "description": "Interface en documenten werken in het Engels en Turks, zodat uw teams en leveranciers in hun eigen taal werken"
         }
-      }
+      },
+      "quote": "Data wordt nooit stilzwijgend gecorrigeerd."
     },
     "platforms": {
       "eyebrow": "Platforms",
@@ -4055,7 +4371,160 @@
     "cta": {
       "title": "Wij beantwoorden uw vragen over beveiliging en gegevensbescherming graag in een demo",
       "primary": "Demo plannen",
-      "secondary": "Bekijk het platform"
+      "secondary": "Bekijk de oplossingen"
+    }
+  },
+  "solutionsHub": {
+    "hero": {
+      "eyebrow": "Oplossingen",
+      "title": "Van wetsartikel tot |auditklaar bewijs|",
+      "lead": "Aparte platforms voor CBAM, EUDR, Digital Product Passport en PPWR, allemaal gebouwd op één principe: data wordt nooit stilzwijgend gecorrigeerd, elke beslissing wordt vastgelegd en elk document behoudt zijn versiegeschiedenis.",
+      "ctaPrimary": "Demo plannen",
+      "ctaSecondary": "Naar de koppeltabel",
+      "factsAriaLabel": "Platformprincipes",
+      "visualAlt": "Schermen van CBAM Calculation Engine en Digital Product Passport"
+    },
+    "jump": {
+      "ariaLabel": "Paginaonderdelen",
+      "cbam": "CBAM",
+      "euRegulations": "EU-regelgeving",
+      "turkiye": "Turkije",
+      "principles": "Principes",
+      "mapping": "Koppeltabel"
+    },
+    "cbam": {
+      "eyebrow": "CBAM · (EU) 2023/956",
+      "title": "Berekenen, vooruitzien, beheren",
+      "description": "Drie producten voor de drie taken in de CBAM-cyclus: berekenen met leveranciersdata, vooruitzien met EU-standaardwaarden en de rapportageperiode aansturen.",
+      "cta": "Product bekijken",
+      "items": {
+        "cbamCalc": {
+          "verb": "Berekenen",
+          "description": "Van leveranciersverklaringen tot SEE per installatie en proces, en voorbereiding van de jaarlijkse aangifte in secties A–I — met momentopname en hash van referentiedata bij elk resultaat."
+        },
+        "cbamAtlas": {
+          "verb": "Vooruitzien",
+          "description": "Enkelvoudige en bulkberekening van ingebedde emissies met EU-standaardwaarden; Methode A en B, periodebanden 2026–2030."
+        },
+        "cbamComplianceConsole": {
+          "verb": "Beheren",
+          "description": "Bewijsstatus, leveranciersopvolging en periodegereedheid in één overzicht."
+        }
+      }
+    },
+    "regulations": {
+      "eyebrow": "EU-regelgeving",
+      "title": "Aparte platforms voor EUDR, DPP en PPWR",
+      "description": "Elk platform is opgebouwd rond de eigen wetsartikelen; auditspoor, versiebeheer en goedkeuringsdiscipline zijn in elk product gelijk.",
+      "cta": "Platform bekijken",
+      "cards": {
+        "eudr": {
+          "code": "EUDR",
+          "ref": "(EU) 2023/1115"
+        },
+        "dpp": {
+          "code": "DPP",
+          "ref": "Batterij (EU) 2023/1542 · ESPR (EU) 2024/1781"
+        },
+        "ppwr": {
+          "code": "PPWR",
+          "ref": "(EU) 2025/40"
+        }
+      }
+    },
+    "turkiye": {
+      "eyebrow": "Turkije",
+      "title": "Programma's voor Turkije",
+      "description": "Specialistische platforms voor agrarische klimaatprogramma's, universiteiten en industriële vestigingen in Turkije.",
+      "cta": "Bekijken"
+    },
+    "mapping": {
+      "eyebrow": "Koppeltabel",
+      "title": "Wetsartikel, platformgedrag, resultaat",
+      "description": "Elke regel berust op functionaliteit die op de bijbehorende productpagina is gepubliceerd.",
+      "caption": "Koppeling van regelgeving, artikel, platformgedrag, resultaat en product",
+      "columns": {
+        "regulation": "Regelgeving",
+        "article": "Artikel",
+        "behaviour": "Platformgedrag",
+        "deliverable": "Resultaat",
+        "product": "Product"
+      },
+      "groups": {
+        "cbam": {
+          "name": "CBAM",
+          "ref": "(EU) 2023/956"
+        },
+        "eudr": {
+          "name": "EUDR",
+          "ref": "(EU) 2023/1115"
+        },
+        "battery": {
+          "name": "Batterij",
+          "ref": "(EU) 2023/1542"
+        },
+        "espr": {
+          "name": "ESPR",
+          "ref": "(EU) 2024/1781"
+        },
+        "ppwr": {
+          "name": "PPWR",
+          "ref": "(EU) 2025/40"
+        }
+      },
+      "rows": {
+        "row1": {
+          "article": "Bijlage IV — methoden voor ingebedde emissies",
+          "behaviour": "Werkelijke data, alleen elektriciteit en Bijlage IV voor precursoren; directe, indirecte en totale SEE per installatie en proces.",
+          "deliverable": "SEE-resultaten per installatie en proces"
+        },
+        "row2": {
+          "article": "Jaarlijkse CBAM-aangifte",
+          "behaviour": "Voorbereiding van de aangifte in secties A–I; momentopname en hash van referentiedata bij elk resultaat.",
+          "deliverable": "Aangifteklaar, traceerbaar CBAM-bewijs"
+        },
+        "row3": {
+          "article": "EU-standaardwaarden",
+          "behaviour": "Opzoeking op land · GN-code · route · jaar; Methode A en B apart toegepast; periodebanden 2026–2027 en 2028–2030.",
+          "deliverable": "Ingebedde emissies met vastgelegde methode en periode"
+        },
+        "row4": {
+          "article": "Geolocatie en peildatum 31.12.2020",
+          "behaviour": "Punten of polygonen volgens de 4-hectareregel; JRC GFC2020 v4- en Whisp-indicatoren geven signalen voor review — nooit een automatisch oordeel.",
+          "deliverable": "Geverifieerde geolocatiedossiers op perceelniveau"
+        },
+        "row5": {
+          "article": "Bijlage II / Bijlage III — zorgvuldigheidsverklaring",
+          "behaviour": "Landenclassificatie volgens (EU) 2025/1093 en zes risicocriteria worden bij elke beoordeling met onderbouwing vastgelegd.",
+          "deliverable": "DDS-concepten, GeoJSON en bewijsarchief"
+        },
+        "row6": {
+          "article": "Artikel 7, 8, 13 · Bijlage XIII",
+          "behaviour": "Koolstofvoetafdruk, gerecycled gehalte, QR en velden uit Bijlage XIII in één datamodel; vier toegangsklassen per veld.",
+          "deliverable": "Publicatieklaar batterijpaspoort, toegankelijk via QR"
+        },
+        "row7": {
+          "article": "Sectorspecifieke paspoortdata",
+          "behaviour": "Kant-en-klare veldsets voor textiel, metalen, elektronica, bouw, cement, meubels, banden, verf en verpakkingen; vier-ogengoedkeuring.",
+          "deliverable": "Digitaal productpaspoort met goedkeurings- en versiegeschiedenis"
+        },
+        "row8": {
+          "article": "Artikel 5 — beperkte stoffen",
+          "behaviour": "Grenswaarden voor zware metalen, PFAS en zorgwekkende stoffen worden op componentniveau met bewijsbestanden gevolgd.",
+          "deliverable": "Componentverklaringen gekoppeld aan bewijs"
+        },
+        "row9": {
+          "article": "Bijlage VII Module A — conformiteitsbeoordeling",
+          "behaviour": "17 validatieregels classificeren elke set als Gereed, Gedeeltelijk of Hiaat; revisiebeheer R00 → R01.",
+          "deliverable": "Tweetalig technisch dossier en EU-conformiteitsverklaring, Word en PDF"
+        }
+      }
+    },
+    "cta": {
+      "title": "Bespreek uw complianceprogramma met ons team",
+      "description": "In een sessie van 30 minuten lopen we uw scope, uw huidige data en de relevante producten door.",
+      "primary": "Demo plannen",
+      "secondary": "Controleer uw GN-code"
     }
   }
 }
