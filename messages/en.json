@@ -80,7 +80,7 @@
     },
     "regulationsCbam": {
       "title": "CBAM Guide | Supplier Data and Embedded Emissions Calculation",
-      "description": "How CBAM preparation requires supplier data, traceable embedded emissions calculation, and declaration-ready evidence."
+      "description": "What CBAM preparation requires: supplier data, traceable embedded-emissions calculation and declaration-ready evidence."
     },
     "legalPrivacy": {
       "title": "Privacy Policy | Arvenza RegTech",
@@ -251,7 +251,7 @@
       "description": "Arvenza helps EU importers, authorised CBAM declarants and their non-EU suppliers collect emissions data, calculate embedded emissions and prepare audit-ready CBAM evidence — in one structured workflow.",
       "ctaPrimary": "Book a Demo",
       "ctaSecondary": "Explore CBAM Calculation Engine",
-      "platformVision": "Arvenza RegTech is built on the EU Sustainability Compliance Platform vision — covering CBAM, PPWR, EUDR, Digital Product Passport and supplier evidence workflows.",
+      "platformVision": "Arvenza RegTech brings CBAM, PPWR, EUDR, Digital Product Passport and supplier evidence workflows together in one EU sustainability compliance platform.",
       "productBadge": "",
       "signalsAriaLabel": "Core workflow signals",
       "signals": {
@@ -391,7 +391,7 @@
       "steps": {
         "assess": {
           "name": "Assess",
-          "subtitle": "Scope & Exposure",
+          "subtitle": "Scope & financial exposure",
           "outcome": "See which products fall under CBAM scope, supplier risks and data gaps in one view.",
           "capability": "CBAM scope mapping, CN/GTIP code checker, supplier risk overview"
         },
@@ -404,7 +404,7 @@
         "calculate": {
           "name": "Calculate",
           "subtitle": "Embedded Emissions Calculation",
-          "outcome": "Calculate product-level embedded emissions, direct/indirect split and electricity footprint from collected data.",
+          "outcome": "Calculate product-level embedded emissions, direct/indirect split and indirect emissions from electricity from collected data.",
           "capability": "CBAM Calculation Engine, default value comparison, methodology audit trail"
         },
         "evidence": {
@@ -474,7 +474,7 @@
     "calculation": {
       "eyebrow": "Embedded Emissions Calculation",
       "title": "Manage CBAM calculations with methodology trails",
-      "description": "Calculate embedded emissions with traceable logic — direct and indirect emissions, electricity footprints and default value comparisons maintained in a methodology audit trail.",
+      "description": "Calculate embedded emissions with traceable logic — direct and indirect emissions, indirect emissions from electricitys and default value comparisons maintained in a methodology audit trail.",
       "screenshotAlt": "CBAM Calculation Engine executive overview",
       "bullets": {
         "item1": "Embedded emissions calculation by product and installation",
@@ -652,7 +652,7 @@
       }
     },
     "cta": {
-      "title": "See CBAM compliance\nin one controlled workflow",
+      "title": "Run CBAM compliance\nin one controlled workflow",
       "primary": "Book a Demo",
       "secondary": "Explore CBAM Calculation Engine",
       "checker": "Check your CN code"
@@ -716,7 +716,7 @@
         },
         "item2": {
           "title": "Calculation logic must be traceable",
-          "description": "Direct and indirect allocation, electricity footprints, assumptions and default value comparisons require an auditable methodology trail."
+          "description": "Direct and indirect allocation, indirect emissions from electricitys, assumptions and default value comparisons require an auditable methodology trail."
         },
         "item3": {
           "title": "Evidence files must be ready before the deadline",
@@ -745,7 +745,7 @@
         "calculate": {
           "name": "Calculate",
           "subtitle": "Embedded emissions calculation",
-          "customer": "Run product-level embedded emissions, direct/indirect allocation and electricity footprint from validated inputs.",
+          "customer": "Calculate product-level embedded emissions, direct/indirect allocation and indirect emissions from electricity from verified inputs.",
           "platform": "CBAM Calculation Engine, default value comparison, methodology audit trail"
         },
         "evidence": {
@@ -827,7 +827,7 @@
     "calculation": {
       "eyebrow": "Embedded emissions calculation",
       "title": "Run calculations with a methodology audit trail",
-      "description": "Model embedded emissions with traceable logic; direct and indirect allocation, electricity footprints, assumptions and default value comparisons held in the same methodology audit trail.",
+      "description": "Model embedded emissions with traceable logic; direct and indirect allocation, indirect emissions from electricitys, assumptions and default value comparisons held in the same methodology audit trail.",
       "screenshotAlt": "CBAM Calculation Engine executive overview",
       "bullets": {
         "item1": "Embedded emissions by product and installation",
@@ -937,7 +937,7 @@
             "hint": "3 items open"
           },
           "item2": {
-            "label": "Output readiness",
+            "label": "Declaration-pack readiness",
             "value": "82%",
             "hint": "Q2 period"
           },
@@ -1001,7 +1001,7 @@
       "secondary": "Explore product"
     },
     "outputs": {
-      "eyebrow": "Deliverables",
+      "eyebrow": "Evidence packs",
       "title": "Declaration-ready evidence packs from one product flow",
       "description": "Structured outputs teams use across recurring CBAM reporting cycles.",
       "items": {
@@ -1093,7 +1093,7 @@
       "csrd": {
         "title": "CSRD / ESRS — Corporate Sustainability Reporting",
         "abbreviation": "CSRD / ESRS",
-        "description": "Supportive platform coverage for CSRD-aligned sustainability reporting — structured ESG evidence collection and ESRS-aligned data management.",
+        "description": "Platform support for CSRD-aligned sustainability reporting — structured ESG evidence collection and ESRS-aligned data management.",
         "coverage": [
           "ESG evidence collection",
           "ESRS data alignment",
@@ -1161,7 +1161,7 @@
       }
     },
     "formSection": {
-      "title": "Request a product demo",
+      "title": "Book your demo",
       "subtitle": "A short form is all we need. Our team will align demo scope and next steps with your requirements."
     },
     "form": {
@@ -1213,7 +1213,7 @@
         },
         "item2": {
           "title": "CBAM Calculation Engine demo",
-          "description": "The end-to-end workflow from supplier data to evidence packs is shown in live product context."
+          "description": "The full workflow from supplier data to evidence packs is shown in live product context."
         },
         "item3": {
           "title": "Data, calculation, and evidence review",
@@ -1262,7 +1262,7 @@
       }
     },
     "audience": {
-      "title": "Teams that request demos",
+      "title": "Who the demo is for",
       "items": {
         "item1": "Manufacturers exporting to the EU",
         "item2": "Teams preparing CBAM reporting",
@@ -1350,7 +1350,7 @@
       },
       "digitalCenter": {
         "label": "Digital Solution Center",
-        "address": "Üniversite Mah. / Sarıgül Sk. No: 35/1\nAvcılar / İstanbul / Türkiye"
+        "address": "Üniversite Mah. / Sarıgül Sk.\nNo: 35/1\nAvcılar / İstanbul / Türkiye"
       }
     },
     "contactNote": "Arvenza communications are handled by Anka Sustainability B.V.",
@@ -1449,7 +1449,7 @@
       "approach": "Our approach",
       "capability": "Capability",
       "features": "Workflow focus",
-      "output": "Deliverable",
+      "output": "Evidence pack",
       "targetTeam": "Audience"
     },
     "solutions": {
@@ -2242,7 +2242,7 @@
       "title": "Want these updates for your products?",
       "description": "We don't send automated newsletters. Write to us with your products and markets, and our team will share the relevant briefings and checklists.",
       "emailCta": "Email the team",
-      "demoCta": "Book a walkthrough",
+      "demoCta": "Book a Demo",
       "emailSubject": "Regulatory agenda – resource request"
     },
     "disclaimer": {
@@ -2301,7 +2301,7 @@
     "kvkValue": "KvK: 99787784",
     "emailLabel": "Contact",
     "questionsBody": "For questions about this document, contact us or",
-    "demoLink": "request a demo",
+    "demoLink": "book a demo",
     "tocLabel": "In this document"
   },
   "legal": {
@@ -2480,14 +2480,14 @@
       "explorePlatform": "Explore platform",
       "whyEyebrow": "Context",
       "audienceEyebrow": "Who it is for",
-      "outputsEyebrow": "Deliverables",
+      "outputsEyebrow": "Evidence packs",
       "architectureEyebrow": "Integration",
       "exploreProduct": "Explore product",
       "viewWorkflow": "View workflow",
       "architectureLayerLabel": "Operating layer",
       "architectureDataLabel": "Structured data",
       "architectureEvidenceLabel": "Evidence managed",
-      "architectureOutputLabel": "Deliverable prepared",
+      "architectureOutputLabel": "Evidence pack prepared",
       "architectureLayers": {
         "supplierEvidence": "Supplier evidence",
         "productData": "Product data",
@@ -2506,7 +2506,7 @@
         "eyebrow": "Regulatory mapping",
         "article": "Article",
         "behaviour": "Platform behaviour",
-        "deliverable": "Deliverable"
+        "deliverable": "Evidence pack"
       }
     },
     "ppwr": {
@@ -3314,7 +3314,7 @@
       },
       "architecture": {
         "title": "How it works with other modules",
-        "description": "Aquatrack extends Arvenza's evidence model to water: structured data intake, evidence documentation, workflow ownership and certification-ready deliverables follow the same logic.",
+        "description": "Aquatrack applies the shared Arvenza evidence model to water efficiency: structured data intake, evidence documentation, workflow ownership and certificate-ready packs under the same logic.",
         "layerKey": "documentationReporting",
         "dataStructured": "Facility water sources, meter records and consumption data structures",
         "evidenceManaged": "Water balance inputs, improvement actions and supporting documentation",
@@ -3734,7 +3734,7 @@
           "description": "Missing or conflicting data is never silently replaced by a default; the process stops with a coded message and is routed to the owner"
         },
         "item2": {
-          "title": "End-to-end audit trail",
+          "title": "Continuous audit trail",
           "description": "Every change is recorded with who, when and why; critical records are protected by hash chains and snapshots"
         },
         "item3": {
@@ -3999,7 +3999,7 @@
         "regulation": "Regulation",
         "article": "Article",
         "behaviour": "Platform behaviour",
-        "deliverable": "Deliverable",
+        "deliverable": "Evidence pack",
         "product": "Product"
       },
       "groups": {

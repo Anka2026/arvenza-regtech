@@ -5,12 +5,12 @@
       "description": "Arvenza RegTech; ihracatçıların ve AB'deki alıcılarının tedarikçi emisyon verisini toplamasını, gömülü emisyonları hesaplamasını ve denetime hazır CBAM (SKDM) kanıtı hazırlamasını kolaylaştırır."
     },
     "platform": {
-      "title": "Arvenza RegTech Platform | Modüler AB Sürdürülebilirlik Uyum Yapısı",
-      "description": "CBAM ve yaklaşan AB sürdürülebilirlik gereklilikleri için tedarikçi kanıtı, ürün verisi, hesaplama girdileri ve dokümantasyon iş akışlarını bir araya getiren modüler Arvenza RegTech platform yapısını inceleyin."
+      "title": "Arvenza RegTech Platform | AB Sürdürülebilirlik Uyumu için Modüler Platform",
+      "description": "CBAM ve yaklaşan AB sürdürülebilirlik gereklilikleri için tedarikçi kanıtı, ürün verisi, hesaplama girdileri ve dokümantasyon iş akışlarını tek platformda birleştiren Arvenza RegTech yapısını inceleyin."
     },
     "regulations": {
       "title": "AB Sürdürülebilirlik Regülasyonları | CBAM, PPWR, EUDR — Arvenza RegTech",
-      "description": "CBAM (SKDM), PPWR, EUDR, Dijital Ürün Pasaportu, tedarikçi kanıt yönetimi ve CSRD/ESRS desteği kapsamında düzenleyici kapsam."
+      "description": "CBAM (SKDM), PPWR, EUDR, Digital Product Passport, tedarikçi kanıtı yönetimi ve CSRD/ESRS: Arvenza'nın desteklediği AB düzenlemeleri."
     },
     "resources": {
       "title": "Mevzuat Gündemi ve Uyum Kaynakları | Arvenza RegTech",
@@ -22,15 +22,15 @@
     },
     "about": {
       "title": "Arvenza RegTech Kurumsal | Anka Sustainability B.V. Tarafından İşletilen Ürün Markası",
-      "description": "Hollanda merkezli Anka Sustainability B.V. tarafından işletilen Arvenza RegTech ürün markasının tedarikçi kanıtı, CBAM hesabı ve AB sürdürülebilirlik uyum iş akışlarını nasıl kurduğunu inceleyin."
+      "description": "Anka Sustainability B.V. tarafından işletilen Arvenza RegTech; tedarikçi kanıtını, CBAM (SKDM) hesabını ve AB sürdürülebilirlik uyumunu yapılandırılmış iş akışlarına dönüştürür."
     },
     "contact": {
       "title": "Demo Planla | Arvenza RegTech",
-      "description": "CBAM Calculation Engine, EUDR, Dijital Ürün Pasaportu, PPWR ve daha geniş Arvenza platform portföyünü incelemek için demo görüşmesi talep edin."
+      "description": "CBAM Calculation Engine, EUDR, Digital Product Passport, PPWR ve Arvenza'nın diğer platformlarını görmek için demo planlayın."
     },
     "demo": {
       "title": "Demo Planla | Arvenza RegTech",
-      "description": "CBAM Calculation Engine, EUDR, Dijital Ürün Pasaportu, PPWR ve daha geniş Arvenza platform portföyünü incelemek için demo görüşmesi talep edin."
+      "description": "CBAM Calculation Engine, EUDR, Digital Product Passport, PPWR ve Arvenza'nın diğer platformlarını görmek için demo planlayın."
     },
     "cbamPlatform": {
       "title": "CBAM Calculation Engine | Tedarikçi Verisinden Beyana Hazır Kanıt Dosyasına",
@@ -46,7 +46,7 @@
     },
     "company": {
       "title": "Arvenza RegTech Kurumsal | Anka Sustainability B.V. Tarafından İşletilen Ürün Markası",
-      "description": "Hollanda merkezli Anka Sustainability B.V. tarafından işletilen Arvenza RegTech ürün markasının tedarikçi kanıtı, CBAM hesabı ve AB sürdürülebilirlik uyum iş akışlarını nasıl kurduğunu inceleyin."
+      "description": "Anka Sustainability B.V. tarafından işletilen Arvenza RegTech; tedarikçi kanıtını, CBAM (SKDM) hesabını ve AB sürdürülebilirlik uyumunu yapılandırılmış iş akışlarına dönüştürür."
     },
     "regulationsCbam": {
       "title": "CBAM (SKDM) Rehberi | Tedarikçi Verisi ve Gömülü Emisyon Hesaplama",
@@ -170,7 +170,7 @@
         "calculationWorkflow": "Hesaplama iş akışı"
       },
       "viewSolutionsCta": "Tüm çözümleri inceleyin",
-      "platformsLabel": "Uzman platformlar",
+      "platformsLabel": "Mevzuata özel platformlar",
       "workspacesLabel": ""
     },
     "solutionsMenu": {
@@ -252,16 +252,16 @@
     "hero": {
       "eyebrow": "CBAM · (AB) 2023/956",
       "platformTagline": "AB Sürdürülebilirlik Uyum Platformu",
-      "title": "CBAM beyanınızın arkasındaki her rakam, |savunulabilir|.",
-      "description": "Arvenza; ihracatçıların ve AB'deki alıcılarının tedarikçi emisyon verilerini toplamasını, gömülü emisyonları hesaplamasını ve denetime hazır CBAM (SKDM) kanıt dosyasını hazırlamasını tek yapılandırılmış iş akışında kolaylaştırır.",
+      "title": "CBAM (SKDM) beyanınızdaki her rakam |savunulabilir| olsun.",
+      "description": "Arvenza, ihracatçılar ve AB'deki alıcıları için tedarikçi emisyon verisini toplamayı, gömülü emisyonları hesaplamayı ve denetime hazır CBAM (SKDM) kanıt paketini hazırlamayı tek bir iş akışında toplar.",
       "ctaPrimary": "Demo Planla",
       "ctaSecondary": "CBAM Calculation Engine'i Keşfet",
-      "platformVision": "Arvenza RegTech; CBAM, PPWR, EUDR, Digital Product Passport ve tedarikçi kanıt iş akışlarını kapsayan AB Sürdürülebilirlik Uyum Platformu vizyonu üzerine inşa edilmiştir.",
+      "platformVision": "Arvenza RegTech; CBAM, PPWR, EUDR, Digital Product Passport ve tedarikçi kanıtı iş akışlarını tek bir AB sürdürülebilirlik uyum platformunda bir araya getirmek için tasarlandı.",
       "productBadge": "",
       "signalsAriaLabel": "Temel iş akışı sinyalleri",
       "signals": {
         "regulatory": {
-          "title": "Regülasyon karmaşıklığı",
+          "title": "Mevzuat karmaşası tek yapıda",
           "description": "CBAM kapsamı, metodoloji ve raporlama döngüleri tek yapıda"
         },
         "supplierEvidence": {
@@ -274,14 +274,14 @@
         },
         "workflow": {
           "title": "Disiplinli iş akışı",
-          "description": "Dağınık manuel takip olmadan tekrarlanabilir raporlama döngüsü hazırlığı"
+          "description": "Her raporlama döneminde aynı düzen; dağınık manuel takibe gerek kalmaz"
         }
       },
       "screenshotAlt": "CBAM Calculation Engine panosu",
       "floatCards": {
         "supplier": {
           "label": "Tedarikçi kanıt katmanı",
-          "hint": "Yapılandırılmış veri alımı"
+          "hint": "Yapılandırılmış veri girişi"
         },
         "calculation": {
           "label": "Hesaplama katmanı",
@@ -340,7 +340,7 @@
     "platformOverview": {
       "eyebrow": "",
       "title": "CBAM Calculation Engine",
-      "description": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt dosyası tek kontrollü iş akışında.",
+      "description": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt paketi kontrollü tek bir iş akışında.",
       "cta": "Ürünü İncele",
       "screenshotAlt": "CBAM Calculation Engine panosu"
     },
@@ -351,7 +351,7 @@
       "maturityLegendAriaLabel": "",
       "coreProductLabel": "",
       "coreProductTitle": "CBAM Calculation Engine",
-      "coreProductDescription": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt dosyası tek kontrollü iş akışında.",
+      "coreProductDescription": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt paketi kontrollü tek bir iş akışında.",
       "coreProductCta": "Ürünü İncele",
       "modulesLabel": "Arvenza portföyü",
       "items": {
@@ -385,7 +385,7 @@
         }
       },
       "moduleExploreCta": "Modülü inceleyin",
-      "platformsLabel": "Uzman platformlar",
+      "platformsLabel": "Mevzuata özel platformlar",
       "workspacesLabel": "Operasyonel modüller"
     },
     "journey": {
@@ -396,7 +396,7 @@
       "steps": {
         "assess": {
           "name": "Değerlendir",
-          "subtitle": "Kapsam ve Maruziyet",
+          "subtitle": "Kapsam ve mali etki",
           "outcome": "Firma hangi ürünlerin CBAM kapsamında olduğunu, tedarikçi risklerini ve veri boşluklarını tek görünümde görür.",
           "capability": "CBAM kapsam eşlemesi, CN/GTIP kod kontrolü, tedarikçi risk özeti"
         },
@@ -409,7 +409,7 @@
         "calculate": {
           "name": "Hesapla",
           "subtitle": "Gömülü Emisyon Hesabı",
-          "outcome": "Toplanan verilerle ürün bazlı gömülü emisyon, doğrudan/dolaylı ayrımı ve elektrik ayak izi hesaplanır.",
+          "outcome": "Toplanan verilerle ürün bazlı gömülü emisyon, doğrudan/dolaylı ayrımı ve elektrik kaynaklı dolaylı emisyonlar hesaplanır.",
           "capability": "CBAM Calculation Engine, varsayılan değer karşılaştırması, metodoloji iz kaydı"
         },
         "evidence": {
@@ -421,7 +421,7 @@
         "report": {
           "name": "Raporla",
           "subtitle": "Beyan Hazırlığı",
-          "outcome": "İthalatçı, doğrulayıcı veya iç ekip için beyana hazır CBAM sonucu hazırlanır.",
+          "outcome": "İthalatçı, doğrulayıcı veya iç ekip için beyana uygun CBAM sonucu oluşturulur.",
           "capability": "Beyan dışa aktarımı, ithalatçıya hazır format, doğrulayıcı bilgilendirme paketi"
         },
         "monitor": {
@@ -436,14 +436,14 @@
     "supplierPortal": {
       "eyebrow": "Tedarikçi Veri Toplama",
       "title": "Tedarikçi verisini yapılandırılmış şekilde toplayın",
-      "description": "CBAM Calculation Engine, tedarikçilere kontrollü iş akışları üzerinden veri ve kanıt gönderme erişimi verir; uyum ekibiniz tüm süreci görür.",
+      "description": "CBAM Calculation Engine, tedarikçilerin veri ve kanıtı kontrollü bir akışla göndermesini sağlar; uyum ekibiniz süreci baştan sona izler.",
       "screenshotAlt": "CBAM Calculation Engine çalışma alanı",
       "bullets": {
         "item1": "Rol bazlı izinlerle tedarikçi erişimi",
         "item2": "Ürün ve döneme göre veri talep iş akışları",
         "item3": "Belge doğrulamasıyla kanıt yükleme",
-        "item4": "Tedarikçi yanıtları genelinde tamlık takibi",
-        "item5": "Beyan son tarihlerinden önce eksik veri görünürlüğü"
+        "item4": "Tüm tedarikçi yanıtlarında tamlık takibi",
+        "item5": "Eksik veriyi beyan son tarihinden önce görün"
       },
       "ui": {
         "title": "Tedarikçi iş akışı",
@@ -490,9 +490,9 @@
       }
     },
     "evidence": {
-      "eyebrow": "CBAM Kanıt",
+      "eyebrow": "CBAM kanıt paketi",
       "title": "Beyana hazır CBAM kanıt dosyası oluşturun",
-      "description": "Tedarikçi beyanlarını, destekleyici belgeleri ve kalite göstergelerini beyan ve inceleme için hazır yapılandırılmış bir kanıt dosyasında bir araya getirin.",
+      "description": "Tedarikçi beyanlarını, destekleyici belgeleri ve kalite göstergelerini beyana ve incelemeye hazır tek bir kanıt paketinde toplayın.",
       "screenshotAlt": "CBAM Calculation Engine kanıt ve hazırlık panosu",
       "bullets": {
         "item1": "Hesaplama girdilerine bağlı tedarikçi beyanları",
@@ -533,7 +533,7 @@
     },
     "trustBlock": {
       "eyebrow": "Güven ve Uzmanlık",
-      "title": "Regülasyon uygulama deneyiminden geliştirildi",
+      "title": "Sahadaki mevzuat uygulama deneyimiyle geliştirildi",
       "description": "Arvenza RegTech; CBAM, LCA, EPD, tedarikçi kanıtı ve AB sürdürülebilirlik danışmanlığında fiilen kullanılan iş akışlarından yola çıkılarak geliştirilmiştir. Ürün, tekrarlayan regülasyon görevlerini izlenebilir, yapılandırılmış dijital iş akışlarına dönüştürür.",
       "cards": {
         "cbamLogic": {
@@ -553,7 +553,7 @@
     "dashboardPreview": {
       "eyebrow": "Ürün Önizlemesi",
       "title": "Beyana Hazır CBAM İş Akışı",
-      "description": "Tedarikçi verisi alımından gömülü emisyon hesabına ve denetime hazır kanıta — hepsi tek bir CBAM uyum iş akışında.",
+      "description": "Tedarikçi veri girişinden gömülü emisyon hesabına ve denetime hazır kanıta — her adım tek bir CBAM uyum iş akışında.",
       "screenshotAlt": "CBAM Calculation Engine panosu",
       "bullets": {
         "item1": "Tedarikçi Verisi Toplama ve Doğrulama",
@@ -614,9 +614,9 @@
       }
     },
     "regulatoryCoverage": {
-      "eyebrow": "Düzenleyici Kapsam",
+      "eyebrow": "Mevzuat kapsamı",
       "title": "Önce CBAM; ardından AB sürdürülebilirlik mevzuatı",
-      "description": "Arvenza RegTech CBAM uyumuyla başlar; kapsamını daha geniş AB sürdürülebilirlik düzenlemelerine doğru genişletir.",
+      "description": "Arvenza RegTech CBAM (SKDM) uyumuyla başlar ve diğer AB sürdürülebilirlik düzenlemelerine uzanır.",
       "statusAvailable": "Kullanılabilir",
       "statusComingSoon": "Yol Haritası",
       "items": {
@@ -652,12 +652,12 @@
         "workflows": "Denetime Hazır İş Akışları",
         "evidence": "Kanıt ve Doküman Yönetimi",
         "modules": "CBAM Odaklı Platform",
-        "traceability": "Uçtan Uca İzlenebilirlik",
+        "traceability": "Kaynaktan beyana izlenebilirlik",
         "security": "Kurumsal Güvenlik"
       }
     },
     "cta": {
-      "title": "CBAM uyumunu tek kontrollü\niş akışında görün",
+      "title": "CBAM (SKDM) uyumunu\nkontrollü tek bir iş akışında yönetin",
       "primary": "Demo Planla",
       "secondary": "CBAM Calculation Engine'i Keşfet",
       "checker": "CN kodunuzu kontrol edin"
@@ -721,7 +721,7 @@
         },
         "item2": {
           "title": "Hesaplama mantığı izlenebilir olmalıdır",
-          "description": "Doğrudan/dolaylı ayrımı, elektrik ayak izi, varsayımlar ve varsayılan değer karşılaştırmaları denetlenebilir bir metodoloji izine ihtiyaç duyar."
+          "description": "Doğrudan/dolaylı ayrımı, elektrik kaynaklı dolaylı emisyonlar, varsayımlar ve varsayılan değer karşılaştırmaları denetlenebilir bir metodoloji izine ihtiyaç duyar."
         },
         "item3": {
           "title": "Kanıt dosyası son tarihten önce hazır olmalıdır",
@@ -737,7 +737,7 @@
       "steps": {
         "assess": {
           "name": "Değerlendir",
-          "subtitle": "Kapsam ve maruziyet",
+          "subtitle": "Kapsam ve mali etki",
           "customer": "Raporlama döngüsü başlamadan CBAM kapsamını, ürün kapsamını, tedarikçi riskini ve veri boşluklarını tanımlayın.",
           "platform": "Kapsam eşlemesi, CN/GTIP kapsam kontrolleri, tedarikçi risk özeti"
         },
@@ -750,7 +750,7 @@
         "calculate": {
           "name": "Hesapla",
           "subtitle": "Gömülü emisyon hesabı",
-          "customer": "Doğrulanmış girdilerle ürün bazlı gömülü emisyon, doğrudan/dolaylı tahsis ve elektrik ayak izini çalıştırın.",
+          "customer": "Doğrulanmış girdilerle ürün bazında gömülü emisyonu, doğrudan/dolaylı dağılımı ve elektrik kaynaklı dolaylı emisyonları hesaplayın.",
           "platform": "CBAM Calculation Engine, varsayılan değer karşılaştırması, metodoloji iz kaydı"
         },
         "evidence": {
@@ -774,7 +774,7 @@
       }
     },
     "atlasCompanion": {
-      "kicker": "Engine ile birlikte",
+      "kicker": "CBAM Calculation Engine'in yanında",
       "title": "CBAM Atlas",
       "description": "Engine'deki tesis düzeyindeki çalışmanın yanında portföy düzeyinde CBAM hesabı: gümrük satırları tek tek ya da tedarikçi toplu işlemleriyle; CBAM etkisi ve yükümlülük tek kontrol panelinde.",
       "items": {
@@ -832,7 +832,7 @@
     "calculation": {
       "eyebrow": "Gömülü emisyon hesabı",
       "title": "Hesaplamayı metodoloji iz kaydıyla yürütün",
-      "description": "Gömülü emisyonları izlenebilir mantıkla modelleyin; doğrudan/dolaylı tahsis, elektrik ayak izi, varsayımlar ve varsayılan değer karşılaştırmaları aynı metodoloji iz kaydında tutulur.",
+      "description": "Gömülü emisyonları adım adım izlenebilir biçimde modelleyin; doğrudan/dolaylı tahsis, elektrik kaynaklı dolaylı emisyonlar, varsayımlar ve varsayılan değer karşılaştırmaları aynı metodoloji iz kaydında tutulur.",
       "screenshotAlt": "CBAM Calculation Engine yönetici görünümü",
       "bullets": {
         "item1": "Ürün ve tesis bazında gömülü emisyon",
@@ -922,7 +922,7 @@
       }
     },
     "monitoring": {
-      "eyebrow": "Yönetici izleme",
+      "eyebrow": "Yönetim görünümü",
       "title": "Dönemleri, tedarikçileri ve aksiyonları tek görünümden izleyin",
       "description": "Veri boşluklarını, yaklaşan dönemleri, tedarikçi durumunu ve aksiyon listelerini beyan penceresine ulaşmadan takip edin.",
       "screenshotAlt": "CBAM Calculation Engine izleme panosu",
@@ -937,12 +937,12 @@
         "title": "Hazırlık özeti",
         "metrics": {
           "item1": {
-            "label": "Kanıt hazırlık",
+            "label": "Kanıt hazırlığı",
             "value": "%68",
             "hint": "3 kalem açık"
           },
           "item2": {
-            "label": "Kanıt hazırlık",
+            "label": "Beyan paketi hazırlığı",
             "value": "%82",
             "hint": "Q2 dönemi"
           },
@@ -988,7 +988,7 @@
         },
         "item2": {
           "question": "Tedarikçiler doğrudan veri girebilir mi?",
-          "answer": "Evet. Kontrollü tedarikçi erişimi, yapılandırılmış veri talepleri ve kanıt yükleme giriş iş akışına entegredir — manuel takip yükünü azaltır."
+          "answer": "Evet. Kontrollü tedarikçi erişimi, yapılandırılmış veri talepleri ve kanıt yükleme veri giriş akışının parçasıdır; böylece manuel takip yükü azalır."
         },
         "item3": {
           "question": "Hesaplama metodolojisi izlenebilir mi?",
@@ -996,7 +996,7 @@
         },
         "item4": {
           "question": "Kanıt dosyası dış paydaşlarla paylaşılabilir mi?",
-          "answer": "Evet. Kanıt paketleri ithalatçı, iç ekip veya doğrulayıcı bilgilendirme için yapılandırılmış biçimde hazırlanabilir — dağınık belge klasörleri yerine."
+          "answer": "Evet. Kanıt paketleri, dağınık klasörler yerine ithalatçı, iç ekip veya doğrulayıcı için yapılandırılmış biçimde hazırlanabilir."
         }
       }
     },
@@ -1037,7 +1037,7 @@
     "hero": {
       "eyebrow": "Düzenlemeler",
       "title": "AB Sürdürülebilirlik Düzenlemeleri",
-      "description": "AB ticaretini, üretimini ve tedarik zinciri uyumunu şekillendiren düzenlemeler için yapılandırılmış platform desteği."
+      "description": "AB ticaretini, üretimini ve tedarik zinciri uyumunu şekillendiren düzenlemeler için yapılandırılmış platform desteği sunuyoruz."
     },
     "items": {
       "cbam": {
@@ -1058,7 +1058,7 @@
         "coverage": [
           "Ambalaj veri yönetimi",
           "Geri dönüşüm değerlendirmesi",
-          "GES takibi",
+          "EPR (genişletilmiş üretici sorumluluğu) takibi",
           "Uyum raporlama"
         ]
       },
@@ -1076,7 +1076,7 @@
       "dpp": {
         "title": "DPP / ESPR — Dijital Ürün Pasaportu",
         "abbreviation": "DPP / ESPR",
-        "description": "Sürdürülebilir Ürünler için Ekotasarım Yönetmeliği, yapılandırılmış ürün yaşam döngüsü verisi gerektiren Dijital Ürün Pasaportları getirir. Arvenza RegTech pasaport oluşturma, veri yönetimi ve düzenleyici uyumu sağlar.",
+        "description": "Sürdürülebilir Ürünler için Ekotasarım Yönetmeliği, yapılandırılmış ürün yaşam döngüsü verisi gerektiren Dijital Ürün Pasaportları getirir. Arvenza RegTech pasaport oluşturma, veri yönetimi ve mevzuata uyumu destekler.",
         "coverage": [
           "Ürün pasaportu oluşturma",
           "Yaşam döngüsü verisi",
@@ -1098,7 +1098,7 @@
       "csrd": {
         "title": "CSRD / ESRS — Kurumsal Sürdürülebilirlik Raporlaması",
         "abbreviation": "CSRD / ESRS",
-        "description": "CSRD uyumlu sürdürülebilirlik raporlaması için destekleyici platform kapsamı — yapılandırılmış ESG kanıt toplama ve ESRS uyumlu veri yönetimi.",
+        "description": "CSRD uyumlu sürdürülebilirlik raporlamasına destek — yapılandırılmış ESG kanıt toplama ve ESRS uyumlu veri yönetimi.",
         "coverage": [
           "ESG kanıt toplama",
           "ESRS veri uyumu",
@@ -1108,7 +1108,7 @@
       }
     },
     "cta": {
-      "title": "Bu düzenlemeler için yapılandırılmış uyuma mı ihtiyacınız var?",
+      "title": "Bu düzenlemelere uyumu tek bir düzende yönetmek ister misiniz?",
       "description": "Arvenza RegTech'in düzenleyici gereksinimleri platform iş akışlarına nasıl dönüştürdüğünü görün.",
       "button": "CBAM Calculation Engine'i İncele"
     }
@@ -1116,11 +1116,11 @@
   "demo": {
     "hero": {
       "eyebrow": "Demo Planla",
-      "title": "CBAM Calculation Engine’i kendi iş akışınız bağlamında görün",
-      "description": "Ekibimiz, tedarikçi verisinden beyana hazır kanıta uzanan dijital yolu kurumunuza, çalışma modelinize ve regülasyon önceliklerinize göre şekillendirilmiş bir demo üzerinden sunar.",
+      "title": "CBAM Calculation Engine'i kendi iş akışınız üzerinde görün",
+      "description": "Ekibimiz, tedarikçi verisinden beyana hazır kanıt paketine uzanan süreci kurumunuza ve mevzuat önceliklerinize göre kurgulanmış bir demoyla gösterir.",
       "bullets": {
         "item1": "Kurumunuza göre kurgulanmış demo akışı",
-        "item2": "CBAM Calculation Engine öncelikli ürün anlatımı",
+        "item2": "Odakta CBAM Calculation Engine",
         "item3": "İlgili modüller ve iş akışları için uzman yönlendirmesi"
       },
       "statLabel": "Demo odağı",
@@ -1141,7 +1141,7 @@
       "steps": {
         "step1": "Tedarikçi verisi toplama",
         "step2": "Gömülü emisyon hesabı",
-        "step3": "Beyana hazır kanıt kurgusu"
+        "step3": "Beyana hazır kanıt paketi"
       },
       "metricsLabel": "Demo kapsamı",
       "metrics": {
@@ -1167,7 +1167,7 @@
       "chipsAriaLabel": "Demo öne çıkanları"
     },
     "formSection": {
-      "title": "Ürün tanıtımı talep edin",
+      "title": "Demonuzu planlayın",
       "subtitle": "Kısa bir form yeterli — ekibimiz ihtiyaçlarınıza göre demo kapsamını ve sonraki adımları netleştirir"
     },
     "form": {
@@ -1176,7 +1176,7 @@
       "company": "Şirket",
       "companyPlaceholder": "Kurum adınız",
       "email": "E-posta Adresi",
-      "emailPlaceholder": "siz@şirket.com",
+      "emailPlaceholder": "ad.soyad@sirketiniz.com",
       "country": "Ülke",
       "countryPlaceholder": "Ülkenizi seçin",
       "interest": "İlgi Alanı",
@@ -1214,12 +1214,12 @@
       "subtitle": "Her demo, kurumunuzun bağlamına göre çerçevelenir — genel bir sunum değil, odaklı bir ürün oturumu.",
       "items": {
         "item1": {
-          "title": "Kuruma özel modül çerçevesi",
+          "title": "Kurumunuza göre modül kapsamı",
           "description": "İlgili modüller, sektörünüz ve uyum önceliklerinize göre net bir kapsamla ele alınır."
         },
         "item2": {
           "title": "CBAM Calculation Engine anlatımı",
-          "description": "Tedarikçi verisinden kanıt dosyasına uzanan uçtan uca iş akışı canlı ürün bağlamında gösterilir."
+          "description": "Tedarikçi verisinden kanıt paketine uzanan iş akışı, canlı ürün üzerinde baştan sona gösterilir."
         },
         "item3": {
           "title": "Veri, hesaplama ve kanıt değerlendirmesi",
@@ -1268,7 +1268,7 @@
       }
     },
     "audience": {
-      "title": "Hangi ekipler demo talep ediyor",
+      "title": "Demo kimler için uygun",
       "items": {
         "item1": "AB'ye ihracat yapan üreticiler",
         "item2": "CBAM raporlaması hazırlayan ekipler",
@@ -1283,7 +1283,7 @@
     },
     "contactPanel": {
       "title": "Doğrudan iletişim",
-      "operatorNote": "Demo talepleri, Arvenza RegTech'in arkasındaki işletici şirket olan Anka Sustainability B.V. tarafından yönetilir."
+      "operatorNote": "Demo talepleri, Arvenza RegTech'i işleten Anka Sustainability B.V. tarafından karşılanır."
     },
     "brief": {
       "eyebrow": "Demo",
@@ -1356,11 +1356,11 @@
       },
       "digitalCenter": {
         "label": "Dijital Çözüm Merkezi",
-        "address": "Üniversite Mah. / Sarıgül Sk. No: 35/1\nAvcılar / İstanbul / Türkiye"
+        "address": "Üniversite Mah. / Sarıgül Sk.\nNo: 35/1\nAvcılar / İstanbul / Türkiye"
       }
     },
-    "contactNote": "Arvenza iletişimleri Anka Sustainability B.V. tarafından yürütülür.",
-    "legalNote": "Arvenza RegTech, Anka Sustainability B.V. (KvK 99787784, Utrecht) ürünüdür.",
+    "contactNote": "Arvenza ile ilgili tüm yazışmalar Anka Sustainability B.V. üzerinden yürütülür.",
+    "legalNote": "Arvenza RegTech, Anka Sustainability B.V.'nin (KvK 99787784, Utrecht) bir ürünüdür.",
     "copyright": "© {year} Anka Sustainability B.V. Tüm hakları saklıdır."
   },
   "language": {
@@ -1383,9 +1383,9 @@
     "title": "AB sürdürülebilirlik uyumu için modüler RegTech platformu",
     "description": "Arvenza; CBAM gömülü emisyonlarını, PPWR ambalaj uyumunu, EUDR özen yükümlülüğünü, dijital ürün pasaportlarını, tarımsal iklim programlarını, kampüs sürdürülebilirliğini ve su verimliliğini — mevzuat metnine dayanan kurallar, tedarikçi kanıtı ve kesintisiz denetim iziyle — tek platform modelinde birleştirir.",
     "architecture": {
-      "title": "Birden fazla regülasyon iş akışında tek operasyon modeli",
+      "title": "Tüm mevzuat iş akışları için tek çalışma modeli",
       "body": "Platform; tedarikçi iletişimi, veri toplama, hesaplama girdileri, kanıt kalite kontrolleri, dokümantasyon izlenebilirliği ve raporlama hazırlığı gibi tekrarlayan regülasyon işlerini tek modelde toplar.",
-      "supportingBody": "Aynı katman mantığı tüm Arvenza platformlarında geçerlidir — tedarikçi alımı, ürün referansları, hesaplama girdileri ve raporlama dokümantasyonunu izlenebilir bir operasyon modelinde birleştirir.",
+      "supportingBody": "Ortak katmanlar: tedarikçi veri girişi, ürün verisi, kanıt kalitesi ve dokümantasyon izlenebilirliği.",
       "diagramKicker": "Platform yapısı",
       "diagramAriaLabel": "Platform katman diyagramı",
       "flowAriaLabel": "Platform katman akışı",
@@ -1422,7 +1422,7 @@
     "readyModule": {
       "badge": "",
       "title": "CBAM Calculation Engine",
-      "description": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt dosyası tek kontrollü iş akışında.",
+      "description": "Tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji iz kaydı ve beyana hazır CBAM kanıt paketi kontrollü tek bir iş akışında.",
       "exploreCta": "CBAM Calculation Engine'i İncele",
       "demoCta": "Demo Planla",
       "screenshotAlt": "CBAM Calculation Engine panosu"
@@ -1463,7 +1463,7 @@
         "title": "CBAM Calculation Engine",
         "poweredBy": "CBAM Calculation Engine ile desteklenir",
         "problem": "Yıllık CBAM beyanı; tedarikçi düzeyinde gömülü emisyon verisi, tesis bilgisi, metodoloji izlenebilirliği ve kanıt kalite kontrolleri gerektirir — birçok ekip bunu hâlâ dağınık Excel ve e-posta trafiğinde yönetiyor.",
-        "approach": "CBAM Calculation Engine; tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji notları ve beyana hazır kanıt dosyasını tek kontrollü iş akışında birleştirir.",
+        "approach": "CBAM Calculation Engine; tedarikçi veri toplama, gömülü emisyon hesabı, metodoloji notları ve beyana hazır kanıt paketini kontrollü tek bir iş akışında birleştirir.",
         "capability": "CBAM Calculation Engine",
         "workflowSteps": {
           "step1": "Ürün kapsamını belirle",
@@ -1609,7 +1609,7 @@
           "item2": "Su Ayak İzi",
           "item3": "SDG Kanıt Havuzu"
         },
-        "output": "Aylık ISO 14064-1 karbon ve ISO 14046 su ayak izi kayıtları",
+        "output": "Aylık ISO 14064-1 karbon ayak izi ve ISO 14046 su ayak izi kayıtları",
         "targetTeam": "Sürdürülebilirlik ofisleri ve yeşil kampüs koordinatörlükleri"
       }
     },
@@ -1886,7 +1886,7 @@
       "role": "Yönetici Müdür ve Regülasyon Uygulama Lideri",
       "body": {
         "paragraph1": "Arvenza RegTech; CBAM, LCA, EPD, tedarikçi kanıtı, ürün dokümantasyonu ve AB sürdürülebilirlik uyum iş akışlarındaki uygulama deneyimiyle şekillenir. Ürün, karmaşık regülasyon gerekliliklerini yapılandırılmış, izlenebilir ve operasyonel dijital iş akışlarına dönüştürmek için geliştirilmiştir.",
-        "paragraph2": "Arvenza, uyumu tek seferlik bir raporlama işi olarak ele almak yerine, bu raporlamanın arkasındaki tekrarlayan operasyonel işleri merkezine alır: tedarikçi iletişimi, kanıt kalitesi, hesaplama girdileri, metodoloji izlenebilirliği ve beyana hazır kanıt dosyası dosyaları.",
+        "paragraph2": "Arvenza, uyumu tek seferlik bir raporlama işi olarak ele almak yerine, bu raporlamanın arkasındaki tekrarlayan operasyonel işleri merkezine alır: tedarikçi iletişimi, kanıt kalitesi, hesaplama girdileri, metodoloji izlenebilirliği ve beyana hazır kanıt paketleri.",
         "paragraph3": "Bu uygulayıcı yaklaşım, platformun genel teknoloji varsayımlarından değil, gerçek uygulama ihtiyaçlarından beslenmesini sağlar."
       },
       "quote": "Arvenza'yı regülasyon iş akışlarını daha net, daha yapılandırılmış ve daha savunulabilir hale getirmek için geliştiriyoruz — yalnızca raporlamayı kolaylaştırmak için değil.",
@@ -2253,10 +2253,10 @@
       }
     },
     "contact": {
-      "title": "Bu güncellemeleri ürünleriniz için mi istiyorsunuz?",
+      "title": "Bu güncellemeleri kendi ürünlerinize göre almak ister misiniz?",
       "description": "Otomatik bülten göndermiyoruz. Ürünlerinizi ve pazarlarınızı yazın; ekibimiz ilgili bilgi notlarını ve kontrol listelerini sizinle paylaşsın.",
       "emailCta": "Ekibe e-posta gönderin",
-      "demoCta": "Tanıtım planlayın",
+      "demoCta": "Demo Planla",
       "emailSubject": "Mevzuat gündemi – kaynak talebi"
     },
     "disclaimer": {
@@ -2315,7 +2315,7 @@
     "kvkValue": "KvK: 99787784",
     "emailLabel": "İletişim",
     "questionsBody": "Bu belge hakkında sorularınız için bizimle iletişime geçin veya",
-    "demoLink": "demo talep edin",
+    "demoLink": "demo planlayın",
     "tocLabel": "Bu belgede"
   },
   "legal": {
@@ -2823,7 +2823,7 @@
         "title": "Diğer modüllerle nasıl çalışır",
         "layerKey": "supplierEvidence",
         "dataStructured": "Üretici kayıtları, çiftlik düzeyinde faaliyet verisi ve emtia kapsam eşlemesi",
-        "evidenceManaged": "Coğrafi konum dokümantasyonu, iklim girdileri ve zincir of custody kayıtları",
+        "evidenceManaged": "Coğrafi konum dokümantasyonu, iklim girdileri ve gözetim zinciri (chain of custody) kayıtları",
         "outputSupported": "Yapılandırılmış tarımsal kanıt paketleri ve doğrulamaya hazır özetler",
         "description": "Agri-Climate Platform, EUDR Due Diligence ile aynı kanıt modelini ve parsel/geolokasyon disiplinini kullanır; tedarikçi ve parsel verisi iki modülde de aynı mantıkla yapılandırılır."
       },
@@ -3080,7 +3080,7 @@
           },
           "item4": {
             "title": "Dört Göz Onayı ve Yaşam Döngüsü",
-            "description": "Taslak, İncelemede, Onaylandı, Yayında, Yerini aldı ve Geri çekildi durumları onay kuralıyla ilerler."
+            "description": "Taslak, İncelemede, Onaylandı, Yayında, Yenisiyle değiştirildi ve Geri çekildi durumları onay kuralıyla ilerler."
           },
           "item5": {
             "title": "Anlık Görüntü ve Değişiklik Etkisi",
@@ -3227,7 +3227,7 @@
         }
       },
       "why": {
-        "title": "Su verimliliği uyumu tek kontrollü çalışma alanında",
+        "title": "Su verimliliği uyumu kontrollü tek bir çalışma alanında",
         "description": "Aquatrack, Türkiye’deki sanayi tesislerinin su verimliliği uyumunu tek merkezden yönetir. Tesis eklenirken NACE koduna göre yükümlülükler önizlenir; ana ve alt sayaç hiyerarşisiyle aylık tüketim, spesifik tüketim (m³/ton), kaynak dağılımı ve anomaliler izlenir. 5 Adım Sistemi kanıtla takip edilir; Mavi, Yeşil ve Turkuaz belge seviyelerine hazırlık skoru tesis bazında hesaplanır. Danışmanlık firmaları ajans portalıyla tüm müşteri portföyünü ve yaklaşan son tarihleri tek ekranda görür."
       },
       "solves": {
@@ -3328,7 +3328,7 @@
       },
       "architecture": {
         "title": "Diğer modüllerle nasıl çalışır",
-        "description": "Aquatrack, Arvenza'nın kanıt modelini suya taşır: yapılandırılmış veri girişi, kanıt dokümantasyonu, iş akışı sahipliği ve belgeye hazır paketler aynı mantıkla çalışır.",
+        "description": "Aquatrack, ortak Arvenza kanıt modelini su verimliliğine taşır: yapılandırılmış veri girişi, kanıt dokümantasyonu, iş akışı sahipliği ve belgeye hazır paketler aynı mantıkla çalışır.",
         "layerKey": "documentationReporting",
         "dataStructured": "Tesis su kaynakları, sayaç kayıtları ve tüketim verisi yapıları",
         "evidenceManaged": "Su dengesi girdileri, iyileştirme aksiyonları ve destekleyici dokümantasyon",
@@ -3660,7 +3660,7 @@
         "title": "Ekibinizin elde ettikleri",
         "items": {
           "item1": {
-            "title": "Aylık ISO 14064-1 karbon ve ISO 14046 su ayak izi kayıtları"
+            "title": "Aylık ISO 14064-1 karbon ayak izi ve ISO 14046 su ayak izi kayıtları"
           },
           "item2": {
             "title": "SDG ve alt hedef bazında düzenlenmiş THE Impact kanıt havuzu"
@@ -3685,7 +3685,7 @@
         "rows": {
           "item1": {
             "article": "ISO 14064-1",
-            "behaviour": "Kampüs ve yurtlar için aylık karbon hesabı; elektrik, yakıt, soğutucu ve ulaşım kategorileriyle.",
+            "behaviour": "Kampüs ve yurtlar için aylık karbon ayak izi hesabı; elektrik, yakıt, soğutucu ve ulaşım kategorileriyle.",
             "deliverable": "Aylık karbon ayak izi kayıtları"
           },
           "item2": {
@@ -3748,7 +3748,7 @@
           "description": "Eksik ya da çelişkili veri sessizce varsayılana çevrilmez; işlem kodlu bir uyarıyla durur ve sorumluya yönlendirilir"
         },
         "item2": {
-          "title": "Uçtan Uca Denetim İzi",
+          "title": "Kesintisiz denetim izi",
           "description": "Her değişiklik kim, ne zaman ve neden bilgisiyle kaydedilir; kritik kayıtlar hash zinciri ve anlık görüntülerle korunur"
         },
         "item3": {
@@ -3764,7 +3764,7 @@
           "description": "Teknik dosya, beyan ve özet belgeler düzenlenebilir Word ve PDF olarak, revizyon numarasıyla hazırlanır"
         },
         "item6": {
-          "title": "Çok Dilli Arayüz",
+          "title": "İki dilli arayüz",
           "description": "Arayüz ve belgeler Türkçe ve İngilizce çalışır; ekipleriniz ve tedarikçileriniz kendi dilinde ilerler"
         }
       },
@@ -3843,7 +3843,7 @@
           "description": "Yetkiler role göre tanımlanır; her rol yalnızca ihtiyaç duyduğu işlemleri yapar."
         },
         "tenant": {
-          "title": "Kiracı yalıtımı",
+          "title": "Kuruluş bazında veri yalıtımı",
           "description": "Her kuruluşun verisi diğer kuruluşların verisinden mantıksal olarak ayrılır."
         },
         "twoFactor": {
@@ -3915,8 +3915,8 @@
     },
     "entity": {
       "eyebrow": "Hukuki kimlik",
-      "title": "Arvenza'nın arkasındaki şirket",
-      "description": "Arvenza RegTech, Anka Sustainability B.V. (KvK 99787784, Utrecht) ürünüdür.",
+      "title": "Arvenza'yı işleten şirket",
+      "description": "Arvenza RegTech, Anka Sustainability B.V.'nin (KvK 99787784, Utrecht) bir ürünüdür.",
       "companyLabel": "Şirket",
       "headquartersLabel": "Genel merkez",
       "headquarters": "Newtonlaan 115, 3584 BH Utrecht, Hollanda",
@@ -3924,8 +3924,8 @@
       "office": "Atakent Mah. Mithatpaşa Cad. Çağla Plaza No: 116/18, Ümraniye / İstanbul"
     },
     "disclosure": {
-      "eyebrow": "Sorumlu açıklama",
-      "title": "Güvenlik bildirimi ve iletişim",
+      "eyebrow": "Güvenlik bildirimi",
+      "title": "Güvenlik açığı bildirimi",
       "description": "Bir güvenlik açığı fark ettiyseniz ya da veri koruma, DPA veya alt işleyenlerle ilgili sorunuz varsa bize yazın. Güvenlik bildirimlerini gizli tutarız; lütfen sorunu çözmemiz için makul bir süre tanımadan kamuya açıklamayın."
     },
     "cta": {

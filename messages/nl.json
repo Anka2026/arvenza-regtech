@@ -10,7 +10,7 @@
     },
     "regulations": {
       "title": "EU-duurzaamheidsregelgeving | CBAM, PPWR, EUDR — Arvenza RegTech",
-      "description": "Regulatory coverage voor CBAM, PPWR, EUDR, Digitaal Productpaspoort, leveranciersbewijsbeheer en CSRD/ESRS-ondersteuning."
+      "description": "Regelgevingsdekking voor CBAM, PPWR, EUDR, Digitaal Productpaspoort, leveranciersbewijsbeheer en CSRD/ESRS-ondersteuning."
     },
     "resources": {
       "title": "Regelgevingsagenda en compliancebronnen | Arvenza RegTech",
@@ -33,7 +33,7 @@
       "description": "Vraag een demo van Arvenza RegTech aan om CBAM Calculation Engine, EUDR, Digitaal Productpaspoort, PPWR en het bredere platformportfolio te verkennen."
     },
     "cbamPlatform": {
-      "title": "CBAM Calculation Engine | Van Leveranciersdata tot Aangifteklare Bewijslast",
+      "title": "CBAM Calculation Engine | Van leveranciersdata tot aangifteklaar bewijsdossier",
       "description": "CBAM Calculation Engine — leveranciersgegevens, ingebedde emissieberekening en aangifteklare bewijsvoering in één gestructureerde workflow."
     },
     "solutions": {
@@ -132,7 +132,7 @@
       "featuredLabel": "Uitgelicht product",
       "featuredTitle": "CBAM Calculation Engine",
       "featuredBadge": "",
-      "featuredDescription": "Leveranciersdata, berekening van ingebedde emissies en aangifteklare CBAM-bewijslast in één workflow.",
+      "featuredDescription": "Leveranciersdata, berekening van ingebedde emissies en aangifteklare CBAM-bewijsdossiers in één workflow.",
       "featuredCta": "Product bekijken",
       "modulesLabel": "Platformmodules",
       "modules": {
@@ -251,7 +251,7 @@
       "description": "Arvenza helpt EU-importeurs, toegelaten CBAM-aangevers en hun leveranciers buiten de EU om emissiedata te verzamelen, ingebedde emissies te berekenen en auditklare CBAM-bewijsdossiers op te stellen — in één gestructureerde workflow.",
       "ctaPrimary": "Demo plannen",
       "ctaSecondary": "CBAM Calculation Engine bekijken",
-      "platformVision": "Arvenza RegTech is gebouwd op de EU-platform voor duurzaamheidscompliance-visie — met CBAM, PPWR, EUDR, Digital Product Passport en supplier evidence workflows.",
+      "platformVision": "Arvenza RegTech brengt CBAM, PPWR, EUDR, Digital Product Passport en leveranciersbewijs-workflows samen in één EU-platform voor duurzaamheidscompliance.",
       "productBadge": "",
       "signalsAriaLabel": "Kernworkflowsignalen",
       "signals": {
@@ -283,7 +283,7 @@
           "hint": "Methodologietraceerbaarheid"
         },
         "evidence": {
-          "label": "Declaratie-output",
+          "label": "Aangiftepakket",
           "hint": "Reviewklare bewijsdossier"
         }
       },
@@ -391,7 +391,7 @@
       "steps": {
         "assess": {
           "name": "Beoordelen",
-          "subtitle": "Scope en blootstelling",
+          "subtitle": "Scope en financiële blootstelling",
           "outcome": "Zie welke producten onder CBAM-scope vallen, leveranciersrisico's en datagaten in één overzicht.",
           "capability": "CBAM-scope mapping, CN/GTIP-codecontrole, leveranciersrisico-overzicht"
         },
@@ -404,7 +404,7 @@
         "calculate": {
           "name": "Berekenen",
           "subtitle": "Ingebedde emissies berekenen",
-          "outcome": "Bereken ingebedde emissies per product, directe/indirecte splitsing en elektriciteitsfootprint uit verzamelde data.",
+          "outcome": "Bereken ingebedde emissies per product, directe/indirecte splitsing en indirecte emissies uit elektriciteit uit verzamelde data.",
           "capability": "CBAM Calculation Engine, vergelijking met standaardwaarden, methodologisch auditspoor"
         },
         "evidence": {
@@ -417,13 +417,13 @@
           "name": "Rapporteren",
           "subtitle": "Aangiftevoorbereiding",
           "outcome": "Bereid aangifteklare CBAM-output voor importeurs, verifiers of interne teams.",
-          "capability": "Declaratie-export, importeurklare format, briefing voor verificateurs pack"
+          "capability": "Aangifte-export, importeurklaar formaat, briefingpakket voor verificateurs"
         },
         "monitor": {
           "name": "Monitoren",
           "subtitle": "Doorlopende tracking",
           "outcome": "Volg ontbrekende leveranciers, lage datakwaliteit, aankomende periodes en actielijsten.",
-          "capability": "Compliance-dashboard, gap tracker, deadline alerts, leveranciersstatus-overzicht"
+          "capability": "Compliance-dashboard, gatenoverzicht, deadlinewaarschuwingen, leveranciersstatus-overzicht"
         }
       },
       "detailCta": "Bekijk elke stap in detail"
@@ -435,10 +435,10 @@
       "screenshotAlt": "CBAM Calculation Engine workspace",
       "bullets": {
         "item1": "Leverancierstoegang met rolgebaseerde rechten",
-        "item2": "Data request workflows per product en periode",
-        "item3": "Bewijs upload met documentvalidatie",
-        "item4": "Volledigheidstracking across leveranciersresponses",
-        "item5": "Missing-data zichtbaarheid vóór aangiftedeadlines"
+        "item2": "Dataverzoek-workflows per product en periode",
+        "item3": "Bewijsupload met documentvalidatie",
+        "item4": "Volledigheidstracking over alle leveranciersreacties",
+        "item5": "Zicht op ontbrekende data vóór aangiftedeadlines"
       },
       "ui": {
         "title": "Leveranciersworkflow",
@@ -474,12 +474,12 @@
     "calculation": {
       "eyebrow": "Berekening van ingebedde emissies",
       "title": "Beheer CBAM-berekeningen met methodologisch spoors",
-      "description": "Bereken ingebedde emissies met traceerbare logica — directe en indirecte emissies, elektriciteitsfootprints en vergelijkingen met standaardwaarden onderhouden in een methodologisch auditspoor.",
+      "description": "Bereken ingebedde emissies met traceerbare logica — directe en indirecte emissies, indirecte emissies uit elektriciteit en vergelijkingen met standaardwaarden onderhouden in een methodologisch auditspoor.",
       "screenshotAlt": "CBAM Calculation Engine managementoverzicht",
       "bullets": {
         "item1": "Berekening van ingebedde emissies per product en installatie",
         "item2": "Directe en indirecte emissies met duidelijke allocatielogica",
-        "item3": "Elektriciteitsfootprint en emissiefactormanagement",
+        "item3": "Indirecte emissies uit elektriciteit en emissiefactormanagement",
         "item4": "Vergelijking met standaardwaarden en afwijkingsdocumentatie",
         "item5": "Volledige methodologisch auditspoor voor elke berekeningsstap"
       }
@@ -492,10 +492,10 @@
       "bullets": {
         "item1": "Leveranciersverklaringen gekoppeld aan berekeningsinputs",
         "item2": "Ondersteunende documenten met versie- en bronttracking",
-        "item3": "Data quality flags en resolution workflow",
+        "item3": "Datakwaliteitsvlaggen en oplossingsworkflow",
         "item4": "Methodologienotities en aannames",
-        "item5": "Importeur / briefing voor verificateurs pack",
-        "item6": "Declaratieklare bewijsdossier-assemblage"
+        "item5": "Briefingpakket voor importeur / verificateur",
+        "item6": "Assemblage van aangifteklare bewijsdossiers"
       },
       "ui": {
         "title": "Bewijspakket",
@@ -547,7 +547,7 @@
     },
     "dashboardPreview": {
       "eyebrow": "Productvoorbeeld",
-      "title": "Declaratieklare CBAM Workflow",
+      "title": "Aangifteklaar CBAM-workflow",
       "description": "Van leveranciersdata-inname tot berekening van ingebedde emissies en auditklare bewijzen—gestructureerd in één CBAM-complianceworkflow.",
       "screenshotAlt": "CBAM Calculation Engine dashboard",
       "bullets": {
@@ -562,13 +562,13 @@
         "item1": "Leveranciersdata ontvangen",
         "item2": "Emissies berekend",
         "item3": "Bewijs gevalideerd",
-        "item4": "Declaratie-output voorbereid"
+        "item4": "Aangifte-resultaat voorbereid"
       },
       "activityItems": {
         "item1": "CBAM-ingebedde emissies herberekend",
         "item2": "Leveranciersbewijs geüpload — 8 docs",
         "item3": "Methodologie auditspoor bijgewerkt",
-        "item4": "Declaratieklare rapport gegenereerd"
+        "item4": "Aangifteklaar rapport gegenereerd"
       },
       "activityTimes": {
         "item1": "2 min geleden",
@@ -632,7 +632,7 @@
           "description": "Gestructureerde productdata voor Digital Product Passport en ESPR-compliance."
         },
         "supplier": {
-          "title": "Supplier Evidence",
+          "title": "Leveranciersbewijs",
           "description": "Leveranciersdataverzameling, bewijsvalidatie en ketentracking."
         },
         "csrd": {
@@ -697,7 +697,7 @@
   "cbamPlatform": {
     "hero": {
       "eyebrow": "CBAM Calculation Engine",
-      "title": "Van leveranciersdata tot aangifteklare CBAM-bewijslast",
+      "title": "Van leveranciersdata tot aangifteklare CBAM-bewijsdossiers",
       "description": "CBAM Calculation Engine brengt leveranciersdata-intake, berekening van ingebedde emissies, methodologische traceerbaarheid en bewijsvoorbereiding samen in één flow — voor EU-importeurs, toegelaten CBAM-aangevers en hun leveranciers buiten de EU.",
       "ctaPrimary": "Demo plannen",
       "ctaSecondary": "Workflow bekijken",
@@ -721,7 +721,7 @@
         },
         "item2": {
           "title": "Berekeningslogica moet traceerbaar zijn",
-          "description": "Directe/indirecte allocatie, elektriciteitsfootprints, aannames en vergelijkingen met standaardwaarden vereisen een auditeerbare methodologisch spoor."
+          "description": "Directe/indirecte allocatie, indirecte emissies uit elektriciteit, aannames en vergelijkingen met standaardwaarden vereisen een auditeerbare methodologisch spoor."
         },
         "item3": {
           "title": "Bewijsdossiers moeten klaar zijn vóór de deadline",
@@ -750,7 +750,7 @@
         "calculate": {
           "name": "Berekenen",
           "subtitle": "Ingebedde emissies berekenen",
-          "customer": "Voer ingebedde emissies per product, directe/indirecte allocatie en elektriciteitsfootprint uit op gevalideerde berekeningsinput.",
+          "customer": "Voer ingebedde emissies per product, directe/indirecte allocatie en indirecte emissies uit elektriciteit uit op gevalideerde berekeningsinput.",
           "platform": "CBAM Calculation Engine, vergelijking met standaardwaarden, methodologisch auditspoor"
         },
         "evidence": {
@@ -763,13 +763,13 @@
           "name": "Rapporteren",
           "subtitle": "Aangiftevoorbereiding",
           "customer": "Bereid aangifteklare CBAM-output voor importeurs, verifiers of interne sign-off.",
-          "platform": "Declaratie-export, importeurklare format, briefing voor verificateurs pack"
+          "platform": "Aangifte-export, importeurklaar formaat, briefingpakket voor verificateurs"
         },
         "monitor": {
           "name": "Monitoren",
           "subtitle": "Doorlopende tracking",
           "customer": "Volg ontbrekende leveranciers, zwakke datakwaliteit, aankomende periodes en actiewachtrijen vóór ze aangifterisico worden.",
-          "platform": "Executive dashboard, gap tracker, deadline alerts, leveranciersstatus-overzicht"
+          "platform": "Executive dashboard, gatenoverzicht, deadlinewaarschuwingen, leveranciersstatus-overzicht"
         }
       }
     },
@@ -793,9 +793,9 @@
       "screenshotAlt": "CBAM Calculation Engine workspace",
       "bullets": {
         "item1": "Rolgebaseerde leverancierstoegang met gecontroleerde rechten",
-        "item2": "Data request workflows per product, installatie en periode",
+        "item2": "Dataverzoek-workflows per product, installatie en periode",
         "item3": "Bewijs upload met documentvalidatie",
-        "item4": "Missing-data zichtbaarheid vóór aangiftedeadlines",
+        "item4": "Zicht op ontbrekende data vóór aangiftedeadlines",
         "item5": "Volledigheidstracking over leveranciersresponses"
       },
       "ui": {
@@ -832,12 +832,12 @@
     "calculation": {
       "eyebrow": "Berekening van ingebedde emissies",
       "title": "Voer berekeningen uit met methodologisch auditspoor",
-      "description": "Modelleer ingebedde emissies met traceerbare logica; directe/indirecte allocatie, elektriciteitsfootprints, aannames en vergelijkingen met standaardwaarden in dezelfde methodologisch auditspoor.",
+      "description": "Modelleer ingebedde emissies met traceerbare logica; directe/indirecte allocatie, indirecte emissies uit elektriciteit, aannames en vergelijkingen met standaardwaarden in dezelfde methodologisch auditspoor.",
       "screenshotAlt": "CBAM Calculation Engine managementoverzicht",
       "bullets": {
         "item1": "Ingebedde emissies per product en installatie",
         "item2": "Directe en indirecte emissies met expliciete allocatielogica",
-        "item3": "Elektriciteitsfootprint en emissiefactormanagement",
+        "item3": "Indirecte emissies uit elektriciteit en emissiefactormanagement",
         "item4": "Vergelijking met standaardwaarden met aannamedocumentatie",
         "item5": "Methodologie auditspoor voor elke berekeningsstap"
       },
@@ -880,14 +880,14 @@
       }
     },
     "evidence": {
-      "eyebrow": "Declaratieklare bewijslast",
+      "eyebrow": "Aangifteklare bewijsdossiers",
       "title": "Houd bewijsdossiers review- en indieningsklaar",
       "description": "Breng leveranciersverklaringen, ondersteunende documenten, kwaliteitsindicatoren en methodologienotities samen in gestructureerde bewijsdossiers die interne teams, importeurs of verifiers kunnen reviewen.",
       "screenshotAlt": "CBAM Calculation Engine evidence and readiness dashboard",
       "bullets": {
         "item1": "Leveranciersverklaringen gekoppeld aan berekeningsinputs",
         "item2": "Ondersteunende documenten met versie- en bronttracking",
-        "item3": "Data quality flags en resolution workflow",
+        "item3": "Datakwaliteitsvlaggen en oplossingsworkflow",
         "item4": "Methodologienotities en gedocumenteerde aannames",
         "item5": "Importeurklare outputformat",
         "item6": "Verifier briefing pack assemblage"
@@ -942,7 +942,7 @@
             "hint": "3 items openstaand"
           },
           "item2": {
-            "label": "Outputgereedheid",
+            "label": "Gereedheid aangiftepakket",
             "value": "82%",
             "hint": "Q2-periode"
           },
@@ -1006,7 +1006,7 @@
       "secondary": "Product bekijken"
     },
     "outputs": {
-      "eyebrow": "Deliverables",
+      "eyebrow": "Bewijspakketten",
       "title": "Aangifteklare outputs uit één productflow",
       "items": {
         "item1": {
@@ -1052,7 +1052,7 @@
         ]
       },
       "ppwr": {
-        "title": "PPWR — Verpackings- en Verpackingsafvalverordening",
+        "title": "PPWR — Verordening verpakkingen en verpakkingsafval",
         "abbreviation": "PPWR",
         "description": "PPWR introduceert uitgebreide vereisten voor verpakkingsdesign, recycleerbaarheid en extended producer responsibility. Arvenza RegTech beheert verpakkingsdata, volgt compliance metrics en ondersteunt rapportageverplichtingen.",
         "coverage": [
@@ -1085,8 +1085,8 @@
         ]
       },
       "supplier": {
-        "title": "Supplier Evidence Management",
-        "abbreviation": "Supplier Evidence",
+        "title": "Leveranciersbewijs Management",
+        "abbreviation": "Leveranciersbewijs",
         "description": "Cross-regulation leveranciersdataverzameling en bewijsbeheer — traceerbaar, gevalideerd documentatie across uw supply chain voor audit readiness.",
         "coverage": [
           "Leveranciersportalen",
@@ -1117,7 +1117,7 @@
     "hero": {
       "eyebrow": "Demo plannen",
       "title": "Bekijk CBAM Calculation Engine in de context van uw workflow",
-      "description": "Ons team neemt u mee langs het volledige traject — van leveranciersdata tot aangifteklare bewijslast — afgestemd op uw organisatie, werkwijze en regelgevingsprioriteiten.",
+      "description": "Ons team neemt u mee langs het volledige traject — van leveranciersdata tot aangifteklare bewijsdossiers — afgestemd op uw organisatie, werkwijze en regelgevingsprioriteiten.",
       "bullets": {
         "item1": "Demoflow op maat van uw organisatie",
         "item2": "CBAM Calculation Engine als primaire productverhaal",
@@ -1141,7 +1141,7 @@
       "steps": {
         "step1": "Leveranciersgegevens verzamelen",
         "step2": "Ingebedde emissieberekening",
-        "step3": "Declaratieklare bewijsstructuur"
+        "step3": "Aangifteklare bewijsstructuur"
       },
       "metricsLabel": "Demoscope",
       "metrics": {
@@ -1155,7 +1155,7 @@
         },
         "module3": {
           "value": "Bewijs",
-          "label": "Declaratie"
+          "label": "Aangifte"
         }
       },
       "modulesLabel": "Gerelateerde modules",
@@ -1166,7 +1166,7 @@
       }
     },
     "formSection": {
-      "title": "Vraag een productdemo aan",
+      "title": "Plan uw demo",
       "subtitle": "Een kort formulier is voldoende — ons team stemt demoscope en vervolgstappen af op uw behoeften"
     },
     "form": {
@@ -1218,7 +1218,7 @@
         },
         "item2": {
           "title": "Rondleiding CBAM Calculation Engine",
-          "description": "De end-to-end workflow van leveranciersdata tot bewijspakketten wordt in live productcontext getoond."
+          "description": "De volledige workflow van leveranciersdata tot bewijspakketten wordt in live productcontext getoond."
         },
         "item3": {
           "title": "Beoordeling van data, berekening en bewijs",
@@ -1267,7 +1267,7 @@
       }
     },
     "audience": {
-      "title": "Teams die demo's aanvragen",
+      "title": "Voor wie is de demo",
       "items": {
         "item1": "Fabrikanten die naar de EU exporteren",
         "item2": "Teams die CBAM-rapportage voorbereiden",
@@ -1277,7 +1277,7 @@
     },
     "cta": {
       "title": "Zie hoe u CBAM-voorbereiding in een productgedreven workflow beheert",
-      "description": "Kader uw workflow samen op Arvenza — van leveranciersdata tot aangifteklare bewijslast.",
+      "description": "Kader uw workflow samen op Arvenza — van leveranciersdata tot aangifteklare bewijsdossiers.",
       "primary": "Demo plannen"
     },
     "contactPanel": {
@@ -1309,7 +1309,7 @@
   },
   "footer": {
     "tagline": "EU-platform voor duurzaamheidscompliance",
-    "brandDescription": "Structureer het traject van leveranciersdata tot aangifteklare CBAM-bewijslast met CBAM Calculation Engine — in één gedisciplineerde digitale workflow.",
+    "brandDescription": "Structureer het traject van leveranciersdata tot aangifteklare CBAM-bewijsdossiers met CBAM Calculation Engine — in één gedisciplineerde digitale workflow.",
     "columns": {
       "platform": "Oplossingen",
       "regulations": "Regelgeving",
@@ -1355,7 +1355,7 @@
       },
       "digitalCenter": {
         "label": "Digitaal Oplossingscentrum",
-        "address": "Üniversite Mah. / Sarıgül Sk. No: 35/1\nAvcılar / İstanbul / Türkiye"
+        "address": "Üniversite Mah. / Sarıgül Sk.\nNo: 35/1\nAvcılar / İstanbul / Türkiye"
       }
     },
     "contactNote": "Communicatie over Arvenza verloopt via Anka Sustainability B.V.",
@@ -1454,7 +1454,7 @@
       "approach": "Onze aanpak",
       "capability": "Functionaliteit",
       "features": "Workflowfocus",
-      "output": "Deliverable",
+      "output": "Bewijspakket",
       "targetTeam": "Doelgroep"
     },
     "solutions": {
@@ -1462,7 +1462,7 @@
         "title": "CBAM Calculation Engine",
         "poweredBy": "Aangedreven door CBAM Calculation Engine",
         "problem": "De jaarlijkse CBAM-aangifte vereist ingebedde emissies op leveranciersniveau, installatie-informatie, methodologietraceerbaarheid en bewijskwaliteitscontroles — veel teams beheren dit nog via verspreide spreadsheets en e-mailthreads.",
-        "approach": "CBAM Calculation Engine structureert leveranciersdataverzameling, berekening van ingebedde emissies, methodologienotities en aangifteklare bewijslast in één gecontroleerde workflow.",
+        "approach": "CBAM Calculation Engine structureert leveranciersdataverzameling, berekening van ingebedde emissies, methodologienotities en aangifteklare bewijsdossiers in één gecontroleerde workflow.",
         "capability": "CBAM Calculation Engine",
         "workflowSteps": {
           "step1": "Productscope bepalen",
@@ -1473,7 +1473,7 @@
         "features": {
           "item1": "Leveranciersdata-inname",
           "item2": "Methodologie-traceerbaarheid",
-          "item3": "Declaratie-klaar output"
+          "item3": "Aangifteklaar resultaat"
         },
         "output": "Auditklare CBAM-bewijspakket per rapportagecyclus",
         "targetTeam": "Exportcompliance-, duurzaamheids- en inkoopteams die jaarlijkse CBAM-aangiften voorbereiden"
@@ -1666,7 +1666,7 @@
         "workflowSteps": {
           "step1": "CN-codes en installaties in kaart brengen",
           "step2": "Leveranciersemissiedata verzamelen",
-          "step3": "Declaratieklare bewijslast voorbereiden"
+          "step3": "Aangifteklare bewijsdossiers voorbereiden"
         },
         "cta": "Demo plannen",
         "secondaryCta": "CBAM Calculation Engine bekijken",
@@ -1967,7 +1967,7 @@
         "body": "Berekeningen moeten een gedocumenteerde methodologie volgen met auditspoor die inputs, aannames en outputs koppelt."
       },
       "evidence": {
-        "title": "Bewijspakketten en declaratievoorbereiding",
+        "title": "Bewijspakketten en aangiftevoorbereiding",
         "body": "CBAM-voorbereiding vereist het organiseren van leveranciersreacties, berekeningsoutputs en ondersteunende documentatie in aangifteklare bewijspakketten."
       },
       "support": {
@@ -2255,7 +2255,7 @@
       "title": "Deze updates voor uw producten?",
       "description": "Wij versturen geen geautomatiseerde nieuwsbrieven. Mail ons uw producten en markten, dan deelt ons team de relevante briefings en checklists.",
       "emailCta": "Mail het team",
-      "demoCta": "Plan een rondleiding",
+      "demoCta": "Demo plannen",
       "emailSubject": "Regelgevingsagenda – aanvraag bronnen"
     },
     "disclaimer": {
@@ -2314,7 +2314,7 @@
     "kvkValue": "KvK: 99787784",
     "emailLabel": "Contact",
     "questionsBody": "Voor vragen over dit document kunt u contact opnemen of",
-    "demoLink": "een demo aanvragen",
+    "demoLink": "een demo plannen",
     "tocLabel": "In dit document"
   },
   "legal": {
@@ -3327,7 +3327,7 @@
       },
       "architecture": {
         "title": "Hoe het samenwerkt met andere modules",
-        "description": "Aquatrack breidt het bewijsmodel van Arvenza uit naar water: gestructureerde data-invoer, bewijsdocumentatie, workflow-eigenaarschap en certificeringsklare deliverables volgen dezelfde logica.",
+        "description": "Aquatrack past het gedeelde Arvenza-bewijsmodel toe op waterefficiëntie: gestructureerde data-inname, bewijsdocumentatie, workfloweigenaarschap en certificeringsklare pakketten volgens dezelfde logica.",
         "layerKey": "documentationReporting",
         "dataStructured": "Waterbronnen per locatie, meterregistraties en verbruiksdatastructuren",
         "evidenceManaged": "Waterbalansinvoer, verbeteracties en ondersteunende documentatie",
@@ -3747,7 +3747,7 @@
           "description": "Ontbrekende of tegenstrijdige data wordt nooit stilzwijgend vervangen door een standaardwaarde; het proces stopt met een gecodeerde melding en gaat naar de eigenaar"
         },
         "item2": {
-          "title": "Volledige auditspoor",
+          "title": "Doorlopend auditspoor",
           "description": "Elke wijziging wordt vastgelegd met wie, wanneer en waarom; kritieke dossiers worden beschermd met hashketens en momentopnames"
         },
         "item3": {
