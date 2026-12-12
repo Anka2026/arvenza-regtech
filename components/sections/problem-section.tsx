@@ -1,59 +1,58 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { FullBleedSection, PageContainer } from "@/components/layout/page-container";
-import { OrbitWaveMotif, SectionWaveEdge } from "@/components/home/orbit-wave-motif";
-import { sectionHeadSpacing } from "@/components/home/home-section-shell";
-import { SectionHeading } from "@/components/home/section-heading";
+import { ArrowRight, Check, Minus } from "lucide-react";
+import { PageContainer } from "@/components/layout/page-container";
 import { FadeIn } from "@/components/ui/fade-in";
-import { Mail, Calculator, AlertCircle } from "lucide-react";
 
-const problemKeys = ["item1", "item2", "item3"] as const;
-const icons = [Mail, Calculator, AlertCircle];
+const ITEM_KEYS = ["item1", "item2", "item3", "item4"] as const;
 
+/** One-sentence problem statement with a before/after view instead of problem cards. */
 export function ProblemSection() {
   const t = useTranslations("home.problem");
 
   return (
-    <FullBleedSection
-      id="challenge"
-      ariaLabelledby="problem-heading"
-      className="section-light home-section-compact section-home-bridge"
-    >
-      <OrbitWaveMotif variant="section" orbitAlign="left" />
-      <PageContainer className="section-content">
+    <section id="challenge" aria-labelledby="problem-heading" className="calm-section calm-section-white">
+      <PageContainer className="min-w-0">
         <FadeIn>
-          <SectionHeading
-            id="problem-heading"
-            eyebrow={t("eyebrow")}
-            title={t("title")}
-            description={t("description")}
-            wide
-            className={sectionHeadSpacing}
-          />
+          <p className="calm-kicker">{t("eyebrow")}</p>
+          <h2 id="problem-heading" className="calm-h2">
+            {t("title")}
+          </h2>
         </FadeIn>
-        <div className="grid gap-3.5 lg:grid-cols-3 lg:gap-4">
-          {problemKeys.map((key, i) => {
-            const Icon = icons[i];
-            return (
-              <FadeIn key={key} delay={i * 0.08} className="h-full">
-                <article className="card-glass card-risk flex h-full flex-col p-5">
-                  <div className="icon-accent-wrap mb-3">
-                    <Icon className="h-[19px] w-[19px] text-[#7c3aed]" aria-hidden="true" />
-                  </div>
-                  <h3 className="text-base font-semibold leading-snug text-[#071225] lg:text-[17px]">
-                    {t(`items.${key}.title`)}
-                  </h3>
-                  <p className="body-sm mt-2 text-[14px] leading-relaxed">
-                    {t(`items.${key}.description`)}
-                  </p>
-                </article>
-              </FadeIn>
-            );
-          })}
+
+        <div className="ba-grid mt-10 lg:mt-12">
+          <FadeIn className="h-full">
+            <div className="ba-panel ba-before h-full">
+              <p className="ba-label">{t("before.label")}</p>
+              <ul className="mt-4 space-y-2.5">
+                {ITEM_KEYS.map((key) => (
+                  <li key={key} className="ba-item">
+                    <Minus className="mt-0.5 h-4 w-4 shrink-0 text-[#94a3b8]" aria-hidden="true" />
+                    <span>{t(`before.items.${key}`)}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </FadeIn>
+          <div className="ba-arrow" aria-hidden="true">
+            <ArrowRight className="h-6 w-6" />
+          </div>
+          <FadeIn delay={0.08} className="h-full">
+            <div className="ba-panel ba-after h-full">
+              <p className="ba-label">{t("after.label")}</p>
+              <ul className="mt-4 space-y-2.5">
+                {ITEM_KEYS.map((key) => (
+                  <li key={key} className="ba-item">
+                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#4338ca]" strokeWidth={2.4} aria-hidden="true" />
+                    <span>{t(`after.items.${key}`)}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </FadeIn>
         </div>
       </PageContainer>
-      <SectionWaveEdge />
-    </FullBleedSection>
+    </section>
   );
 }

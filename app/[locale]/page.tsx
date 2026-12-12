@@ -6,12 +6,9 @@ import { pageMetadata } from "@/lib/seo";
 import { HeroSection } from "@/components/sections/hero-section";
 import { TrustCenterStrip } from "@/components/trust/trust-center-strip";
 import { ProblemSection } from "@/components/sections/problem-section";
-import { JourneySection } from "@/components/sections/journey-section";
-import { SupplierPortalBlock } from "@/components/sections/supplier-portal-block";
-import { CalculationBlock } from "@/components/sections/calculation-block";
-import { EvidenceBlock } from "@/components/sections/evidence-block";
-import { PlatformRoadmapSection } from "@/components/sections/platform-roadmap-section";
-import { TrustBlockSection } from "@/components/sections/trust-block-section";
+import { ProductTour } from "@/components/home/product-tour";
+import { EngineeringPrinciples } from "@/components/platform/engineering-principles";
+import { OtherRegulationsSection } from "@/components/sections/other-regulations-section";
 import { CtaSection } from "@/components/sections/cta-section";
 
 export async function generateMetadata({
@@ -36,14 +33,11 @@ export default async function HomePage({
   return (
     <>
       <HeroSection />
-      <TrustCenterStrip />
+      <TrustCenterStrip className="border-b border-[#e2e8f0] bg-white" />
       <ProblemSection />
-      <JourneySection />
-      <SupplierPortalBlock />
-      <CalculationBlock />
-      <EvidenceBlock />
-      <PlatformRoadmapSection />
-      <TrustBlockSection />
+      <ProductTour />
+      <EngineeringPrinciples />
+      <OtherRegulationsSection />
       <CtaSection />
     </>
   );
