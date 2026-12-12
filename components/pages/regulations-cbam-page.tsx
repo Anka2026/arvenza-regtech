@@ -21,6 +21,7 @@ export function RegulationsCbamPage() {
         <PageContainer className="section-content min-w-0 pb-10">
           <FadeIn>
             <SectionHeading
+              as="h1"
               id="cbam-reg-heading"
               eyebrow={t("eyebrow")}
               title={t("title")}

@@ -33,6 +33,7 @@ export function CbamCnScopeCheckerPageContent() {
             {t("cnScopeChecker.backToResources")}
           </Link>
           <SectionHeading
+            as="h1"
             id="cn-scope-checker-page-heading"
             eyebrow={t("cnScopeChecker.eyebrow")}
             title={t("cnScopeChecker.title")}

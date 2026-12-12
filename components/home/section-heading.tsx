@@ -10,6 +10,8 @@ interface SectionHeadingProps {
   compact?: boolean;
   /** Stretch title/description to the full content width (align with card grids). */
   wide?: boolean;
+  /** Use "h1" when the heading is the page hero title. */
+  as?: "h1" | "h2";
 }
 
 export function SectionHeading({
@@ -21,6 +23,7 @@ export function SectionHeading({
   className,
   compact = false,
   wide = false,
+  as: Heading = "h2",
 }: SectionHeadingProps) {
   return (
     <div className={cn("min-w-0", wide ? "max-w-none" : "max-w-4xl", className)}>
@@ -30,7 +33,7 @@ export function SectionHeading({
           <p className={dark ? "eyebrow-dark mb-2.5" : "eyebrow mb-2.5"}>{eyebrow}</p>
         </div>
       )}
-      <h2
+      <Heading
         id={id}
         className={cn(
           compact ? "heading-section-compact" : "heading-section",
@@ -39,7 +42,7 @@ export function SectionHeading({
         )}
       >
         {title}
-      </h2>
+      </Heading>
       {description ? (
         <p
           className={cn(

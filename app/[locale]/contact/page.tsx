@@ -2,6 +2,7 @@ export const runtime = 'edge';
 
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { redirect, type Locale } from "@/i18n/routing";
 
 export async function generateMetadata({
@@ -11,7 +12,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "metadata.contact" });
-  return { title: t("title"), description: t("description") };
+  return pageMetadata({ locale, path: "/demo", title: t("title"), description: t("description") });
 }
 
 export default async function ContactPage({

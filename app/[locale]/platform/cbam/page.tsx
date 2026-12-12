@@ -2,6 +2,7 @@ export const runtime = 'edge';
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { CbamPlatformPage } from "@/components/platform/cbam/cbam-platform-page";
 
 export async function generateMetadata({
@@ -12,27 +13,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "metadata.cbamPlatform" });
 
-  return {
-    title: t("title"),
-    description: t("description"),
-    metadataBase: new URL("https://www.arvenza.net"),
-    alternates: {
-      canonical: `/${locale}/platform/cbam`,
-      languages: {
-        en: "/en/platform/cbam",
-        tr: "/tr/platform/cbam",
-        nl: "/nl/platform/cbam",
-      },
-    },
-    openGraph: {
-      title: t("title"),
-      description: t("description"),
-      url: `https://www.arvenza.net/${locale}/platform/cbam`,
-      siteName: "Arvenza RegTech",
-      locale,
-      type: "website",
-    },
-  };
+  return pageMetadata({ locale, path: "/platform/cbam", title: t("title"), description: t("description") });
 }
 
 export default async function CbamPlatformRoute({

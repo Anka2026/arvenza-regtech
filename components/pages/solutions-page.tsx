@@ -15,7 +15,7 @@ import {
   type PlatformModuleKey,
 } from "@/lib/platform-modules";
 import { solutionKeysForModules } from "@/lib/solution-modules";
-import { CBAM_PRODUCT_SCREENSHOT } from "@/lib/assets";
+import { CBAM_PRODUCT_SCREENSHOT, screenshotSrcSet } from "@/lib/assets";
 
 const HERO_CHIP_KEYS = ["item1", "item2", "item3"] as const;
 const PLATFORM_KEYS = solutionKeysForModules(PLATFORM_FLAGSHIP_MODULES);
@@ -32,13 +32,29 @@ function HeroCollage({ alt }: { alt: string }) {
       <span className="solutions-hero-collage-glow" aria-hidden="true" />
       {main ? (
         <span className="solutions-hero-shot solutions-hero-shot-main">
-          <SafeImage src={main} alt="" fill objectFit="object-top" priority />
+          <SafeImage
+            src={main}
+            srcSet={screenshotSrcSet(main)}
+            sizes="(max-width: 1024px) 90vw, 50vw"
+            alt=""
+            fill
+            objectFit="object-top"
+            priority
+          />
         </span>
       ) : null}
       {rest.map((src, index) =>
         src ? (
           <span key={src} className={`solutions-hero-shot solutions-hero-shot-${index + 1}`}>
-            <SafeImage src={src} alt="" fill objectFit="object-top" priority />
+            <SafeImage
+              src={src}
+              srcSet={screenshotSrcSet(src)}
+              sizes="(max-width: 1024px) 50vw, 25vw"
+              alt=""
+              fill
+              objectFit="object-top"
+              priority
+            />
           </span>
         ) : null
       )}
@@ -86,6 +102,7 @@ export function SolutionsPage() {
             <div className="min-w-0">
               <FadeIn immediate>
                 <SectionHeading
+                  as="h1"
                   id="solutions-heading"
                   eyebrow={t("eyebrow")}
                   title={t("title")}

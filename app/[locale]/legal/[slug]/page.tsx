@@ -3,6 +3,7 @@ export const runtime = 'edge';
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { getTranslations } from "next-intl/server";
 import {
   LegalDocumentPage,
@@ -41,7 +42,7 @@ export async function generateMetadata({
   const documentKey = SLUG_TO_KEY[slug];
   if (!documentKey) return {};
   const t = await getTranslations({ locale, namespace: METADATA_NAMESPACE[documentKey] });
-  return { title: t("title"), description: t("description") };
+  return pageMetadata({ locale, path: `/legal/${slug}`, title: t("title"), description: t("description") });
 }
 
 export default async function LegalDocumentRoute({

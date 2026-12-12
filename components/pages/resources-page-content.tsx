@@ -64,6 +64,7 @@ export function ResourcesPageContent() {
         <PageContainer className="section-content min-w-0 page-hero-bottom">
           <FadeIn immediate>
             <SectionHeading
+              as="h1"
               id="resources-heading"
               eyebrow={t("eyebrow")}
               title={t("title")}

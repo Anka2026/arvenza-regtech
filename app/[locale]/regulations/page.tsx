@@ -2,6 +2,7 @@ export const runtime = 'edge';
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { Link } from "@/i18n/routing";
 import { PageHero } from "@/components/ui/page-hero";
 import { Section } from "@/components/ui/section";
@@ -25,7 +26,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "metadata.regulations" });
-  return { title: t("title"), description: t("description") };
+  return pageMetadata({ locale, path: "/regulations", title: t("title"), description: t("description") });
 }
 
 export default async function RegulationsPage({

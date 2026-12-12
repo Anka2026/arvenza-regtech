@@ -2,7 +2,9 @@ export const runtime = 'edge';
 
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { HeroSection } from "@/components/sections/hero-section";
+import { TrustCenterStrip } from "@/components/trust/trust-center-strip";
 import { ProblemSection } from "@/components/sections/problem-section";
 import { JourneySection } from "@/components/sections/journey-section";
 import { SupplierPortalBlock } from "@/components/sections/supplier-portal-block";
@@ -20,27 +22,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "metadata.home" });
 
-  return {
-    title: t("title"),
-    description: t("description"),
-    metadataBase: new URL("https://www.arvenza.net"),
-    alternates: {
-      canonical: `/${locale}`,
-      languages: {
-        en: "/en",
-        tr: "/tr",
-        nl: "/nl",
-      },
-    },
-    openGraph: {
-      title: t("title"),
-      description: t("description"),
-      url: `https://www.arvenza.net/${locale}`,
-      siteName: "Arvenza RegTech",
-      locale,
-      type: "website",
-    },
-  };
+  return pageMetadata({ locale, path: "", title: t("title"), description: t("description") });
 }
 
 export default async function HomePage({
@@ -54,6 +36,7 @@ export default async function HomePage({
   return (
     <>
       <HeroSection />
+      <TrustCenterStrip />
       <ProblemSection />
       <JourneySection />
       <SupplierPortalBlock />

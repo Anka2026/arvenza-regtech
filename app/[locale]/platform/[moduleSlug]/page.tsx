@@ -3,6 +3,7 @@ export const runtime = "edge";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { PlatformModulePage } from "@/components/platform/platform-module-page";
 import {
   getPlatformModuleBySlug,
@@ -30,23 +31,7 @@ export async function generateMetadata({
     namespace: `metadata.platformModules.${platformModule.i18nKey}`,
   });
 
-  return {
-    title: t("title"),
-    description: t("description"),
-    metadataBase: new URL("https://www.arvenza.net"),
-    alternates: {
-      canonical: `/${locale}${platformModule.route}`,
-      languages: Object.fromEntries(locales.map((l) => [l, `/${l}${platformModule.route}`])),
-    },
-    openGraph: {
-      title: t("title"),
-      description: t("description"),
-      url: `https://www.arvenza.net/${locale}${platformModule.route}`,
-      siteName: "Arvenza RegTech",
-      locale,
-      type: "website",
-    },
-  };
+  return pageMetadata({ locale, path: platformModule.route, title: t("title"), description: t("description") });
 }
 
 export default async function PlatformModuleRoute({

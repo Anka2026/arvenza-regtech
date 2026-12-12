@@ -109,6 +109,7 @@ export function IndustriesPage() {
           <div className="grid min-w-0 grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-10">
             <FadeIn immediate>
               <SectionHeading
+                as="h1"
                 id="industries-heading"
                 eyebrow={t("eyebrow")}
                 title={t("title")}
