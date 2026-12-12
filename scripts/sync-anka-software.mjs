@@ -43,7 +43,7 @@ const SOLUTION_KEY = {
 const COPY = {
   en: {
     statsAria: "Key figures",
-    capabilitiesTitle: "Core capabilities",
+    capabilitiesTitle: "Capabilities",
     workflowTitle: "How it works",
     workflowDescription: "From first data entry to a traceable, review-ready result.",
     audienceTitle: "Who it is for",
@@ -71,7 +71,7 @@ const COPY = {
   },
   tr: {
     statsAria: "Temel göstergeler",
-    capabilitiesTitle: "Temel yetenekler",
+    capabilitiesTitle: "Yetenekler",
     workflowTitle: "Nasıl çalışır",
     workflowDescription: "İlk veri girişinden izlenebilir, incelemeye hazır sonuca kadar.",
     audienceTitle: "Kimler için",
@@ -99,7 +99,7 @@ const COPY = {
   },
   nl: {
     statsAria: "Kerncijfers",
-    capabilitiesTitle: "Kernfunctionaliteiten",
+    capabilitiesTitle: "Functionaliteiten",
     workflowTitle: "Zo werkt het",
     workflowDescription: "Van de eerste data-invoer tot een herleidbaar, reviewklaar resultaat.",
     audienceTitle: "Voor wie",
