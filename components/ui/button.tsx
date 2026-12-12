@@ -16,6 +16,8 @@ const buttonVariants = cva(
           "rounded-xl border border-[rgba(124,58,237,0.32)] bg-white/85 text-[#4338CA] shadow-[0_2px_12px_rgba(124,58,237,0.08)] hover:-translate-y-px hover:border-[rgba(124,58,237,0.48)] hover:bg-white hover:shadow-[0_6px_20px_rgba(124,58,237,0.12)] active:scale-[0.99] motion-reduce:hover:translate-y-0",
         secondary:
           "rounded-xl border border-[#dde5f2] bg-white/90 text-[#071225] shadow-soft hover:border-[rgba(120,130,180,0.45)] hover:bg-white active:scale-[0.99]",
+        inverse:
+          "rounded-xl border border-white/25 bg-white/[0.05] text-white hover:-translate-y-px hover:border-white/40 hover:bg-white/[0.1] active:scale-[0.99] motion-reduce:hover:translate-y-0",
         ghost:
           "rounded-lg text-[#64748b] hover:bg-white/70 hover:text-[#0b1426]",
         outline:
